@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mục Lục 12 Video Bài Giảng &amp; Chữa Bài Tập HUS (Theo Phút:Giây) | Vật Lý Đại Cương I</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/course.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../assets/course.js"></script>
+  <style>
+    .v-search-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--s-2);
+      align-items: center;
+      margin-bottom: var(--s-4);
+    }
+    .v-search-input {
+      flex: 1 1 260px;
+      padding: 0.48rem 0.85rem;
+      border: 1px solid var(--border-bright);
+      border-radius: var(--r-1);
+      background: var(--surface-elevated);
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+    .v-card-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--s-4);
+    }
+    .v-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-bright);
+      border-radius: var(--r-2);
+      padding: var(--s-4) var(--s-5);
+    }
+    .v-card.is-problems {
+      border-left: 4px solid var(--ok);
+    }
+    .v-card.is-theory {
+      border-left: 4px solid var(--blueprint);
+    }
+    .v-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--s-2);
+      margin-bottom: var(--s-2);
+    }
+    .v-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    .prob-jump-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.87rem;
+      margin-top: var(--s-3);
+    }
+    .prob-jump-table th, .prob-jump-table td {
+      border-bottom: 1px solid var(--border);
+      padding: 0.5rem 0.65rem;
+      text-align: left;
+      vertical-align: middle;
+    }
+    .prob-jump-table th {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      background: var(--surface);
+    }
+  </style>
+</head>
+<body data-chapter="ref-videos">
+  <div class="mobile-topbar" id="mobile-topbar"></div>
+  <div class="course-shell">
+    <aside class="course-sidebar" id="course-sidebar"></aside>
+    <main class="course-main">
+
+      <header class="lesson-header">
+        <p class="eyebrow">Thư Viện Video Gốc HUS · YouTube &amp; Offline (`docs/videos`)</p>
+        <h1>Mục Lục 12 Video Bài Giảng &amp; Chữa Bài Tập Cơ – Nhiệt Theo Từng Phút:Giây</h1>
+        <p class="lead">
+          Toàn bộ 12 bản ghi lớp học thực tế tại ĐHKHTN – ĐHQGHN (kênh lưu trữ <code>QHT06 K66 Recorder</code>, khớp 100% với 12 file <code>.mkv</code> trong thư mục <code>docs/videos/</code>): gồm <strong>6 video ThS. Phạm Thế An trực tiếp viết tay chữa 38 bài tập bắt buộc</strong> và <strong>6 video TS. Trần Hải Đức giảng bản chất lý thuyết &amp; chứng minh công thức</strong>. Bấm vào bất kỳ mốc thời gian nào bên dưới để phát ngay trong khung nhúng hoặc mở thẳng tới đúng giây trên YouTube.
+        </p>
+        <div class="meta-strip">
+          <span class="chip ok">6 Video Chữa Trực Tiếp 38 Bài Tập</span>
+          <span class="chip info">6 Video Lý Thuyết (36 Mục Công Thức)</span>
+          <span class="chip star">12/12 Link YouTube Hoạt Động &amp; Cho Phép Nhúng</span>
+          <span class="chip warn local-video-only">Tự Động Hỗ Trợ Cả File `.mkv` Offline &amp; YouTube</span>
+        </div>
+        <nav class="page-toc" aria-label="Mục lục trang video">
+          <a href="#sec-player">Trình phát nhúng đa năng</a>
+          <a href="#sec-38-bai-tap">Bảng 38 bài tập có video chữa</a>
+          <a href="#sec-6-chua-bt">6 Video chữa bài tập</a>
+          <a href="#sec-6-ly-thuyet">6 Video giảng lý thuyết</a>
+        </nav>
+      </header>
+
+      <!-- ================================================================
+           1. EMBEDDED DUAL-MODE THEATER
+           ================================================================ -->
+      <section id="sec-player">
+        <p class="sec-label">01 · Rạp Học Tập Tương Tác Kép (YouTube + File Offline)</p>
+        <h2>Trình Phát Video Tích Hợp Mốc Thời Gian</h2>
+        <p>
+          Bạn có thể chuyển đổi tức thì giữa hai nguồn phát ngay trên thanh tiêu đề của khung video: <strong>File Offline (.mkv)</strong> (đọc trực tiếp từ thư mục <code>docs/videos/</code> trên máy, không quảng cáo, hoạt động cả khi mất mạng hoặc mở qua <code>file://</code>) và <strong>YouTube Nhúng</strong> (phát trực tuyến từ YouTube ID gốc), hoặc bấm <strong>Mở YouTube ↗</strong> để xem trên tab YouTube riêng đúng giây đang chọn.
+        </p>
+
+        <div class="video-theater" id="master-video-theater" data-default-vid="v02" data-default-sec="370" data-default-label="Buổi 02 (11/10/2021) — Bài 2.2*: Đồ thị v(t) dạng nửa elip">
+          <div data-theater-mount></div>
+        </div>
+
+        <!-- ================================================================
+             2. FAST INDEX OF ALL 38 SOLVED PROBLEMS
+             ================================================================ -->
+        <div id="sec-38-bai-tap" style="margin-top:var(--s-6);">
+          <p class="sec-label">02 · Tra Cứu Nhanh Theo Mã Bài Tập (`Bai tap Co - Nhiet (Bat buoc).pdf`)</p>
+          <h2>Bảng Tra Nhanh 38 Bài Tập Bắt Buộc Được Thầy Phạm Thế An Chữa Chi Tiết</h2>
+
+          <div class="v-search-bar">
+            <input type="search" id="prob-video-search" class="v-search-input" placeholder="Gõ mã bài tập hoặc từ khóa (ví dụ: 3.8, nêm, 5.3, Huygens, 9.1, Stirling...)">
+            <button type="button" class="filter-btn is-active" data-vfilter="all">Tất cả (38 bài)</button>
+            <button type="button" class="filter-btn" data-vfilter="co">Phần Cơ học (27 bài)</button>
+            <button type="button" class="filter-btn" data-vfilter="nhiet">Phần Nhiệt học (11 bài)</button>
+          </div>
+
+          <div style="overflow-x:auto;background:var(--surface-elevated);border:1px solid var(--border-bright);border-radius:var(--r-2);">
+            <table class="prob-jump-table" id="prob-jump-table">
+              <thead>
+                <tr>
+                  <th>Bài</th>
+                  <th>Nội dung bài toán được chữa trên bảng trắng</th>
+                  <th>Buổi học</th>
+                  <th>Phát tại đây</th>
+                  <th>YouTube &amp; Bài học</th>
+                </tr>
+              </thead>
+              <tbody id="prob-jump-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ================================================================
+             3. ALL 6 PROBLEM-SOLVING VIDEOS
+             ================================================================ -->
+        <div id="sec-6-chua-bt" style="margin-top:var(--s-6);">
+          <p class="sec-label">03 · Nhóm A — 6 Buổi Chữa Bài Tập Bắt Buộc (ThS. Phạm Thế An)</p>
+          <h2>Chi Tiết Mốc Thời Gian 6 Video Giải Bài Tập Cơ – Nhiệt</h2>
+          <div class="v-card-grid" id="grid-problem-videos"></div>
+        </div>
+
+        <!-- ================================================================
+             4. ALL 6 THEORY LECTURE VIDEOS
+             ================================================================ -->
+        <div id="sec-6-ly-thuyet" style="margin-top:var(--s-6);">
+          <p class="sec-label">04 · Nhóm B — 6 Buổi Giảng Lý Thuyết &amp; Chứng Minh Công Thức (TS. Trần Hải Đức)</p>
+          <h2>Chi Tiết Mốc Thời Gian 6 Video Bài Giảng Lý Thuyết</h2>
+          <p class="text-muted" style="font-size:0.88rem;">
+            <em>Lưu ý nhỏ khi theo dõi slide của TS. Trần Hải Đức:</em> Thầy không đánh số bài Mở đầu là Chương 1 nên số thứ tự chương trên tiêu đề slide của thầy lùi 1 số so với Đề cương chuẩn (ví dụ: "Chương II" trên slide của thầy là <strong>Chương 3: Động lực học</strong> trong đề cương; "Chương IV" trên slide là <strong>Chương 5: Vật rắn</strong>). Mục lục dưới đây đã đối chiếu rõ cả hai để bạn không bị nhầm.
+          </p>
+          <div class="v-card-grid" id="grid-theory-videos"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!window.VLDC || !window.VLDC.VIDEOS) return;
+      const VIDEOS = window.VLDC.VIDEOS;
+      const CHAPTERS = window.VLDC.CHAPTERS;
+      const fmt = window.VLDC.formatHMS;
+      const ytUrl = window.VLDC.getYouTubeWatchUrl;
+
+      const chFileMap = {};
+      CHAPTERS.forEach(function (c) { chFileMap[c.id] = c; });
+
+      function seekMaster(vidKey, sec, label, btnEl) {
+        const theater = document.getElementById('master-video-theater');
+        const mount = theater && theater.querySelector('[data-theater-mount]');
+        if (!mount) return;
+        document.querySelectorAll('.js-master-seek').forEach(function (b) {
+          b.classList.toggle('is-active', b === btnEl);
+        });
+        if (typeof mount._seekVideo === 'function') {
+          mount._seekVideo(vidKey, sec, label);
+        } else {
+          window.VLDC.mountDualVideoPlayer(mount, { vidKey: vidKey, startSec: sec, label: label, autoplay: true });
+        }
+        theater.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      // 1. Populate 38 solved problems table
+      const tbody = document.getElementById('prob-jump-tbody');
+      const probRows = [];
+      Object.keys(VIDEOS).forEach(function (vKey) {
+        const v = VIDEOS[vKey];
+        v.sections.forEach(function (s) {
+          if (!s.prob) return;
+          const chNum = parseInt(s.prob.split('.')[0], 10);
+          const chId = 'ch' + String(chNum).padStart(2, '0');
+          const chObj = chFileMap[chId];
+          const probSlug = 'prob-' + s.prob.replace('.', '-');
+          const branch = chNum <= 7 ? 'co' : 'nhiet';
+          probRows.push({ v: v, s: s, chNum: chNum, chObj: chObj, probSlug: probSlug, branch: branch });
+        });
+      });
+
+      probRows.forEach(function (item) {
+        const tr = document.createElement('tr');
+        tr.setAttribute('data-branch', item.branch);
+        tr.setAttribute('data-search', (item.s.prob + ' ' + item.s.label + ' ' + item.v.date).toLowerCase());
+        const lessonHref = item.chObj ? ('../lessons/' + item.chObj.file + '#' + item.probSlug) : '#';
+        tr.innerHTML =
+          '<td><strong style="font-family:var(--font-mono);color:var(--accent);">Bài ' + item.s.prob + '</strong></td>' +
+          '<td>' + item.s.label.replace(/^Bài\s+[0-9.*]+\s+—\s+/, '') + '</td>' +
+          '<td style="font-family:var(--font-mono);font-size:0.78rem;white-space:nowrap;">Buổi ' + item.v.num + ' (' + item.v.date + ')</td>' +
+          '<td style="white-space:nowrap;"><button type="button" class="ts-chip js-master-seek"><span class="ts-time">▶ ' + fmt(item.s.sec) + '</span><span>Phát ngay</span></button></td>' +
+          '<td style="white-space:nowrap;display:flex;gap:6px;flex-wrap:wrap;">' +
+            '<a class="btn-yt-inline" href="' + ytUrl(item.v.ytId, item.s.sec) + '" target="_blank" rel="noopener">YouTube ↗</a>' +
+            '<a class="btn-yt-inline" href="' + lessonHref + '">Lời giải Ch.' + item.chNum + ' →</a>' +
+          '</td>';
+        const btn = tr.querySelector('.js-master-seek');
+        btn.addEventListener('click', function () {
+          seekMaster(item.v.id, item.s.sec, item.v.title.split('—')[0].trim() + ' · ' + item.s.label, btn);
+        });
+        tbody.appendChild(tr);
+      });
+
+      // Filter & search on 38-problem table
+      let activeBranch = 'all';
+      const searchInput = document.getElementById('prob-video-search');
+      function applyTableFilter() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        tbody.querySelectorAll('tr').forEach(function (tr) {
+          const bOk = activeBranch === 'all' || tr.getAttribute('data-branch') === activeBranch;
+          const qOk = !q || tr.getAttribute('data-search').indexOf(q) !== -1;
+          tr.style.display = (bOk && qOk) ? '' : 'none';
+        });
+      }
+      if (searchInput) searchInput.addEventListener('input', applyTableFilter);
+      document.querySelectorAll('[data-vfilter]').forEach(function (fBtn) {
+        fBtn.addEventListener('click', function () {
+          activeBranch = fBtn.getAttribute('data-vfilter');
+          document.querySelectorAll('[data-vfilter]').forEach(function (b) { b.classList.toggle('is-active', b === fBtn); });
+          applyTableFilter();
+        });
+      });
+
+      // 2. Render 6 Problem Cards & 6 Theory Cards
+      function renderVideoCards(targetId, kindFilter) {
+        const grid = document.getElementById(targetId);
+        if (!grid) return;
+        Object.keys(VIDEOS).forEach(function (vKey) {
+          const v = VIDEOS[vKey];
+          if (v.kind !== kindFilter) return;
+          const card = document.createElement('article');
+          card.className = 'v-card ' + (v.kind === 'problems' ? 'is-problems' : 'is-theory');
+          const chBadges = v.chapters.map(function (cid) {
+            const c = chFileMap[cid];
+            return c ? '<a class="chip info" style="text-decoration:none;" href="../lessons/' + c.file + '#sec-video">Chương ' + c.num + ': ' + c.title + '</a>' : '';
+          }).join(' ');
+
+          card.innerHTML =
+            '<div class="v-card-head">' +
+              '<div>' +
+                '<h3 class="v-card-title">' + v.title + '</h3>' +
+                '<div class="video-session-meta" style="margin-top:4px;">Giảng viên: <strong>' + v.teacher + '</strong> · Thời lượng: ' + v.durationMin + ' phút · YouTube ID: <code>' + v.ytId + '</code></div>' +
+              '</div>' +
+              '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">' +
+                '<a class="video-mode-btn yt-ext" href="' + ytUrl(v.ytId, 0) + '" target="_blank" rel="noopener">Mở trọn buổi trên YouTube ↗</a>' +
+              '</div>' +
+            '</div>' +
+            '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">' + chBadges + '</div>' +
+            '<div class="ts-chip-list"></div>';
+
+          const list = card.querySelector('.ts-chip-list');
+          v.sections.forEach(function (s) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'ts-chip js-master-seek';
+            btn.innerHTML = '<span class="ts-time">▶ ' + fmt(s.sec) + '</span><span>' + s.label + '</span>';
+            btn.addEventListener('click', function () {
+              seekMaster(v.id, s.sec, 'Buổi ' + v.num + ' (' + v.date + ') · ' + s.label, btn);
+            });
+            list.appendChild(btn);
+          });
+          grid.appendChild(card);
+        });
+      }
+
+      renderVideoCards('grid-problem-videos', 'problems');
+      renderVideoCards('grid-theory-videos', 'theory');
+    });
+  </script>
+</body>
+</html>

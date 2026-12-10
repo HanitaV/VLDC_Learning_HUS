@@ -1,0 +1,10 @@
+# Video files (large local recordings)
+*.mkv
+*.mp4
+*.webm
+*.avi
+*.mov
+*.m4v
+*.flv
+*.wmv
+docs/videos/

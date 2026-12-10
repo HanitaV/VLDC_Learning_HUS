@@ -1,0 +1,1545 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chương 09 — Nhiệt và Nguyên lý I Nhiệt động lực học | Cơ – Nhiệt HUS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/course.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../assets/course.js"></script>
+</head>
+<body data-chapter="ch09">
+  <div class="mobile-topbar" id="mobile-topbar"></div>
+  <div class="course-shell">
+    <aside class="course-sidebar" id="course-sidebar"></aside>
+    <main class="course-main">
+      <!-- LY-THUYET-START -->
+      <section id="sec-ly-thuyet">
+        <p class="sec-label">Giải Câu Hỏi Lý Thuyết Đề Cương · Chương 9</p>
+        <h2>Bài giải tự luận mẫu 3 câu hỏi lý thuyết Chương 9</h2>
+        <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 9. Nhiệt và nguyên lý thứ nhất của nhiệt động lực học</strong> · 3 tiết lý thuyết / 2 tiết bài tập · gồm các mục: <a href="#lt-9-1">9.1</a>, <a href="#lt-9-2">9.2</a>, <a href="#lt-9-1">9.3</a>, <a href="#lt-9-2">9.4</a>, <a href="#lt-9-3">9.5</a>.</p>
+        <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+        <article class="problem-card theory-card is-star" id="lt-9-1">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 9.1 ★</span><span>Nội năng, công, nhiệt lượng và Nguyên lý thứ nhất NĐLH</span></h3>
+            <span class="chip info">Mục 9.1, 9.3</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>9.1.</strong> Nhiệt, công và nội năng hệ nhiệt động</li><li><strong>9.3.</strong> Nguyên lý thứ nhất của nhiệt động lực học</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Phân biệt nội năng (hàm trạng thái) với công và nhiệt (hàm quá trình). Nêu quy ước dấu, biểu thức và các cách phát biểu Nguyên lý thứ nhất nhiệt động lực học.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-9-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-9-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-9-1" aria-expanded="false">▶ Xem thầy giảng (28:30)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=9Yb-VNU3UCk&amp;t=1710s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-9-1">
+            <ol class="sol-steps"><li>$U$: tổng động năng chuyển động nhiệt + thế năng tương tác; chỉ phụ thuộc trạng thái.</li><li>$A = \int p\,dV$, $Q$: phụ thuộc đường đi (diện tích dưới $p-V$ khác nhau).</li><li>$\Delta U = Q - A$; $Q \gt 0$ nhận nhiệt, $A \gt 0$ hệ sinh công (dãn).</li><li>Chu trình: $\Delta U = 0 \Rightarrow A = Q$ → không có động cơ vĩnh cửu loại I.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-9-1">
+            <ol class="sol-steps"><li><strong>Nội năng $U$:</strong> tổng động năng chuyển động hỗn loạn của các phân tử và thế năng tương tác giữa chúng (không kể cơ năng của cả khối). $U$ là <strong>hàm trạng thái</strong>: chỉ phụ thuộc trạng thái $(p, V, T)$, nên $\Delta U$ chỉ phụ thuộc trạng thái đầu – cuối, và sau một chu trình $\Delta U = 0$. Khí lý tưởng: $U = \frac{i}{2}nRT$ chỉ phụ thuộc $T$.</li>
+<li><strong>Công và nhiệt:</strong> là hai hình thức truyền năng lượng. Công (trao đổi có trật tự): khí dãn đẩy pittông diện tích $S$ đi $dx$: $\delta A = pS\,dx = p\,dV$, $A = \int_{V_1}^{V_2}p\,dV$ = diện tích dưới đường cong trên giản đồ $p-V$. Nhiệt $Q$ (trao đổi qua va chạm phân tử, do chênh lệch nhiệt độ): $Q = mc\Delta T$. Cùng trạng thái đầu – cuối nhưng đường đi khác nhau cho $A$, $Q$ khác nhau → $A$, $Q$ là <strong>hàm quá trình</strong> (viết $\delta A$, $\delta Q$, không phải vi phân toàn phần).</li>
+<li><strong>Nguyên lý I và quy ước dấu (HUS):</strong> $\Delta U = Q - A \;\Leftrightarrow\; Q = \Delta U + A, \qquad dU = \delta Q - \delta A.$ $Q \gt 0$: hệ nhận nhiệt; $Q \lt 0$: hệ tỏa nhiệt. $A \gt 0$: hệ sinh công (dãn nở); $A \lt 0$: hệ nhận công (bị nén). <em>(Tài liệu ngoài hay viết $\Delta U = Q + A'$ với $A'$ là công hệ nhận – chú ý đổi dấu.)</em></li>
+<li><strong>Các cách phát biểu:</strong> (1) Nhiệt lượng truyền cho hệ dùng để làm tăng nội năng của hệ và để hệ sinh công. (2) Độ biến thiên nội năng của hệ bằng tổng nhiệt lượng hệ nhận và công hệ nhận từ ngoài; nội năng là hàm trạng thái. (3) <strong>Không thể chế tạo động cơ vĩnh cửu loại I</strong> – máy sinh công mà không nhận năng lượng.</li>
+<li><strong>Chứng minh hệ quả (3):</strong> động cơ làm việc theo chu trình nên sau mỗi chu trình $\Delta U = 0 \Rightarrow A = Q$: muốn sinh công $A \gt 0$ bắt buộc phải nhận nhiệt $Q = A$. Nguyên lý I chính là định luật bảo toàn năng lượng áp dụng cho các quá trình nhiệt.</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-9-1" data-vid="v10" data-sec="1710" data-label="Câu LT 9.1 — Buổi 10 (13/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
+        </article>
+        <article class="problem-card theory-card is-star" id="lt-9-2">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 9.2 ★</span><span>Nhiệt dung, ẩn nhiệt và áp dụng Nguyên lý I cho các quá trình</span></h3>
+            <span class="chip info">Mục 9.2, 9.4</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>9.2.</strong> Nhiệt dung của vật chất</li><li><strong>9.4.</strong> Áp dụng nguyên lý 1 trong các quá trình của khí lý tưởng</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Định nghĩa nhiệt dung riêng, nhiệt dung mol, ẩn nhiệt. Áp dụng Nguyên lý I tính $A$, $Q$, $\Delta U$ cho các quá trình đẳng tích, đẳng áp, đẳng nhiệt, đoạn nhiệt, chu trình và dãn nở tự do.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-9-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-9-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-9-2" aria-expanded="false">▶ Xem thầy giảng (1:58:00)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=9Yb-VNU3UCk&amp;t=7080s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-9-2">
+            <ol class="sol-steps"><li>$Q = mc\Delta T = nC\Delta T$; chuyển pha $Q = Lm$ ($T$ không đổi).</li><li>Đẳng tích: $A = 0$, $Q = \Delta U = nC_V\Delta T$. Đẳng áp: $A = p\Delta V$, $Q = nC_P\Delta T$.</li><li>Đẳng nhiệt: $\Delta U = 0$, $Q = A = nRT\ln\frac{V_2}{V_1}$. Đoạn nhiệt: $Q = 0$, $A = -\Delta U$.</li><li>Chu trình: $\Delta U = 0$, $Q = A$. Dãn tự do: $Q = A = \Delta U = 0$.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-9-2">
+            <ol class="sol-steps"><li><strong>Nhiệt dung:</strong> nhiệt dung riêng $c = \dfrac{1}{m}\dfrac{\delta Q}{dT}$ (J/(kg·K)) – nhiệt lượng làm 1 kg chất tăng 1 K; nhiệt dung mol $C = \dfrac{1}{n}\dfrac{\delta Q}{dT}$ (J/(mol·K)). Vì $Q$ là hàm quá trình nên chất khí có $C_V$ (đẳng tích) khác $C_P$ (đẳng áp). <strong>Ẩn nhiệt</strong> chuyển pha $L$: nhiệt lượng để 1 kg chất chuyển pha ở nhiệt độ không đổi: $Q = Lm$ (nóng chảy, hóa hơi). Bẫy Bài 9.1*: nếu nhiệt cấp chưa đủ, nước đá chỉ tan một phần và hỗn hợp dừng ở $0^\circ$C.</li>
+<li><strong>Đẳng tích ($V$ = const):</strong> $dV = 0 \Rightarrow A = 0$, nên $Q = \Delta U = nC_V\Delta T$. Toàn bộ nhiệt dùng để tăng nội năng.</li>
+<li><strong>Đẳng áp ($p$ = const):</strong> $A = p(V_2 - V_1) = nR(T_2 - T_1)$; $Q = nC_P\Delta T$; $\Delta U = nC_V\Delta T$; kiểm tra: $Q = \Delta U + A$ cho $C_P = C_V + R$.</li>
+<li><strong>Đẳng nhiệt ($T$ = const):</strong> khí lý tưởng $\Delta U = 0$. $A = \int_{V_1}^{V_2}\dfrac{nRT}{V}dV = nRT\ln\dfrac{V_2}{V_1} = nRT\ln\dfrac{p_1}{p_2}$, và $Q = A$: nhiệt nhận vào biến hết thành công.</li>
+<li><strong>Đoạn nhiệt ($Q = 0$):</strong> $A = -\Delta U = nC_V(T_1 - T_2) = \dfrac{p_1V_1 - p_2V_2}{\gamma - 1}$: dãn đoạn nhiệt thì khí lạnh đi. <strong>Chu trình:</strong> $\Delta U = 0 \Rightarrow Q = A$ = diện tích hình giới hạn bởi chu trình (thuận kim đồng hồ $A \gt 0$). <strong>Dãn nở tự do vào chân không:</strong> không có lực cản ($p_{ngoài} = 0$) nên $A = 0$; bình cách nhiệt $Q = 0$ → $\Delta U = 0$, khí lý tưởng giữ nguyên $T$. Quá trình xảy ra rất nhanh, các trạng thái trung gian không cân bằng (không xác định $p$, $V$) nên không vẽ được bằng đường liền nét trên giản đồ $p-V$, chỉ đánh dấu hai điểm đầu – cuối.</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-9-2" data-vid="v10" data-sec="7080" data-label="Câu LT 9.2 — Buổi 10 (13/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
+        </article>
+        <article class="problem-card theory-card" id="lt-9-3">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip info">Câu LT 9.3</span><span>Các hình thức truyền nhiệt và định luật dẫn nhiệt Fourier</span></h3>
+            <span class="chip info">Mục 9.5</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>9.5.</strong> Các hiện tượng truyền nhiệt</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Trình bày ba hình thức truyền nhiệt. Viết định luật dẫn nhiệt Fourier và giải bài toán dẫn nhiệt dừng qua tường nhiều lớp.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-9-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-9-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-9-3" aria-expanded="false">▶ Xem thầy giảng (12:30)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=ZfdMU9nhZXI&amp;t=750s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-9-3">
+            <ol class="sol-steps"><li>Dẫn nhiệt (va chạm phân tử), đối lưu (dòng chất lưu), bức xạ (sóng điện từ, $P = \sigma\varepsilon AT^4$).</li><li>Fourier: $H = \frac{dQ}{dt} = kS\frac{T_H - T_C}{L}$.</li><li>Dừng: $H$ như nhau qua mọi lớp nối tiếp.</li><li>$H = \frac{S(T_H - T_C)}{\sum L_i/k_i}$ (nhiệt trở cộng như điện trở).</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-9-3">
+            <ol class="sol-steps"><li><strong>Dẫn nhiệt:</strong> năng lượng truyền từ vùng nóng sang vùng lạnh qua va chạm giữa các phân tử (và electron tự do trong kim loại), vật chất không di chuyển. Kim loại dẫn nhiệt tốt; không khí, bông, xốp dẫn nhiệt kém.</li>
+<li><strong>Đối lưu:</strong> truyền nhiệt nhờ chính dòng chất lỏng/khí chuyển động (chất nóng nhẹ đi lên, chất lạnh nặng đi xuống). <strong>Bức xạ:</strong> truyền bằng sóng điện từ, không cần môi trường, công suất bức xạ $P = \sigma\varepsilon ST^4$ (Stefan – Boltzmann).</li>
+<li><strong>Định luật Fourier:</strong> thanh/tấm tiết diện $S$, dày $L$, hai mặt có nhiệt độ $T_H \gt T_C$. Ở trạng thái dừng, tốc độ dẫn nhiệt (nhiệt lượng truyền qua trong 1 s): $H = \frac{dQ}{dt} = kS\frac{T_H - T_C}{L} \quad \left(\text{dạng vi phân: } H = -kS\frac{dT}{dx}\right),$ $k$: hệ số dẫn nhiệt (W/(m·K)). Đặt nhiệt trở $R = \dfrac{L}{kS}$: $H = \dfrac{\Delta T}{R}$.</li>
+<li><strong>Tường nhiều lớp nối tiếp ở trạng thái dừng:</strong> nhiệt độ mỗi điểm không đổi theo thời gian nên năng lượng không bị tích lại ở đâu → $H$ như nhau qua mọi lớp: $H = k_1S\dfrac{T_H - T_1}{L_1} = k_2S\dfrac{T_1 - T_2}{L_2} = \dots$. Rút các hiệu nhiệt độ rồi cộng lại: $T_H - T_C = \frac{H}{S}\sum\frac{L_i}{k_i} \;\Rightarrow\; H = \frac{S(T_H - T_C)}{\sum L_i/k_i}.$</li>
+<li><strong>Ứng dụng:</strong> nhiệt trở các lớp nối tiếp cộng nhau như điện trở; lớp nào có $L/k$ lớn thì “chịu” độ chênh nhiệt độ lớn nhất. Dùng giải Bài 9.2 (tường 4 lớp tìm nhiệt độ mặt tiếp giáp), thiết kế cửa kính hai lớp, áo bông.</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-9-3" data-vid="v11" data-sec="750" data-label="Câu LT 9.3 — Buổi 11 (20/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
+        </article>
+      </section>
+      <!-- LY-THUYET-END -->
+
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS (YOUTUBE + OFFLINE MKV)
+           ================================================================ -->
+      <section id="sec-video">
+        <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
+        <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
+        <p>Chương 9 có trọn bộ bài giảng Lý thuyết (Buổi 10 &amp; đầu Buổi 11 của TS. Trần Hải Đức) và phần chữa chi tiết 5/6 bài tập bắt buộc (<code>9.1*</code>, <code>9.3*</code>, <code>9.4*</code>, <code>9.5*</code>, <code>9.6*</code>) của ThS. Phạm Thế An trong 49 phút đầu Buổi 12 — tất cả đều thống nhất quy ước dấu HUS $Q = \Delta E + A$:</p>
+
+        <div class="video-theater" data-default-vid="v12" data-default-sec="0" data-default-label="Buổi 12 (27/12/2021) — Chữa Bài 9.1*: Đun nước đá tan dở ở 0°C">
+          <div data-theater-mount></div>
+          <div class="video-playlist-wrap">
+
+            <div class="video-session-box">
+              <h4>Video Giảng Lý Thuyết Chương 9 (TS. Trần Hải Đức)</h4>
+              <div class="video-session-meta">Buổi 10 (13/12) & Đầu Buổi 11 (20/12) · 9Yb-VNU3UCk / ZfdMU9nhZXI</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v10" data-seek-sec="1710" data-seek-label="Nhiệt lượng Q = mcΔT & Ẩn nhiệt chuyển pha"><span class="ts-time">▶ 28:30</span><span>Nhiệt lượng Q = mcΔT & Ẩn nhiệt chuyển pha</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v10" data-seek-sec="3390" data-seek-label="Công dW = p·dV & PT Mendeleev–Clapeyron"><span class="ts-time">▶ 56:30</span><span>Công dW = p·dV & PT Mendeleev–Clapeyron</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v10" data-seek-sec="7080" data-seek-label="Chứng minh công W₁₂ của 4 quá trình cơ bản"><span class="ts-time">▶ 1:58:00</span><span>Chứng minh công W₁₂ của 4 quá trình cơ bản</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v10" data-seek-sec="7710" data-seek-label="Nội năng của hệ nhiệt động"><span class="ts-time">▶ 2:08:30</span><span>Nội năng của hệ nhiệt động</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v11" data-seek-sec="750" data-seek-label="Nguyên lý I (Q = ΔE + W) & Dẫn nhiệt"><span class="ts-time">▶ 12:30</span><span>Nguyên lý I (Q = ΔE + W) & Dẫn nhiệt</span></button>
+              </div>
+            </div>
+
+            <div class="video-session-box">
+              <h4>Video Chữa Bài Tập Chương 9 (ThS. Phạm Thế An)</h4>
+              <div class="video-session-meta">Nửa đầu Buổi 12 · 27/12/2021 · YouTube ID: _QQGWvUBhrU</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="0" data-seek-label="Bài 9.1* — Nước đá tan dở ở 0°C (210 kJ < 301 kJ)"><span class="ts-time">▶ 0:00</span><span>Bài 9.1* — Nước đá tan dở ở 0°C (210 kJ < 301 kJ)</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="740" data-seek-label="Bài 9.3* — Công trên giản đồ p-V"><span class="ts-time">▶ 12:20</span><span>Bài 9.3* — Công trên giản đồ p-V</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="1300" data-seek-label="Bài 9.4* — Nhiệt lượng chu trình tam giác"><span class="ts-time">▶ 21:40</span><span>Bài 9.4* — Nhiệt lượng chu trình tam giác</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="1685" data-seek-label="Bài 9.5* — Ba đường biến đổi A → B"><span class="ts-time">▶ 28:05</span><span>Bài 9.5* — Ba đường biến đổi A → B</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="2145" data-seek-label="Bài 9.6* — Chu trình có nhánh đoạn nhiệt"><span class="ts-time">▶ 35:45</span><span>Bài 9.6* — Chu trình có nhánh đoạn nhiệt</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- HEADER -->
+      <header class="lesson-header">
+        <p class="eyebrow">Phần II · Nhiệt Học &amp; Nhiệt Động Lực Học · Chương 09</p>
+        <h1>Nhiệt &amp; Nguyên Lý Thứ Nhất Của Nhiệt Động Lực Học</h1>
+        <p class="lead">
+          Toàn bộ Chương 9 xoay quanh một cuốn sổ kế toán năng lượng duy nhất: <strong>số dư Nội năng tăng thêm bằng tiền Nhiệt nạp vào trừ tiền Công hệ tiêu đi đẩy pittông ($\Delta U = Q - A$)</strong>. Nắm chắc quy ước dấu HUS và cách đọc diện tích trên giản đồ $p-V$, bạn sẽ giải gọn toàn bộ 6 bài tập bắt buộc từ chuyển pha, tường cách nhiệt 4 lớp đến chu trình khí.
+        </p>
+        <div class="meta-strip">
+          <span class="chip info">6 bài tập bắt buộc (9.1* → 9.6*)</span>
+          <span class="chip star">5 bài trọng tâm dấu sao (*)</span>
+          <span class="chip ok">1 Phòng thí nghiệm giản đồ p-V</span>
+          <span class="chip warn">Quy ước dấu TS. Nguyễn Thu Hường</span>
+        </div>
+      </header>
+
+      <!-- IN-PAGE TOC -->
+      <nav class="page-toc" aria-label="Mục lục chương 9">
+        <a href="#sec-bank">1. Tài khoản Nội năng &amp; Quy ước dấu</a>
+        <a href="#sec-phase">2. Bậc thang chuyển pha</a>
+        <a href="#sec-conduction">3. Dẫn nhiệt &amp; Nhiệt trở nối tiếp</a>
+        <a href="#sec-pv">4. Giản đồ p-V &amp; Mô phỏng tương tác</a>
+        <a href="#sec-problems">5. Giải chi tiết Bài 9.1* → 9.6*</a>
+        <a href="#sec-quiz">6. Trắc nghiệm củng cố</a>
+          <a href="#sec-ly-thuyet">Giải câu hỏi lý thuyết</a>
+          <a href="#sec-video">Video Bài Giảng &amp; Chữa BT</a>
+          <a href="#sec-study-guide">Mẹo nhớ &amp; Câu tủ lý thuyết</a>
+      </nav>
+
+      <!-- SECTION 1: TAI KHOAN NOI NANG & NGUYEN LY I -->
+      <section id="sec-bank">
+        <p class="sec-label">Mục 9.1 &amp; 9.3 · Trực Giác Cốt Lõi</p>
+        <h2>Tài khoản ngân hàng Nội năng: $\Delta U = Q - A$</h2>
+
+        <p>
+          Khi xét một khối khí nhốt trong xylanh có pittông chuyển động được, khối khí đó sở hữu một kho dự trữ năng lượng bên trong gọi là <span class="ve-ref" data-ref="ref-u">Nội năng $U$</span> (tổng động năng chuyển động hỗn loạn và thế năng tương tác của vô số phân tử). Kho năng lượng này chỉ thay đổi qua hai cửa giao dịch với môi trường: trao đổi <span class="ve-ref" data-ref="ref-q">Nhiệt lượng $Q$</span> và thực hiện <span class="ve-ref" data-ref="ref-a">Công cơ học $A$</span>.
+        </p>
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 860 300" aria-label="Sơ đồ tài khoản ngân hàng Nội năng U với dòng Nhiệt Q đi vào và dòng Công A đi ra">
+              <defs>
+                <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A6B7C"/>
+                </marker>
+                <marker id="arr-verm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#C84B31"/>
+                </marker>
+                <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#237A4B"/>
+                </marker>
+              </defs>
+
+              <!-- Left: Heat Q input -->
+              <g data-ref="ref-q">
+                <rect x="28" y="76" width="210" height="148" rx="8" fill="#FAEAE6" stroke="#C84B31" stroke-width="1.8"/>
+                <text x="133" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#C84B31">CỬA NẠP / RÚT NHIỆT (Q)</text>
+                <text x="133" y="134" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#1B1D21">Nhận nhiệt: Q &gt; 0 (Nạp vào)</text>
+                <text x="133" y="158" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#1B1D21">Tỏa nhiệt: Q &lt; 0 (Rút ra)</text>
+                <text x="133" y="192" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#5A606A">Hàm quá trình (δQ)</text>
+                <line x1="240" y1="150" x2="310" y2="150" stroke="#C84B31" stroke-width="3" marker-end="url(#arr-verm)"/>
+                <text x="275" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#C84B31">+Q</text>
+              </g>
+
+              <!-- Center: Cylinder / Bank Vault U -->
+              <g data-ref="ref-u">
+                <rect x="316" y="42" width="228" height="216" rx="10" fill="#E6F4EC" stroke="#237A4B" stroke-width="2.2"/>
+                <text x="430" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#237A4B">KÉT SẮT NỘI NĂNG (U)</text>
+                <!-- Cylinder mini drawing -->
+                <rect x="356" y="92" width="148" height="78" rx="4" fill="#FFFFFF" stroke="#237A4B" stroke-width="1.5"/>
+                <rect x="478" y="94" width="14" height="74" fill="#1A6B7C"/>
+                <line x1="492" y1="131" x2="518" y2="131" stroke="#1A6B7C" stroke-width="4"/>
+                <circle cx="384" cy="116" r="4" fill="#C84B31"/>
+                <circle cx="418" cy="145" r="4" fill="#C84B31"/>
+                <circle cx="445" cy="114" r="4" fill="#C84B31"/>
+                <circle cx="396" cy="150" r="4" fill="#C84B31"/>
+                <circle cx="456" cy="144" r="4" fill="#C84B31"/>
+                <text x="430" y="198" text-anchor="middle" font-family="Newsreader, serif" font-size="20" font-weight="700" fill="#1B1D21">ΔU = Q − A</text>
+                <text x="430" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#237A4B">Hàm trạng thái: U₂ − U₁</text>
+                <text x="430" y="244" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#5A606A">Khép kín 1 chu trình: ΔU = 0</text>
+              </g>
+
+              <!-- Right: Work A output -->
+              <g data-ref="ref-a">
+                <line x1="546" y1="150" x2="616" y2="150" stroke="#1A6B7C" stroke-width="3" marker-end="url(#arr-teal)"/>
+                <text x="581" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#1A6B7C">−A</text>
+                <rect x="622" y="76" width="210" height="148" rx="8" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="1.8"/>
+                <text x="727" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#1A6B7C">CỬA CHI TIÊU CÔNG (A)</text>
+                <text x="727" y="134" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#1B1D21">Khí dãn (dV &gt; 0): A &gt; 0</text>
+                <text x="727" y="158" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#1B1D21">Khí bị nén (dV &lt; 0): A &lt; 0</text>
+                <text x="727" y="192" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#5A606A">A = ∫ p dV (Hàm quá trình)</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 9.1</span>
+            Mô hình "Tài khoản ngân hàng Nội năng" theo đúng quy ước bài giảng HUS: Nhiệt nhận vào ($Q &gt; 0$) làm tăng số dư, Công khí sinh ra đẩy pittông ($A &gt; 0$) làm hao hụt số dư, nên $\Delta U = Q - A \iff Q = \Delta U + A$. Di chuột vào chữ gạch chân trong bài để soi từng phần.
+          </figcaption>
+        </figure>
+
+        <div class="kpi-strip">
+          <div class="kpi-item">
+            <span class="kpi-label">Nguyên lý I (Dạng chuẩn HUS)</span>
+            <span class="kpi-val">$\Delta U = Q - A$</span>
+            <span class="kpi-note">Vi phân: $dU = \delta Q - \delta A$</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Quy ước dấu Nhiệt $Q$</span>
+            <span class="kpi-val">$Q &gt; 0$ : Nhận</span>
+            <span class="kpi-note">$Q &lt; 0$ : Hệ tỏa nhiệt ra ngoài</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Quy ước dấu Công $A$</span>
+            <span class="kpi-val">$A = \int_{V_1}^{V_2} p\,dV$</span>
+            <span class="kpi-note">Dãn ($V \uparrow$): $A &gt; 0$ · Nén ($V \downarrow$): $A &lt; 0$</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Chu trình khép kín</span>
+            <span class="kpi-val">$\Delta U = 0 \Rightarrow Q = A$</span>
+            <span class="kpi-note">Không tồn tại động cơ vĩnh cửu loại I</span>
+          </div>
+        </div>
+
+        <div class="callout trap-alert">
+          <div class="callout-head">
+            <span class="chip risk">Bẫy Chết Người Số 1</span>
+            <span>Đừng nhầm dấu Công với sách Hóa phổ thông hoặc một số sách dịch!</span>
+          </div>
+          <p>
+            Một số tài liệu khác viết $\Delta U = Q + A'$ với $A'$ là công hệ <em>nhận</em>. Nhưng trong đề cương, slide bài giảng và đáp số bài tập của <strong>TS. Nguyễn Thu Hường (HUS)</strong>, $A = \int_{V_1}^{V_2} p\,dV$ luôn là <strong>công do hệ sinh ra</strong> nên công thức bắt buộc là <strong>$\Delta U = Q - A$</strong> (hay $Q = \Delta U + A$: nhiệt nhận vào dùng để tăng nội năng và sinh công). Chỉ cần nhớ 1 câu: <strong>Khí phình to ($V$ tăng) thì $A &gt; 0$; khí bị ép nhỏ ($V$ giảm) thì $A &lt; 0$</strong>.
+          </p>
+        </div>
+
+        <h3>Hàm trạng thái ($\Delta U$) khác Hàm quá trình ($A, Q$) ở điểm nào?</h3>
+        <p>
+          Hãy tưởng tượng bạn leo từ chân núi $A$ lên đỉnh núi $B$. Độ cao chênh lệch $\Delta h$ của bạn luôn cố định dù bạn leo thẳng đứng hay đi đường vòng xoắn ốc — đó chính là <strong>hàm trạng thái</strong> ($\Delta U = U_B - U_A$ chỉ phụ thuộc điểm đầu và điểm cuối, không cần biết đi đường nào!). Ngược lại, lượng mồ hôi đổ ra và số bước chân lại tùy thuộc con đường bạn chọn — đó là <strong>hàm quá trình</strong> ($A$ và $Q$ thay đổi theo từng đường cong trên giản đồ $p-V$). Đây chính là chìa khóa giải nhanh <strong>Bài 9.5*</strong> chỉ trong 15 giây!
+        </p>
+
+        <div class="cases-grid">
+          <div class="case-card">
+            <div><span class="chip info">Đẳng tích ($V = \text{const}$)</span></div>
+            <h4>Pittông bị chốt cứng</h4>
+            <p>Thể tích không đổi ($\Delta V = 0 \implies A = 0$). Toàn bộ nhiệt nhận vào biến thẳng thành nội năng: $\Delta U = Q$.</p>
+          </div>
+          <div class="case-card">
+            <div><span class="chip warn">Đoạn nhiệt ($Q = 0$)</span></div>
+            <h4>Bình cách nhiệt hoặc rất nhanh</h4>
+            <p>Không kịp trao đổi nhiệt ($Q = 0 \implies \Delta U = -A$). Khí tự tiêu hao nội năng của chính mình để sinh công ($A &gt; 0 \implies \Delta U &lt; 0$).</p>
+          </div>
+          <div class="case-card">
+            <div><span class="chip ok">Chu trình kín ($(1) \to (1)$)</span></div>
+            <h4>Đi một vòng về chỗ cũ</h4>
+            <p>Trạng thái cuối trùng trạng thái đầu nên $\Delta U = 0 \implies Q = A$. Thuận kim đồng hồ: $A = Q &gt; 0$; Ngược kim đồng hồ: $A = Q &lt; 0$.</p>
+          </div>
+          <div class="case-card">
+            <div><span class="chip star">Dãn nở tự do vào chân không</span></div>
+            <h4>Không cản, không trao đổi nhiệt</h4>
+            <p>Khí bung vào chân không cách nhiệt: không gặp lực cản ($A = 0$) và cách nhiệt ($Q = 0$) $\implies \Delta U = 0$. Không vẽ được đường liền nét trên $p-V$ vì trung gian không cân bằng.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: NHIET DUNG & BAC THANG CHUYEN PHA -->
+      <section id="sec-phase">
+        <p class="sec-label">Mục 9.2 · Nhiệt Dung &amp; Chuyển Pha</p>
+        <h2>Biểu đồ bậc thang chuyển pha: Vì sao đang tan và đang sôi thì nhiệt độ đứng im?</h2>
+
+        <p>
+          Khi đun một cục nước đá từ $-10^\circ\text{C}$ lên thành hơi nước, nhiệt độ <strong>không tăng một mạch thẳng tắp</strong>. Có hai loại công thức tính nhiệt lượng hoàn toàn khác nhau cho hai giai đoạn:
+        </p>
+        <ul>
+          <li><strong>Đoạn dốc lên (Tăng nhiệt độ trong cùng một pha):</strong> $Q = m c (T_2 - T_1) = n c_{\text{mol}} (T_2 - T_1)$, trong đó $c$ là nhiệt dung riêng ($\text{J/kg}\cdot\text{K}$; với nước lỏng $c_1 = 4186\text{ J/kg}\cdot\text{K} = 1\text{ cal/g}\cdot\text{K}$).</li>
+          <li><strong>Đoạn bậc ngang (Đang chuyển pha ở $0^\circ\text{C}$ hoặc $100^\circ\text{C}$):</strong> Toàn bộ nhiệt lượng nạp vào chỉ dùng để bẻ gãy liên kết tinh thể chứ không làm tăng động năng phân tử, nên <strong>nhiệt độ đứng yên không đổi</strong>! Ta dùng $Q = \lambda m$ (nóng chảy rắn $\leftrightarrow$ lỏng) hoặc $Q = r m$ (hóa hơi lỏng $\leftrightarrow$ khí).</li>
+        </ul>
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 840 310" aria-label="Biểu đồ bậc thang chuyển pha từ nước đá -10 độ C lên nước và hơi nước theo nhiệt lượng Q cung cấp">
+              <!-- Axes -->
+              <line x1="72" y1="255" x2="800" y2="255" stroke="#1B1D21" stroke-width="1.8"/>
+              <line x1="72" y1="268" x2="72" y2="28" stroke="#1B1D21" stroke-width="1.8"/>
+              <text x="805" y="259" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#1B1D21">Q (kJ)</text>
+              <text x="58" y="22" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#1B1D21">T (°C)</text>
+
+              <!-- Reference dashed lines for 0°C and 100°C -->
+              <line x1="72" y1="205" x2="785" y2="205" stroke="#BFB7A8" stroke-dasharray="5 4"/>
+              <line x1="72" y1="70" x2="785" y2="70" stroke="#BFB7A8" stroke-dasharray="5 4"/>
+              <text x="62" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#5A606A">-10</text>
+              <text x="62" y="209" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1A6B7C">0</text>
+              <text x="62" y="176" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#237A4B">15</text>
+              <text x="62" y="74" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#C84B31">100</text>
+
+              <!-- Staircase polyline -->
+              <!-- (-10°C -> 0°C): (72,240) to (135,205) -->
+              <polyline points="72,240 135,205 395,205 450,172 585,70 775,70" fill="none" stroke="#C84B31" stroke-width="3.2" stroke-linejoin="round"/>
+
+              <!-- Highlight plateau 1: 0°C melting -->
+              <line x1="135" y1="205" x2="395" y2="205" stroke="#1A6B7C" stroke-width="5"/>
+              <!-- Highlight plateau 2: 100°C boiling -->
+              <line x1="585" y1="70" x2="775" y2="70" stroke="#C84B31" stroke-width="5"/>
+
+              <!-- Key Points for Problem 9.1* -->
+              <circle cx="72" cy="240" r="5" fill="#1B1D21"/>
+              <circle cx="135" cy="205" r="5" fill="#1A6B7C"/>
+              <circle cx="345" cy="205" r="6" fill="#A8620A" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="395" cy="205" r="5" fill="#1A6B7C"/>
+              <circle cx="450" cy="172" r="6" fill="#237A4B" stroke="#FFFFFF" stroke-width="1.5"/>
+
+              <!-- Callout Labels -->
+              <text x="96" y="220" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="#1B1D21">Đá ấm lên</text>
+              <text x="86" y="274" font-family="JetBrains Mono, monospace" font-size="11" fill="#5A606A">Q₁=15,98kJ</text>
+
+              <rect x="172" y="152" width="186" height="42" rx="5" fill="#E5F2F5" stroke="#1A6B7C"/>
+              <text x="265" y="170" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="#1A6B7C">ĐANG TAN: T = 0°C ĐỨNG IM</text>
+              <text x="265" y="186" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#1B1D21">Q₂ = m·λ = 239,76 kJ</text>
+
+              <!-- Marker for 210 kJ in Problem 9.1* -->
+              <line x1="345" y1="205" x2="345" y2="255" stroke="#A8620A" stroke-dasharray="4 3" stroke-width="1.5"/>
+              <text x="345" y="274" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#A8620A">Mốc 210 kJ (Bài 9.1*)</text>
+              <text x="345" y="289" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#A8620A">Đá tan dở → Vẫn 0°C!</text>
+
+              <!-- Marker for 15°C in Problem 9.1* -->
+              <line x1="450" y1="172" x2="450" y2="255" stroke="#237A4B" stroke-dasharray="4 3" stroke-width="1.5"/>
+              <text x="462" y="166" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#237A4B">300,95 kJ (Lỏng 15°C)</text>
+
+              <!-- Boiling label -->
+              <rect x="595" y="26" width="175" height="36" rx="5" fill="#FAEAE6" stroke="#C84B31"/>
+              <text x="682" y="43" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="700" fill="#C84B31">ĐANG SÔI: T = 100°C ĐỨNG IM</text>
+              <text x="682" y="57" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#1B1D21">Q = m·r (Lỏng + Hơi)</text>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 9.2</span>
+            Bậc thang chuyển pha của $720\text{ g}$ nước đá trong <strong>Bài 9.1*</strong>: Muốn vượt qua bậc ngang $0^\circ\text{C}$ cần tổng cộng $15{,}984 + 239{,}76 = 255{,}744\text{ kJ}$. Nếu chỉ cấp $210\text{ kJ}$, hệ bị "mắc kẹt" ngay trên bậc ngang $0^\circ\text{C}$ ở dạng hỗn hợp nước + đá.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- SECTION 3: DAN NHIET & NHIET TRO MAC NOI TIEP -->
+      <section id="sec-conduction">
+        <p class="sec-label">Mục 9.5 · Truyền Nhiệt (Dẫn Nhiệt, Đối Lưu, Bức Xạ)</p>
+        <h2>Tư duy "Nhiệt trở mắc nối tiếp" giải gọn bài toán tường nhiều lớp</h2>
+
+        <p>
+          Trong 3 cơ chế truyền nhiệt (<strong>dẫn nhiệt</strong> qua vật rắn đứng yên, <strong>đối lưu</strong> nhờ dòng chất lỏng/khí di chuyển, và <strong>bức xạ nhiệt</strong> bằng sóng điện từ truyền qua cả chân không), bài tập tính toán của HUS tập trung vào <strong>dẫn nhiệt ở trạng thái dừng</strong> qua một bức tường phẳng diện tích $S$, bề dày $L$, hệ số dẫn nhiệt $k$.
+        </p>
+        <p>
+          Định luật Fourier cho biết lượng nhiệt truyền qua một lớp tường trong một đơn vị thời gian (gọi là dòng nhiệt $H = \frac{\Delta Q}{\Delta t}$, đơn vị $\text{W} = \text{J/s}$) là:
+        </p>
+        $$H = k S \frac{T_{\text{nóng}} - T_{\text{lạnh}}}{L} = \frac{\Delta T}{\left(\dfrac{L}{k S}\right)} = \frac{\Delta T}{R_{\text{nhiệt}}} \quad \text{với } R_{\text{nhiệt}} = \frac{L}{k S}$$
+
+        <div class="callout key-insight">
+          <div class="callout-head">
+            <span class="chip ok">Mẹo 10 Giây (Tương Tự Điện Học Lớp 11)</span>
+            <span>Tường nhiều lớp ở trạng thái dừng = Các điện trở mắc nối tiếp!</span>
+          </div>
+          <p>
+            Ở trạng thái dừng, nhiệt không bị ứ đọng lại ở bất kỳ mặt ngăn cách nào, nên dòng nhiệt $H$ chảy qua mọi lớp là <strong>bằng nhau</strong> ($H_1 = H_2 = \dots = H$, giống hệt cường độ dòng điện $I$ trong mạch nối tiếp), còn độ sụt nhiệt độ qua mỗi lớp tỉ lệ thuận với <strong>nhiệt trở</strong> $R_i = \frac{L_i}{k_i S}$ của lớp đó:
+            $$\Delta T_i = T_{\text{trước}} - T_{\text{sau}} = H \cdot R_i \propto \frac{L_i}{k_i}$$
+            Lớp nào <strong>dày gấp đôi ($2L$)</strong> và <strong>dẫn nhiệt kém một nửa ($0{,}5k$)</strong> thì có nhiệt trở gấp $\frac{2}{0{,}5} = 4$ lần $\implies$ độ giảm nhiệt độ qua lớp đó phải <strong>gấp 4 lần</strong>! Nhẩm ngay ra đáp số <strong>Bài 9.2</strong> không cần lập hệ phương trình dài dòng.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 4: GIAN DO P-V & LIVE SIMULATOR -->
+      <section id="sec-pv">
+        <p class="sec-label">Mục 9.1e &amp; 9.4 · Công Cơ Học Trên Giản Đồ Trạng Thái</p>
+        <h2>Đọc công $A$ bằng diện tích giản đồ $p-V$</h2>
+
+        <p>
+          Khi khí đẩy pittông tiết diện $S$ dịch một đoạn nhỏ $dx$, lực khí tác dụng là $F = pS$ nên công nguyên tố là $\delta A = F\,dx = p(S\,dx) = p\,dV$. Lấy tích phân từ $V_1$ đến $V_2$, ta thu được quy tắc hình học quan trọng nhất Chương 9:
+        </p>
+
+        <div class="ve-table-wrap">
+          <table class="ve-table">
+            <thead>
+              <tr>
+                <th>Hình dạng quá trình trên $p-V$</th>
+                <th>Độ lớn Công $|A|$</th>
+                <th>Quy tắc lấy dấu của $A$</th>
+                <th>Hệ quả Nguyên lý I</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Đường đi từ $V_1 \to V_2$</strong></td>
+                <td>Diện tích hình phẳng nằm ngay bên dưới đường biểu diễn xuống tới trục hoành $OV$</td>
+                <td>Đi sang phải ($V_2 &gt; V_1$): <span class="chip ok">$A &gt; 0$</span><br>Đi sang trái ($V_2 &lt; V_1$): <span class="chip risk">$A &lt; 0$</span></td>
+                <td>$Q = \Delta U + A$<br>Cùng đầu-cuối thì $\Delta U$ cố định, đường nằm cao hơn có $A$ và $Q$ lớn hơn</td>
+              </tr>
+              <tr>
+                <td><strong>Đường thẳng đứng ($V = \text{const}$)</strong></td>
+                <td class="num">$|A| = 0$</td>
+                <td>Không quét diện tích nào trên trục $OV$</td>
+                <td>$\Delta U = Q$</td>
+              </tr>
+              <tr>
+                <td><strong>Chu trình kín Thuận kim đồng hồ</strong></td>
+                <td>Diện tích phần khép kín nằm <em>bên trong</em> vòng chu trình</td>
+                <td>Nhánh dãn nằm cao hơn nhánh nén $\implies$ <span class="chip ok">$A &gt; 0$</span></td>
+                <td>$\Delta U = 0 \implies Q = A &gt; 0$ (Động cơ sinh công và nhận nhiệt ròng)</td>
+              </tr>
+              <tr>
+                <td><strong>Chu trình kín Ngược kim đồng hồ</strong></td>
+                <td>Diện tích phần khép kín nằm <em>bên trong</em> vòng chu trình</td>
+                <td>Nhánh nén nằm cao hơn nhánh dãn $\implies$ <span class="chip risk">$A &lt; 0$</span></td>
+                <td>$\Delta U = 0 \implies Q = A &lt; 0$ (Hệ nhận công nén và tỏa nhiệt ra ngoài)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- LIVE SIMULATOR -->
+        <div class="sim-box" id="sim-ch09">
+          <div class="sim-header">
+            <div class="sim-title">
+              <span class="chip info">Live Simulator</span>
+              <span>Phòng Thí Nghiệm Giản Đồ $p-V$ (Mô phỏng trực tiếp Bài 9.3*, 9.4*, 9.5*)</span>
+            </div>
+            <div class="sim-btn-row">
+              <button type="button" class="btn-sim" id="ch09-mode-path">Chế độ 1: 3 Con đường A → B (Bài 9.5*)</button>
+              <button type="button" class="btn-sim secondary" id="ch09-mode-cycle">Chế độ 2: Chu trình khép kín (Bài 9.3* &amp; 9.4*)</button>
+            </div>
+          </div>
+
+          <div class="sim-canvas-wrap">
+            <canvas id="ch09-canvas" width="820" height="390" aria-label="Mô phỏng tương tác diện tích công A trên giản đồ p-V"></canvas>
+          </div>
+
+          <div class="sim-controls" id="ch09-controls-path">
+            <div class="ctrl-group">
+              <label for="ch09-path-select">Chọn đường đi từ A(1, 1) đến B(5, 1)</label>
+              <select id="ch09-path-select">
+                <option value="mid">Đường Giữa (Đẳng áp p = 1 pᵢ → A = 4 pᵢVᵢ)</option>
+                <option value="top">Đường Trên (Chéo lên 1,5 pᵢ rồi hạ đẳng tích → A = 5 pᵢVᵢ)</option>
+                <option value="bot">Đường Dưới (Hạ đẳng tích 0,5 pᵢ rồi chéo lên → A = 3 pᵢVᵢ)</option>
+              </select>
+            </div>
+            <div class="ctrl-group">
+              <label for="ch09-top-peak">Đỉnh áp suất nhánh được chọn <span class="val-readout" id="ch09-peak-val">1,00 pᵢ</span></label>
+              <input type="range" id="ch09-top-peak" min="0.4" max="1.8" step="0.1" value="1.0">
+            </div>
+          </div>
+
+          <div class="sim-controls" id="ch09-controls-cycle" style="display:none;">
+            <div class="ctrl-group">
+              <label for="ch09-cycle-preset">Chọn chu trình mẫu trong bộ bài tập HUS</label>
+              <select id="ch09-cycle-preset">
+                <option value="93c">Bài 9.3* (Nhánh C): Thuận kim đồng hồ → A = +45 J</option>
+                <option value="93a">Bài 9.3* (Nhánh A): Ngược kim đồng hồ → A = −45 J</option>
+                <option value="94">Bài 9.4* (Hình 2): Tam giác A→B→C→A ngược kim đồng hồ → Q = −30 J</option>
+              </select>
+            </div>
+            <div class="ctrl-group">
+              <label>Đảo chiều mũi tên chu trình</label>
+              <div class="sim-btn-row">
+                <button type="button" class="btn-sim secondary" id="ch09-btn-reverse">Đảo chiều chu trình (Thuận ↔ Ngược)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-readout-bar" id="ch09-readout">
+            <span><strong>Biến thiên Nội năng:</strong> <span id="ch09-out-du" style="color:var(--ok);">ΔU = 6,0 pᵢVᵢ (Bất biến!)</span></span>
+            <span><strong>Công khí sinh ra:</strong> <span id="ch09-out-a" style="color:var(--blueprint);">A = +4,0 pᵢVᵢ</span></span>
+            <span><strong>Nhiệt hệ trao đổi:</strong> <span id="ch09-out-q" style="color:var(--accent);">Q = ΔU + A = +10,0 pᵢVᵢ</span></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: 100% MANDATORY PROBLEMS 9.1* -> 9.6* -->
+      <section id="sec-problems">
+        <p class="sec-label">Luyện Tập Thực Chiến · 100% Bài Tập Bắt Buộc HUS</p>
+        <h2>Giải chi tiết từng bước Bài 9.1* đến Bài 9.6*</h2>
+        <p>
+          Mỗi bài dưới đây đều có phần <strong>Gợi ý phương pháp</strong> (để bạn tự nháp trước nhằm tăng trí nhớ dài hạn) và <strong>Lời giải chi tiết kèm hình vẽ SVG chuẩn hóa</strong> từ đề gốc <code>Bai tap Co - Nhiet (Bat buoc).pdf</code> (trang 9–10).
+        </p>
+
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả 6 bài (9.1* → 9.6*)</button>
+          <button type="button" class="filter-btn" data-problem-filter="star">Chỉ 5 bài dấu sao (*)</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+
+        <!-- PROBLEM 9.1* -->
+        <article class="problem-card is-star" id="prob-9-1">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 9.1*</span>
+              <span>Đun nóng và làm nóng chảy nước đá — Bẫy "tan dở ở $0^\circ\text{C}$"</span>
+            </h3>
+            <span class="chip info">Nhiệt chuyển pha</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Tính nhiệt lượng cần cung cấp cho một miếng nước đá khối lượng $m = 720\text{ g}$ ở nhiệt độ $-10^\circ\text{C}$ để nó biến thành lỏng ở $15^\circ\text{C}$.<br>
+              Giả thiết ta chỉ cung cấp cho miếng nước đá một nhiệt lượng là $210\text{ kJ}$. Hỏi trạng thái của nước như thế nào và nhiệt độ của nó là bao nhiêu? Cho nhiệt dung riêng của đá $C = 2{,}22\text{ kJ/kg}\cdot\text{K}$, nhiệt dung riêng của nước $C_1 = 4{,}186\text{ kJ/kg}\cdot\text{K}$, nhiệt nóng chảy của đá là $\lambda = 333\text{ kJ/kg}$.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-9-1">Gợi ý 3 bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-9-1">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-9-1" aria-expanded="false">▶ Xem video thầy chữa (0:00)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 0:00">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-9-1" data-vid="v12" data-sec="0" data-label="Bài 9.1 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-9-1">
+            <p><strong>Gợi ý:</strong> Đổi $m = 720\text{ g} = 0{,}72\text{ kg}$. Tách quá trình thành 3 chặng nối tiếp trên biểu đồ bậc thang Hình 9.2: (1) Đá tăng từ $-10^\circ\text{C} \to 0^\circ\text{C}$; (2) Đá tan hết thành nước ở $0^\circ\text{C}$; (3) Nước tăng từ $0^\circ\text{C} \to 15^\circ\text{C}$. Sau đó đem con số $210\text{ kJ}$ so sánh với các mốc cộng dồn $Q_1$ và $Q_1 + Q_2$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-9-1">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Đổi đơn vị chuẩn theo $\text{kg}$ và $\text{kJ}$:</strong> Khối lượng nước đá $m = 720\text{ g} = 0{,}72\text{ kg}$. (Vì các hằng số $C, C_1, \lambda$ đều cho sẵn theo $\text{kJ/kg}$, ta tính trực tiếp theo $\text{kJ}$ rất gọn).
+              </li>
+              <li>
+                <strong>Ý 1 — Tính tổng nhiệt lượng để đá ở $-10^\circ\text{C}$ thành nước ở $15^\circ\text{C}$:</strong>
+                <ul>
+                  <li>Chặng 1 (Đun đá từ $-10^\circ\text{C}$ lên $0^\circ\text{C}$, $\Delta T_1 = 10\text{ K}$):
+                    $$Q_1 = m C \Delta T_1 = 0{,}72 \times 2{,}22 \times 10 = 15{,}984\text{ kJ}$$
+                  </li>
+                  <li>Chặng 2 (Làm nóng chảy hoàn toàn đá ở $0^\circ\text{C}$ thành nước ở $0^\circ\text{C}$):
+                    $$Q_2 = m \lambda = 0{,}72 \times 333 = 239{,}76\text{ kJ}$$
+                  </li>
+                  <li>Chặng 3 (Đun nước lỏng từ $0^\circ\text{C}$ lên $15^\circ\text{C}$, $\Delta T_3 = 15\text{ K}$):
+                    $$Q_3 = m C_1 \Delta T_3 = 0{,}72 \times 4{,}186 \times 15 = 45{,}2088\text{ kJ}$$
+                  </li>
+                </ul>
+                Tổng nhiệt lượng cần cung cấp:
+                $$Q = Q_1 + Q_2 + Q_3 = 15{,}984 + 239{,}76 + 45{,}2088 = 300{,}9528\text{ kJ} \approx 300{,}95\text{ kJ}$$
+              </li>
+              <li>
+                <strong>Ý 2 — Khi chỉ cung cấp $Q' = 210\text{ kJ}$:</strong>
+                Ta kiểm tra mốc cộng dồn: Để đưa đá lên tới $0^\circ\text{C}$ cần $Q_1 = 15{,}984\text{ kJ}$; để làm tan hết đá ở $0^\circ\text{C}$ cần $Q_1 + Q_2 = 15{,}984 + 239{,}76 = 255{,}744\text{ kJ}$.<br>
+                Vì $15{,}984\text{ kJ} &lt; 210\text{ kJ} &lt; 255{,}744\text{ kJ}$, nên toàn bộ khối đá đã lên tới $0^\circ\text{C}$ và <strong>đang nóng chảy dở dang</strong>!<br>
+                Phần nhiệt lượng dùng để làm tan đá là $\Delta Q = Q' - Q_1 = 210 - 15{,}984 = 194{,}016\text{ kJ}$, làm tan được khối lượng nước lỏng là:
+                $$m_{\text{lỏng}} = \frac{\Delta Q}{\lambda} = \frac{194{,}016}{333} \approx 0{,}5826\text{ kg} = 582{,}6\text{ g}$$
+                Phần đá chưa tan còn lại là $m_{\text{đá}} = 720 - 582{,}6 = 137{,}4\text{ g}$. Chừng nào đá chưa tan hết, nhiệt độ của cả hỗn hợp bắt buộc giữ nguyên ở $T = 0^\circ\text{C}$.
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn HUS:</strong> $Q = 300{,}95\text{ kJ}$; Khi cấp $210\text{ kJ}$, hệ tồn tại ở trạng thái <strong>hỗn hợp nước lỏng ($582{,}6\text{ g}$) và nước đá ($137{,}4\text{ g}$)</strong> cùng ở nhiệt độ <strong>$T = 0^\circ\text{C}$</strong>.
+            </div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 9.2 -->
+        <article class="problem-card" id="prob-9-2">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip info">Bài 9.2</span>
+              <span>Bức tường cách nhiệt 4 lớp ở trạng thái dẫn nhiệt dừng</span>
+            </h3>
+            <span class="chip info">Dẫn nhiệt Fourier</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một bức tường cách nhiệt gồm bốn lớp. Lớp thứ nhất dày $L_a$, hệ số dẫn nhiệt $k_a$. Lớp thứ tư dày $L_d = 2L_a$, hệ số dẫn nhiệt $k_d = 0{,}5 k_a$. Lớp thứ hai và lớp thứ ba có độ dày như nhau ($L_b = L_c$) và làm bằng cùng một chất ($k_b = k_c$). Nhiệt độ các mặt là $T_1 = 25^\circ\text{C}$, $T_2 = 20^\circ\text{C}$, và $T_5 = -10^\circ\text{C}$. Sự dẫn nhiệt là ở trạng thái dừng. Hỏi nhiệt độ $T_3$ và $T_4$ là bao nhiêu?
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-9-2">Gợi ý phương pháp nhiệt trở</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-9-2">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-9-2">
+            <p><strong>Gợi ý:</strong> Ở trạng thái dừng, dòng nhiệt $H = k_i S \frac{\Delta T_i}{L_i}$ qua cả 4 lớp bằng nhau. Viết $H$ cho lớp 1 và lớp 4 để suy ra $T_4 - T_5$ từ $T_1 - T_2 = 5^\circ\text{C}$. Sau đó vì lớp 2 và lớp 3 giống hệt nhau nên $T_3$ nằm chính giữa $T_2$ và $T_4$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-9-2">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 720 175" aria-label="Sơ đồ tường 4 lớp ka, kb, kc, kd và phân bố nhiệt độ T1 đến T5">
+                  <rect x="80" y="34" width="110" height="96" fill="#FAEAE6" stroke="#1B1D21" stroke-width="1.6"/>
+                  <rect x="190" y="34" width="110" height="96" fill="#F2EFE9" stroke="#1B1D21" stroke-width="1.6"/>
+                  <rect x="300" y="34" width="110" height="96" fill="#F2EFE9" stroke="#1B1D21" stroke-width="1.6"/>
+                  <rect x="410" y="34" width="220" height="96" fill="#E5F2F5" stroke="#1B1D21" stroke-width="1.6"/>
+
+                  <text x="135" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#1B1D21">kₐ , Lₐ</text>
+                  <text x="135" y="102" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#C84B31">ΔT = 5°C</text>
+                  <text x="245" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#1B1D21">k_b , L_b</text>
+                  <text x="355" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#1B1D21">k_c = k_b</text>
+                  <text x="520" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#1B1D21">k_d = 0,5kₐ , L_d = 2Lₐ</text>
+                  <text x="520" y="102" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#1A6B7C">R_d = 4Rₐ ⇒ ΔT = 20°C</text>
+
+                  <text x="80" y="24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#C84B31">T₁ = 25°C</text>
+                  <text x="190" y="24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1B1D21">T₂ = 20°C</text>
+                  <text x="300" y="24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#237A4B">T₃ = 15°C</text>
+                  <text x="410" y="24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#237A4B">T₄ = 10°C</text>
+                  <text x="630" y="24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1A6B7C">T₅ = -10°C</text>
+
+                  <line x1="95" y1="152" x2="615" y2="152" stroke="#C84B31" stroke-width="2.2" marker-end="url(#arr-verm)"/>
+                  <text x="355" y="168" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#5A606A">Dòng nhiệt dừng H = const chảy xuyên qua cả 4 lớp có cùng diện tích S</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình bài 9.2</span>Bốn lớp tường mắc nối tiếp cùng hứng một dòng nhiệt dừng $H$: lớp thứ tư có nhiệt trở $R_d = 4 R_a$ nên độ sụt nhiệt độ gấp 4 lần lớp thứ nhất.</figcaption>
+            </figure>
+
+            <ol class="sol-steps">
+              <li>
+                <strong>Định luật dẫn nhiệt Fourier ở trạng thái dừng:</strong> Trong chế độ dẫn nhiệt một chiều ổn định qua bức tường phẳng gồm 4 lớp ghép nối tiếp có cùng diện tích mặt cắt $A$, thông lượng nhiệt (công suất truyền nhiệt) $H = \dfrac{\mathrm{d}Q}{\mathrm{d}t}$ qua mọi lớp đều bằng nhau:
+                $$H = \frac{\Delta T_i}{R_i} = \text{const}, \qquad \text{với nhiệt trở } R_i = \frac{L_i}{k_i A}$$
+                Do đó, độ sụt nhiệt $\Delta T_i$ trên mỗi lớp tỉ lệ thuận với nhiệt trở $R_i$ của lớp đó.
+              </li>
+              <li>
+                <strong>Tìm nhiệt độ $T_4$ nhờ tỉ số nhiệt trở lớp 4 và lớp 1:</strong>
+                <ul>
+                  <li>Độ sụt nhiệt trên lớp thứ nhất: $\Delta T_a = T_1 - T_2 = 25^\circ\mathrm{C} - 20^\circ\mathrm{C} = 5^\circ\mathrm{C}$.</li>
+                  <li>Với $L_d = 2L_a$ và $k_d = 0{,}5 k_a = \dfrac{1}{2}k_a$, tỉ số nhiệt trở giữa lớp thứ tư và lớp thứ nhất là:
+                    $$\frac{R_d}{R_a} = \frac{L_d / k_d}{L_a / k_a} = \frac{2}{1/2} = 4$$</li>
+                  <li>Suy ra độ sụt nhiệt trên lớp thứ tư:
+                    $$T_4 - T_5 = 4(T_1 - T_2) = 4 \cdot 5^\circ\mathrm{C} = 20^\circ\mathrm{C}$$
+                    $$\implies T_4 = T_5 + 20^\circ\mathrm{C} = -10^\circ\mathrm{C} + 20^\circ\mathrm{C} = 10^\circ\mathrm{C}$$</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Tìm nhiệt độ $T_3$ ở mặt tiếp giáp hai lớp giữa:</strong> Vì lớp thứ hai và lớp thứ ba có cùng độ dày và làm bằng cùng một chất nên $R_b = R_c$, suy ra độ sụt nhiệt trên hai lớp này bằng nhau:
+                $$T_2 - T_3 = T_3 - T_4 \implies T_3 = \frac{T_2 + T_4}{2} = \frac{20^\circ\mathrm{C} + 10^\circ\mathrm{C}}{2} = 15^\circ\mathrm{C}$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> $T_3 = 15^\circ\mathrm{C}$, $T_4 = 10^\circ\mathrm{C}$.</div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 9.3* -->
+        <article class="problem-card is-star" id="prob-9-3">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 9.3*</span>
+              <span>Công của chu trình thuận kim đồng hồ vs ngược kim đồng hồ (Hình 1)</span>
+            </h3>
+            <span class="chip info">Giản đồ p-V</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một chất khí dãn từ thể tích $1{,}0\text{ m}^3$ tới $4{,}0\text{ m}^3$ theo đường $B$ trên giản đồ $pV$ Hình 1 (từ áp suất $40\text{ Pa}$ xuống $10\text{ Pa}$). Sau đó nó được nén trở về thể tích $1{,}0\text{ m}^3$ theo đường $A$ hoặc đường $C$. Tính công khí thực hiện trong mỗi chu trình.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-9-3">Gợi ý đọc Hình 1</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-9-3">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-9-3" aria-expanded="false">▶ Xem video thầy chữa (12:20)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=740s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 12:20">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-9-3" data-vid="v12" data-sec="740" data-label="Bài 9.3 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-9-3">
+            <p><strong>Gợi ý:</strong> Dãn theo đường chéo $B$ từ $(1; 40)$ đến $(4; 10)$ sinh công dương bằng diện tích hình thang dưới $B$. Nếu về theo $A$ (tăng đẳng tích lên $40\text{ Pa}$ rồi nén đẳng áp ở $40\text{ Pa}$), chu trình đi <em>ngược chiều kim đồng hồ</em> nên $A_{(A)} &lt; 0$. Nếu về theo $C$ (nén đẳng áp ở $10\text{ Pa}$ rồi tăng đẳng tích), chu trình đi <em>thuận chiều kim đồng hồ</em> nên $A_{(C)} &gt; 0$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-9-3">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 560 270" aria-label="Hình 1 Bài 9.3*: Giản đồ pV với nhánh dãn chéo B và hai nhánh hồi A (trên) và C (dưới)">
+                  <!-- Axes -->
+                  <line x1="70" y1="220" x2="500" y2="220" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="70" y1="230" x2="70" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="512" y="224" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">V (m³)</text>
+                  <text x="58" y="16" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">p (Pa)</text>
+
+                  <!-- Grid ticks: V = 1 -> x=150, V = 4 -> x=390 (80px per m3); p=10 -> y=184, p=40 -> y=76 (3.6px per Pa) -->
+                  <line x1="150" y1="76" x2="150" y2="220" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="390" y1="76" x2="390" y2="220" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="70" y1="76" x2="390" y2="76" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="70" y1="184" x2="390" y2="184" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+
+                  <text x="150" y="238" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">1,0</text>
+                  <text x="390" y="238" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">4,0</text>
+                  <text x="60" y="80" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">40</text>
+                  <text x="60" y="188" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">10</text>
+
+                  <!-- Shaded triangles -->
+                  <polygon points="150,76 390,184 390,76" fill="rgba(184, 50, 39, 0.14)"/>
+                  <polygon points="150,76 390,184 150,184" fill="rgba(35, 122, 75, 0.16)"/>
+
+                  <!-- Path A (upper return): (390,184) -> (390,76) -> (150,76) -->
+                  <line x1="390" y1="184" x2="390" y2="76" stroke="#B83227" stroke-width="2.6"/>
+                  <line x1="390" y1="76" x2="150" y2="76" stroke="#B83227" stroke-width="2.6" marker-end="url(#arr-verm)"/>
+                  <text x="285" y="66" text-anchor="middle" font-family="Newsreader, serif" font-size="16" font-weight="700" fill="#B83227">Đường A (Ngược KĐH: −45 J)</text>
+
+                  <!-- Path C (lower return): (390,184) -> (150,184) -> (150,76) -->
+                  <line x1="390" y1="184" x2="150" y2="184" stroke="#237A4B" stroke-width="2.6" marker-end="url(#arr-ok)"/>
+                  <line x1="150" y1="184" x2="150" y2="76" stroke="#237A4B" stroke-width="2.6"/>
+                  <text x="270" y="204" text-anchor="middle" font-family="Newsreader, serif" font-size="16" font-weight="700" fill="#237A4B">Đường C (Thuận KĐH: +45 J)</text>
+
+                  <!-- Path B (diagonal expansion): (150,76) -> (390,184) -->
+                  <line x1="150" y1="76" x2="390" y2="184" stroke="#1A6B7C" stroke-width="3" marker-end="url(#arr-teal)"/>
+                  <text x="278" y="126" font-family="Newsreader, serif" font-size="16" font-weight="700" fill="#1A6B7C">B (Dãn)</text>
+
+                  <circle cx="150" cy="76" r="4.5" fill="#1B1D21"/>
+                  <circle cx="390" cy="184" r="4.5" fill="#1B1D21"/>
+                  <circle cx="390" cy="76" r="4.5" fill="#B83227"/>
+                  <circle cx="150" cy="184" r="4.5" fill="#237A4B"/>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 1 (Bài 9.3*)</span>Đi theo $B \to A$ khép vòng ngược chiều kim đồng hồ ($A_{(A)} = -45\text{ J}$), còn đi theo $B \to C$ khép vòng thuận chiều kim đồng hồ ($A_{(C)} = +45\text{ J}$).</figcaption>
+            </figure>
+            <ol class="sol-steps">
+              <li>
+                <strong>Công khí sinh ra khi dãn theo đường chéo $B$ (từ $V_1 = 1{,}0\text{ m}^3$ tới $V_2 = 4{,}0\text{ m}^3$):</strong>
+                Độ lớn bằng diện tích hình thang nằm dưới đoạn chéo $B$ (đáy lớn $40\text{ Pa}$, đáy nhỏ $10\text{ Pa}$, chiều cao $\Delta V = 3{,}0\text{ m}^3$):
+                $$A_B = +\frac{40 + 10}{2} \times (4{,}0 - 1{,}0) = +75\text{ J}$$
+              </li>
+              <li>
+                <strong>Chu trình khép kín qua đường $A$ ($B \to A$):</strong>
+                Khí tăng áp đẳng tích từ $(4{,}0; 10)$ lên $(4{,}0; 40)$ (công bằng $0$) rồi bị nén đẳng áp ở $p = 40\text{ Pa}$ từ $4{,}0\text{ m}^3$ về $1{,}0\text{ m}^3$:
+                $$A_{\text{nén }A} = 40 \times (1{,}0 - 4{,}0) = -120\text{ J}$$
+                Tổng công chu trình qua $A$:
+                $$A_{(A)} = A_B + A_{\text{nén }A} = 75 - 120 = -45\text{ J}$$
+                <em>(Kiểm tra nhanh bằng diện tích tam giác vuông: Chu trình đi ngược chiều kim đồng hồ nên $A_{(A)} = -S_{\triangle} = -\frac{1}{2}\times 3{,}0 \times 30 = -45\text{ J}$).</em>
+              </li>
+              <li>
+                <strong>Chu trình khép kín qua đường $C$ ($B \to C$):</strong>
+                Khí bị nén đẳng áp ở $p = 10\text{ Pa}$ từ $4{,}0\text{ m}^3$ về $1{,}0\text{ m}^3$, rồi tăng áp đẳng tích từ $10\text{ Pa}$ lên $40\text{ Pa}$ (công bằng $0$):
+                $$A_{\text{nén }C} = 10 \times (1{,}0 - 4{,}0) = -30\text{ J}$$
+                Tổng công chu trình qua $C$ (thuận chiều kim đồng hồ):
+                $$A_{(C)} = A_B + A_{\text{nén }C} = 75 - 30 = +45\text{ J}$$
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn HUS:</strong> $A_{(A)} = -45\text{ J}$, $A_{(C)} = 45\text{ J}$.
+            </div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 9.4* -->
+        <article class="problem-card is-star" id="prob-9-4">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 9.4*</span>
+              <span>Tính nhiệt lượng hệ nhận được trong chu trình tam giác (Hình 2)</span>
+            </h3>
+            <span class="chip info">Chu trình kín ΔU = 0</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một chất khí chịu các quá trình biến đổi theo đồ thị trên giản đồ $pV$ Hình 2: $A(1\text{ m}^3; 10\text{ Pa}) \to B(4\text{ m}^3; 30\text{ Pa}) \to C(1\text{ m}^3; 30\text{ Pa}) \to A$. Tính nhiệt lượng hệ nhận được trong mỗi chu trình.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-9-4">Gợi ý theo bản chia nhỏ HUS</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-9-4">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-9-4" aria-expanded="false">▶ Xem video thầy chữa (21:40)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=1300s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 21:40">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-9-4" data-vid="v12" data-sec="1300" data-label="Bài 9.4 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-9-4">
+            <p><strong>Gợi ý (theo phiếu bài tập chia nhỏ):</strong> (a) Tính công trên từng đoạn $A_{AB}$ (hình thang dương), $A_{BC}$ (hình chữ nhật âm), $A_{CA} = 0$, từ đó suy ra $A_{\text{chu trình}}$. (b) Vì hết một chu trình $\Delta U = 0$, áp dụng Nguyên lý I suy ra ngay $Q = A$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-9-4">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 540 250" aria-label="Hình 2 Bài 9.4*: Chu trình tam giác A(1;10) -> B(4;30) -> C(1;30) -> A ngược chiều kim đồng hồ">
+                  <line x1="70" y1="205" x2="480" y2="205" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="70" y1="215" x2="70" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="492" y="209" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">V (m³)</text>
+                  <text x="58" y="16" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">p (Pa)</text>
+
+                  <!-- V=1 -> x=150, V=4 -> x=390; p=10 -> y=165, p=30 -> y=65 -->
+                  <line x1="150" y1="65" x2="150" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="390" y1="65" x2="390" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="70" y1="65" x2="150" y2="65" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="70" y1="165" x2="150" y2="165" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+
+                  <text x="150" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">1</text>
+                  <text x="390" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">4</text>
+                  <text x="60" y="69" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">30</text>
+                  <text x="60" y="169" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">10</text>
+
+                  <polygon points="150,165 390,65 150,65" fill="rgba(184, 50, 39, 0.14)"/>
+
+                  <!-- A -> B -->
+                  <line x1="150" y1="165" x2="390" y2="65" stroke="#1A6B7C" stroke-width="2.8" marker-end="url(#arr-teal)"/>
+                  <!-- B -> C -->
+                  <line x1="390" y1="65" x2="150" y2="65" stroke="#C84B31" stroke-width="2.8" marker-end="url(#arr-verm)"/>
+                  <!-- C -> A -->
+                  <line x1="150" y1="65" x2="150" y2="165" stroke="#C84B31" stroke-width="2.8" marker-end="url(#arr-verm)"/>
+
+                  <circle cx="150" cy="165" r="4.5" fill="#1B1D21"/>
+                  <circle cx="390" cy="65" r="4.5" fill="#1B1D21"/>
+                  <circle cx="150" cy="65" r="4.5" fill="#1B1D21"/>
+
+                  <text x="136" y="178" font-family="Newsreader, serif" font-size="16" font-weight="700">A</text>
+                  <text x="400" y="68" font-family="Newsreader, serif" font-size="16" font-weight="700">B</text>
+                  <text x="135" y="56" font-family="Newsreader, serif" font-size="16" font-weight="700">C</text>
+                  <text x="235" y="102" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#B83227">Ngược KĐH: S = 30 J</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 2 (Bài 9.4*)</span>Chu trình tam giác $A \to B \to C \to A$ đi ngược chiều kim đồng hồ có diện tích $30\text{ J}$, nên $Q = A = -30\text{ J}$.</figcaption>
+            </figure>
+            <ol class="sol-steps">
+              <li>
+                <strong>Tính công trên từng đoạn của chu trình $A \to B \to C \to A$:</strong>
+                <ul>
+                  <li>Đoạn $AB$ (khí dãn từ $1\text{ m}^3$ đến $4\text{ m}^3$, áp suất tăng tuyến tính từ $10\text{ Pa}$ lên $30\text{ Pa}$):
+                    $$A_{AB} = +\frac{10 + 30}{2} \times (4 - 1) = +60\text{ J}$$
+                  </li>
+                  <li>Đoạn $BC$ (khí bị nén đẳng áp ở $p = 30\text{ Pa}$ từ $4\text{ m}^3$ về $1\text{ m}^3$):
+                    $$A_{BC} = 30 \times (1 - 4) = -90\text{ J}$$
+                  </li>
+                  <li>Đoạn $CA$ (làm lạnh đẳng tích ở $V = 1\text{ m}^3$):
+                    $$A_{CA} = 0\text{ J}$$
+                  </li>
+                </ul>
+                Công thực hiện trong toàn chu trình:
+                $$A = A_{AB} + A_{BC} + A_{CA} = 60 - 90 + 0 = -30\text{ J}$$
+                <em>(Kiểm tra bằng diện tích tam giác vuông $ABC$ có hai cạnh góc vuông $\Delta V = 3\text{ m}^3$, $\Delta p = 20\text{ Pa}$ và chiều mũi tên ngược chiều kim đồng hồ: $A = -\frac{1}{2} \times 3 \times 20 = -30\text{ J}$).</em>
+              </li>
+              <li>
+                <strong>Áp dụng Nguyên lý I cho một chu trình khép kín:</strong>
+                Sau một chu trình hệ quay về đúng trạng thái đầu nên $\Delta U = 0$:
+                $$\Delta U = Q - A = 0 \implies Q = A = -30\text{ J}$$
+                Dấu trừ cho biết trong mỗi chu trình, hệ nhận công nén $30\text{ J}$ từ bên ngoài và tỏa ra môi trường nhiệt lượng $30\text{ J}$.
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn HUS:</strong> $Q = -30\text{ J}$.
+            </div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 9.5* -->
+        <article class="problem-card is-star" id="prob-9-5">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 9.5*</span>
+              <span>Đi từ A đến B theo 3 con đường khác nhau — Sức mạnh của Hàm trạng thái (Hình 3)</span>
+            </h3>
+            <span class="chip info">Hàm trạng thái ΔU</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một chất khí bị biến đổi từ trạng thái đầu $A(V_i; p_i)$ tới trạng thái cuối $B(5V_i; p_i)$ theo 3 cách khác nhau như mô tả trên giản đồ $pV$ Hình 3. Trong quá trình theo đường 1 (đẳng áp ở $p_i$), khí nhận nhiệt lượng là $10 p_i V_i$. Tính theo $p_i V_i$ nhiệt lượng khí nhận được và biến thiên nội năng của khí trong các quá trình còn lại.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-9-5">Gợi ý 3 bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-9-5">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-9-5" aria-expanded="false">▶ Xem video thầy chữa (28:05)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=1685s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 28:05">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-9-5" data-vid="v12" data-sec="1685" data-label="Bài 9.5 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-9-5">
+            <p><strong>Gợi ý:</strong> Tính công đường 1: $A_1 = p_i(5V_i - V_i) = 4 p_i V_i \implies \Delta U_1 = Q_1 - A_1 = 6 p_i V_i$. Vì nội năng $U$ là hàm trạng thái nên $\Delta U$ của cả 3 con đường đều bằng $6 p_i V_i$! Sau đó chỉ cần tính diện tích hình thang dưới nhánh dưới ($3 p_i V_i$) và nhánh trên ($5 p_i V_i$) rồi cộng với $6 p_i V_i$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-9-5">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 580 265" aria-label="Hình 3 Bài 9.5*: 3 con đường nối từ A(1, 1) đến B(5, 1) trên giản đồ p-V">
+                  <line x1="75" y1="215" x2="515" y2="215" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="75" y1="225" x2="75" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="526" y="219" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">V (Vᵢ)</text>
+                  <text x="64" y="16" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">p (pᵢ)</text>
+
+                  <!-- V=1 -> x=145, V=5 -> x=445; p=0.5 -> y=170, p=1.0 -> y=125, p=1.5 -> y=80 -->
+                  <line x1="145" y1="80" x2="145" y2="215" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="445" y1="80" x2="445" y2="215" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="75" y1="80" x2="445" y2="80" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="75" y1="125" x2="145" y2="125" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="75" y1="170" x2="145" y2="170" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+
+                  <text x="145" y="233" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">1</text>
+                  <text x="445" y="233" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">5</text>
+                  <text x="65" y="84" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">1,5</text>
+                  <text x="65" y="129" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">1,0</text>
+                  <text x="65" y="174" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">0,5</text>
+
+                  <!-- Upper branch: (145,125) -> (445,80) -> (445,125) -->
+                  <polyline points="145,125 445,80 445,125" fill="none" stroke="#C84B31" stroke-width="2.6"/>
+                  <text x="295" y="74" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="#C84B31">Nhánh trên (A = 5 pᵢVᵢ ⇒ Q = 11 pᵢVᵢ)</text>
+
+                  <!-- Middle branch (1): (145,125) -> (445,125) -->
+                  <line x1="145" y1="125" x2="445" y2="125" stroke="#1A6B7C" stroke-width="3" marker-end="url(#arr-teal)"/>
+                  <text x="295" y="118" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="#1A6B7C">Đường 1 (A₁ = 4 pᵢVᵢ , Q₁ = 10 pᵢVᵢ)</text>
+
+                  <!-- Lower branch: (145,125) -> (145,170) -> (445,125) -->
+                  <polyline points="145,125 145,170 445,125" fill="none" stroke="#237A4B" stroke-width="2.6"/>
+                  <text x="315" y="170" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="#237A4B">Nhánh dưới (A = 3 pᵢVᵢ ⇒ Q = 9 pᵢVᵢ)</text>
+
+                  <circle cx="145" cy="125" r="5" fill="#1B1D21"/>
+                  <circle cx="445" cy="125" r="5" fill="#1B1D21"/>
+                  <text x="128" y="122" font-family="Newsreader, serif" font-size="16" font-weight="700">A</text>
+                  <text x="458" y="129" font-family="Newsreader, serif" font-size="16" font-weight="700">B</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 3 (Bài 9.5*)</span>Ba con đường nối cùng cặp điểm đầu–cuối $A \to B$ có chung $\Delta U = 6 p_i V_i$, nhưng diện tích dưới đường đi (công $A$) tăng dần từ nhánh dưới lên nhánh trên.</figcaption>
+            </figure>
+            <ol class="sol-steps">
+              <li>
+                <strong>Tìm biến thiên nội năng $\Delta U_{AB}$ từ dữ kiện đường 1:</strong>
+                Đường 1 là quá trình dãn đẳng áp ở $p = 1 p_i$ từ $V_A = 1 V_i$ đến $V_B = 5 V_i$:
+                $$A_1 = p_i (5 V_i - 1 V_i) = 4 p_i V_i$$
+                Áp dụng Nguyên lý I cho đường 1 với $Q_1 = 10 p_i V_i$:
+                $$\Delta U_1 = Q_1 - A_1 = 10 p_i V_i - 4 p_i V_i = 6 p_i V_i$$
+              </li>
+              <li>
+                <strong>Suy ra ngay $\Delta U$ của hai con đường còn lại:</strong>
+                Vì nội năng $U$ là <strong>hàm trạng thái</strong>, mọi quá trình đi từ cùng trạng thái đầu $A$ đến cùng trạng thái cuối $B$ đều có biến thiên nội năng bằng nhau:
+                $$\Delta U_2 = \Delta U_3 = \Delta U_1 = 6 p_i V_i$$
+              </li>
+              <li>
+                <strong>Tính công và nhiệt lượng trên nhánh dưới và nhánh trên:</strong>
+                <ul>
+                  <li><em>Nhánh dưới</em> (hạ áp đẳng tích xuống $0{,}5 p_i$ có công bằng $0$, sau đó dãn chéo từ $(1V_i; 0{,}5p_i)$ lên $(5V_i; 1p_i)$):
+                    $$A_{\text{dưới}} = 0 + \frac{0{,}5 p_i + 1 p_i}{2}(5 V_i - 1 V_i) = 0{,}75 \times 4 p_i V_i = 3 p_i V_i$$
+                    $$Q_{\text{dưới}} = \Delta U + A_{\text{dưới}} = 6 p_i V_i + 3 p_i V_i = 9 p_i V_i$$
+                  </li>
+                  <li><em>Nhánh trên</em> (dãn chéo từ $(1V_i; 1p_i)$ lên $(5V_i; 1{,}5p_i)$, sau đó hạ áp đẳng tích xuống $(5V_i; 1p_i)$ có công bằng $0$):
+                    $$A_{\text{trên}} = \frac{1 p_i + 1{,}5 p_i}{2}(5 V_i - 1 V_i) + 0 = 1{,}25 \times 4 p_i V_i = 5 p_i V_i$$
+                    $$Q_{\text{trên}} = \Delta U + A_{\text{trên}} = 6 p_i V_i + 5 p_i V_i = 11 p_i V_i$$
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <div class="callout math-bridge" style="margin-top:0.75rem;">
+              <div class="callout-head">
+                <span class="chip info">Lưu ý mắt tinh đọc đề HUS</span>
+                <span>Thứ tự nhãn số 2 và 3 trên hình vẽ Excel của tờ bài tập</span>
+              </div>
+              <p>
+                Bài tập này trích từ sách <em>Halliday &amp; Resnick</em> (trong sách gốc tiếng Anh, đường 2 là nhánh dưới và đường 3 là nhánh trên nên đáp số in $Q_2 = 9 p_i V_i, Q_3 = 11 p_i V_i$). Khi vẽ lại hình trong tờ đề tiếng Việt, nhãn chữ <code>2</code> và <code>3</code> bị đặt tráo vị trí. Khi trình bày bài thi tự luận, bạn chỉ cần ghi rõ tên mô tả hình học (nhánh trên đi qua $1{,}5 p_i$ có $Q = 11 p_i V_i$; nhánh dưới đi qua $0{,}5 p_i$ có $Q = 9 p_i V_i$) là đạt điểm tối đa tuyệt đối.
+              </p>
+            </div>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn HUS:</strong> $\Delta U_2 = \Delta U_3 = 6 p_i V_i$; $Q_{\text{nhánh dưới}} = 9 p_i V_i$, $Q_{\text{nhánh trên}} = 11 p_i V_i$.
+            </div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 9.6* -->
+        <article class="problem-card is-star" id="prob-9-6">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 9.6*</span>
+              <span>Khép sổ kế toán năng lượng cho chu trình có nhánh đoạn nhiệt (Hình 4)</span>
+            </h3>
+            <span class="chip info">Chu trình đoạn nhiệt</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Khí thực hiện chu trình $A \to B \to C \to A$ như Hình 4. Tính nhiệt lượng khí trao đổi trong quá trình $CA$, biết rằng trong quá trình $AB$ hệ nhận nhiệt lượng $Q_{AB} = 20\text{ J}$, quá trình $BC$ là đoạn nhiệt và công hệ thực hiện trong toàn bộ chu trình là $15\text{ J}$.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-9-6">Gợi ý 1 dòng</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-9-6">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-9-6" aria-expanded="false">▶ Xem video thầy chữa (35:45)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=2145s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 35:45">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-9-6" data-vid="v12" data-sec="2145" data-label="Bài 9.6 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-9-6">
+            <p><strong>Gợi ý:</strong> Đoạn nhiệt nghĩa là $Q_{BC} = 0$. Toàn bộ chu trình khép kín có $\Delta U = 0 \implies Q_{\text{chu trình}} = A_{\text{chu trình}} = +15\text{ J}$. Viết $Q_{AB} + Q_{BC} + Q_{CA} = 15\text{ J}$ là ra ngay!</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-9-6">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 500 245" aria-label="Hình 4 Bài 9.6*: Chu trình AB đẳng tích, BC đoạn nhiệt, CA đẳng áp thuận chiều kim đồng hồ">
+                  <line x1="70" y1="205" x2="450" y2="205" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="70" y1="215" x2="70" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="462" y="209" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">V</text>
+                  <text x="58" y="22" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">p</text>
+
+                  <path d="M 140 175 L 140 48 Q 210 148 390 175 Z" fill="rgba(26, 107, 124, 0.13)"/>
+
+                  <!-- A -> B (isochoric up) -->
+                  <line x1="140" y1="175" x2="140" y2="48" stroke="#C84B31" stroke-width="2.8" marker-end="url(#arr-verm)"/>
+                  <!-- B -> C (adiabatic curve) -->
+                  <path d="M 140 48 Q 210 148 390 175" fill="none" stroke="#1A6B7C" stroke-width="2.8" marker-end="url(#arr-teal)"/>
+                  <!-- C -> A (isobaric left) -->
+                  <line x1="390" y1="175" x2="140" y2="175" stroke="#237A4B" stroke-width="2.8" marker-end="url(#arr-ok)"/>
+
+                  <circle cx="140" cy="175" r="4.5" fill="#1B1D21"/>
+                  <circle cx="140" cy="48" r="4.5" fill="#1B1D21"/>
+                  <circle cx="390" cy="175" r="4.5" fill="#1B1D21"/>
+
+                  <text x="125" y="192" font-family="Newsreader, serif" font-size="16" font-weight="700">A</text>
+                  <text x="125" y="42" font-family="Newsreader, serif" font-size="16" font-weight="700">B</text>
+                  <text x="402" y="182" font-family="Newsreader, serif" font-size="16" font-weight="700">C</text>
+
+                  <text x="82" y="115" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#C84B31">Q_AB = +20 J</text>
+                  <text x="275" y="110" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#1A6B7C">Đoạn nhiệt: Q_BC = 0</text>
+                  <text x="265" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#237A4B">Q_CA = −5 J</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 4 (Bài 9.6*)</span>Chu trình thuận kim đồng hồ có $Q_{AB} + Q_{BC} + Q_{CA} = A = 15\text{ J}$, với nhánh đoạn nhiệt $Q_{BC} = 0$ suy ra ngay $Q_{CA} = -5\text{ J}$.</figcaption>
+            </figure>
+
+            <ol class="sol-steps">
+              <li>
+                <strong>Áp dụng Nguyên lý I nhiệt động lực học cho toàn bộ chu trình kín $ABCA$:</strong> Vì trạng thái cuối trùng trạng thái đầu nên độ biến thiên nội năng của cả chu trình bằng không ($\Delta U_{\text{chu trình}} = 0$). Theo quy ước HUS ($Q = \Delta U + A$):
+                $$Q_{\text{chu trình}} = A_{\text{chu trình}} \iff Q_{AB} + Q_{BC} + Q_{CA} = A_{\text{chu trình}}$$
+              </li>
+              <li>
+                <strong>Thay các dữ kiện quá trình vào phương trình chu trình:</strong>
+                <ul>
+                  <li>Quá trình $AB$: hệ nhận nhiệt lượng $Q_{AB} = +20\text{ J}$.</li>
+                  <li>Quá trình $BC$: quá trình đoạn nhiệt nên không trao đổi nhiệt, $Q_{BC} = 0$.</li>
+                  <li>Công hệ thực hiện trong cả chu trình: $A_{\text{chu trình}} = +15\text{ J}$.</li>
+                </ul>
+                Suy ra nhiệt lượng khí trao đổi trong quá trình $CA$:
+                $$20 + 0 + Q_{CA} = 15 \implies Q_{CA} = 15 - 20 = -5\text{ J}$$
+                <em>(Dấu âm chứng tỏ trong quá trình $CA$, khí tỏa nhiệt lượng $5\text{ J}$ ra môi trường).</em>
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> $Q_{CA} = -5\text{ J}$ (khí tỏa $5\text{ J}$).</div>
+          </div>
+        </article>
+      </section>
+
+      <!-- SECTION 6: RETRIEVAL PRACTICE QUIZ -->
+      <section id="sec-quiz">
+        <p class="sec-label">Kiểm Tra Trí Nhớ Dài Hạn · Retrieval Practice</p>
+        <h2>Trắc nghiệm tự đánh giá Chương 9 (4 câu)</h2>
+
+        <div class="quiz-box">
+          <div class="quiz-q" data-correct="1" data-explain="Khi nén đoạn nhiệt thì $Q = 0$ và thể tích giảm ($A &lt; 0$). Theo Nguyên lý I chuẩn HUS: $\Delta U = Q - A = 0 - A = -A &gt; 0$, nên nội năng của khối khí bắt buộc tăng lên.">
+            <p class="quiz-prompt">Câu 1. Một khối khí bị nén đoạn nhiệt trong xylanh cách nhiệt. Theo quy ước dấu $\Delta U = Q - A$ của HUS, cặp dấu nào sau đây mô tả đúng quá trình này?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. Công $A &gt; 0$ và biến thiên nội năng $\Delta U &lt; 0$.</button>
+              <button type="button" class="quiz-opt">B. Công $A &lt; 0$ và biến thiên nội năng $\Delta U &gt; 0$.</button>
+              <button type="button" class="quiz-opt">C. Công $A &lt; 0$ và biến thiên nội năng $\Delta U = 0$.</button>
+              <button type="button" class="quiz-opt">D. Công $A &gt; 0$ và biến thiên nội năng $\Delta U &gt; 0$.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-correct="3" data-explain="Nội năng $U$ là hàm trạng thái nên $\Delta U$ chỉ phụ thuộc điểm đầu $M$ và điểm cuối $N$, hoàn toàn bằng nhau trên mọi nhánh nối từ $M$ đến $N$.">
+            <p class="quiz-prompt">Câu 2. Đưa một hệ khí từ trạng thái cân bằng $M$ sang trạng thái cân bằng $N$ theo hai nhánh khác nhau trên giản đồ $p-V$, đại lượng nào luôn có giá trị như nhau?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. Tổng công cơ học $A$ mà khối khí sinh ra.</button>
+              <button type="button" class="quiz-opt">B. Tổng nhiệt lượng $Q$ mà khối khí nhận vào.</button>
+              <button type="button" class="quiz-opt">C. Tích số giữa nhiệt lượng $Q$ và công sinh ra.</button>
+              <button type="button" class="quiz-opt">D. Độ biến thiên nội năng $\Delta U$ của toàn khối khí.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-correct="0" data-explain="Khi đang chuyển pha nóng chảy ở áp suất tiêu chuẩn, toàn bộ nhiệt lượng cung cấp dùng để phá vỡ mạng tinh thể nước đá nên chừng nào còn cả đá lẫn nước, nhiệt độ luôn đứng yên tại $0^\circ\text{C}$.">
+            <p class="quiz-prompt">Câu 3. Một cốc cách nhiệt chứa hỗn hợp nước đá đang tan dở trong nước lỏng ở áp suất tiêu chuẩn. Khi tiếp tục cấp thêm một lượng nhiệt nhỏ chưa đủ làm tan hết đá, điều gì xảy ra?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. Đá tan thêm một phần nhưng nhiệt độ vẫn giữ $0^\circ\text{C}$.</button>
+              <button type="button" class="quiz-opt">B. Phần nước lỏng nóng dần lên trên mức nhiệt độ $0^\circ\text{C}$.</button>
+              <button type="button" class="quiz-opt">C. Phần nước đá lạnh thêm xuống dưới mức nhiệt độ $0^\circ\text{C}$.</button>
+              <button type="button" class="quiz-opt">D. Khối lượng đá giữ nguyên còn nhiệt độ tăng đều đặn.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-correct="2" data-explain="Trong quá trình dãn nở tự do đoạn nhiệt vào chân không: hệ cách nhiệt nên $Q = 0$, khí không gặp lực cản nên không sinh công ($A = 0$), từ đó $\Delta U = Q - A = 0$.">
+            <p class="quiz-prompt">Câu 4. Cho một khối khí lý tưởng dãn nở tự do vào buồng chân không có vỏ cách nhiệt hoàn toàn. Kết luận nào dưới đây là đúng theo Nguyên lý I?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. Khí sinh công dương nên nội năng của khí giảm mạnh.</button>
+              <button type="button" class="quiz-opt">B. Khí nhận công dương nên nội năng của khí tăng mạnh.</button>
+              <button type="button" class="quiz-opt">C. Khí không sinh công và nội năng không bị thay đổi.</button>
+              <button type="button" class="quiz-opt">D. Khí tỏa nhiệt mạnh ra ngoài làm áp suất tăng vọt.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI TEACHER REMINDER & SOURCES -->
+      <!-- ================================================================
+           SECTION: MẸO GHI NHỚ PHẢN XẠ, FLASHCARD LÝ THUYẾT & BLOGS ĐỌC THÊM
+           ================================================================ -->
+      <section id="sec-study-guide">
+        <p class="sec-label">Chiến Thuật Ôn Thi &amp; Đào Sâu Trực Giác</p>
+        <h2>Mẹo Nhớ Phản Xạ 3 Giây, Câu Tủ Lý Thuyết &amp; Blogs Đọc Thêm</h2>
+
+        <div class="callout key-insight">
+          <div class="callout-head"><span class="chip ok">Khẩu Quyết Giải Nhanh &amp; Tự Bắt Lỗi Chương Này</span></div>
+          <p><strong>Phản xạ 3 giây &amp; Cảnh báo lệch dấu sách ngoài:</strong> (1) Tại HUS luôn dùng duy nhất $\mathbf{\Delta U = Q - A \iff Q = \Delta U + A}$ (khí dãn $A &gt; 0$, khí nén $A &lt; 0$; nếu đọc tài liệu Bách Khoa thấy $\Delta U = Q + A'$ thì đừng bị loạn vì họ đặt $A' = -A$!); (2) Mọi đường nối cùng điểm đầu $A$ tới điểm cuối $B$ có <strong>cùng $\Delta U$</strong>; (3) Chu trình kín $\Delta U = 0 \implies Q = A = \pm S_{\text{vòng kín}}$ (thuận kim đồng hồ <code>+</code>, ngược <code>−</code>); (4) Dẫn nhiệt tường nhiều lớp: coi như điện trở nối tiếp $R_i = \dfrac{L_i}{k_i S}$!</p>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-top:1.5rem;">
+          <h3 style="margin:0;">Thẻ Lật Flashcard Câu Hỏi Lý Thuyết Tự Luận Tủ (Khung Đ – B – C – Hệ)</h3>
+          <button type="button" class="btn-toggle" data-flip-all="1">Mở toàn bộ dàn ý Flashcard</button>
+        </div>
+        <p style="margin-top:0.4rem;color:var(--text-dim);font-size:0.9rem;">Tự nhẩm công thức gốc và cách đọc thành lời trước khi bấm vào thẻ để đối chiếu dàn ý chấm thi (xem trọn bộ 12 câu tủ toàn khóa tại <a href="../reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo Nhớ &amp; Lý Thuyết</a>):</p>
+
+        <div class="flashcard-grid">
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ Lý Thuyết · Chương 9</span>
+              <h4>Phân biệt Nội năng với Công và Nhiệt lượng; trình bày 3 cách phát biểu Nguyên lý I Nhiệt động lực học?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Bản chất:</strong> Nội năng $U$ là <strong>hàm trạng thái</strong> (tổng động năng chuyển động hỗn loạn và thế năng tương tác giữa các phân tử). Công $A = \int_{(1)}^{(2)} p\,dV$ và Nhiệt lượng $Q$ không phải hàm trạng thái mà là <strong>hàm của quá trình</strong>.</li>
+                <li><strong>Biểu thức &amp; Quy ước dấu:</strong> $\Delta U = Q - A$ (dạng vi phân $dU = \delta Q - \delta A$), với $Q &gt; 0$ hệ nhận nhiệt, $A &gt; 0$ hệ sinh công.</li>
+                <li><strong>3 cách phát biểu (Slide Ch.9):</strong> (1) Nhiệt lượng truyền cho hệ dùng để làm tăng nội năng của hệ và biến ra công thực hiện chống ngoại lực; (2) Nội năng $U$ là hàm đơn giá của trạng thái cân bằng; (3) Sau 1 chu trình $\Delta U = 0 \implies A = Q$: <strong>Không thể chế tạo động cơ vĩnh cửu loại I</strong>.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ Lý Thuyết · Chương 9</span>
+              <h4>Áp dụng Nguyên lý I cho quá trình đoạn nhiệt, đẳng tích, chu trình kín và quá trình dãn nở tự do vào chân không?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Đoạn nhiệt ($Q = 0$):</strong> $\Delta U = -A$ (hệ dãn sinh công $A &gt; 0$ thì nội năng giảm $\Delta U &lt; 0$; hệ bị nén $A &lt; 0$ thì nội năng tăng $\Delta U &gt; 0$).</li>
+                <li><strong>Đẳng tích ($\Delta V = 0 \implies A = 0$):</strong> $\Delta U = Q$ (toàn bộ nhiệt nhận vào làm tăng nội năng).</li>
+                <li><strong>Chu trình kín ($\Delta U = 0$):</strong> $Q = A$ (chu trình thuận kim đồng hồ trên $p-V$: $A &gt; 0, Q &gt; 0$; ngược kim đồng hồ: $A &lt; 0, Q &lt; 0$).</li>
+                <li><strong>Dãn nở tự do đoạn nhiệt vào chân không:</strong> Cách nhiệt ($Q = 0$) và không gặp lực cản ($A = 0$) $\implies \Delta U = 0$. Quá trình không cân bằng nên không biểu diễn được bằng đường liền nét trên giản đồ $p-V$.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <h3>Blogs Tương Tác, Mô Phỏng PhET &amp; Tài Liệu Khuyên Xem Riêng Cho Chương Này</h3>
+        <div class="ext-resource-grid">
+
+          <a class="ext-resource-card" href="https://openstax.org/books/university-physics-volume-2/pages/3-introduction" target="_blank" rel="noopener">
+            <span class="ext-tag">Nguồn gốc trực tiếp bộ đề HUS</span>
+            <strong>Halliday & Resnick (Tập 2 — Ch. 18) / OpenStax Vol. 2 Ch. 3</strong>
+            <span class="ext-desc">Các bài 9.2, 9.3*, 9.4*, 9.5*, 9.6* trong đề bắt buộc HUS được lấy trực tiếp từ chương này (lưu ý cùng quy ước dấu ΔU = Q − W với HUS!).</span>
+          </a>
+
+          <a class="ext-resource-card" href="http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/firlaw.html" target="_blank" rel="noopener">
+            <span class="ext-tag">HyperPhysics · Sơ đồ Nguyên lý I</span>
+            <strong>HyperPhysics — First Law of Thermodynamics & PV Diagrams</strong>
+            <span class="ext-desc">Bản đồ khái niệm nối trực tiếp Nội năng, Công tích phân p dV, Nhiệt chuyển pha và Dẫn nhiệt.</span>
+          </a>
+
+          <a class="ext-resource-card" href="../reference/tai-lieu-va-blogs-chon-loc.html#sec-sign-warning">
+            <span class="ext-tag">Cảnh báo quy ước dấu · Nội bộ khóa học</span>
+            <strong>Bảng Đối Chiếu Dấu Công A (HUS vs Tài liệu Bách Khoa)</strong>
+            <span class="ext-desc">Đọc bảng này 1 phút trước khi tra lời giải trên mạng để không bao giờ bị ngược dấu cộng/trừ Công A.</span>
+          </a>
+        </div>
+      </section>
+
+
+      <aside class="teacher-box">
+        <h3>Hỏi tiếp Gia sư AI (Teacher Loop)</h3>
+        <p>
+          Nếu bạn vẫn còn lăn tăn vì sao <em>dãn nở tự do vào chân không không vẽ được đường liền nét trên giản đồ $p-V$</em>, hoặc muốn mình ra thêm một bài tường 3 lớp đổi số liệu để bạn tự bấm máy kiểm tra phản xạ trước kỳ thi giữa kỳ/cuối kỳ, hãy đặt câu hỏi trực tiếp trong khung chat nhé!
+        </p>
+      </aside>
+
+      <footer class="sources-box">
+        <p>
+          <strong>Nguồn biên soạn &amp; đối chiếu chuẩn HUS:</strong>
+          Slide bài giảng <em>Chương 9: Nhiệt và nguyên lý thứ nhất của nhiệt động lực học</em> — TS. Nguyễn Thu Hường (Khoa Vật lý, Trường ĐH Khoa học Tự nhiên – ĐHQGHN); Bộ bài tập bắt buộc <code>docs/problems/Bai tap Co - Nhiet (Bat buoc).pdf</code> (trang 9–10); Bản phân rã câu hỏi gợi ý <code>docs/slides/B-i t-p m-n C- Nhi-t.docx.pdf</code> (trang 10–12); Giáo trình tham khảo khuyên đọc thêm: <em>Cơ sở Vật lý Tập 2 (Nhiệt học)</em> — David Halliday, Robert Resnick, Jearl Walker (Chương 18) &amp; <a href="../reference/bang-cong-thuc-toan-khoa.html">Sổ tay Công thức Toàn khóa Cơ – Nhiệt</a>.
+        </p>
+      </footer>
+
+      <div class="chapter-pager" id="chapter-pager"></div>
+    </main>
+  </div>
+
+  <!-- CHAPTER 9 INTERACTIVE P-V LAB SCRIPT -->
+  <script>
+    (function () {
+      const canvas = document.getElementById('ch09-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const btnModePath = document.getElementById('ch09-mode-path');
+      const btnModeCycle = document.getElementById('ch09-mode-cycle');
+      const ctrlPath = document.getElementById('ch09-controls-path');
+      const ctrlCycle = document.getElementById('ch09-controls-cycle');
+
+      const selPath = document.getElementById('ch09-path-select');
+      const rngPeak = document.getElementById('ch09-top-peak');
+      const lblPeak = document.getElementById('ch09-peak-val');
+
+      const selCycle = document.getElementById('ch09-cycle-preset');
+      const btnReverse = document.getElementById('ch09-btn-reverse');
+
+      const outDu = document.getElementById('ch09-out-du');
+      const outA = document.getElementById('ch09-out-a');
+      const outQ = document.getElementById('ch09-out-q');
+
+      let mode = 'path'; // 'path' | 'cycle'
+      let reversed = false;
+
+      function getPalette() {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        return {
+          text: dark ? '#ECEAE4' : '#1B1D21',
+          muted: dark ? '#A6AEBA' : '#5A606A',
+          grid: dark ? 'rgba(236,234,228,0.12)' : 'rgba(27,29,33,0.12)',
+          accent: dark ? '#E86A50' : '#C84B31',
+          teal: dark ? '#4BB3C7' : '#1A6B7C',
+          ok: dark ? '#46B879' : '#237A4B',
+          risk: dark ? '#E85D52' : '#B83227',
+          fillPos: dark ? 'rgba(70,184,121,0.22)' : 'rgba(26,107,124,0.18)',
+          fillNeg: dark ? 'rgba(232,93,82,0.24)' : 'rgba(184,50,39,0.17)'
+        };
+      }
+
+      function drawArrowLine(x1, y1, x2, y2, color, width) {
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.fillStyle = color;
+        ctx.lineWidth = width || 3;
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        ctx.lineTo(x2, y2);
+        ctx.stroke();
+
+        const mx = (x1 + x2) / 2;
+        const my = (y1 + y2) / 2;
+        const ang = Math.atan2(y2 - y1, x2 - x1);
+        const sz = 7;
+        ctx.beginPath();
+        ctx.moveTo(mx + sz * Math.cos(ang), my + sz * Math.sin(ang));
+        ctx.lineTo(mx - sz * Math.cos(ang - 0.55), my - sz * Math.sin(ang - 0.55));
+        ctx.lineTo(mx - sz * Math.cos(ang + 0.55), my - sz * Math.sin(ang + 0.55));
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function render() {
+        const pal = getPalette();
+        const W = canvas.width;
+        const H = canvas.height;
+        ctx.clearRect(0, 0, W, H);
+
+        const padL = 82, padR = 44, padT = 36, padB = 56;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
+
+        if (mode === 'path') {
+          // V from 0 to 6 Vi; p from 0 to 2.0 pi
+          const mapX = (v) => padL + (v / 6) * plotW;
+          const mapY = (p) => padT + plotH - (p / 2.0) * plotH;
+
+          // Grid
+          ctx.strokeStyle = pal.grid;
+          ctx.lineWidth = 1;
+          ctx.font = '12px "JetBrains Mono", monospace';
+          ctx.fillStyle = pal.muted;
+          for (let v = 0; v <= 6; v++) {
+            const x = mapX(v);
+            ctx.beginPath(); ctx.moveTo(x, padT); ctx.lineTo(x, padT + plotH); ctx.stroke();
+            ctx.fillText(v + ' Vᵢ', x - 12, padT + plotH + 22);
+          }
+          for (let p = 0; p <= 2.001; p += 0.5) {
+            const y = mapY(p);
+            ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(padL + plotW, y); ctx.stroke();
+            ctx.fillText(p.toFixed(1) + ' pᵢ', 18, y + 4);
+          }
+
+          // Axes
+          ctx.strokeStyle = pal.text;
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.moveTo(padL, padT);
+          ctx.lineTo(padL, padT + plotH);
+          ctx.lineTo(padL + plotW, padT + plotH);
+          ctx.stroke();
+
+          const peak = parseFloat(rngPeak.value);
+          lblPeak.textContent = peak.toFixed(2).replace('.', ',') + ' pᵢ';
+
+          const pathType = selPath.value;
+          const xA = mapX(1), yA = mapY(1.0);
+          const xB = mapX(5), yB = mapY(1.0);
+          const yBase = mapY(0);
+
+          // Ghost reference lines for all 3 textbook paths
+          ctx.save();
+          ctx.setLineDash([5, 4]);
+          ctx.strokeStyle = pal.muted;
+          ctx.lineWidth = 1.2;
+          ctx.beginPath();
+          ctx.moveTo(xA, yA); ctx.lineTo(xB, mapY(1.5)); ctx.lineTo(xB, yB);
+          ctx.moveTo(xA, yA); ctx.lineTo(xB, yB);
+          ctx.moveTo(xA, yA); ctx.lineTo(xA, mapY(0.5)); ctx.lineTo(xB, yB);
+          ctx.stroke();
+          ctx.restore();
+
+          let workVal = 4.0;
+          ctx.fillStyle = pal.fillPos;
+          if (pathType === 'mid') {
+            // Isobaric at peak? Or step to peak then horizontal then back to B
+            workVal = peak * 4.0;
+            const yP = mapY(peak);
+            ctx.beginPath();
+            ctx.moveTo(xA, yBase);
+            ctx.lineTo(xA, yP);
+            ctx.lineTo(xB, yP);
+            ctx.lineTo(xB, yBase);
+            ctx.closePath();
+            ctx.fill();
+
+            if (Math.abs(peak - 1.0) > 0.01) {
+              drawArrowLine(xA, yA, xA, yP, pal.teal, 2.8);
+            }
+            drawArrowLine(xA, yP, xB, yP, pal.teal, 3.2);
+            if (Math.abs(peak - 1.0) > 0.01) {
+              drawArrowLine(xB, yP, xB, yB, pal.teal, 2.8);
+            }
+          } else if (pathType === 'top') {
+            // Diagonal from (1, 1.0) to (5, peak), then vertical to (5, 1.0)
+            const yP = mapY(peak);
+            workVal = ((1.0 + peak) / 2) * 4.0;
+            ctx.beginPath();
+            ctx.moveTo(xA, yBase);
+            ctx.lineTo(xA, yA);
+            ctx.lineTo(xB, yP);
+            ctx.lineTo(xB, yBase);
+            ctx.closePath();
+            ctx.fill();
+
+            drawArrowLine(xA, yA, xB, yP, pal.accent, 3.2);
+            if (Math.abs(peak - 1.0) > 0.01) {
+              drawArrowLine(xB, yP, xB, yB, pal.accent, 2.8);
+            }
+          } else {
+            // Vertical from (1, 1.0) to (1, peak), then diagonal to (5, 1.0)
+            const yP = mapY(peak);
+            workVal = ((peak + 1.0) / 2) * 4.0;
+            ctx.beginPath();
+            ctx.moveTo(xA, yBase);
+            ctx.lineTo(xA, yP);
+            ctx.lineTo(xB, yB);
+            ctx.lineTo(xB, yBase);
+            ctx.closePath();
+            ctx.fill();
+
+            if (Math.abs(peak - 1.0) > 0.01) {
+              drawArrowLine(xA, yA, xA, yP, pal.ok, 2.8);
+            }
+            drawArrowLine(xA, yP, xB, yB, pal.ok, 3.2);
+          }
+
+          // Points A & B
+          ctx.fillStyle = pal.text;
+          ctx.beginPath(); ctx.arc(xA, yA, 5.5, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(xB, yB, 5.5, 0, Math.PI * 2); ctx.fill();
+          ctx.font = 'bold 15px "Be Vietnam Pro", sans-serif';
+          ctx.fillText('A (1Vᵢ, 1pᵢ)', xA - 28, yA - 12);
+          ctx.fillText('B (5Vᵢ, 1pᵢ)', xB - 28, yB - 12);
+
+          ctx.font = 'bold 13px "JetBrains Mono", monospace';
+          ctx.fillStyle = pal.teal;
+          ctx.fillText('Diện tích tô màu dưới đường đi = Công A = ' + workVal.toFixed(1).replace('.', ',') + ' pᵢVᵢ', padL + 18, padT + plotH - 16);
+
+          const du = 6.0;
+          const qVal = du + workVal;
+          outDu.textContent = 'ΔU = +6,0 pᵢVᵢ (Bất biến mọi đường A→B)';
+          outA.textContent = 'A = +' + workVal.toFixed(1).replace('.', ',') + ' pᵢVᵢ';
+          outQ.textContent = 'Q = ΔU + A = +' + qVal.toFixed(1).replace('.', ',') + ' pᵢVᵢ';
+        } else {
+          // Cycle mode: V from 0 to 5 m3, p from 0 to 50 Pa
+          const mapX = (v) => padL + (v / 5) * plotW;
+          const mapY = (p) => padT + plotH - (p / 50) * plotH;
+
+          ctx.strokeStyle = pal.grid;
+          ctx.lineWidth = 1;
+          ctx.font = '12px "JetBrains Mono", monospace';
+          ctx.fillStyle = pal.muted;
+          for (let v = 0; v <= 5; v++) {
+            const x = mapX(v);
+            ctx.beginPath(); ctx.moveTo(x, padT); ctx.lineTo(x, padT + plotH); ctx.stroke();
+            ctx.fillText(v + ' m³', x - 12, padT + plotH + 22);
+          }
+          for (let p = 0; p <= 50; p += 10) {
+            const y = mapY(p);
+            ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(padL + plotW, y); ctx.stroke();
+            ctx.fillText(p + ' Pa', 22, y + 4);
+          }
+
+          ctx.strokeStyle = pal.text;
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.moveTo(padL, padT);
+          ctx.lineTo(padL, padT + plotH);
+          ctx.lineTo(padL + plotW, padT + plotH);
+          ctx.stroke();
+
+          const preset = selCycle.value;
+          let pts = [];
+          let baseClockwise = true;
+          let areaMag = 45;
+
+          if (preset === '93c') {
+            // (1,40) -> (4,10) -> (1,10) -> (1,40) clockwise
+            pts = [{ v: 1, p: 40, lbl: '(1; 40)' }, { v: 4, p: 10, lbl: '(4; 10)' }, { v: 1, p: 10, lbl: '(1; 10)' }];
+            baseClockwise = true;
+            areaMag = 45;
+          } else if (preset === '93a') {
+            // (1,40) -> (4,10) -> (4,40) -> (1,40) counter-clockwise
+            pts = [{ v: 1, p: 40, lbl: '(1; 40)' }, { v: 4, p: 10, lbl: '(4; 10)' }, { v: 4, p: 40, lbl: '(4; 40)' }];
+            baseClockwise = false;
+            areaMag = 45;
+          } else {
+            // Problem 9.4*: A(1,10) -> B(4,30) -> C(1,30) -> A counter-clockwise
+            pts = [{ v: 1, p: 10, lbl: 'A(1; 10)' }, { v: 4, p: 30, lbl: 'B(4; 30)' }, { v: 1, p: 30, lbl: 'C(1; 30)' }];
+            baseClockwise = false;
+            areaMag = 30;
+          }
+
+          if (reversed) {
+            pts = [pts[0], pts[2], pts[1]];
+            baseClockwise = !baseClockwise;
+          }
+
+          const isCW = baseClockwise;
+          const signedA = isCW ? areaMag : -areaMag;
+
+          // Fill closed triangle
+          ctx.fillStyle = isCW ? pal.fillPos : pal.fillNeg;
+          ctx.beginPath();
+          ctx.moveTo(mapX(pts[0].v), mapY(pts[0].p));
+          ctx.lineTo(mapX(pts[1].v), mapY(pts[1].p));
+          ctx.lineTo(mapX(pts[2].v), mapY(pts[2].p));
+          ctx.closePath();
+          ctx.fill();
+
+          const strokeCol = isCW ? pal.ok : pal.risk;
+          for (let i = 0; i < 3; i++) {
+            const p1 = pts[i];
+            const p2 = pts[(i + 1) % 3];
+            drawArrowLine(mapX(p1.v), mapY(p1.p), mapX(p2.v), mapY(p2.p), strokeCol, 3.1);
+          }
+
+          pts.forEach((pt) => {
+            const x = mapX(pt.v), y = mapY(pt.p);
+            ctx.fillStyle = pal.text;
+            ctx.beginPath(); ctx.arc(x, y, 5, 0, Math.PI * 2); ctx.fill();
+            ctx.font = 'bold 13px "Be Vietnam Pro", sans-serif';
+            ctx.fillText(pt.lbl, x + 8, y - 8);
+          });
+
+          ctx.font = 'bold 13px "JetBrains Mono", monospace';
+          ctx.fillStyle = strokeCol;
+          const dirTxt = isCW ? 'THUẬN chiều kim đồng hồ ⇒ A > 0, Q > 0' : 'NGƯỢC chiều kim đồng hồ ⇒ A < 0, Q < 0';
+          ctx.fillText(dirTxt + ' (|S| = ' + areaMag + ' J)', padL + 18, padT + 20);
+
+          const signStr = signedA > 0 ? '+' : '−';
+          outDu.textContent = 'ΔU = 0 J (Chu trình khép kín)';
+          outA.textContent = 'A = ' + signStr + Math.abs(signedA) + ' J';
+          outQ.textContent = 'Q = A = ' + signStr + Math.abs(signedA) + ' J (' + (signedA > 0 ? 'Hệ nhận nhiệt' : 'Hệ tỏa nhiệt') + ')';
+        }
+      }
+
+      btnModePath.addEventListener('click', function () {
+        mode = 'path';
+        btnModePath.classList.remove('secondary');
+        btnModeCycle.classList.add('secondary');
+        ctrlPath.style.display = '';
+        ctrlCycle.style.display = 'none';
+        render();
+      });
+
+      btnModeCycle.addEventListener('click', function () {
+        mode = 'cycle';
+        btnModeCycle.classList.remove('secondary');
+        btnModePath.classList.add('secondary');
+        ctrlCycle.style.display = '';
+        ctrlPath.style.display = 'none';
+        render();
+      });
+
+      selPath.addEventListener('change', function () {
+        if (selPath.value === 'mid') rngPeak.value = '1.0';
+        else if (selPath.value === 'top') rngPeak.value = '1.5';
+        else rngPeak.value = '0.5';
+        render();
+      });
+
+      rngPeak.addEventListener('input', render);
+
+      selCycle.addEventListener('change', function () {
+        reversed = false;
+        render();
+      });
+
+      btnReverse.addEventListener('click', function () {
+        reversed = !reversed;
+        render();
+      });
+
+      // Redraw on theme toggle
+      const obs = new MutationObserver(render);
+      obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

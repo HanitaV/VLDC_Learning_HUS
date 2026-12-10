@@ -1,0 +1,895 @@
+% !TeX program = xelatex
+% Bo bai tap Co - Nhiet, chuyen tu PDF goc 13 trang.
+% Hinh ve goc duoc trich vector; fig_3_5 va fig_3_11 da duoc ve lai thanh so do co hoc.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=19mm,bottom=20mm,left=21mm,right=21mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx,xcolor,enumitem,microtype,needspace}
+\usepackage{fancyhdr,lastpage}
+\usepackage[unicode,hidelinks]{hyperref}
+\usepackage{bookmark}
+\definecolor{accent}{HTML}{A12431}
+\definecolor{ink}{HTML}{202C37}
+\definecolor{muted}{HTML}{606C78}
+\hypersetup{pdftitle={Co Nhiet - Loi giai day du 65 bai},pdfauthor={Bien soan lai bang LaTeX}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.13}
+\sloppy
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsf{CƠ -- NHIỆT | LỜI GIẢI ĐẦY ĐỦ}}
+\fancyhead[R]{\small\textsf{TRÌNH BÀY TỰ LUẬN}}
+\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{.35pt}
+\setlength{\headheight}{18pt}
+\newcommand{\chap}[1]{\par\bigskip\medskip\phantomsection\addcontentsline{toc}{section}{#1}\begin{center}{\large\bfseries\color{ink} #1}\end{center}\vspace{.3em}}
+\newcommand{\bt}[2]{\Needspace{8\baselineskip}\par\addvspace{1.0em}\noindent{\bfseries\color{accent}#1.}\enspace #2\par}
+\newcommand{\da}[1]{\par\nobreak\noindent{\itshape\color{muted}Đáp số:}\enspace #1\par}
+\newcommand{\fig}[2]{\par\nopagebreak\begin{center}\vspace{-0.55em}\includegraphics[width=#2\linewidth]{figures/fig_#1.pdf}\vspace{-0.8em}\end{center}}
+\newcommand{\ds}{\displaystyle}
+
+\newcommand{\note}[1]{\par\smallskip\noindent{\footnotesize\color{muted}\textbf{Lưu ý:} #1}\par}
+\allowdisplaybreaks[1]
+
+\newcommand{\vecto}[1]{\vec{#1}}
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries\color{ink} Cơ -- Nhiệt: Lời giải đầy đủ (65 bài)}\par\vspace{.3em}
+  {\small\color{muted} Bản trình bày lại bằng \LaTeX{} · Trình bày từng bước; ưu tiên phép giải trực tiếp và ít ẩn phụ}\par
+\end{center}
+\vspace{.2em}
+\noindent\textit{Phương pháp:} Ưu tiên khử ẩn bằng định luật bảo toàn, dùng tỉ số và đối xứng, khai thác diện tích đồ thị, nhận dạng công thức trước khi đặt phương trình. Mỗi bài gồm \textbf{đề bài}, \textbf{lời giải chi tiết} và công thức kết quả; những phép tính có thể khử ẩn được trình bày ngắn gọn mà không bỏ bước lập luận. Những đáp số gốc không nhất quán được ghi chú ngay tại bài.
+\par\bigskip
+\chap{Chương 2: Động học chất điểm (2)}
+
+\Needspace{8\baselineskip}\bt{2.1}{Một người chạy đua với vận tốc thay đổi theo thời gian được minh họa bằng đồ thị trên hình vẽ. Hỏi người đó chạy được quãng đường là bao nhiêu trong $16\,\mathrm{s}$.}
+\fig{2_1}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Vì vận tốc trên đồ thị không âm nên quãng đường chuyển động bằng diện tích hình phẳng giới hạn bởi đồ thị vận tốc và trục thời gian. Chia đồ thị thành bốn phần: tam giác từ $0$ đến $2$ s, hình chữ nhật từ $2$ đến $10$ s, hình thang từ $10$ đến $12$ s và hình chữ nhật từ $12$ đến $16$ s.
+\[s=s_1+s_2+s_3+s_4,\qquad s_i=\int_{t_{i-1}}^{t_i}v(t)\,\mathrm dt.\]
+Lấy diện tích từng hình theo đúng đơn vị $\mathrm{m/s}\cdot\mathrm{s}$ ta được:\par\medskip
+
+\begin{align*}
+s&=\tfrac12(2)(8)+(8)(8)+\tfrac12(8+4)(2)+(4)(4)\\
+ &=\boxed{100\,\mathrm m}.
+\end{align*}
+
+
+
+\Needspace{8\baselineskip}\bt{2.2$^{\ast}$}{Đồ thị phụ thuộc vận tốc của vật vào thời gian có dạng nửa ellipse như hình vẽ. Vận tốc cực đại của vật là $v_0$, thời gian chuyển động là $t_0$. Hãy xác định quãng đường mà vật đi được trong thời gian đó.}
+\fig{2_2}{.31}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Đồ thị là nửa trên của elip có độ rộng $t_0$ và chiều cao $v_0$. Phương trình đường cong, nếu cần, có thể viết dưới dạng
+\[\frac{(t-t_0/2)^2}{(t_0/2)^2}+\frac{v^2}{v_0^2}=1,\qquad v\ge0.\]
+Quãng đường là tích phân $s=\int_0^{t_0}v\,\mathrm dt$, tức diện tích nửa elip. Diện tích elip có hai bán trục $a,b$ bằng $\pi ab$, do đó không phải thực hiện tích phân trực tiếp:\par\medskip
+
+\[s=\tfrac12\pi v_0\frac{t_0}{2}=\boxed{\frac{\pi v_0t_0}{4}}.\]
+
+
+
+\bt{2.3}{Một người quan sát đứng ngang với đầu tàu hỏa lúc nó bắt đầu chuyển động và nhận thấy toa đầu tiên chạy ngang qua mình mất một khoảng thời gian $\tau=4\,\mathrm{s}$. Hỏi toa tàu thứ $n=7$ chạy ngang qua người đó trong khoảng thời gian là bao nhiêu lâu? Biết rằng chuyển động của tàu là nhanh dần đều, độ dài của các toa là như nhau và bỏ qua độ dài chỗ nối giữa các toa.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi $\ell$ là chiều dài mỗi toa; tàu khởi hành từ nghỉ với gia tốc $a$ không đổi. Khi toa thứ nhất qua hết vị trí người quan sát, đầu tàu đã đi đúng $\ell$ trong thời gian $\tau$. Khi toa thứ $n$ qua hết, đầu tàu đã đi $n\ell$; hai thời điểm tương ứng là $t_1$ và $t_n$.
+\[\ell=\frac12a\tau^2,\qquad n\ell=\frac12at_n^2.\]
+Lấy tỉ số hai hệ thức để khử $a$ và $\ell$. Thời gian riêng để toa thứ $n$ đi qua là hiệu thời điểm kết thúc của toa $n$ và toa $n-1$:\par\medskip
+
+\[n\ell=\tfrac12 a t_n^2,\qquad \ell=\tfrac12a\tau^2
+\ \Longrightarrow\ t_n=\tau\sqrt n.\]
+\[\boxed{\Delta t_n=t_n-t_{n-1}=4(\sqrt7-\sqrt6)\approx0{,}785\,\mathrm s}.\]
+
+
+
+\bt{2.4$^{\ast}$}{Một vật được ném lên trên theo phương thẳng đứng. Người quan sát thấy vật đó đi qua vị trí có độ cao $h$ hai lần và khoảng thời gian giữa hai lần đó là $t_0$. Tìm vận tốc ban đầu và thời gian chuyển động của vật từ lúc ném đến khi vật rơi về vị trí ban đầu.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Chọn gốc tọa độ ở vị trí ném và chiều thẳng đứng hướng lên. Độ cao ở thời điểm $t$ được cho bởi $y=v_0t-gt^2/2$. Tại độ cao $h$ có hai nghiệm $t_1,t_2$ của phương trình bậc hai:
+\[\frac g2t^2-v_0t+h=0.\]
+Theo Viète, $t_1+t_2=2v_0/g=T$, còn $t_2-t_1=t_0$ theo đề bài. Suy ra $t_1t_2=(T^2-t_0^2)/4=2h/g$. Giải phương trình theo $T$ rồi thay vào $v_0=gT/2$ ta thu được:\par\medskip
+
+\[\frac{g t_0^2}{8}=\frac{v_0^2}{2g}-h
+\ \Longrightarrow\ \boxed{v_0=\frac g2\sqrt{t_0^2+\frac{8h}{g}}},\quad
+\boxed{T=\sqrt{t_0^2+\frac{8h}{g}}}.\]
+
+
+
+\bt{2.5$^{\ast}$}{Hai vật được ném đi đồng thời từ cùng một điểm. Vật thứ nhất được ném thẳng đứng lên trên với vận tốc $v_0=25\,\mathrm{m/s}$, vật thứ hai được ném với cùng vận tốc ban đầu $v_0$ và tạo với phương ngang góc $\alpha=60^\circ$. Xác định khoảng cách giữa hai vật sau thời gian $t=1{,}7\,\mathrm{s}$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi $\vec r_1(t),\vec r_2(t)$ là vectơ vị trí của hai vật. Vì chúng được ném từ cùng một điểm và đều chỉ chịu trọng lực, ta có
+\[\vec r_1-\vec r_2=(\vec v_{01}-\vec v_{02})t+\tfrac12(\vec g-\vec g)t^2=(\vec v_{01}-\vec v_{02})t.\]
+Do đó không cần tìm riêng tọa độ theo $x,y$. Hai vận tốc đầu có cùng độ lớn $v_0$ và tạo với nhau góc $\theta=90^\circ-\alpha=30^\circ$. Định lý cosin cho $|\vec v_{01}-\vec v_{02}|=2v_0\sin(\theta/2)$. Suy ra:\par\medskip
+
+\[s=t\,|\vec v_{01}-\vec v_{02}|=2v_0t\sin\frac{90^\circ-60^\circ}{2}
+=\boxed{22{,}0\,\mathrm m}.\]
+
+
+
+\bt{2.6$^{\ast}$}{Một hòn đá được ném với vận tốc ban đầu $v_0=20\,\mathrm{m/s}$ theo phương hợp với phương nằm ngang góc $\alpha=60^\circ$. Xác định bán kính cong $R$ của quỹ đạo hòn đá tại điểm cao nhất và tại điểm nó rơi xuống mặt đất. Bỏ qua sức cản của không khí.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Với chuyển động cong, gia tốc pháp tuyến có độ lớn $a_n=g\cos\theta$, trong đó $\theta$ là góc giữa tiếp tuyến quỹ đạo và phương ngang; bán kính cong thỏa $R=v^2/a_n$. Ở đỉnh quỹ đạo, thành phần vận tốc thẳng đứng bằng $0$, nên $v=v_0\cos\alpha$ và $a_n=g$. Tại điểm rơi xuống cùng độ cao ném, bảo toàn cơ năng cho $v=v_0$, tiếp tuyến hợp với phương ngang góc $-\alpha$, nên $a_n=g\cos\alpha$.
+Thay hai bộ giá trị vào công thức định nghĩa bán kính cong:\par\medskip
+
+\[R_{\rm đỉnh}=\frac{(v_0\cos\alpha)^2}{g},\qquad
+R_{\rm đất}=\frac{v_0^2}{g\cos\alpha}.\]
+Với $v_0=20\,\mathrm{m/s}$, $\alpha=60^\circ$ và $g=9{,}8\,\mathrm{m/s^2}$, suy ra $\boxed{R_{\rm đỉnh}\approx10{,}2\,\mathrm m}$ và $\boxed{R_{\rm đất}\approx81{,}6\,\mathrm m}$.
+
+
+
+\bt{2.7}{Một con tàu chuyển động dọc theo xích đạo về hướng Đông với vận tốc $v_0=30\,\mathrm{km/h}$. Trong lúc đó có một luồng gió với vận tốc $v=15\,\mathrm{km/h}$ thổi đến từ hướng Đông Nam và hợp với phương xích đạo một góc $\varphi=60^\circ$. Hãy xác định vận tốc $v'$ của luồng gió so với tàu và $\varphi'$ -- góc giữa hướng gió và xích đạo trong hệ quy chiếu gắn với con tàu.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Chọn gốc tọa độ cố định với mặt đất, $Ox$ hướng Đông và $Oy$ hướng Bắc. Hướng gió thổi \emph{đến từ} Đông Nam có nghĩa là vectơ vận tốc của gió chỉ về Tây Bắc. Do đó $\vec v_{\rm gió}=(-v\cos\varphi,\,v\sin\varphi)$, còn $\vec v_{\rm tàu}=(v_0,0)$.
+Theo công thức cộng vận tốc trong cơ học cổ điển,
+\[\vec v'=\vec v_{\rm gió}-\vec v_{\rm tàu}.\]
+Từ hai thành phần của vectơ tương đối, lấy căn tổng bình phương để tính độ lớn và dùng tỉ số tang để tìm góc nhọn với xích đạo:\par\medskip
+
+\[v'_x=-v\cos\varphi-v_0=-37{,}5,\quad
+v'_y=v\sin\varphi\approx13{,}0\quad(\mathrm{km/h}).\]
+\[\boxed{v'=\sqrt{v_x'^2+v_y'^2}\approx39{,}7\,\mathrm{km/h}},\qquad
+\boxed{\varphi'=\arctan\frac{|v_y'|}{|v_x'|}\approx19^\circ}.\]
+
+
+
+\chap{Chương 3: Động lực học chất điểm (2)}
+
+\bt{3.1$^{\ast}$}{Một vật A khối lượng $m_1=3\,\mathrm{kg}$ nằm trên mặt phẳng nghiêng góc $\alpha=30^\circ$ so với phương nằm ngang. Vật A được nối với B có khối lượng $m_2=2\,\mathrm{kg}$ bằng một sợi dây không co dãn qua một ròng rọc cố định. Hãy xác định gia tốc chuyển động của các vật, lực căng của dây và áp lực lên ròng rọc. Bỏ qua khối lượng sợi dây, ròng rọc và ma sát giữa dây với ròng rọc. Cho biết hệ số ma sát giữa vật A và mặt phẳng nghiêng $\mu=0{,}1$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Chiếu định luật II Newton theo phương dây. Giả sử vật $B$ đi xuống còn vật $A$ đi lên mặt nghiêng. Phản lực mặt nghiêng lên $A$ là $N=m_1g\cos\alpha$, vì thế lực ma sát trượt có độ lớn $f=\mu N$ và hướng xuống dốc.
+\[\begin{aligned}T-m_1g\sin\alpha-\mu m_1g\cos\alpha&=m_1a,\\m_2g-T&=m_2a.\end{aligned}\]
+Cộng hai phương trình để khử $T$ và kiểm tra dấu $a$. Sau đó tìm lực căng từ riêng phương trình của vật $B$. Áp lực lên trục ròng rọc là hợp lực của hai lực căng bằng nhau, có góc giữa chúng bằng $90^\circ+\alpha$:\par\medskip
+
+\[m_2g-m_1g(\sin\alpha+\mu\cos\alpha)=(m_1+m_2)a.\]
+\[\boxed{a=\frac{g[m_2-m_1(\sin\alpha+\mu\cos\alpha)]}{m_1+m_2}},\quad
+T=m_2(g-a).\]
+\[\boxed{F_{\rm ròng\ rọc}=2T\cos\frac{90^\circ-\alpha}{2}}.\]
+Thay $g=9{,}8\,\mathrm{m/s^2}$: $a\approx0{,}471\,\mathrm{m/s^2}$, $T\approx18{,}66\,\mathrm N$, $F_{\rm ròng\ rọc}\approx32{,}3\,\mathrm N$.
+
+
+
+\bt{3.2$^{\ast}$}{Một vật được ném lên theo mặt phẳng nghiêng tạo với phương nằm ngang góc $\alpha=15^\circ$. Tính hệ số ma sát giữa vật và mặt phẳng nghiêng. Biết rằng thời gian đi xuống của vật bằng $n=2$ lần thời gian đi lên.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Khi vật trượt lên, cả trọng lực thành phần $mg\sin\alpha$ và ma sát $\mu mg\cos\alpha$ đều hướng xuống, nên độ lớn gia tốc hãm là $a_\uparrow=g(\sin\alpha+\mu\cos\alpha)$. Lúc trượt xuống, lực ma sát đổi chiều và độ lớn gia tốc là $a_\downarrow=g(\sin\alpha-\mu\cos\alpha)$.
+Tại điểm cao nhất vật đổi chiều nên vận tốc ở đó bằng $0$. Cùng một quãng đường $s$ thỏa
+\[s=\tfrac12 a_\uparrow t_\uparrow^2=\tfrac12 a_\downarrow t_\downarrow^2.\]
+Đặt $t_\downarrow=nt_\uparrow$, lấy tỉ số và giải theo $\mu$:\par\medskip
+
+\[\frac{a_\uparrow}{a_\downarrow}=\left(\frac{t_\downarrow}{t_\uparrow}\right)^2=n^2,\quad
+\frac{\sin\alpha+\mu\cos\alpha}{\sin\alpha-\mu\cos\alpha}=n^2.\]
+\[\boxed{\mu=\frac{n^2-1}{n^2+1}\tan\alpha\approx0{,}161}.\]
+
+
+
+\bt{3.3$^{\ast}$}{Một vật khối lượng $m=1\,\mathrm{kg}$ buộc vào đầu dây có chiều dài là $\ell=30\,\mathrm{cm}$, đầu kia của dây được giữ cố định tại điểm O. Cho vật chuyển động tròn trong mặt phẳng ngang, còn sợi dây hợp với phương thẳng đứng góc $\alpha=60^\circ$. Hãy xác định vận tốc $v$, sức căng $T$ của dây.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Vật thực hiện chuyển động tròn đều trong mặt phẳng ngang, với bán kính $r=\ell\sin\alpha$. Các lực tác dụng chỉ gồm trọng lực $mg$ hướng xuống và lực căng $T$ dọc dây. Theo phương thẳng đứng không có gia tốc, còn theo phương ngang gia tốc hướng tâm có độ lớn $v^2/r$:
+\[\begin{cases}T\cos\alpha=mg,\\T\sin\alpha=mv^2/r.\end{cases}\]
+Từ phương trình thứ nhất suy ra ngay $T$; chia phương trình thứ hai cho phương trình thứ nhất để triệt tiêu $T$ và $m$, rồi thế $r=\ell\sin\alpha$:\par\medskip
+
+\[T\cos\alpha=mg,\qquad T\sin\alpha=m\frac{v^2}{\ell\sin\alpha}.\]
+\[\boxed{T=\frac{mg}{\cos\alpha}\approx20\,\mathrm N},\quad
+\boxed{v=\sqrt{g\ell\,\frac{\sin^2\alpha}{\cos\alpha}}\approx2{,}1\,\mathrm{m/s}}.\]
+
+
+
+\bt{3.4$^{\ast}$}{Một người khối lượng $m_1=60\,\mathrm{kg}$ đứng trong thang máy có khối lượng $m_2=300\,\mathrm{kg}$. Thang máy chuyển động lên trên với gia tốc $a=0{,}8\,\mathrm{m/s^2}$. Tính lực căng của dây cáp treo thang máy, lực người đó nén lên sàn, trong hai trường hợp thang máy chuyển động: (a) nhanh dần đều; (b) chậm dần đều.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Xét hệ gồm người và cabin để lực ép giữa hai bộ phận là nội lực và triệt tiêu. Gọi $T$ là lực kéo của cáp, $N$ là phản lực của sàn lên người. Chọn trục thẳng đứng hướng lên. Khi gia tốc hướng lên, phương trình của toàn hệ và riêng người là
+\[T-(m_1+m_2)g=(m_1+m_2)a,\qquad N-m_1g=m_1a.\]
+Khi cabin vẫn đi lên nhưng chậm dần, gia tốc hướng xuống nên trong hai phương trình chỉ cần thay $a$ bởi $-a$. Lấy $g=9{,}8\,\mathrm{m/s^2}$: trường hợp (a) $T=3816\,\mathrm N$, $N=636\,\mathrm N$; trường hợp (b) $T=3240\,\mathrm N$, $N=540\,\mathrm N$. Tổng quát:\par\medskip
+
+\[\boxed{T=(m_1+m_2)(g\pm a)},\qquad \boxed{N=m_1(g\pm a)}.\]
+Dấu $+$ khi gia tốc hướng lên (nhanh dần đi lên), dấu $-$ khi gia tốc hướng xuống (chậm dần đi lên).
+
+
+
+\Needspace{8\baselineskip}\bt{3.5$^{\ast}$}{Một người nặng $72\,\mathrm{kg}$ ngồi trên sàn treo nặng $12\,\mathrm{kg}$ như hình vẽ. Hỏi người đó phải kéo dây với một lực bằng bao nhiêu để sàn chuyển động nhanh dần đều lên cao được $3\,\mathrm{m}$ trong thời gian $2\,\mathrm{s}$? Tính áp lực của người đó lên sàn.}
+\fig{3_5}{.14}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Sàn xuất phát từ nghỉ và chuyển động nhanh dần đều, vì vậy từ $s=at^2/2$ tính được $a$. Ký hiệu $F$ là lực người kéo dây; dây và ròng rọc lí tưởng nên mọi đoạn dây có cùng lực căng $F$.
+Khi xét cả \emph{người và sàn}, hệ chịu hai lực kéo lên bằng $F$: một tác dụng lên tay người và một tác dụng lên sàn. Tổng trọng lượng là $(m_1+m_2)g$, do đó
+\[2F-(m_1+m_2)g=(m_1+m_2)a.\]
+Để tính áp lực của người lên sàn, xét riêng người: sàn đẩy lên lực $N$ và dây kéo tay lên lực $F$, nên $N+F-m_1g=m_1a$. Thay số:\par\medskip
+
+\[a=\frac{2(3)}{2^2}=1{,}5\,\mathrm{m/s^2},\quad
+\boxed{2F=(72+12)(g+a)}.\]
+\[F\approx475\,\mathrm N,\qquad \boxed{N=72(g+a)-F\approx340\,\mathrm N}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{3.6$^{\ast}$}{Hãy xác định gia tốc của các vật $m_1$, $m_2$ và các lực căng $T$ của các dây trong hệ mô tả trên hình vẽ. Cho biết dây không co dãn, bỏ qua ma sát, khối lượng của ròng rọc và dây không đáng kể.}
+\fig{3_6}{.18}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi $T$ là lực căng của dây dài qua ròng rọc cố định và ròng rọc động; lực căng dây móc vật $m_2$ là $T_{\rm móc}=2T$ theo cân bằng lực của ròng rọc động không khối lượng. Chọn chiều dương để vật $m_1$ đi xuống và vật $m_2$ đi lên.
+Do chiều dài dây không đổi, nếu $m_2$ dịch lên $x_2$ thì đầu dây nối $m_1$ phải dịch xuống $2x_2$; suy ra $a_1=2a_2$. Kết hợp hai phương trình Newton cho từng vật:
+\[m_1g-T=m_1a_1,\qquad 2T-m_2g=m_2a_2.\]
+Dùng ràng buộc gia tốc để khử hai ẩn theo thứ tự $a_1,a_2,T$. Nếu nghiệm có dấu âm, chiều chuyển động thực tế ngược với chiều đã chọn:\par\medskip
+
+\[m_1g-T=m_1a_1,\qquad 2T-m_2g=m_2a_2,\qquad a_1=2a_2.\]
+\[\boxed{a_1=\frac{2g(2m_1-m_2)}{4m_1+m_2}},\quad
+\boxed{T=\frac{3m_1m_2g}{4m_1+m_2}},\quad T_{\text{móc}}=2T.\]
+
+
+
+\Needspace{8\baselineskip}\bt{3.7}{Một vật A khối lượng $m_1$ buộc vào một đầu dây vắt qua ròng rọc, đầu kia là một vòng B khối lượng $m_2$ có thể trượt dọc sợi dây. Tính gia tốc chuyển động của vòng B, lực ma sát giữa sợi dây và B khi A chuyển động đều, nếu ban đầu hệ đứng yên. Bỏ qua khối lượng của ròng rọc và ma sát.}
+\fig{3_7}{.14}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Khi vật $A$ chuyển động đều, gia tốc của nó bằng $0$. Vì dây qua ròng rọc lí tưởng và khối lượng dây bỏ qua, phương trình cân bằng của $A$ cho $T=m_1g$.
+Vòng $B$ trượt tương đối trên nhánh dây bên phải; lực tương tác tiếp tuyến với dây có độ lớn bằng lực căng truyền trên dây, tức $F_{\rm ms}=T$, hướng lên đối với $B$ đang đi xuống. Chọn chiều dương hướng xuống đối với $B$, áp dụng
+\[m_2g-F_{\rm ms}=m_2a.\]
+Thay $F_{\rm ms}=m_1g$ và rút gọn:\par\medskip
+
+\[F_{\rm ms}=T=m_1g,\qquad m_2a=m_2g-F_{\rm ms}.\]
+\[\boxed{a=g\left(1-\frac{m_1}{m_2}\right)}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{3.8$^{\ast}$}{Một vật khối lượng $m$ đứng yên trên đỉnh một mặt phẳng nghiêng nhờ lực ma sát. Cho biết chiều dài mặt phẳng nghiêng $S=1\,\mathrm{m}$, góc $\alpha=30^\circ$, hệ số ma sát giữa vật và mặt phẳng nghiêng $\mu=0{,}6$. Hỏi mặt phẳng nghiêng có thể chuyển động với gia tốc $a_{\max}$ (so với mặt đất) là bao nhiêu để vật vẫn đứng yên trên nêm? Nếu gia tốc chuyển động của mặt phẳng nghiêng là $a_0=1\,\mathrm{m/s^2}$ thì sau bao nhiêu lâu vật sẽ trượt đến chân mặt phẳng nghiêng?}
+\fig{3_8}{.24}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Làm việc trong hệ gắn với nêm đang gia tốc sang trái như hình. Lực quán tính $m a_0$ hướng sang phải; chiếu các lực theo hai phương song song và vuông góc với mặt dốc. Khi vật chưa trượt, lực ma sát nghỉ tối đa bằng $\mu N$. Điều kiện cân bằng dọc mặt dốc dẫn tới ngưỡng gia tốc của nêm.
+\[mg\sin\alpha+ma_{\max}\cos\alpha=\mu\bigl(mg\cos\alpha-ma_{\max}\sin\alpha\bigr).\]
+Giải phương trình ngưỡng theo $a_{\max}$ (lưu ý dấu theo hình). Khi $a_0$ lớn hơn giá trị ngưỡng, vật bắt đầu trượt với gia tốc tương đối $a_{\rm trượt}=g(\sin\alpha-\mu\cos\alpha)+a_0(\cos\alpha+\mu\sin\alpha)$. Nếu xuất phát nghỉ tương đối thì $s=a_{\rm trượt}t^2/2$. Kết quả:\par\medskip
+
+\[a_{\parallel}=g\sin\alpha+a_0\cos\alpha,
+\quad \frac Nm=g\cos\alpha-a_0\sin\alpha\ \text{(chọn chiều gia tốc nêm phù hợp).}\]
+\note{Dấu $a_0$ phải lấy theo hướng nêm trên hình. Với nêm gia tốc sang trái, gia tốc trượt xuống dốc là $g(\sin\alpha-\mu\cos\alpha)+a_0(\cos\alpha+\mu\sin\alpha)$.}
+\[\boxed{a_{\max}=g\frac{\mu\cot\alpha-1}{\mu+\cot\alpha}\approx0{,}165\,\mathrm{m/s^2}},\quad
+\boxed{t=\sqrt{\frac{2s}{g(\sin\alpha-\mu\cos\alpha)+a_0(\cos\alpha+\mu\sin\alpha)}}\approx1{,}43\,\mathrm s}.\]
+
+
+
+\bt{3.9}{Một chậu nước trượt trên mặt dốc có góc nghiêng so với phương ngang là $\alpha$. Hệ số ma sát trượt giữa chậu và mặt dốc là $\mu<\tan\alpha$. Hãy xác định góc nghiêng $\beta$ của mặt nước so với mặt dốc.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Chiếu định luật II Newton cho chậu dọc dốc để tìm gia tốc trượt: $a=g(\sin\alpha-\mu\cos\alpha)$. Trong hệ gắn với chậu, các phần tử nước chịu trọng lực $m\vec g$ và lực quán tính $-m\vec a$; mặt thoáng vuông góc với hợp lực của chúng.
+Theo phương dọc mặt dốc, thành phần trọng lực hiệu dụng bằng $g\sin\alpha-a=\mu g\cos\alpha$. Theo phương vuông góc mặt dốc, thành phần bằng $g\cos\alpha$. Vì $\beta$ là góc giữa mặt thoáng và mặt dốc, ta có:\par\medskip
+
+\[\tan\beta=\frac{g\sin\alpha-a}{g\cos\alpha}
+=\mu\quad\Longrightarrow\quad \boxed{\beta=\arctan\mu}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{3.10}{Một người đứng trên cân bàn đặt trên xe nhỏ. Khi xe chuyển động không ma sát trên mặt phẳng nghiêng một góc $\alpha$ so với phương nằm ngang thì người đó thấy trọng lượng của mình chỉ còn bằng $3/4$ trọng lượng khi xe đứng yên. Hãy xác định góc $\alpha$.}
+\fig{3_10}{.30}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Giả sử mặt cân nằm ngang và chỉ số cân là phản lực $N$ theo phương thẳng đứng. Vì xe trượt không ma sát trên dốc, gia tốc có độ lớn $a=g\sin\alpha$ hướng xuống dọc mặt nghiêng; thành phần theo trục thẳng đứng là $a_y=-a\sin\alpha$.
+Áp dụng định luật II cho người theo phương đứng:
+\[N-mg=ma_y=-mg\sin^2\alpha.\]
+Khi xe đứng yên, cân chỉ $mg$. Theo đề $N=3mg/4$, vì vậy:\par\medskip
+
+\[\frac N{mg}=1-\frac{a\sin\alpha}{g}=1-\sin^2\alpha=\cos^2\alpha=\frac34.\]
+\[\boxed{\alpha=30^\circ}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{3.11}{Một sợi dây không co dãn vắt qua một ròng rọc cố định có khối lượng không đáng kể. Một đầu dây treo một vật khối lượng $m$, đầu dây kia có một con khỉ khối lượng $2m$ bám vào. Con khỉ leo lên dây với gia tốc $a'$, so với dây. Hãy tìm gia tốc $a$ của con khỉ đối với mặt đất.}
+\fig{3_11}{.17}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi $a_m$ là gia tốc của vật $m$ theo chiều lên và $a$ là gia tốc con khỉ $2m$ theo chiều lên. Lực căng dây ở hai nhánh bằng nhau, bằng $T$. Viết định luật II Newton:
+\[T-mg=ma_m,\qquad T-2mg=2ma.\]
+Vì dây không dãn qua ròng rọc cố định, gia tốc của dây tại phía con khỉ là $-a_m$. Gia tốc của con khỉ \emph{so với dây} bằng gia tốc so với mặt đất trừ gia tốc của dây: $a'=a-(-a_m)=a+a_m$. Loại $T$ và $a_m$ cho:\par\medskip
+
+\[T-mg=ma_m,\qquad T-2mg=2ma,\qquad a'=a+a_m.\]
+\[\boxed{a=\frac{a'-g}{3}}.\]
+
+
+
+\bt{3.12}{Sự quay của Trái đất xung quanh trục của mình làm mặt nước trên các sông không nằm trong mặt phẳng nằm ngang. Hãy xác định phía bờ sông bên nào mức nước sẽ cao hơn và tính độ chênh lệch mức nước đó, biết rằng sông nằm ở bán cầu phía bắc và chảy từ bắc xuống nam. Độ rộng sông là $\ell$, vận tốc dòng chảy là $v$, vĩ độ nơi đó là $\varphi$, vận tốc góc của Trái đất quay quanh trục là $\omega$, bỏ qua lực quán tính ly tâm.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Trái Đất quay khiến nước chuyển động chịu gia tốc Coriolis $\vec a_C=-2\vec\omega\times\vec v$ trong hệ quay. Ở vĩ độ $\varphi$, thành phần ngang vuông góc dòng chảy có độ lớn $a_C=2\omega v\sin\varphi$.
+Trong trạng thái ổn định, gradient áp suất ngang cân bằng lực Coriolis. Độ dốc mặt nước nhỏ thỏa $\Delta h/\ell=a_C/g$. Với dòng chảy từ Bắc xuống Nam ở bán cầu Bắc, vectơ Coriolis chỉ về phía Tây (bên phải hướng dòng chảy); nước dồn lên bờ Tây. Bởi vậy:\par\medskip
+
+\[\boxed{\Delta h=\frac{2\omega v\ell\sin\varphi}{g}}.\]
+Ở bán cầu Bắc, dòng chảy về Nam lệch về \emph{bên phải hướng chuyển động}, tức \textbf{bờ Tây} cao hơn.
+
+
+
+\bt{3.13}{Một đoàn tàu hỏa khối lượng $m$ đang chuyển động dọc theo đường xích đạo từ đông sang tây với vận tốc $v$ tương đối so với mặt đất. Biết rằng Trái đất luôn quay quanh trục của mình với vận tốc góc là $\omega$, bỏ qua ma sát, hãy xác định lực tác dụng của đường ray lên đoàn tàu.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Chọn chiều hướng tâm Trái Đất là chiều dương. Ở xích đạo, tốc độ quay của một điểm trên mặt đất là $\omega R$ theo hướng Đông, trong khi tàu đi về Tây với tốc độ $v$ so với mặt đất; tốc độ tuyệt đối của tàu trong hệ quán tính là $|\omega R-v|$.
+Tàu chuyển động trên quỹ đạo tròn bán kính xấp xỉ $R$ nên gia tốc hướng tâm bằng $(\omega R-v)^2/R$. Các lực theo phương bán kính gồm trọng lực $mg$ hướng vào tâm và phản lực $N$ hướng ra. Vì thế:\par\medskip
+
+\[mg-N=m\frac{(\omega R-v)^2}{R}\ \Longrightarrow\quad
+\boxed{N=mg-m\omega^2R+2m\omega v-\frac{mv^2}{R}}.\]
+
+
+
+\bt{3.14}{Một cái cốc đựng nước hình trụ quay quanh trục đối xứng hướng theo phương thẳng đứng với vận tốc góc là $\omega$. Hãy xác định phương trình mô tả dạng mặt nước trong cốc.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Xét một phần tử nước trong hệ quay cùng cốc. Ngoài trọng lực $mg$ hướng xuống còn có lực quán tính li tâm $m\omega^2x$ theo phương bán kính $x$. Ở mặt thoáng, áp suất không đổi nên tiếp tuyến bề mặt vuông góc với hợp lực trọng lực hiệu dụng.
+\[\frac{\mathrm dy}{\mathrm dx}=\frac{\omega^2x}{g}.\]
+Lấy tích phân theo $x$ và gộp hằng số mực nước vào $C$ cho phương trình parabol tròn xoay:\par\medskip
+
+\[\boxed{y(x)=\frac{\omega^2x^2}{2g}+C}.\]
+Chọn gốc độ cao tại đáy parabol thì $C=0$.
+
+
+
+\chap{Chương 4: Công và năng lượng (2)}
+
+\bt{4.1$^{\ast}$}{Một vật khối lượng $m$ được ném lên dọc một mặt phẳng nghiêng một góc $\alpha$ so với phương nằm ngang. Cho biết vận tốc ban đầu là $v_0$, hệ số ma sát là $\mu$, tính quãng đường đi được của vật đến khi dừng lại và công của lực ma sát trên quãng đường đó.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Vật được ném lên dốc nên trọng lực thành phần $mg\sin\alpha$ và ma sát trượt $f=\mu mg\cos\alpha$ đều sinh công âm. Tại thời điểm dừng lại, động năng cuối bằng $0$, còn động năng ban đầu bằng $mv_0^2/2$.
+Áp dụng định lý biến thiên động năng cho toàn quãng dốc $S$:
+\[\Delta K=A_P+A_{\rm ms},\qquad A_P=-mgS\sin\alpha,\quad A_{\rm ms}=-\mu mgS\cos\alpha.\]
+Giải một phương trình theo $S$; từ đó công ma sát là tích lực ma sát với quãng đường có dấu âm:\par\medskip
+
+\[0-\frac12 mv_0^2=-mgS(\sin\alpha+\mu\cos\alpha).\]
+\[\boxed{S=\frac{v_0^2}{2g(\sin\alpha+\mu\cos\alpha)}},\qquad
+\boxed{A_{\rm ms}=-\mu mgS}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{4.2$^{\ast}$}{Một vật chuyển động từ đỉnh dốc phẳng DC có độ cao DA $=h$ và dừng lại sau khi đi được một đoạn nằm ngang CB. Cho AB $=s$, AC $=\ell$, hệ số ma sát giữa xe và mặt đường trên đoạn DC và CB bằng nhau. Tính hệ số ma sát và gia tốc của xe trên các đoạn đường nói trên.}
+\fig{4_2}{.30}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi $\theta$ là góc nghiêng của đoạn $DC$, với $\tan\theta=h/\ell$. Xe bắt đầu chuyển động từ $D$ và kết thúc đứng yên ở $B$, nên biến thiên động năng trên toàn quãng bằng $0$. Công trọng lực là $mgh$.
+Trên dốc, $f_{DC}=\mu mg\cos\theta$, công của lực này bằng $-\mu mg\cos\theta\,DC=-\mu mg\ell$. Trên đoạn ngang $CB=s-\ell$, công ma sát bằng $-\mu mg(s-\ell)$. Tổng cộng công ma sát là $-\mu mgs$, vì thế từ $mgh-\mu mgs=0$ suy ra $\mu$.
+Chiếu định luật II Newton dọc dốc: $a_{DC}=g(\sin\theta-\mu\cos\theta)$, với $\sin\theta=h/\sqrt{h^2+\ell^2}$. Trên đoạn ngang gia tốc có dấu âm do chỉ còn ma sát:\par\medskip
+
+\[mgh=\mu mg\,(AC+CB)=\mu mg s\ \Longrightarrow\ \boxed{\mu=h/s}.\]
+\[\boxed{a_{DC}=g\frac{h-\mu\ell}{\sqrt{h^2+\ell^2}}},\qquad
+\boxed{a_{CB}=-\mu g=-\frac hs g}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{4.3}{Từ độ dốc cao $H$ dọc theo mặt phẳng nghiêng dài $\ell=H/3$ và tạo với phương ngang góc $\alpha=30^\circ$, người ta cho một quả cầu trượt không ma sát và sau đó rơi trên mặt phẳng nằm ngang. Va chạm được coi là hoàn toàn đàn hồi. Tìm độ cao $h_{\max}$ mà quả cầu nâng lên được sau va chạm.}
+\fig{4_3}{.32}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Vật bắt đầu trượt từ nghỉ qua đoạn dốc có độ giảm độ cao $\ell\sin\alpha$. Tại mép dốc, theo bảo toàn cơ năng, tốc độ có độ lớn $u=\sqrt{2g\ell\sin\alpha}$. Phóng ra theo phương tiếp tuyến của dốc, thành phần vận tốc ngang là $u_x=u\cos\alpha$.
+Từ mép dốc đến mặt đất, chỉ còn trọng lực nên vận tốc ngang không đổi. Xét toàn bộ hành trình từ độ cao $H$ đến lúc vừa chạm đất: $v^2=2gH$. Vì va chạm với mặt đất là đàn hồi lí tưởng, thành phần vận tốc thẳng đứng đổi dấu nhưng giữ độ lớn; độ cao nảy lên được là $v_y^2/(2g)$. Suy ra:\par\medskip
+
+\[v_x^2=2g\ell\sin\alpha\cos^2\alpha
+=2g\frac H3\cdot\frac12\cdot\frac34=\frac{gH}{4}.\]
+\[h_{\max}=\frac{v_y^2}{2g}=\frac{2gH-v_x^2}{2g}=\boxed{\frac{7H}{8}}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{4.4$^{\ast}$}{Một vòng đệm nhỏ A trượt từ đỉnh ngọn đồi nhẵn ở độ cao $H$ tới một bờ dốc thẳng đứng rồi chuyển động tiếp trong không gian và rơi xuống bãi đất nằm ngang như hình vẽ. Hỏi độ cao $h$ của bờ dốc thẳng đứng phải bằng nhiêu để khi trượt xuống khỏi bờ dốc vòng đệm A bay xa đạt được khoảng cách $S_{\max}$, tính khoảng cách đó.}
+\fig{4_4}{.25}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Tại mép bờ dốc cao $h$, toàn bộ độ giảm thế năng $mg(H-h)$ được chuyển thành động năng, vì không có ma sát:
+\[\frac12mv_x^2=mg(H-h)\quad\Rightarrow\quad v_x=\sqrt{2g(H-h)}.\]
+Vật bay ngang từ độ cao $h$ nên thời gian rơi đến đất là $t=\sqrt{2h/g}$. Tầm xa $S=v_xt$ chỉ còn phụ thuộc $h$; bình phương và hoàn thành bình phương:
+\[S^2=4h(H-h)=H^2-4\left(h-\frac H2\right)^2\le H^2.\]
+Dấu bằng xảy ra khi $h=H/2$; do đó:\par\medskip
+
+\[S=v_xt=\sqrt{2g(H-h)}\sqrt{\frac{2h}{g}}=2\sqrt{h(H-h)}\le H.\]
+\[\boxed{h=H/2,\qquad S_{\max}=H}.\]
+
+
+
+\bt{4.5$^{\ast}$}{Hai vật nặng $m_1$ và $m_2=nm_1$ được nối với hai đầu dây và được vắt qua ròng rọc. Giả thiết dây không co dãn và khối lượng ròng rọc được bỏ qua. Vật $m_2$ được nâng lên độ cao $h_2=30\,\mathrm{cm}$ sao cho quả $m_1$ chạm đất, sau đó thả cho $m_2$ rơi xuống. Hỏi độ cao $h_1$ mà $m_1$ sẽ đạt được sau khi $m_2$ chạm đất.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Xét giai đoạn đầu khi hai vật còn nối qua dây. Với $m_2=nm_1$ và $n>1$, hệ Atwood có gia tốc
+\[a=\frac{(m_2-m_1)g}{m_1+m_2}=\frac{n-1}{n+1}g.\]
+Sau khi $m_2$ hạ xuống $h_2$ và chạm đất, vật $m_1$ đi lên cùng quãng đường $h_2$ với vận tốc $v$ thỏa $v^2=2ah_2$. Khi dây chùng, $m_1$ tiếp tục đi lên chỉ dưới tác dụng trọng lực nên còn lên thêm đoạn $v^2/(2g)$. Cộng hai đoạn đường được độ cao cực đại:\par\medskip
+
+\[a=\frac{n-1}{n+1}g,\qquad v^2=2ah_2,\qquad h_{\rm thêm}=\frac{v^2}{2g}=\frac{n-1}{n+1}h_2.\]
+\[\boxed{h_1=h_2+h_{\rm thêm}=\frac{2n}{n+1}h_2}\quad(n>1).\]
+
+
+
+\Needspace{8\baselineskip}\bt{4.6$^{\ast}$}{Một quả cầu nhỏ trượt không ma sát theo một máng nghiêng mà phần cuối uốn thành một vòng tròn bán kính $R$. Hỏi: (a) Phải thả quả cầu cho nó trượt không vận tốc ban đầu ở độ cao $H$ nào để nó không rời khỏi máng tại điểm cao nhất của quỹ đạo? (b) Trong trường hợp vật thả ở độ cao $H'$ không thỏa mãn điều kiện (a), hãy tính độ cao $h'$ mà vật rời khỏi rãnh.}
+\fig{4_6}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Tại đỉnh vòng tròn, phương hướng tâm hướng xuống. Để vật vẫn tiếp xúc với máng, lực ép $N$ không được âm:
+\[mg+N=\frac{mv_{\rm đỉnh}^2}{R},\qquad N\ge0.\]
+Giá trị tối thiểu ứng với $N=0$, do đó $v_{\rm đỉnh}^2=gR$. Bảo toàn cơ năng từ vị trí thả $H$ đến đỉnh cao $2R$ cho điều kiện phần (a).
+Ở phần (b), khi vật rời tại điểm có độ cao $h'$, phản lực bằng $0$. Chiếu trọng lực theo bán kính hướng tâm cho $v^2=g(h'-R)$; mặt khác bảo toàn năng lượng cho $v^2=2g(H'-h')$. Ghép hai hệ thức và giải ra $h'$:\par\medskip
+
+\[mgH\ge mg(2R)+\frac12 mgR\quad\Rightarrow\quad\boxed{H\ge\tfrac52 R}.\]
+Khi rời máng ở độ cao $h'$, $N=0$ và thành phần hướng tâm của trọng lực bằng $mg(h'-R)/R$:
+\[v^2=\frac{gR(h'-R)}R=g(h'-R),\qquad 2g(H'-h')=v^2.\]
+\[\boxed{h'=\frac{2H'+R}{3}}\quad\text{(chỉ khi điểm rời nằm ở nửa trên vòng).}\]
+
+
+
+\bt{4.7}{Một hạt neutron khối lượng $m$ va chạm đàn hồi với hạt nhân nguyên tử carbon C khối lượng $M$, sau va chạm nó chuyển động theo phương vuông góc với phương ban đầu. Biết rằng $M=12m$. Hỏi năng lượng của hạt neutron giảm đi bao nhiêu lần sau va chạm.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi $v$ là tốc độ neutron trước va chạm, $v'$ là tốc độ sau va chạm theo phương vuông góc và $u$ là tốc độ hạt nhân carbon sau va chạm. Bảo toàn động lượng vectơ:
+\[m\vec v=m\vec v\,'+M\vec u.\]
+Do $\vec v\perp\vec v\,'$, bình phương vectơ cho $M^2u^2=m^2(v^2+v'^2)$. Va chạm đàn hồi nên động năng được bảo toàn: $mv^2=mv'^2+Mu^2$. Thế $u^2$ từ phương trình thứ nhất vào phương trình thứ hai, khử tốc độ giật lùi rồi biến đổi ra tỉ số $v'^2/v^2$. Vì $E\propto v^2$, đáp số là:\par\medskip
+
+\[M^2u^2=m^2(v^2+v'^2),\quad mv^2=mv'^2+Mu^2\ \Longrightarrow\ 
+\frac{v'^2}{v^2}=\frac{M-m}{M+m}.\]
+\[\boxed{\frac{E_{\rm đầu}}{E_{\rm sau}}=\frac{M+m}{M-m}=\frac{13}{11}}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{4.8$^{\ast}$}{Một viên đạn khối lượng $m$ bay theo phương nằm ngang và đâm vào một vật khối lượng $M$ được treo bởi một sợi dây có độ dài $\ell$ (xem hình vẽ) và dừng lại trong đó. Người ta thấy sợi dây bị lệch đi một góc $\alpha$ so với phương thẳng đứng. Hãy xác định vận tốc viên đạn trước khi đâm vào vật $M$ và số phần trăm động năng ban đầu của viên đạn biến thành nhiệt năng.}
+\fig{4_8}{.23}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Va chạm viên đạn vào vật treo là va chạm mềm: đạn cắm vào vật và cả hệ $(M+m)$ có tốc độ $u$ ngay sau va chạm. Trong thời gian va chạm rất ngắn, bỏ qua xung lực ngang bên ngoài; bảo toàn động lượng theo phương ngang:
+\[mv=(M+m)u.\]
+Sau va chạm, vật nâng lên đến góc $\alpha$, độ cao tăng $h=\ell(1-\cos\alpha)$. Áp dụng bảo toàn cơ năng trong giai đoạn đu đưa: $(M+m)u^2/2=(M+m)gh$. Phần động năng hao hụt ngay lúc va chạm là $E_{\rm mất}=mv^2/2-(M+m)u^2/2$. Thay $u=mv/(M+m)$ để tìm tỉ lệ hao hụt:\par\medskip
+
+\[u=\sqrt{2g\ell(1-\cos\alpha)}=2\sqrt{g\ell}\sin(\alpha/2).\]
+\[\boxed{v=\frac{M+m}{m}u},\qquad \boxed{\frac{E_{\rm mất}}{E_{\rm đầu}}=\frac{M}{M+m}}.\]
+
+
+
+\bt{4.9$^{\ast}$}{Một người khối lượng $M=70\,\mathrm{kg}$ đang đứng yên trên mặt băng. Người đó ném theo phương ngang một hòn đá khối lượng $m=3\,\mathrm{kg}$ với vận tốc ban đầu $v=8\,\mathrm{m/s}$. Tìm khoảng giật lùi của người trượt băng. Cho biết hệ số ma sát $\mu=0{,}02$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Trong thời gian ném ngắn, có thể bỏ qua xung lượng ma sát theo phương ngang. Vì hệ người--đá ban đầu đứng yên, bảo toàn động lượng cho $Mv_{\rm người}+mv=0$. Độ lớn vận tốc người giật lùi ngay sau khi ném là $u=mv/M$.
+Khi trượt, lực ma sát $f=\mu Mg$ ngược chiều chuyển động làm người dừng lại sau quãng $S$. Công ma sát bằng độ biến thiên động năng:
+\[-\mu MgS=0-\tfrac12Mu^2.\]
+Giải trực tiếp theo $S$ thay vì tính thời gian hãm:\par\medskip
+
+\[Mu=mv,\qquad \tfrac12Mu^2=\mu Mg S\ \Longrightarrow\ \boxed{S=\frac{(mv/M)^2}{2\mu g}}.\]
+Với $g=9{,}8\,\mathrm{m/s^2}$, $\boxed{S\approx0{,}30\,\mathrm m}$.
+
+
+
+\bt{4.10}{Một khẩu súng được đặt trên một chiếc xe đang chuyển động theo quán tính trên đường sắt với vận tốc $V$. Nòng súng hướng theo chiều chuyển động của xe và tạo với sàn xe góc $\alpha$. Khi khẩu súng bắn ra một viên đạn khối lượng $m$, vận tốc của xe chở súng giảm đi 3 lần. Tìm vận tốc $v$ của viên đạn (so với khẩu súng) khi ra khỏi nòng. Khối lượng xe và súng là $M$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Chọn trục $Ox$ trùng hướng chuyển động của xe. Nếu $M$ là khối lượng xe cộng súng \emph{không gồm đạn}, tổng động lượng ban đầu là $(M+m)V$. Sau bắn, xe và súng có tốc độ $V/3$; viên đạn có tốc độ theo phương ray bằng $V/3+v\cos\alpha$ do $v$ được đo so với súng.
+Trong thời gian bắn bỏ qua xung lực ngoài theo phương ray nên
+\[(M+m)V=M\frac V3+m\left(\frac V3+v\cos\alpha\right).\]
+Chuyển vế và giải trực tiếp theo $v$; không cần xét thành phần vận tốc thẳng đứng vì đường ray có thể trao đổi xung lượng theo phương này:\par\medskip
+
+\[(M+m)V=M\frac V3+m\left(\frac V3+v\cos\alpha\right)\ \Longrightarrow\ 
+\boxed{v=\frac{2(M+m)V}{3m\cos\alpha}}.\]
+\note{Công thức đáp số gốc dùng $2MV/(3m\cos\alpha)$; đúng nếu $M$ được hiểu là tổng khối lượng xe+súng+đạn trước bắn. Hai quy ước $M$ cần được nêu rõ.}
+
+
+
+\chap{Chương 5: Chuyển động của vật rắn (2)}
+
+\Needspace{8\baselineskip}\bt{5.1$^{\ast}$}{Tính tọa độ khối tâm của một vật đồng tính chất có chiều dày không đổi, kích thước như trên hình vẽ.}
+\fig{5_1}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Vật là bản phẳng đồng chất nên khối tâm được tính bằng khối tâm diện tích. Chọn gốc tọa độ tại góc trái dưới của hình chữ nhật, trục $Ox$ nằm ngang. Xem bản còn lại như một hình chữ nhật diện tích $ab$ \emph{trừ} tam giác bị khoét có đáy thẳng đứng $b$ và chiều sâu $h$.
+Khối tâm hình chữ nhật tại $(a/2,b/2)$; khối tâm phần tam giác bị khoét tại $(a-h/3,b/2)$. Với mật độ mặt không đổi, hoành độ khối tâm là
+\[\bar x=\frac{A_{\square}x_{\square}-A_{\triangle}x_{\triangle}}{A_{\square}-A_{\triangle}}.\]
+Do hình đối xứng qua đường ngang qua tâm, $\bar y=b/2$. Thế các diện tích và rút gọn; nếu lấy gốc tại $O$ như hình, cần trừ thêm $a/2$:\par\medskip
+
+\[A_{\square}=ab,\quad A_{\triangle}=\frac{bh}{2},\quad
+x_{\square}=\frac a2,\quad x_{\triangle}=a-\frac h3.\]
+\[\bar x=\frac{ab(a/2)-(bh/2)(a-h/3)}{ab-bh/2},\qquad\bar y=\frac b2.\]
+So với tâm hình chữ nhật $O$ (hướng trái):
+\[\boxed{|\bar x-a/2|=\frac{h(3a-2h)}{6(2a-h)}}.\]
+
+
+
+\bt{5.2$^{\ast}$}{Một chiếc thuyền đứng yên trên mặt nước lặng. Khối lượng thuyền $M=140\,\mathrm{kg}$, chiều dài thuyền $L=2\,\mathrm{m}$, ở mũi thuyền có một người khối lượng $m_1=70\,\mathrm{kg}$, ở đuôi thuyền có một người khác khối lượng $m_2=40\,\mathrm{kg}$. Hỏi khi hai người tiến lại đổi chỗ cho nhau thì thuyền dịch đi một đoạn là bao nhiêu? Bỏ qua sức cản của nước.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Vì bỏ qua lực cản của nước, tổng ngoại lực theo phương ngang của hệ người--thuyền coi bằng $0$; khối tâm ngang của toàn hệ không dịch chuyển. Chọn chiều dương theo hướng $m_1$ đi từ mũi sang đuôi, gọi $\Delta x$ là độ dời của thuyền đối với bờ.
+Khi hai người đổi chỗ, độ dời của họ so với bờ lần lượt là $\Delta x+L$ và $\Delta x-L$, còn thuyền dịch $\Delta x$. Bảo toàn vị trí khối tâm:
+\[M\Delta x+m_1(\Delta x+L)+m_2(\Delta x-L)=0.\]
+Nhóm hệ số của $\Delta x$ rồi thay số; dấu của kết quả cho hướng thuyền chuyển động:\par\medskip
+
+\[(M+m_1+m_2)\Delta x+(m_1-m_2)L=0.\]
+\[\boxed{\Delta x=\frac{(m_2-m_1)L}{M+m_1+m_2}=-0{,}24\,\mathrm m}.\]
+Dấu âm chỉ hướng chuyển động đối với trục đã chọn.
+
+
+
+\bt{5.3$^{\ast}$}{Tìm mômen quán tính của một thanh đồng chất đối với một trục vuông góc với thanh và đi qua trung điểm của thanh, nếu khối lượng của thanh là $m$ và độ dài của nó là $L$. Tìm mômen quán tính của một khối trụ đồng chất khối lượng $m$, bán kính $R$, đối với trục đối xứng dọc của nó. Tìm mômen quán tính của một khối cầu đồng chất khối lượng $m$, bán kính $R$, đối với trục đối xứng của nó.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Theo định nghĩa, mômen quán tính đối với một trục là $I=\int r_\perp^2\,\mathrm dm$. Với thanh đồng chất dài $L$, lấy trục qua trung điểm và $\mathrm dm=(m/L)\,\mathrm dx$:
+\[I_{\rm thanh}=\frac mL\int_{-L/2}^{L/2}x^2\,\mathrm dx=\frac{mL^2}{12}.\]
+Với trụ đặc, có thể chia thành các vòng tròn đồng tâm $\mathrm dm=(2mr/R^2)\,\mathrm dr$, nên $I_{\rm trụ}=\int_0^Rr^2\,\mathrm dm=mR^2/2$. Với cầu đặc đồng chất, tích phân theo các lớp tròn hoặc áp dụng công thức chuẩn cho $I_{\rm cầu}=2mR^2/5$. Kết quả ba trường hợp:\par\medskip
+
+\[\boxed{I_{\rm thanh}=\frac{mL^2}{12}},\quad
+\boxed{I_{\rm trụ}=\frac{mR^2}{2}},\quad
+\boxed{I_{\rm cầu}=\frac{2mR^2}{5}}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{5.4$^{\ast}$}{Trong một đĩa đồng chất hình tròn bán kính $R$, khối lượng $m$, người ta khoét hai lỗ tròn bán kính $r$ có các tâm đối xứng với nhau qua tâm đĩa và cùng cách tâm đĩa một khoảng $a$. Hãy tính mômen quán tính của phần đĩa còn lại đối với trục đi qua tâm đĩa và vuông góc với mặt phẳng đĩa.}
+\fig{5_4}{.18}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi khối lượng đĩa nguyên trước khi khoét là $m$, mật độ mặt $\sigma=m/(\pi R^2)$. Khối lượng mỗi lỗ là $m_\ell=\sigma\pi r^2=mr^2/R^2$. Xem lỗ khoét là phần khối lượng âm được loại khỏi đĩa nguyên.
+Đĩa nguyên có mômen quán tính $I_0=mR^2/2$. Mỗi đĩa con có mômen đối với trục đi qua tâm riêng bằng $m_\ell r^2/2$. Do tâm lỗ cách trục chính một khoảng $a$, định lý Steiner cho mômen của mỗi lỗ quanh trục chính bằng $I_\ell=m_\ell(r^2/2+a^2)$.
+Mômen quán tính còn lại là $I=I_0-2I_\ell$, do đó:\par\medskip
+
+\[m_\ell=m\frac{r^2}{R^2},\quad
+I=\frac12mR^2-2m_\ell\left(a^2+\frac{r^2}{2}\right).\]
+\[\boxed{I=m\left(\frac{R^2}{2}-\frac{2r^2a^2}{R^2}-\frac{r^4}{R^2}\right)}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{5.5$^{\ast}$}{Hai vật khối lượng $m_1$ và $m_2$ nối với nhau bằng một dây vắt qua một ròng rọc khối lượng $m$. Dây không co dãn, ma sát ở trục ròng rọc có thể bỏ qua. Tìm gia tốc góc của ròng rọc và tỷ số các sức căng $T_1/T_2$ của các phần của dây nối với các vật trong quá trình chuyển động.}
+\fig{5_5}{.17}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Giả sử $m_2$ đi xuống và $m_1$ đi lên cùng gia tốc $a$. Lập định luật II Newton cho hai quả nặng và phương trình quay cho ròng rọc bán kính $R$:
+\[\begin{aligned}T_1-m_1g&=m_1a,\\m_2g-T_2&=m_2a,\\(T_2-T_1)R&=I\beta.\end{aligned}\]
+Do dây không trượt nên $a=R\beta$. Với ròng rọc được coi là đĩa đồng chất, $I=mR^2/2$. Thế vào phương trình mômen: $T_2-T_1=(m/2)a$. Cộng ba phương trình để khử các lực căng và tìm $a$. Cuối cùng thay lại để tính $T_1/T_2$:\par\medskip
+
+\[a=g\frac{m_2-m_1}{m_1+m_2+m/2},\qquad
+\boxed{\beta=\frac aR}.\]
+\[T_1=m_1(g+a),\quad T_2=m_2(g-a)
+\ \Longrightarrow\ \boxed{\frac{T_1}{T_2}=\frac{m_1(m+4m_2)}{m_2(m+4m_1)}}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{5.6}{Trên một hình trụ đặc đồng chất khối lượng $m_1$ và bán kính $R$, người ta quấn một sợi chỉ mảnh. Một đầu sợi chỉ có buộc một vật có khối lượng $m_2$. Tại thời điểm $t=0$ hệ bắt đầu chuyển động. Bỏ qua ma sát ở trục hình trụ, tìm sự phụ thuộc theo thời gian của: (a) vận tốc góc của hình trụ; (b) động năng của toàn hệ.}
+\fig{5_6}{.17}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Đặt $T$ là lực căng dây. Vật treo khối lượng $m_2$ chuyển động xuống với gia tốc $a$ theo định luật Newton: $m_2g-T=m_2a$. Hình trụ quay quanh trục cố định, mômen của lực căng bằng $TR=I\beta$; do dây không trượt, $a=R\beta$.
+Với hình trụ đặc đồng chất, $I=m_1R^2/2$. Thế vào phương trình mômen ta được $T=\tfrac12m_1a$. Thay vào phương trình của $m_2$ để tìm $a$ hằng. Hệ xuất phát từ nghỉ nên $v(t)=at$ và $\omega(t)=v(t)/R$.
+Động năng toàn hệ gồm động năng tịnh tiến của $m_2$ và động năng quay của trụ:
+\[E_{\rm đ}=\tfrac12m_2v^2+\tfrac12I\omega^2.\]
+Thay $v=at$, $\omega=at/R$ rồi rút gọn:\par\medskip
+
+\[a=\frac{m_2g}{m_2+m_1/2}=\frac{2m_2g}{2m_2+m_1},\quad
+\boxed{\omega(t)=\frac{at}{R}}.\]
+\[\boxed{E_{\rm đ}(t)=\tfrac12(m_2+m_1/2)(at)^2
+=\frac{m_2^2g^2t^2}{2m_2+m_1}}.\]
+
+
+
+\bt{5.7$^{\ast}$}{Hai đĩa nằm ngang quay tự do xung quanh một trục thẳng đứng đi qua tâm của chúng. Các mômen quán tính của các đĩa với trục này là $I_1$ và $I_2$, còn các vận tốc góc là $\vec\omega_1$ và $\vec\omega_2$. Sau khi đĩa trên rơi xuống đĩa dưới, cả hai đĩa do sự ma sát giữa chúng và sau một thời gian nào đó bắt đầu quay như một vật thống nhất, hãy tìm: vận tốc góc của hệ hai đĩa được hình thành như trên; công của lực ma sát khi đó.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Lấy chiều dương theo chiều trục quay chung. Khi hai đĩa tiếp xúc, lực ma sát giữa chúng là nội lực của hệ hai đĩa; nếu bỏ qua mômen lực ngoài quanh trục, tổng mômen động lượng được bảo toàn:
+\[I_1\vec\omega_1+I_2\vec\omega_2=(I_1+I_2)\vec\omega.\]
+Sau khi hai đĩa quay cùng tốc độ, động năng nhỏ hơn hoặc bằng tổng động năng ban đầu. Công của lực ma sát bên trong bằng độ biến thiên động năng quay của hệ:
+\[A_{\rm ms}=\frac12(I_1+I_2)\omega^2-\frac12I_1\omega_1^2-\frac12I_2\omega_2^2.\]
+Thế biểu thức $\omega$ ở trên và khai triển, các hạng tử chéo rút gọn thành bình phương của hiệu vận tốc góc:\par\medskip
+
+\[\boxed{\vec\omega=\frac{I_1\vec\omega_1+I_2\vec\omega_2}{I_1+I_2}}.\]
+\[\boxed{A_{\rm ms}=E_{\rm sau}-E_{\rm trước}=-\frac{I_1I_2}{2(I_1+I_2)}|\vec\omega_1-\vec\omega_2|^2\le0}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{5.8$^{\ast}$}{Tính gia tốc khối tâm của một viên bi, lăn không trượt trên một mặt phẳng nghiêng một góc $\alpha$ so với phương nằm ngang.}
+\fig{5_8}{.32}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Viên bi lăn không trượt có cả chuyển động tịnh tiến của khối tâm và chuyển động quay quanh khối tâm. Chọn chiều dương xuống dốc. Gọi $f$ là lực ma sát nghỉ tác dụng lên bi, khi đó
+\[mg\sin\alpha-f=ma,\qquad fR=I\beta,\qquad a=R\beta.\]
+Từ hai phương trình sau, $f=Ia/R^2$. Thế vào phương trình tịnh tiến được $mg\sin\alpha=a(m+I/R^2)$. Với viên bi đặc đồng chất $I=2mR^2/5$, suy ra:\par\medskip
+
+\[a=\frac{g\sin\alpha}{1+I/(mR^2)}
+=\frac{g\sin\alpha}{1+2/5}=\boxed{\frac57g\sin\alpha}.\]
+
+
+
+\chap{Chương 6: Trường hấp dẫn (1)}
+
+\bt{6.1$^{\ast}$}{Tính lực hấp dẫn của một thanh đồng tính có chiều dài $L$, khối lượng $m_1$, lên một quả cầu nhỏ, khối lượng $m_2$, đặt cách đầu thanh đó một khoảng $a$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Đặt trục $Ox$ trùng thanh, gốc tại quả cầu nhỏ và chiều dương chạy dọc thanh. Vì thanh đồng chất nên mật độ khối lượng dài $\lambda=m_1/L$. Một đoạn vi phân chiều dài $\mathrm dx$ cách quả cầu đoạn $x$ có khối lượng $\mathrm dm=\lambda\,\mathrm dx$.
+Theo định luật vạn vật hấp dẫn, lực vi phân tác dụng lên quả cầu là $\mathrm dF=Gm_2\mathrm dm/x^2$, cùng phương thanh. Thanh chiếm khoảng $x\in[a,a+L]$ nên có thể cộng đại số bằng một tích phân. Lấy nguyên hàm $\int x^{-2}\,\mathrm dx=-x^{-1}$ và thế hai cận:\par\medskip
+
+\[F=Gm_2\frac{m_1}{L}\int_a^{a+L}\frac{\mathrm dx}{x^2}
+=\frac{Gm_1m_2}{L}\left(\frac1a-\frac1{a+L}\right).\]
+\[\boxed{F=\frac{Gm_1m_2}{a(a+L)}}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{6.2}{Bên trong một quả cầu đồng tính tâm O, bán kính $R$, khối lượng $M$, có một lỗ hình cầu bán kính $r=R/2$. Tính lực hút của phần còn lại của quả cầu đó lên một quả cầu nhỏ khối lượng $m$ đặt cách tâm O một khoảng $d=2R$ như trên hình vẽ.}
+\fig{6_2}{.27}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Xem quả cầu có lỗ là hiệu của một quả cầu đồng chất khối lượng $M$ với một quả cầu nhỏ có khối lượng bằng lượng vật chất bị khoét. Vì mật độ đồng đều và $r=R/2$, khối lượng phần bị khoét là
+\[M_\ell=M\left(\frac rR\right)^3=\frac M8.\]
+Tại điểm khảo sát nằm ngoài cả hai quả cầu, định lý vỏ cầu cho phép thay mỗi quả cầu bởi chất điểm ở tâm. Theo hình, điểm khảo sát cách tâm cầu lớn $2R$ và cách tâm lỗ $3R/2$. Hai lực cùng phương nhưng phải trừ nhau vì ta loại phần vật chất lỗ khoét. Vậy:\par\medskip
+
+\[F=\frac{GMm}{(2R)^2}-\frac{G(M/8)m}{(3R/2)^2}
+=\left(\frac14-\frac1{18}\right)\frac{GMm}{R^2}.\]
+\[\boxed{F=\frac7{36}\frac{GMm}{R^2}}.\]
+
+
+
+\bt{6.3$^{\ast}$}{Một điểm phải cách tâm Trái đất một khoảng bao nhiêu để lực hấp dẫn tổng hợp của Trái đất và Mặt trăng tại đó bằng không? Cho biết khối lượng Trái đất lớn hơn khối lượng Mặt trăng $81$ lần, còn khoảng cách giữa tâm các hành tinh này lớn hơn bán kính $R$ của Trái đất là $60$ lần.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi $x$ là khoảng cách từ tâm Trái Đất đến điểm có tổng lực hấp dẫn bằng không, nằm trên đoạn nối hai tâm. Khoảng cách từ điểm đó đến Mặt Trăng là $60R-x$. Hai lực có chiều ngược nhau nên điều kiện triệt tiêu là độ lớn bằng nhau:
+\[\frac{GM_\oplus m}{x^2}=\frac{GM_{\rm Trăng}m}{(60R-x)^2}.\]
+Khử $Gm$, dùng $M_\oplus/M_{\rm Trăng}=81$, lấy căn dương vì khoảng cách dương. Từ phương trình tuyến tính theo $x$ suy ra:\par\medskip
+
+\[\frac{M_\oplus}{x^2}=\frac{M_\text{Trăng}}{(60R-x)^2},\quad
+\frac{x}{60R-x}=\sqrt{81}=9.\]
+\[\boxed{x=54R}.\]
+
+
+
+\bt{6.4$^{\ast}$}{Một hành tinh chuyển động xung quanh Mặt trời theo một ellipse sao cho khoảng cách cực tiểu giữa nó và Mặt trời bằng $r$, còn khoảng cách cực đại là $R$. Tìm chu kỳ quay của nó xung quanh Mặt trời (khối lượng Mặt trời là $M$).}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Trong quỹ đạo elip, Mặt Trời ở một tiêu điểm; khoảng cách cận nhật bằng $a(1-e)$ và viễn nhật bằng $a(1+e)$, với $a$ là bán trục lớn. Cộng hai khoảng cách cho $r+R=2a$, tức $a=(r+R)/2$.
+Theo định luật Kepler III suy ra từ định luật hấp dẫn Newton, chu kỳ quỹ đạo quanh thiên thể trung tâm khối lượng $M$ là
+\[T^2=\frac{4\pi^2a^3}{GM}.\]
+Lấy căn dương, thay $a=(r+R)/2$ và rút gọn:\par\medskip
+
+\[T=2\pi\sqrt{\frac{a^3}{GM}}=2\pi\sqrt{\frac{(r+R)^3}{8GM}}
+=\boxed{\pi\sqrt{\frac{(r+R)^3}{2GM}}}.\]
+
+
+
+\chap{Chương 9: Nhiệt và nguyên lý I của nhiệt động lực học (2)}
+
+\bt{9.1$^{\ast}$}{Tính nhiệt lượng cần cung cấp cho một miếng nước đá khối lượng $m=720\,\mathrm{g}$ ở nhiệt độ $-10^\circ\mathrm{C}$ để nó biến thành lỏng ở $15^\circ\mathrm{C}$. Giả thiết ta chỉ cung cấp cho miếng nước đá một nhiệt lượng là $210\,\mathrm{kJ}$. Hỏi trạng thái của nước như thế nào và nhiệt độ của nó là bao nhiêu? Cho nhiệt dung riêng của đá $C=2{,}22\,\mathrm{kJ/(kg\cdot K)}$, nhiệt dung riêng của nước $C_1=4{,}186\,\mathrm{kJ/(kg\cdot K)}$, nhiệt nóng chảy của đá là $\lambda=333\,\mathrm{kJ/kg}$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Đổi đơn vị $m=0{,}72\,\mathrm{kg}$. Từ nước đá ở $-10^\circ\mathrm C$ thành nước ở $15^\circ\mathrm C$ cần ba giai đoạn liên tiếp: (1) làm nóng đá đến $0^\circ\mathrm C$, (2) nóng chảy hoàn toàn ở $0^\circ\mathrm C$, (3) làm nóng nước đến $15^\circ\mathrm C$.
+\[Q_1=mc_{\rm đá}(0-(-10)),\quad Q_2=m\lambda,\quad Q_3=mc_{\rm nước}(15-0).\]
+Tổng nhiệt cần là $Q=Q_1+Q_2+Q_3$. Nếu chỉ có $210\,\mathrm{kJ}$, so sánh với $Q_1$ và $Q_1+Q_2$ để xác định giai đoạn đạt đến. Do nhiệt chưa đủ làm tan hết băng, hệ có đồng thời nước và nước đá ở $0^\circ\mathrm C$. Thay số:\par\medskip
+
+\[Q=m[10c_{\rm đá}+\lambda+15c_{\rm nước}]
+=\boxed{300{,}95\,\mathrm{kJ}}.\]
+\[Q_1=0{,}72(2{,}22)(10)=15{,}98\,\mathrm{kJ},\quad
+Q_1+Q_2\approx255{,}74\,\mathrm{kJ}>210\,\mathrm{kJ}.\]
+Vì $Q_1<210<Q_1+Q_2$, hỗn hợp nước và đá tồn tại tại $\boxed{0^\circ\mathrm C}$.
+
+
+
+\Needspace{8\baselineskip}\bt{9.2}{Một bức tường cách nhiệt gồm bốn lớp. Lớp thứ nhất dày $L_a$, hệ số dẫn nhiệt $k_a$. Lớp thứ tư dày $L_d=2L_a$, hệ số dẫn nhiệt $k_d=0{,}5k_a$. Lớp thứ hai và lớp thứ ba có độ dày như nhau và làm bằng cùng một chất. Nhiệt độ $T_1=25^\circ\mathrm{C}$, $T_2=20^\circ\mathrm{C}$ và $T_5=-10^\circ\mathrm{C}$. Sự dẫn nhiệt là ở trạng thái dừng. Hỏi nhiệt độ $T_3$ và $T_4$ là bao nhiêu?}
+\fig{9_2}{.42}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Trong chế độ dẫn nhiệt một chiều ổn định, cùng một dòng nhiệt truyền qua tất cả các lớp; độ sụt nhiệt trên lớp $i$ tỉ lệ với nhiệt trở $R_i=L_i/(k_iA)$, trong đó $A$ là diện tích mặt tường chung.
+Lớp đầu có sụt nhiệt $T_1-T_2=5^\circ\mathrm C$. Với $L_d=2L_a$ và $k_d=k_a/2$, ta có $R_d/R_a=(2)/(1/2)=4$, nên $T_4-T_5=4(T_1-T_2)$. Hai lớp giữa giống nhau nên $R_b=R_c$ và có cùng độ sụt nhiệt, tức $T_2-T_3=T_3-T_4$. Vì vậy:\par\medskip
+
+\[T_1-T_2=5^\circ\mathrm C\ \Longrightarrow\ T_4-T_5=4\cdot5=20^\circ\mathrm C.\]
+\[\boxed{T_4=10^\circ\mathrm C},\qquad
+\boxed{T_3=\frac{T_2+T_4}{2}=15^\circ\mathrm C}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{9.3$^{\ast}$}{Một chất khí dãn từ thể tích $1{,}0\,\mathrm{m^3}$ tới $4{,}0\,\mathrm{m^3}$ theo đường B trên giản đồ $pV$ hình 1. Sau đó nó được nén trở về thể tích $1{,}0\,\mathrm{m^3}$ theo đường A hoặc C. Tính công khí thực hiện trong mỗi chu trình.}
+\fig{9_3}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Công khí thực hiện trong một quá trình giả tĩnh được tính bằng $A=\int p\,\mathrm dV$. Trên giản đồ $pV$, công toàn chu trình bằng diện tích hình giới hạn bởi đường kín, mang dấu dương nếu chu trình đi theo chiều kim đồng hồ, âm nếu ngược chiều.
+Hai chu trình ứng với đường về A hoặc C có cùng diện tích tam giác: đáy $\Delta V=4-1=3\,\mathrm{m^3}$ và chiều cao $\Delta p=30\,\mathrm{Pa}$. Do đó trị tuyệt đối công bằng $\frac12\Delta p\Delta V$. Xác định chiều đi từ đường B sang mỗi đường về để gán dấu:\par\medskip
+
+\[|A|=\tfrac12\,(\Delta p)(\Delta V)=\tfrac12(30\,\mathrm{Pa})(3\,\mathrm{m^3})=45\,\mathrm J.\]
+\[\boxed{A_{\text{nén theo A}}=-45\,\mathrm J},\quad
+\boxed{A_{\text{nén theo C}}=+45\,\mathrm J}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{9.4$^{\ast}$}{Một chất khí chịu các quá trình biến đổi theo đồ thị trên giản đồ $pV$ hình 2. Tính nhiệt lượng hệ nhận được trong mỗi chu trình.}
+\fig{9_4}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Định luật I nhiệt động lực học với quy ước $A$ là công do khí thực hiện viết $Q=\Delta U+A$. Trong một chu trình kín, trạng thái cuối trùng đầu nên $\Delta U_{\rm chu\ trình}=0$, do đó $Q_{\rm chu\ trình}=A_{\rm chu\ trình}$.
+Hình 2 là tam giác trên giản đồ $pV$, với $\Delta V=3\,\mathrm{m^3}$ và $\Delta p=20\,\mathrm{Pa}$. Đường đi của chu trình ngược chiều kim đồng hồ nên công âm. Lấy diện tích tam giác và gắn dấu:\par\medskip
+
+\[Q=A=-\tfrac12(\Delta V)(\Delta p)
+=-\tfrac12(3\,\mathrm{m^3})(20\,\mathrm{Pa})=\boxed{-30\,\mathrm J}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{9.5$^{\ast}$}{Một chất khí bị biến đổi từ trạng thái đầu A tới trạng thái cuối B theo 3 cách khác nhau như mô tả trên giản đồ $pV$ hình 3. Trong quá trình theo đường 1, khí nhận nhiệt lượng là $10p_iV_i$. Tính theo $p_iV_i$ nhiệt lượng khí nhận được và biến thiên nội năng của khí trong các quá trình theo đường 2 và đường 3.}
+\fig{9_5}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Khí đi từ cùng trạng thái A đến cùng trạng thái B qua ba đường khác nhau nên $\Delta U$ không phụ thuộc đường đi. Với quy ước $Q=\Delta U+A$, trước hết xét đường 1 đã biết $Q_1=10p_iV_i$.
+Đọc diện tích dưới đường 1 trên đồ thị được $A_1=4p_iV_i$, do đó $\Delta U=Q_1-A_1=6p_iV_i$. Với đường 2 nằm cao hơn, diện tích công lớn hơn: $A_2=5p_iV_i$; đường 3 nằm thấp hơn có $A_3=3p_iV_i$. Ghép từng công với cùng $\Delta U$ để tìm nhiệt lượng; không cần tính nội năng riêng ba lần:\par\medskip
+
+\[\Delta U=Q_1-A_1=(10-4)p_iV_i=6p_iV_i.\]
+\[Q_2=\Delta U+A_2=(6+5)p_iV_i=\boxed{11p_iV_i},\quad
+Q_3=(6+3)p_iV_i=\boxed{9p_iV_i}.\]
+\[\boxed{\Delta U_2=\Delta U_3=6p_iV_i}.\]
+\note{Hai đáp số $Q_2,Q_3$ trong bộ đề đã soát trước đây bị ghi ngược so với chính giản đồ và phép tính của tài liệu lời giải; giá trị ở trên mới đúng với đường 2 nằm trên đường 1.}
+
+
+
+\Needspace{8\baselineskip}\bt{9.6$^{\ast}$}{Khí thực hiện chu trình như hình 4. Tính nhiệt lượng khí trao đổi trong quá trình CA, biết rằng trong quá trình AB hệ nhận nhiệt lượng $Q_{AB}=20\,\mathrm{J}$, quá trình BC là đoạn nhiệt và công hệ thực hiện trong toàn bộ chu trình là $15\,\mathrm{J}$.}
+\fig{9_6}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Áp dụng nguyên lý I cho toàn bộ chu trình đóng: $\Delta U_{\rm chu\ trình}=0$ nên tổng đại số nhiệt trao đổi bằng công chu trình. Từ đề bài công chu trình là $A=15\,\mathrm J$.
+Quá trình $BC$ đoạn nhiệt nên $Q_{BC}=0$, còn $Q_{AB}=20\,\mathrm J$. Vì $Q_{AB}+Q_{BC}+Q_{CA}=A$, chỉ có một ẩn $Q_{CA}$. Chuyển vế và thay số; dấu âm có nghĩa khí tỏa nhiệt ở đoạn $CA$:\par\medskip
+
+\[Q_{AB}+Q_{BC}+Q_{CA}=A_{\rm chu\ trình},\quad Q_{BC}=0.\]
+\[\boxed{Q_{CA}=15-20=-5\,\mathrm J}.\]
+
+
+
+\chap{Chương 10: Thuyết động học chất khí (2)}
+
+\bt{10.1$^{\ast}$}{Một xylanh chứa $12\,\mathrm{l}$ ôxy ở nhiệt độ $20^\circ\mathrm{C}$, áp suất $15\,\mathrm{atm}$. Nếu nhiệt độ tăng lên đến $35^\circ\mathrm{C}$ và thể tích giảm xuống còn $8{,}5\,\mathrm{l}$ thì áp suất cuối của khí sẽ là bao nhiêu?}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Lượng khí trong xilanh không đổi, giả thiết gần đúng là khí lí tưởng. Phương trình trạng thái giữa hai trạng thái là
+\[\frac{p_1V_1}{T_1}=\frac{p_2V_2}{T_2}.\]
+Đổi nhiệt độ tuyệt đối: $T_1=20+273{,}15=293{,}15\,\mathrm K$ và $T_2=35+273{,}15=308{,}15\,\mathrm K$. Không cần đổi đơn vị lít hay atm vì các tỉ số $V_1/V_2$ và $p_2/p_1$ triệt tiêu đơn vị. Giải theo $p_2$ và thế số:\par\medskip
+
+\[\boxed{p_2=p_1\frac{V_1}{V_2}\frac{T_2}{T_1}}
+=15\frac{12}{8{,}5}\frac{308{,}15}{293{,}15}
+\approx22{,}26\,\mathrm{atm}.\]
+
+
+
+\bt{10.2$^{\ast}$}{Hệ $0{,}12\,\mathrm{mol}$ khí lý tưởng được giữ luôn luôn ở nhiệt độ $10^\circ\mathrm{C}$ do tiếp xúc với nguồn nhiệt. Thể tích ban đầu của khối khí là $1{,}3\,\mathrm{l}$. Khí thực hiện một quá trình sinh công $14\,\mathrm{J}$. Tìm thể tích và áp suất của khối khí ở cuối quá trình đó.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Vì khí được giữ ở nhiệt độ không đổi nên với khí lí tưởng $p=nRT/V$. Công do khí thực hiện khi giãn đẳng nhiệt thuận nghịch là
+\[A=\int_{V_1}^{V_2}p\,\mathrm dV=nRT\int_{V_1}^{V_2}\frac{\mathrm dV}{V}=nRT\ln\frac{V_2}{V_1}.\]
+Thay $n=0{,}12\,\mathrm{mol}$ và $T=283{,}15\,\mathrm K$; mũ hóa hai vế để tìm $V_2$. Sau đó dùng phương trình khí lí tưởng $p_2=nRT/V_2$, đổi $V_2$ từ lít sang $\mathrm{m^3}$ trước khi tính áp suất SI. Kết quả:\par\medskip
+
+\[\boxed{V_2=V_1\exp\!\left(\frac{A}{nRT}\right)\approx1{,}365\,\mathrm l}.\]
+\[\boxed{p_2=\frac{nRT}{V_2}\approx2{,}07\times10^5\,\mathrm{Pa}}.\]
+
+
+
+\bt{10.3}{Không khí có thể tích $0{,}2\,\mathrm{m^3}$ và áp suất $1{,}2\cdot10^5\,\mathrm{Pa}$ được dãn đẳng nhiệt đến áp suất khí quyển và sau đó được làm lạnh dưới áp suất không đổi cho đến khi đạt được thể tích ban đầu. Tính công do khí sinh ra.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Gọi $p_0$ là áp suất khí quyển, $V_1$ là thể tích ban đầu. Giai đoạn $1\to2$ đẳng nhiệt nên $p_1V_1=p_0V_2$, do đó $V_2=p_1V_1/p_0$. Công của giai đoạn này:
+\[A_{12}=\int_{V_1}^{V_2}\frac{p_1V_1}{V}\,\mathrm dV=p_1V_1\ln\frac{V_2}{V_1}.\]
+Giai đoạn $2\to3$ làm lạnh đẳng áp $p_0$ cho đến khi $V_3=V_1$, nên $A_{23}=p_0(V_1-V_2)$ là công âm. Cộng hai công, rồi chọn và nêu rõ áp suất khí quyển sử dụng trong bước thay số. Ta được:\par\medskip
+
+\[V_2=\frac{p_1V_1}{p_0},\quad A_{12}=p_1V_1\ln\frac{p_1}{p_0},\quad A_{23}=p_0(V_1-V_2).\]
+\[\boxed{A=p_1V_1\ln\frac{p_1}{p_0}+p_0V_1-p_1V_1\approx3{,}25\times10^2\,\mathrm J}.\]
+\note{Lấy $p_0=1{,}013\times10^5\,\mathrm{Pa}$ cho $A\approx325\,\mathrm J$; đáp số $337\,\mathrm J$ của bản đề cũ không khớp phép tính nhất quán, và bản lời giải tham khảo từng làm tròn $V_2$ thành $0{,}237\,\mathrm{m^3}$ nên cũng lệch.}
+
+
+
+\bt{10.4$^{\ast}$}{Một mol khí ôxy ban đầu ở $0^\circ\mathrm{C}$ được đốt nóng ở áp suất không đổi. Tính nhiệt lượng cần cung cấp để thể tích khí tăng lên gấp đôi.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Với số mol không đổi và quá trình đẳng áp, phương trình khí lí tưởng cho $V/T=\mathrm{const}$. Thể tích cuối bằng hai lần thể tích đầu nên nhiệt độ tuyệt đối cũng gấp đôi: $T_2=2T_1$. Vì $T_1=273{,}15\,\mathrm K$, độ tăng nhiệt độ là $\Delta T=T_1$.
+Oxy trong điều kiện bài tập được coi là khí hai nguyên tử, nhiệt dung mol đẳng áp $C_p=\tfrac72R$. Nhiệt lượng ở quá trình đẳng áp thỏa $Q=nC_p\Delta T$. Thay $n=1$ và $\Delta T=273{,}15\,\mathrm K$ vào công thức:\par\medskip
+
+\[\boxed{Q=nC_p\Delta T=\frac72 R(273{,}15)\approx7{,}95\,\mathrm{kJ}}\quad\text{(khí hai nguyên tử).}\]
+
+
+
+\bt{10.5}{Do nhận nhiệt lượng $22\,\mathrm{J}$ nên khối khí thay đổi thể tích từ $50\,\mathrm{cm^3}$ đến $100\,\mathrm{cm^3}$ khi áp suất được giữ không đổi ở $1\,\mathrm{atm}$. (a) Tính độ biến thiên nội năng của khối khí. (b) Nếu lượng khí là $2\cdot10^{-3}\,\mathrm{mol}$ thì nhiệt độ thay đổi là bao nhiêu? (c) Nhiệt dung mol đẳng áp là bao nhiêu?}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Vì áp suất không đổi, công do khí sinh ra là $A=p(V_2-V_1)$. Hiệu thể tích $50\,\mathrm{cm^3}$ phải đổi sang $50\times10^{-6}\,\mathrm{m^3}$, còn $p\approx1{,}013\times10^5\,\mathrm{Pa}$. Từ nguyên lý I, $\Delta U=Q-A$.
+Với $n=2\times10^{-3}\,\mathrm{mol}$ và khí lí tưởng, hệ thức đẳng áp $p\Delta V=nR\Delta T$ giúp tính $\Delta T$ mà không cần xác định nhiệt độ tuyệt đối. Theo định nghĩa nhiệt dung mol đẳng áp, $Q=nC_p\Delta T$. Lần lượt thay số cho ba yêu cầu:\par\medskip
+
+\[A=(1{,}013\times10^5)(50\times10^{-6})\approx5{,}065\,\mathrm J.\]
+\[\boxed{\Delta U=Q-A\approx16{,}935\,\mathrm J},\quad
+\boxed{\Delta T=\frac A{nR}\approx304{,}7\,\mathrm K}.\]
+\[\boxed{C_p=\frac{Q}{n\Delta T}\approx36{,}1\,\mathrm{J/(mol\cdot K)}}.\]
+
+
+
+\bt{10.6}{Một hệ chứa $5\,\mathrm{mol}$ khí Hêli dãn nở dưới áp suất không đổi khi nhiệt độ tăng lên một lượng $\Delta T=20^\circ\mathrm{C}$. (a) Tính nhiệt lượng cung cấp cho hệ trong quá trình đó. (b) Tính độ biến thiên nội năng của hệ. (c) Tính công khí thực hiện khi dãn nở.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Heli là khí đơn nguyên tử lí tưởng với $C_V=\tfrac32R$ và $C_p=\tfrac52R$. Độ tăng nhiệt độ $20^\circ\mathrm C$ có cùng độ lớn với $20\,\mathrm K$. Quá trình đẳng áp thỏa
+\[Q=nC_p\Delta T,\qquad \Delta U=nC_V\Delta T,\qquad A=p\Delta V=nR\Delta T.\]
+Cả ba biểu thức có nhân tử chung $nR\Delta T$, vì thế chỉ tính tích này một lần rồi nhân lần lượt với $5/2$, $3/2$ và $1$. Kết quả:\par\medskip
+
+\[nR\Delta T=5(8{,}31)(20)=831\,\mathrm J.\]
+\[\boxed{A=831\,\mathrm J},\qquad
+\boxed{\Delta U=\frac32(831)=1246{,}5\,\mathrm J},\qquad
+\boxed{Q=\frac52(831)=2077{,}5\,\mathrm J}.\]
+
+
+
+\bt{10.7}{Ở nhiệt độ $20^\circ\mathrm{C}$, dưới áp suất $75\,\mathrm{cmHg}$ quãng đường tự do trung bình của các phân tử khí Nitơ và Argon là $\lambda_{\mathrm{Ar}}=9{,}9\cdot10^{-6}\,\mathrm{cm}$ và $\lambda_{\mathrm{N}}=27{,}5\cdot10^{-6}\,\mathrm{cm}$. (a) Tính tỷ số bán kính phân tử của $\mathrm{N_2}$ và Ar. (b) Tính quãng đường tự do trung bình của các phân tử khí Argon ở $20^\circ\mathrm{C}$, dưới áp suất $15\,\mathrm{cmHg}$ và ở $40^\circ\mathrm{C}$, dưới áp suất $75\,\mathrm{cmHg}$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Trong mô hình khí lí tưởng loãng, quãng đường tự do trung bình có dạng $\lambda=k_BT/(\sqrt2\pi d^2p)$, với đường kính phân tử $d=2r$. Bởi vậy khi xét cùng nhiệt độ, áp suất, ta có $\lambda\propto1/r^2$ và khi giữ nguyên loại khí, $\lambda\propto T/p$.
+Từ số liệu nitơ và argon ban đầu lấy tỉ số để khử tất cả hằng số chung, suy ra $r_{\rm N_2}/r_{\rm Ar}=\sqrt{\lambda_{\rm Ar}/\lambda_{\rm N_2}}$. Với argon ở trạng thái mới, dùng trực tiếp
+\[\frac{\lambda_2}{\lambda_1}=\frac{T_2}{T_1}\frac{p_1}{p_2}.\]
+Chú ý khi đổi nhiệt độ phải dùng K, còn các đơn vị cmHg và cm có thể giữ vì ở dạng tỉ số:\par\medskip
+
+\[\boxed{\frac{r_{\rm N_2}}{r_{\rm Ar}}=\sqrt{\frac{\lambda_{\rm Ar}}{\lambda_{\rm N_2}}}=0{,}6}.\]
+\[\boxed{\lambda_{\rm Ar,2}=\lambda_{\rm Ar,1}\frac{75}{15}=4{,}95\times10^{-5}\,\mathrm{cm}},\]
+\[\boxed{\lambda_{\rm Ar,3}=\lambda_{\rm Ar,1}\frac{313{,}15}{293{,}15}\approx10{,}6\times10^{-6}\,\mathrm{cm}}.\]
+
+
+
+\chap{Chương 11: Entropi và nguyên lý II nhiệt động lực học (2)}
+
+\bt{11.1}{Một tủ lạnh dùng công $150\,\mathrm{J}$ để lấy nhiệt lượng $560\,\mathrm{J}$ từ buồng lạnh. Tính: (a) hệ số làm lạnh của tủ; (b) nhiệt lượng đã tỏa ra môi trường.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Tủ lạnh nhận công từ ngoài $A=150\,\mathrm J$ để lấy nhiệt $Q_{\rm lạnh}=560\,\mathrm J$ từ buồng lạnh. Hệ số làm lạnh được định nghĩa bằng nhiệt hữu ích lấy từ nguồn lạnh chia cho công cần cấp, tức $K=Q_{\rm lạnh}/A$.
+Áp dụng bảo toàn năng lượng cho một chu trình của tủ lạnh: môi trường nhận tổng năng lượng bằng nhiệt hút từ buồng lạnh cộng với công cấp vào, $Q_{\rm nóng}=Q_{\rm lạnh}+A$. Thay hai số đã cho:\par\medskip
+
+\[\boxed{K=560/150\approx3{,}73},\qquad
+\boxed{Q_{\rm nóng}=560+150=710\,\mathrm J}.\]
+
+
+
+\bt{11.2$^{\ast}$}{Một mol khí đơn nguyên tử được đun nóng đẳng tích từ nhiệt độ $300\,\mathrm{K}$ đến nhiệt độ $600\,\mathrm{K}$, sau đó dãn đẳng nhiệt đến áp suất ban đầu rồi được nén đẳng áp đến thể tích ban đầu. Hãy tính: (a) nhiệt lượng hệ hấp thụ trong một chu trình; (b) công hệ sinh ra trong một chu trình; (c) hiệu suất của chu trình.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Đặt trạng thái ban đầu là A: $(T_A,V_A,p_A)=(300\,\mathrm K,V_A,p_A)$. Quá trình $A\to B$ đẳng tích làm $T_B=600\,\mathrm K$ và $p_B=2p_A$. Quá trình $B\to C$ đẳng nhiệt ở $600\,\mathrm K$ đến khi $p_C=p_A$, nên $V_C=2V_A$. Cuối cùng $C\to A$ đẳng áp đưa khí về ban đầu.
+Ở $AB$, nhiệt nhận là $Q_{AB}=nC_V(T_B-T_A)$ với $C_V=3R/2$; ở $BC$, nhiệt nhận $Q_{BC}=nRT_B\ln(V_C/V_B)$. Quá trình $CA$ tỏa nhiệt nên $Q_{\rm vào}=Q_{AB}+Q_{BC}$. Công tổng chu trình bằng công đẳng nhiệt cộng công đẳng áp:
+\[A_{\rm chu\ trình}=nRT_B\ln2+p_A(V_A-V_C).\]
+Dùng $p_AV_A=nRT_A$ rồi thế số để tìm hiệu suất:\par\medskip
+
+\[Q_{\rm vào}=nC_V(600-300)+nR(600)\ln2
+=\boxed{\tfrac32R(300)+600R\ln2\approx7195{,}5\,\mathrm J}.\]
+\[A=600R\ln2-R(300)\approx963\,\mathrm J,\quad
+\boxed{\eta=A/Q_{\rm vào}\approx13{,}4\%}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{11.3$^{\ast}$}{Một hệ khí đơn nguyên tử thực hiện chu trình như hình 1. Quá trình BC là đoạn nhiệt với $p_B=10\,\mathrm{atm}$, $V_B=10^{-3}\,\mathrm{m^3}$ và $V_C=8\cdot10^{-3}\,\mathrm{m^3}$. Tính: (a) nhiệt lượng hệ hấp thụ được trong một chu trình; (b) nhiệt lượng hệ tỏa ra môi trường trong một chu trình; (c) hiệu suất của chu trình.}
+\fig{11_3}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Chu trình trên hình có $A\to B$ đẳng tích (nhận nhiệt), $B\to C$ đoạn nhiệt và $C\to A$ đẳng áp (tỏa nhiệt). Khí đơn nguyên tử có $\gamma=C_p/C_V=5/3$, $C_V=3R/2$ và $C_p=5R/2$.
+Với đoạn nhiệt $BC$, phương trình $p_BV_B^\gamma=p_CV_C^\gamma$ cho $p_C=p_B(V_B/V_C)^{5/3}=p_B/32$ vì $V_C/V_B=8$. Trên $AB$, $V_A=V_B$ và $p_A=p_C$; dùng $nR\Delta T=\Delta(pV)$ cho
+\[Q_{AB}=\tfrac32(p_B-p_C)V_B.\]
+Trên $CA$, công thức đẳng áp cho $Q_{CA}=\tfrac52p_C(V_A-V_C)<0$. Tính $Q_1=Q_{AB}$, $Q_2=Q_{CA}$ và $\eta=1-|Q_2|/Q_1$; quá trình đoạn nhiệt không trao đổi nhiệt:\par\medskip
+
+\[p_C=p_B\left(\frac{V_B}{V_C}\right)^{5/3}=\frac{p_B}{32}.\]
+\[Q_{\rm vào}=\tfrac32(p_B-p_C)V_B\approx\boxed{1472\,\mathrm J},\qquad
+Q_{\rm ra}=\tfrac52p_C(V_B-V_C)\approx\boxed{-554\,\mathrm J}.\]
+\[\boxed{\eta=1-\frac{|Q_{\rm ra}|}{Q_{\rm vào}}\approx62{,}4\%}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{11.4$^{\ast}$}{Một động cơ nhiệt chạy theo chu trình Stirling như hình 2. Các quá trình AB và CD là đẳng nhiệt. Các quá trình BC và DA là đẳng tích. Động cơ sử dụng $n=8{,}1\cdot10^{-3}\,\mathrm{mol}$ khí lý tưởng đơn nguyên tử, thực hiện $0{,}7$ chu trình trong $1\,\mathrm{s}$. Nhiệt độ các nguồn nhiệt của động cơ là $T_1=95^\circ\mathrm{C}$ và $T_2=24^\circ\mathrm{C}$, $V_B=1{,}5V_A$. Tính: (a) công động cơ thực hiện trong một chu trình; (b) công suất của động cơ; (c) nhiệt lượng cung cấp cho khí trong một chu trình; (d) hiệu suất của động cơ.}
+\fig{11_4}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Chu trình Stirling gồm hai đoạn đẳng nhiệt $AB$ ở $T_1$ (nở) và $CD$ ở $T_2$ (nén), xen giữa là hai đoạn đẳng tích $BC,DA$. Đổi nhiệt độ sang K: $T_1=368{,}15\,\mathrm K$ và $T_2=297{,}15\,\mathrm K$. Với đẳng tích, công bằng $0$; hai công đẳng nhiệt là
+\[A_{AB}=nRT_1\ln\frac{V_B}{V_A},\qquad A_{CD}=-nRT_2\ln\frac{V_B}{V_A}.\]
+Tổng công một chu trình là $A=A_{AB}+A_{CD}$; công suất bằng số chu trình mỗi giây nhân công mỗi chu trình. Nếu không có bộ hồi nhiệt, khí nhận nhiệt bên ngoài ở đoạn nở đẳng nhiệt $AB$ và đoạn nung đẳng tích $DA$:
+\[Q_{\rm nhận}=nRT_1\ln(V_B/V_A)+nC_V(T_1-T_2),\quad C_V=3R/2.\]
+Dùng $\eta=A/Q_{\rm nhận}$ và thay số:\par\medskip
+
+\[\boxed{A=nR(T_1-T_2)\ln(1{,}5)\approx1{,}94\,\mathrm J},\quad
+\boxed{P=0{,}7A\approx1{,}36\,\mathrm W}.\]
+\[Q_{\rm nhận}=nR T_1\ln(1{,}5)+\tfrac32nR(T_1-T_2)
+\approx\boxed{17{,}2\,\mathrm J}.\]
+\[\boxed{\eta=A/Q_{\rm nhận}\approx11{,}3\%}\quad\text{(không có bộ hồi nhiệt lí tưởng).}\]
+\note{Nếu có bộ hồi nhiệt lí tưởng thì định nghĩa nhiệt từ nguồn ngoài khác và hiệu suất là Carnot $1-T_2/T_1$; đề không cho bộ hồi nhiệt.}
+
+
+
+\bt{11.5$^{\ast}$}{Tính độ tăng Entropi trong quá trình biến đổi $1\,\mathrm{g}$ nước ở $0^\circ\mathrm{C}$ thành hơi nước ở $100^\circ\mathrm{C}$. Biết nhiệt hóa hơi của nước là $2{,}25\cdot10^6\,\mathrm{J/kg}$ và nhiệt dung riêng của nước là $4{,}18\cdot10^3\,\mathrm{J/(kg\cdot K)}$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Entropy là hàm trạng thái, nên chọn một quá trình thuận nghịch hai giai đoạn thuận tiện dù quá trình thực tế có thể khác. Đầu tiên đun nước lỏng từ $T_a=273{,}15\,\mathrm K$ lên $T_b=373{,}15\,\mathrm K$, nhiệt vi phân là $\delta Q=mc\,\mathrm dT$. Vì vậy
+\[\Delta S_1=\int_{T_a}^{T_b}\frac{mc\,\mathrm dT}{T}=mc\ln\frac{T_b}{T_a}.\]
+Tiếp đó hóa hơi ở nhiệt độ không đổi $T_b$, nhiệt lượng là $mL$, nên $\Delta S_2=mL/T_b$. Cộng hai độ tăng entropy, thay $m=0{,}001\,\mathrm{kg}$:\par\medskip
+
+\[\boxed{\Delta S=mc\ln\frac{373{,}15}{273{,}15}+\frac{mL}{373{,}15}\approx7{,}33\,\mathrm{J/K}}.\]
+
+
+
+\bt{11.6}{Tính độ biến thiên Entropi của một quá trình thuận nghịch khi biến đổi $6\,\mathrm{g}$ khí $\mathrm{H_2}$ từ thể tích $V_1=10\,\mathrm{l}$, áp suất $P_1=1{,}5\,\mathrm{atm}$ đến thể tích $V_2=60\,\mathrm{l}$ và áp suất $P_2=1\,\mathrm{atm}$.}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Hydro ở điều kiện thông thường được coi là khí hai nguyên tử lí tưởng, khối lượng mol $2\,\mathrm{g/mol}$ nên $n=6/2=3\,\mathrm{mol}$. Với khí lí tưởng có nhiệt dung mol không đổi, entropy biến thiên từ trạng thái 1 đến trạng thái 2 theo
+\[\Delta S=nC_V\ln\frac{T_2}{T_1}+nR\ln\frac{V_2}{V_1},\qquad C_V=\frac52R.\]
+Từ $pV=nRT$ suy ra tỉ số nhiệt độ mà không cần tính riêng $T_1,T_2$: $T_2/T_1=p_2V_2/(p_1V_1)=60/(1{,}5\times10)=4$. Thể tích tăng $V_2/V_1=6$. Thay vào biểu thức entropy và tính bằng logarit tự nhiên:\par\medskip
+
+\[\boxed{\Delta S=nC_V\ln\frac{T_2}{T_1}+nR\ln\frac{V_2}{V_1}}
+=3R\left(\frac52\ln4+\ln6\right)\approx\boxed{131{,}1\,\mathrm{J/K}}.\]
+
+
+
+\Needspace{11\baselineskip}\bt{11.7}{Một hệ gồm $n\,\mathrm{mol}$ khí lưỡng nguyên tử thực hiện một chu trình gồm các quá trình AB, BC, CD, DA như trong hình 3. Hãy tính công hệ sinh ra, nhiệt hệ nhận được và biến thiên nội năng của hệ trong từng quá trình theo các giá trị nhiệt độ $T_1$, $T_2$ và các giá trị Entropi $S_1$, $S_2$, $S_3$ của hệ.}
+\fig{11_7}{.36}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Với quá trình thuận nghịch biểu diễn trên giản đồ $T$--$S$, nhiệt trao đổi bằng diện tích có dấu dưới đường quá trình: $Q=\int T\,\mathrm dS$. Với khí lí tưởng hai nguyên tử, nội năng chỉ phụ thuộc nhiệt độ, $\Delta U=nC_V\Delta T$ với $C_V=5R/2$. Dùng nguyên lý I $A=Q-\Delta U$ cho từng đoạn.
+$AB$ và $CD$ đẳng nhiệt nên $\Delta U=0$; nhiệt bằng nhiệt độ nhân độ biến thiên entropy. $BC$ là đoạn thẳng trên giản đồ nên tích phân $T\,\mathrm dS$ bằng nhiệt độ trung bình $(T_1+T_2)/2$ nhân $S_3-S_2$; nội năng đổi theo $T_2-T_1$. $DA$ là đoạn đẳng entropy $\mathrm dS=0$ nên $Q=0$, toàn bộ độ tăng nội năng là công nhận từ bên ngoài. Viết các đại lượng cụ thể:\par\medskip
+
+\[\begin{aligned}
+Q_{AB}&=T_1(S_2-S_1),& \Delta U_{AB}&=0,\\
+Q_{BC}&=\tfrac12(T_1+T_2)(S_3-S_2),& \Delta U_{BC}&=\tfrac52nR(T_2-T_1),\\
+Q_{CD}&=T_2(S_1-S_3),& \Delta U_{CD}&=0,\\
+Q_{DA}&=0,&\Delta U_{DA}&=\tfrac52nR(T_1-T_2).
+\end{aligned}\]
+Cho từng chặng, \emph{không phải giải lại quá trình}: $\boxed{A_{ij}=Q_{ij}-\Delta U_{ij}}$.
+
+
+
+\Needspace{8\baselineskip}\bt{11.8}{Một hệ khí thực hiện chu trình như trong hình 4. Tính: (a) công sinh ra trong một chu trình; (b) nhiệt lượng hệ nhận từ nguồn nhiệt độ cao trong một chu trình; (c) hiệu suất của chu trình.}
+\fig{11_8}{.36}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Quan sát chu trình hình chữ nhật trên giản đồ $T$--$S$: $AB$ đẳng nhiệt ở $T_1$, $CD$ đẳng nhiệt ở $T_2$, hai cạnh đứng là các đoạn đẳng entropy nên không trao đổi nhiệt. Nhiệt thu ở cạnh trên:
+\[Q_1=\int_{S_1}^{S_2}T_1\,\mathrm dS=T_1(S_2-S_1).\]
+Nhiệt tỏa ở cạnh dưới có độ lớn $|Q_2|=T_2(S_2-S_1)$. Trong chu trình $\Delta U=0$, công sinh ra bằng $Q_1-|Q_2|$, tức diện tích hình chữ nhật. Chia công cho nhiệt nhận được hiệu suất:\par\medskip
+
+\[\boxed{A=(T_1-T_2)(S_2-S_1)},\quad
+\boxed{Q_1=T_1(S_2-S_1)},\quad
+\boxed{\eta=1-\frac{T_2}{T_1}}.\]
+
+
+
+\Needspace{8\baselineskip}\bt{11.9}{Quá trình biến đổi của một mol khí đa nguyên tử được trình bày trên giản đồ $TS$ như trên hình 5. Biết rằng nhiệt lượng hệ nhận trong quá trình AB gấp đôi nhiệt lượng hệ tỏa ra trong quá trình BC. Tính: (a) nhiệt lượng hệ trao đổi trong một chu trình; (b) công hệ nhận được trong quá trình BC.}
+\fig{11_9}{.34}
+
+\par\smallskip\noindent\textbf{Lời giải.}\enspace Đường $AB$ là đoạn đẳng nhiệt ở $T_1$ nên nhiệt khí nhận $Q_{AB}=T_1(S_2-S_1)$. Đoạn $CA$ có entropy không đổi nên $Q_{CA}=0$. Theo giả thiết, độ lớn nhiệt tỏa trong $BC$ bằng một nửa nhiệt nhận ở $AB$, tức $Q_{BC}=-Q_{AB}/2$.
+Nhiệt cả chu trình là tổng đại số ba đoạn; vì $\Delta U_{\rm chu\ trình}=0$ nên nó cũng bằng công cả chu trình. Ở riêng quá trình $BC$, nhiệt độ cuối thấp hơn đầu nên
+\[\Delta U_{BC}=nC_V(T_2-T_1).\]
+Theo nguyên lý I, công do khí sinh ra trong đoạn này là $A_{BC}=Q_{BC}-\Delta U_{BC}$. Nếu đề yêu cầu công \emph{tác dụng lên khí} thì lấy dấu đối của $A_{BC}$. Từ đó:\par\medskip
+
+\[Q_{AB}=T_1(S_2-S_1),\quad Q_{CA}=0,\quad Q_{BC}=-\tfrac12Q_{AB}.\]
+\[\boxed{Q_{\rm chu\ trình}=\frac{T_1}{2}(S_2-S_1)}.\]
+\[\boxed{A_{BC}=Q_{BC}-\Delta U_{BC}
+=-\frac{T_1}{2}(S_2-S_1)+nC_V(T_1-T_2)}.\]
+\note{$A_{BC}$ ở đây là công do khí thực hiện. Nếu hỏi \emph{công tác dụng lên khí}, lấy dấu đối của biểu thức này.}
+
+
+
+\par\bigskip
+\section*{Những chỗ cần đặc biệt chú ý khi đối chiếu bản cũ}
+\begin{enumerate}[leftmargin=*,nosep]
+\item \textbf{Bài 9.5:} Theo giản đồ và lời giải chi tiết: $Q_2=11p_iV_i$, $Q_3=9p_iV_i$; bản đề đã sửa trước đó đảo ngược hai kết quả.
+\item \textbf{Bài 4.10:} Phải thống nhất $M$ có tính khối lượng viên đạn hay không. Nếu $M$ chỉ là xe và súng (như phát biểu), khi viết bảo toàn động lượng ở cả hai thời điểm phải kể cả $m$.
+\item \textbf{Bài 3.8, 10.3, 11.6:} Kiểm tra thứ nguyên, dấu của gia tốc và kết quả số; ở 10.3 phép tính nhất quán cho khoảng $325\,\mathrm J$ thay vì $337\,\mathrm J$ ghi trong đề.
+\item \textbf{Bài 11.4:} Nhiệt nhận từ nguồn ngoài của chu trình Stirling phụ thuộc giả thiết có hồi nhiệt hay không; vì đề không nêu bộ hồi nhiệt, bản này trình bày trường hợp không hồi nhiệt.
+\end{enumerate}
+\vspace{1.3em}
+\begin{center}\small\color{muted}\rule{.28\linewidth}{.3pt}\\[.5em]
+\textit{Đề bài giữ theo bộ bài bắt buộc; các đáp số có lỗi rõ ràng đã được hiệu đính. Xem bảng soát lỗi đi kèm để biết chi tiết và những mục còn cần kiểm tra.}
+\end{center}
+\end{document}

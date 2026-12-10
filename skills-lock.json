@@ -1,0 +1,37 @@
+{
+  "skills": {
+    "k12-lesson-differentiation": {
+      "commit": "48a3b672c2a5ee785140c27695de97848a69fcf1",
+      "computedHash": "eb69ac4f3b0b9e70b359dd7828e924ccb815801d6f4cb065a7873de43dae11ca",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/k12-lesson-differentiation/SKILL.md",
+      "source": "anthropics/k12-teacher-skills",
+      "sourceType": "github"
+    },
+    "teach": {
+      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "computedHash": "e890d5ada762a45cace2d5027809195e20c9df8f8e64db86835d1b913706478b",
+      "installMode": "copy",
+      "skillPath": "skills/productivity/teach/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "tutor-setup": {
+      "commit": "397110c9fefbc6bd5444277686600aec28063c05",
+      "computedHash": "0fa6324164a4134a92e16629569c1c4143fa659e22ca1ac7c3fb90eeb409f74d",
+      "installMode": "copy",
+      "skillPath": "skills/tutor-setup/SKILL.md",
+      "source": "bevibing/tutor-skills",
+      "sourceType": "github"
+    },
+    "visual-explainer": {
+      "commit": "916b21212eac7ed002d00ef5dd12695099775521",
+      "computedHash": "356cfb7f457ae056c0298808708c7eb7d6219badda2ad67e1c0784173e47c39f",
+      "installMode": "copy",
+      "skillPath": "plugins/visual-explainer/SKILL.md",
+      "source": "nicobailon/visual-explainer",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

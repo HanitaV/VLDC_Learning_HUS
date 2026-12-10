@@ -1,0 +1,1468 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chương 06 — Trường hấp dẫn &amp; Định luật Kepler | Cơ – Nhiệt HUS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/course.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../assets/course.js"></script>
+</head>
+<body data-chapter="ch06">
+  <div class="mobile-topbar" id="mobile-topbar"></div>
+  <div class="course-shell">
+    <aside class="course-sidebar" id="course-sidebar"></aside>
+    <main class="course-main">
+      <!-- LY-THUYET-START -->
+      <section id="sec-ly-thuyet">
+        <p class="sec-label">Giải Câu Hỏi Lý Thuyết Đề Cương · Chương 6</p>
+        <h2>Bài giải tự luận mẫu 2 câu hỏi lý thuyết Chương 6</h2>
+        <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 6. Trường hấp dẫn và chuyển động trong trường xuyên tâm</strong> · 2 tiết lý thuyết / 1 tiết bài tập · gồm các mục: <a href="#lt-6-1">6.1</a>, <a href="#lt-6-1">6.2</a>, <a href="#lt-6-2">6.3</a>, <a href="#lt-6-2">6.4</a>.</p>
+        <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+        <article class="problem-card theory-card is-star" id="lt-6-1">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 6.1 ★</span><span>Định luật vạn vật hấp dẫn, trường hấp dẫn và thế năng hấp dẫn</span></h3>
+            <span class="chip info">Mục 6.1, 6.2</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>6.1.</strong> Định luật hấp dẫn vũ trụ</li><li><strong>6.2.</strong> Trường hấp dẫn. Thế năng trong trường hấp dẫn</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Phát biểu định luật vạn vật hấp dẫn. Định nghĩa cường độ trường hấp dẫn. Chứng minh trường hấp dẫn là trường thế và thiết lập biểu thức thế năng hấp dẫn.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-6-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-6-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-6-1" aria-expanded="false">▶ Xem thầy giảng (1:18:15)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=4695s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-6-1">
+            <ol class="sol-steps"><li>$F = G\frac{m_1m_2}{r^2}$, $G = 6,67\cdot 10^{-11}$ N·m²/kg².</li><li>$\vec{g} = \vec{F}/m = -G\frac{M}{r^2}\frac{\vec{r}}{r}$; $g(h) = g_0\frac{R^2}{(R+h)^2}$.</li><li>$A_{12} = \int -G\frac{Mm}{r^2}dr = -G\frac{Mm}{r_1} + G\frac{Mm}{r_2}$: chỉ phụ thuộc $r_1, r_2$.</li><li>$W_t = -G\frac{Mm}{r}$ (mốc ở vô cùng), luôn âm: hệ liên kết.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-6-1">
+            <ol class="sol-steps"><li><strong>Định luật vạn vật hấp dẫn (Newton):</strong> <em>Hai chất điểm khối lượng $m_1, m_2$ đặt cách nhau $r$ hút nhau bằng lực có phương là đường nối hai chất điểm, độ lớn tỉ lệ thuận với tích khối lượng và tỉ lệ nghịch với bình phương khoảng cách:</em> $F = G\frac{m_1m_2}{r^2}, \qquad G = 6{,}67\cdot 10^{-11}\ \text{N·m}^2/\text{kg}^2.$ Áp dụng được cho quả cầu đồng chất (coi khối lượng tập trung ở tâm).</li>
+<li><strong>Trường hấp dẫn:</strong> mỗi vật tạo ra quanh nó trường hấp dẫn. Cường độ trường: $\vec{g} = \dfrac{\vec{F}}{m} = -G\dfrac{M}{r^2}\dfrac{\vec{r}}{r}$ (hướng vào tâm). Ở độ cao $h$: $g = G\dfrac{M}{(R + h)^2} = g_0\dfrac{R^2}{(R+h)^2}$ với $g_0 = GM/R^2$.</li>
+<li><strong>Chứng minh là trường thế:</strong> dịch chuyển $m$ từ (1) đến (2) theo đường bất kỳ. Chỉ thành phần dịch chuyển theo phương bán kính $dr$ có đóng góp: $dA = -G\dfrac{Mm}{r^2}dr$. $A_{12} = \int_{r_1}^{r_2}-G\frac{Mm}{r^2}dr = \left(-G\frac{Mm}{r_1}\right) - \left(-G\frac{Mm}{r_2}\right).$ Công chỉ phụ thuộc $r_1, r_2$, không phụ thuộc đường đi → trường hấp dẫn là trường thế.</li>
+<li><strong>Thế năng:</strong> so với $A_{12} = W_{t1} - W_{t2}$, suy ra $W_t(r) = -G\dfrac{Mm}{r} + C$. Chọn mốc thế năng bằng 0 ở vô cùng ($r \to \infty$) thì $C = 0$: $W_t = -G\frac{Mm}{r}.$</li>
+<li><strong>Ý nghĩa dấu trừ:</strong> thế năng luôn âm và tăng dần về 0 khi ra xa: muốn đưa vật ra vô cùng phải tốn công. Gần mặt đất ($h \ll R$): $W_t(R+h) - W_t(R) \approx mg_0h$ → trở về công thức $mgh$ quen thuộc.</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-6-1" data-vid="v09" data-sec="4695" data-label="Câu LT 6.1 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+        </article>
+        <article class="problem-card theory-card is-star" id="lt-6-2">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 6.2 ★</span><span>Ba định luật Kepler và vận tốc vũ trụ</span></h3>
+            <span class="chip info">Mục 6.3, 6.4</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>6.3.</strong> Chuyển động trong trường xuyên tâm. Các định luật Kepler</li><li><strong>6.4.</strong> Các vận tốc vũ trụ cấp một và cấp hai</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Phát biểu ba định luật Kepler (chứng minh định luật II và III cho quỹ đạo tròn). Thiết lập vận tốc vũ trụ cấp I và cấp II.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-6-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-6-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-6-2" aria-expanded="false">▶ Xem thầy giảng (1:38:20)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=5900s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-6-2">
+            <ol class="sol-steps"><li>I: quỹ đạo elip, Mặt Trời ở tiêu điểm. II: diện tích quét đều. III: $T^2/a^3 = $ const.</li><li>II: lực xuyên tâm → $\vec{L}$ bảo toàn → $dS/dt = L/(2m) = $ const.</li><li>III: $G\frac{Mm}{r^2} = m\frac{4\pi^2}{T^2}r$ → $\frac{T^2}{r^3} = \frac{4\pi^2}{GM}$.</li><li>$v_I = \sqrt{g_0R} \approx 7,9$ km/s; $v_{II} = \sqrt{2g_0R} \approx 11,2$ km/s.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-6-2">
+            <ol class="sol-steps"><li><strong>Ba định luật Kepler:</strong> (I) Các hành tinh chuyển động trên quỹ đạo elip mà Mặt Trời nằm ở một tiêu điểm. (II) Đoạn thẳng nối Mặt Trời – hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau. (III) Bình phương chu kỳ quay tỉ lệ với lập phương bán trục lớn: $\dfrac{T^2}{a^3} = \dfrac{4\pi^2}{GM} = $ const cho mọi hành tinh.</li>
+<li><strong>Chứng minh ĐL II:</strong> lực hấp dẫn là lực xuyên tâm (luôn hướng về Mặt Trời) nên mômen đối với Mặt Trời bằng 0 → $\vec{L} = m[\vec{r}\times\vec{v}]$ bảo toàn. Diện tích quét trong $dt$: $dS = \frac{1}{2}|[\vec{r}\times d\vec{r}]|$, nên $\frac{dS}{dt} = \frac{1}{2}|[\vec{r}\times\vec{v}]| = \frac{L}{2m} = \text{const}.$ Hệ quả: hành tinh đi nhanh ở cận điểm, chậm ở viễn điểm.</li>
+<li><strong>Chứng minh ĐL III (quỹ đạo tròn bán kính $r$):</strong> lực hấp dẫn đóng vai trò lực hướng tâm: $G\frac{Mm}{r^2} = m\omega^2 r = m\frac{4\pi^2}{T^2}r \;\Rightarrow\; \frac{T^2}{r^3} = \frac{4\pi^2}{GM}.$ Với elip thay $r$ bằng bán trục lớn $a = \frac{r_{\min} + r_{\max}}{2}$ (Bài 6.4*).</li>
+<li><strong>Vận tốc vũ trụ cấp I</strong> (vệ tinh bay tròn sát mặt đất): $G\dfrac{Mm}{R^2} = \dfrac{mv_I^2}{R} \Rightarrow v_I = \sqrt{\dfrac{GM}{R}} = \sqrt{g_0R} \approx \sqrt{9{,}8\cdot 6{,}37\cdot 10^6} \approx 7{,}9$ km/s.</li>
+<li><strong>Vận tốc vũ trụ cấp II</strong> (thoát khỏi Trái Đất, ra vô cùng với vận tốc 0): bảo toàn cơ năng $\frac{1}{2}mv_{II}^2 - G\frac{Mm}{R} = 0 + 0 \Rightarrow v_{II} = \sqrt{\dfrac{2GM}{R}} = \sqrt{2}\,v_I \approx 11{,}2$ km/s. (Cấp III ≈ 16,7 km/s để thoát khỏi hệ Mặt Trời.)</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-6-2" data-vid="v09" data-sec="5900" data-label="Câu LT 6.2 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+        </article>
+      </section>
+      <!-- LY-THUYET-END -->
+
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS (YOUTUBE + OFFLINE MKV)
+           ================================================================ -->
+      <section id="sec-video">
+        <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
+        <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
+        <p>Trong nửa sau <strong>Buổi 09 (29/11/2021)</strong> (ngay sau phần thi Giữa kỳ Cơ – Nhiệt), ThS. Phạm Thế An vừa tóm tắt trọn vẹn hệ thống công thức Trường hấp dẫn – 3 định luật Kepler – 3 vận tốc vũ trụ, vừa chữa trực tiếp cả 3 bài sao bắt buộc <code>6.1*</code>, <code>6.3*</code>, <code>6.4*</code>:</p>
+
+        <div class="video-theater" data-default-vid="v09" data-default-sec="4695" data-default-label="Buổi 09 (29/11/2021) — Lý thuyết & Bài tập Chương 6: Trường hấp dẫn">
+          <div data-theater-mount></div>
+          <div class="video-playlist-wrap">
+
+            <div class="video-session-box">
+              <h4>Tóm Tắt Lý Thuyết Chương 6 & Đề Giữa Kỳ</h4>
+              <div class="video-session-meta">Buổi 09 · 29/11/2021 · YouTube ID: Furxdw0r_L4</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v09" data-seek-sec="740" data-seek-label="Đề Kiểm tra Giữa kỳ Cơ – Nhiệt"><span class="ts-time">▶ 12:20</span><span>Đề Kiểm tra Giữa kỳ Cơ – Nhiệt</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v09" data-seek-sec="4695" data-seek-label="ĐL Vạn vật hấp dẫn & Thế năng hấp dẫn"><span class="ts-time">▶ 1:18:15</span><span>ĐL Vạn vật hấp dẫn & Thế năng hấp dẫn</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v09" data-seek-sec="5900" data-seek-label="Ba định luật Kepler (T² ∝ a³)"><span class="ts-time">▶ 1:38:20</span><span>Ba định luật Kepler (T² ∝ a³)</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v09" data-seek-sec="6500" data-seek-label="Vận tốc vũ trụ cấp I, II, III"><span class="ts-time">▶ 1:48:20</span><span>Vận tốc vũ trụ cấp I, II, III</span></button>
+              </div>
+            </div>
+
+            <div class="video-session-box">
+              <h4>Video Chữa Bài Tập Chương 6 (ThS. Phạm Thế An)</h4>
+              <div class="video-session-meta">Cuối Buổi 09 · 29/11/2021 · YouTube ID: Furxdw0r_L4</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v09" data-seek-sec="7560" data-seek-label="Bài 6.1* — Tích phân thanh dài hút quả cầu"><span class="ts-time">▶ 2:06:00</span><span>Bài 6.1* — Tích phân thanh dài hút quả cầu</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v09" data-seek-sec="8160" data-seek-label="Bài 6.3* — Điểm cân bằng Trái Đất – Mặt Trăng"><span class="ts-time">▶ 2:16:00</span><span>Bài 6.3* — Điểm cân bằng Trái Đất – Mặt Trăng</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v09" data-seek-sec="8985" data-seek-label="Bài 6.4* — Chu kỳ hành tinh elip (Kepler III)"><span class="ts-time">▶ 2:29:45</span><span>Bài 6.4* — Chu kỳ hành tinh elip (Kepler III)</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ==================== HEADER ==================== -->
+      <header class="lesson-header">
+        <p class="eyebrow">Phần I · Cơ Học · Chương 06 (Đề cương 6.1 – 6.4)</p>
+        <h1>Cùng một lực làm quả táo rơi cũng giữ các hành tinh quay theo elip quanh Mặt Trời</h1>
+        <p class="lead">
+          Chương này nối cơ học mặt đất với cơ học thiên thể chỉ bằng một quy luật lực nghịch đảo bình phương khoảng cách. Nắm chắc khi nào được gom vật thành chất điểm, vì sao thế năng hấp dẫn mang dấu âm, và hình học trục lớn elip $2a = r + R$, bạn sẽ giải trọn bộ bài tập bắt buộc từ thanh dài, quả cầu khoét lỗ đến chu kỳ hành tinh.
+        </p>
+        <div class="meta-strip">
+          <span class="chip info">Đề cương: 6.1 → 6.4</span>
+          <span class="chip star">4/4 Bài tập bắt buộc (6.1* – 6.4*)</span>
+          <span class="chip ok">1 Mô phỏng Kepler trực tiếp</span>
+          <span class="chip warn">Vá gốc tích phân &amp; khoét lỗ 3D</span>
+        </div>
+      </header>
+
+      <!-- ==================== IN-PAGE TOC ==================== -->
+      <nav class="page-toc" aria-label="Mục lục chương 6">
+        <a href="#sec-6-1">6.1 Định luật hấp dẫn vũ trụ</a>
+        <a href="#sec-6-2">6.2 Trường &amp; Thế năng hấp dẫn</a>
+        <a href="#sec-6-3">6.3 Ba định luật Kepler</a>
+        <a href="#sec-6-sim">Mô phỏng Elip Kepler</a>
+        <a href="#sec-6-4">6.4 Vận tốc vũ trụ I &amp; II</a>
+        <a href="#sec-6-problems">Bài tập bắt buộc (6.1* – 6.4*)</a>
+        <a href="#sec-6-quiz">Trắc nghiệm củng cố</a>
+          <a href="#sec-ly-thuyet">Giải câu hỏi lý thuyết</a>
+          <a href="#sec-video">Video Bài Giảng &amp; Chữa BT</a>
+          <a href="#sec-study-guide">Mẹo nhớ &amp; Câu tủ lý thuyết</a>
+      </nav>
+
+      <!-- ==================== 6.1 GRAVITATION LAW ==================== -->
+      <section id="sec-6-1">
+        <p class="sec-label">Mục 6.1 · Lực tương tác cơ bản</p>
+        <h2>Định luật vạn vật hấp dẫn chỉ áp dụng trực tiếp cho chất điểm và quả cầu đồng chất</h2>
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 820 280" role="img" aria-label="So sánh lực hấp dẫn giữa hai quả cầu đồng chất và giữa thanh dài với chất điểm">
+              <defs>
+                <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent)"/>
+                </marker>
+                <marker id="arr-bp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--blueprint)"/>
+                </marker>
+                <marker id="arr-dim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                  <path d="M 0 2 L 10 5 L 0 8 z" fill="var(--text-dim)"/>
+                </marker>
+              </defs>
+
+              <!-- Left Panel: Two Homogeneous Spheres -->
+              <g data-ref="sphere-case">
+                <rect x="16" y="16" width="376" height="248" rx="6" fill="var(--surface)" stroke="var(--border-bright)"/>
+                <text x="32" y="42" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--ok)">TRƯỜNG HỢP 1: QUẢ CẦU ĐỒNG CHẤT (ĐƯỢC GOM VỀ TÂM)</text>
+
+                <circle cx="105" cy="135" r="46" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+                <circle cx="105" cy="135" r="4" fill="var(--blueprint)"/>
+                <text x="92" y="122" font-family="var(--font-serif)" font-size="15" font-weight="700" fill="var(--text)">M₁</text>
+                <text x="97" y="156" font-family="var(--font-mono)" font-size="12" fill="var(--text-dim)">O₁</text>
+
+                <circle cx="305" cy="135" r="28" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="2"/>
+                <circle cx="305" cy="135" r="4" fill="var(--accent)"/>
+                <text x="294" y="124" font-family="var(--font-serif)" font-size="15" font-weight="700" fill="var(--text)">M₂</text>
+                <text x="298" y="154" font-family="var(--font-mono)" font-size="12" fill="var(--text-dim)">O₂</text>
+
+                <!-- Force vectors -->
+                <line x1="109" y1="135" x2="178" y2="135" stroke="var(--accent)" stroke-width="2.4" marker-end="url(#arr-acc)"/>
+                <text x="135" y="125" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">F₁₂</text>
+
+                <line x1="301" y1="135" x2="232" y2="135" stroke="var(--accent)" stroke-width="2.4" marker-end="url(#arr-acc)"/>
+                <text x="242" y="125" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">F₂₁ = -F₁₂</text>
+
+                <!-- Dimension line r -->
+                <line x1="105" y1="185" x2="105" y2="215" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+                <line x1="305" y1="167" x2="305" y2="215" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+                <line x1="110" y1="208" x2="300" y2="208" stroke="var(--text-dim)" stroke-width="1.3" marker-start="url(#arr-dim)" marker-end="url(#arr-dim)"/>
+                <text x="155" y="226" font-family="var(--font-mono)" font-size="12" fill="var(--text)">r = O₁O₂ (tâm tới tâm)</text>
+                <text x="32" y="250" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">F = G·M₁M₂ / r² đúng tuyệt đối khi r ≥ R₁ + R₂</text>
+              </g>
+
+              <!-- Right Panel: Extended Rod (Cannot Collapse to Center) -->
+              <g data-ref="rod-case">
+                <rect x="412" y="16" width="392" height="248" rx="6" fill="var(--surface)" stroke="var(--border-bright)"/>
+                <text x="428" y="42" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--risk)">TRƯỜNG HỢP 2: VẬT DÀI Ở GẦN (PHẢI CHIA LÁT dm)</text>
+
+                <!-- Axis Ox -->
+                <line x1="435" y1="135" x2="785" y2="135" stroke="var(--border-bright)" stroke-width="1.4" marker-end="url(#arr-dim)"/>
+                <text x="776" y="152" font-family="var(--font-mono)" font-size="12" fill="var(--text-dim)">x</text>
+
+                <!-- Point mass m2 at origin O -->
+                <circle cx="458" cy="135" r="10" fill="var(--accent)" stroke="var(--surface-elevated)" stroke-width="2"/>
+                <text x="448" y="116" font-family="var(--font-serif)" font-size="15" font-weight="700" fill="var(--text)">m₂</text>
+                <text x="444" y="160" font-family="var(--font-mono)" font-size="11" fill="var(--text-dim)">x = 0</text>
+
+                <!-- Force dF on m2 -->
+                <line x1="468" y1="135" x2="518" y2="135" stroke="var(--accent)" stroke-width="2.2" marker-end="url(#arr-acc)"/>
+                <text x="482" y="124" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">dF</text>
+
+                <!-- Rod of length L, mass m1 -->
+                <rect x="556" y="121" width="192" height="28" rx="3" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+                <!-- Slice dm of width dx -->
+                <rect x="632" y="121" width="18" height="28" fill="var(--accent)" opacity="0.85"/>
+                <text x="615" y="108" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">dm = (m₁/L)dx</text>
+                <text x="634" y="165" font-family="var(--font-mono)" font-size="11" fill="var(--accent)">dx</text>
+
+                <!-- Dimensions a, x, a+L -->
+                <line x1="556" y1="150" x2="556" y2="215" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+                <line x1="641" y1="150" x2="641" y2="188" stroke="var(--accent)" stroke-dasharray="3 3"/>
+                <line x1="748" y1="150" x2="748" y2="215" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+
+                <line x1="462" y1="184" x2="637" y2="184" stroke="var(--blueprint)" stroke-width="1.3" marker-start="url(#arr-bp)" marker-end="url(#arr-bp)"/>
+                <text x="542" y="179" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">x</text>
+
+                <line x1="462" y1="208" x2="552" y2="208" stroke="var(--text-dim)" stroke-width="1.2" marker-start="url(#arr-dim)" marker-end="url(#arr-dim)"/>
+                <text x="503" y="223" font-family="var(--font-mono)" font-size="12" fill="var(--text)">a</text>
+
+                <line x1="560" y1="208" x2="744" y2="208" stroke="var(--text-dim)" stroke-width="1.2" marker-start="url(#arr-dim)" marker-end="url(#arr-dim)"/>
+                <text x="646" y="223" font-family="var(--font-mono)" font-size="12" fill="var(--text)">L</text>
+
+                <text x="428" y="250" font-family="var(--font-sans)" font-size="12" fill="var(--risk)">Cấm gom m₁ vào trung điểm a + L/2 vì 1/x² phi tuyến!</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 6.1</span>
+            Hai quả cầu đồng chất hút nhau y hệt hai chất điểm đặt tại tâm, nhưng thanh dài ở gần bắt buộc phải cắt thành vô số lát vi phân $dm$ rồi lấy tích phân.
+          </figcaption>
+        </figure>
+
+        <p>
+          Năm 1687, Isaac Newton phát hiện mọi vật có khối lượng trong vũ trụ đều hút nhau. Với hai <strong>chất điểm</strong> khối lượng $m_1, m_2$ đặt cách nhau khoảng cách $r$, lực hấp dẫn giữa chúng hướng dọc đường nối hai vật và có độ lớn:
+        </p>
+
+        $$F = G \frac{m_1 m_2}{r^2}, \qquad \vec{F}_{12} = -G \frac{m_1 m_2}{r^2}\,\frac{\vec{r}_{12}}{r}$$
+
+        <p>
+          Trong đó $G = 6,674 \cdot 10^{-11}\text{ N}\cdot\text{m}^2/\text{kg}^2$ là hằng số hấp dẫn vũ trụ, còn dấu trừ trong biểu thức vectơ nói rằng vật $1$ hút vật $2$ ngược chiều vectơ vị trí $\vec{r}_{12}$ (từ $1$ sang $2$).
+        </p>
+
+        <div class="kpi-strip">
+          <div class="kpi-item">
+            <span class="kpi-label">Hằng số hấp dẫn G</span>
+            <span class="kpi-val">6,674·10⁻¹¹</span>
+            <span class="kpi-note">Đơn vị SI: $\text{N}\cdot\text{m}^2/\text{kg}^2$</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Bán kính Trái Đất R</span>
+            <span class="kpi-val">6 370 km</span>
+            <span class="kpi-note">Xấp xỉ $6,37 \cdot 10^6\text{ m}$</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Khối lượng Trái Đất M</span>
+            <span class="kpi-val">5,97·10²⁴ kg</span>
+            <span class="kpi-note">Thỏa mãn $GM = g_0 R^2$</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Mẹo đổi biến khử G</span>
+            <span class="kpi-val">GM = g₀R²</span>
+            <span class="kpi-note">Với $g_0 \approx 9,81\text{ m/s}^2$ tại mặt đất</span>
+          </div>
+        </div>
+
+        <p>
+          Khi làm bài tập, bạn chỉ được phép dùng thẳng công thức $F = G\frac{m_1 m_2}{r^2}$ trong hai tình huống: kích thước vật rất nhỏ so với khoảng cách $r$, hoặc <span class="ve-ref" data-ref="sphere-case">hai quả cầu đồng chất</span> (khi đó khoảng cách $r$ tính từ <strong>tâm tới tâm</strong>). Ngược lại, nếu gặp <span class="ve-ref" data-ref="rod-case">thanh dài đặt gần quả cầu</span>, đầu gần của thanh hút mạnh hơn rất nhiều so với sự giảm lực ở đầu xa nên không được gom khối lượng vào trung điểm thanh.
+        </p>
+
+        <!-- MATH BRIDGE CALLOUT -->
+        <div class="callout math-bridge">
+          <div class="callout-head">
+            <span class="chip info">Vá Gốc Toán</span>
+            Hai vũ khí giải gọn Bài 6.1* và Bài 6.2 cho người quên giải tích &amp; hình không gian
+          </div>
+          <p>
+            <strong>1. Kỹ thuật cắt lát thanh dài và tích phân $\int \frac{dx}{x^2}$ (dùng cho Bài 6.1*):</strong>
+            Một thanh đồng chất dài $L$, nặng $m_1$ có mật độ khối lượng dài là $\lambda = \frac{m_1}{L}$ ($\text{kg/m}$). Một lát cắt cực mỏng dài $dx$ cách chất điểm $m_2$ một đoạn $x$ sẽ có khối lượng $dm = \frac{m_1}{L}dx$. Khi cộng toàn bộ các lát từ đầu gần $x = a$ đến đầu xa $x = a + L$, bạn chỉ cần nhớ đúng một nguyên hàm cơ bản:
+          </p>
+          $$\int_{a}^{a+L} \frac{dx}{x^2} = \int_{a}^{a+L} x^{-2}\,dx = \left[-\frac{1}{x}\right]_{a}^{a+L} = \frac{1}{a} - \frac{1}{a+L} = \frac{L}{a(a+L)}$$
+          <p>
+            <strong>2. Bẫy số mũ không gian 3 chiều khi khoét lỗ hình cầu (dùng cho Bài 6.2):</strong>
+            Ở Chương 5, đĩa tròn là vật phẳng 2 chiều nên diện tích tỷ lệ với $R^2$ (khoét lỗ bán kính $R/2$ mất $1/4$ khối lượng). Nhưng ở Chương 6, quả cầu đặc là vật <strong>3 chiều</strong> có thể tích $V = \frac{4}{3}\pi R^3 \propto R^3$. Do đó, lỗ cầu bán kính $r = \frac{R}{2}$ chỉ chiếm khối lượng:
+          </p>
+          $$M_{\text{lỗ}} = M\left(\frac{r}{R}\right)^3 = M\left(\frac{1}{2}\right)^3 = \frac{M}{8} \quad \text{(chứ tuyệt đối không phải } \frac{M}{4}\text{!)}$$
+        </div>
+      </section>
+
+      <!-- ==================== 6.2 GRAVITATIONAL FIELD & POTENTIAL ENERGY ==================== -->
+      <section id="sec-6-2">
+        <p class="sec-label">Mục 6.2 · Trường xuyên tâm &amp; Giếng thế năng</p>
+        <h2>Thế năng hấp dẫn mang dấu âm vì mốc $0$ đặt ở vô cực và vật đang bị giam trong giếng lực hút</h2>
+
+        <p>
+          Xung quanh bất kỳ khối lượng $M$ nào cũng tồn tại một <strong>trường hấp dẫn</strong>. Tại điểm cách tâm quả cầu $M$ một khoảng $r$ ($r \ge R$), trường này tác dụng lên vật thử $m$ lực $\vec{F} = m\vec{g}$. Đại lượng đặc trưng cho độ mạnh của trường tại điểm đó là <strong>cường độ trường hấp dẫn</strong> (chính là gia tốc rơi tự do $\vec{g}$):
+        </p>
+
+        $$\vec{g}(r) = \frac{\vec{F}}{m} = -G\frac{M}{r^2}\,\frac{\vec{r}}{r}, \qquad g(r) = \frac{GM}{r^2} = g_0\left(\frac{R}{r}\right)^2$$
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 820 300" role="img" aria-label="Đồ thị giếng thế năng hấp dẫn âm theo khoảng cách r">
+              <!-- Axes -->
+              <line x1="110" y1="64" x2="770" y2="64" stroke="var(--text)" stroke-width="1.8" marker-end="url(#arr-dim)"/>
+              <line x1="110" y1="30" x2="110" y2="270" stroke="var(--text)" stroke-width="1.8"/>
+
+              <text x="752" y="50" font-family="var(--font-mono)" font-size="13" font-weight="600" fill="var(--text)">r → ∞</text>
+              <text x="26" y="68" font-family="var(--font-mono)" font-size="13" font-weight="600" fill="var(--ok)">Wt(∞) = 0</text>
+              <text x="34" y="264" font-family="var(--font-mono)" font-size="12" fill="var(--text-dim)">Wt(r)</text>
+
+              <!-- Planet surface R boundary -->
+              <g data-ref="well-floor">
+                <rect x="110" y="64" width="90" height="196" fill="var(--surface)" opacity="0.8"/>
+                <circle cx="110" cy="64" r="24" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+                <text x="101" y="69" font-family="var(--font-serif)" font-size="13" font-weight="700" fill="var(--blueprint)">M</text>
+                <line x1="200" y1="54" x2="200" y2="255" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <text x="184" y="48" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">r = R</text>
+              </g>
+
+              <!-- Potential Curve Wt = -GMm/r -->
+              <path d="M 200 244 Q 250 155, 340 112 T 560 79 T 755 69" fill="none" stroke="var(--accent)" stroke-width="3"/>
+
+              <!-- Depth arrow at r = R -->
+              <g data-ref="well-depth">
+                <line x1="200" y1="244" x2="110" y2="244" stroke="var(--accent)" stroke-dasharray="3 3"/>
+                <text x="16" y="248" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">-GMm/R</text>
+                <circle cx="200" cy="244" r="5" fill="var(--accent)"/>
+
+                <!-- Energy needed to escape -->
+                <line x1="226" y1="242" x2="226" y2="68" stroke="var(--ok)" stroke-width="2.2" marker-end="url(#arr-bp)"/>
+                <rect x="238" y="132" width="238" height="54" rx="5" fill="var(--surface-elevated)" stroke="var(--ok)"/>
+                <text x="248" y="153" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--ok)">Bơm động năng ≥ +GMm/R</text>
+                <text x="248" y="173" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">để leo lên miệng giếng Wt = 0</text>
+              </g>
+
+              <!-- Falling inward annotation -->
+              <g data-ref="well-fall">
+                <circle cx="520" cy="82" r="5" fill="var(--blueprint)"/>
+                <path d="M 510 92 Q 430 104, 360 124" fill="none" stroke="var(--blueprint)" stroke-width="2" marker-end="url(#arr-bp)"/>
+                <text x="480" y="118" font-family="var(--font-sans)" font-size="12" fill="var(--blueprint)">Rơi lại gần M: lực hút sinh công dương</text>
+                <text x="480" y="136" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">→ thế năng giảm sâu hơn dưới 0 (càng âm)</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 6.2</span>
+            Miệng giếng ở xa vô cùng có mức thế năng bằng $0$; càng lại gần hành tinh $M$, vật càng tụt sâu xuống vùng thế năng âm $W_t(r) = -G\frac{Mm}{r}$.
+          </figcaption>
+        </figure>
+
+        <p>
+          Vì lực hấp dẫn luôn hướng vào tâm cố định và chỉ phụ thuộc khoảng cách $r$, nó là một <strong>lực thế</strong> (trường lực bảo toàn). Công của lực hấp dẫn khi vật $m$ dịch chuyển từ $r_1$ đến $r_2$ bằng độ giảm thế năng:
+        </p>
+
+        $$A_{12} = \int_{r_1}^{r_2} \left(-G\frac{Mm}{r^2}\right)dr = G\frac{Mm}{r_2} - G\frac{Mm}{r_1} = W_t(r_1) - W_t(r_2)$$
+
+        <p>
+          Nếu chọn mốc thế năng ở xa vô cùng ($W_t(\infty) = 0$, nơi lực hút tắt hẳn), biểu thức <strong>thế năng hấp dẫn</strong> của hệ hai chất điểm cách nhau $r$ là:
+        </p>
+
+        $$W_t(r) = -G\frac{Mm}{r}$$
+
+        <div class="callout key-insight">
+          <div class="callout-head">
+            <span class="chip ok">Hiểu Bản Chất</span>
+            Vì sao thế năng hấp dẫn bắt buộc có dấu trừ phía trước?
+          </div>
+          <p>
+            Hãy tưởng tượng mốc $W_t(\infty) = 0$ như mặt đất phẳng trên miệng một cái giếng. Khi <span class="ve-ref" data-ref="well-fall">vật rơi từ xa lại gần Trái Đất</span>, lực hút tự kéo vật đi (sinh công dương làm vật bay nhanh lên), nên thế năng của vật phải <strong>giảm đi</strong>. Giảm từ $0$ xuống thì chắc chắn phải mang giá trị <strong>âm</strong>! Đứng ở <span class="ve-ref" data-ref="well-floor">mặt đất ($r = R$)</span>, bạn đang ở đáy giếng có mức năng lượng $-G\frac{Mm}{R}$; muốn thoát hoàn toàn ra không gian tự do ($E \ge 0$), bạn phải <span class="ve-ref" data-ref="well-depth">bù vào một động năng dương</span> tối thiểu bằng $+G\frac{Mm}{R}$.
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================== 6.3 KEPLER'S THREE LAWS ==================== -->
+      <section id="sec-6-3">
+        <p class="sec-label">Mục 6.3 · Chuyển động trong trường xuyên tâm</p>
+        <h2>Ba định luật Kepler gói gọn hình dạng quỹ đạo, tốc độ quét diện tích và chu kỳ năm của mọi hành tinh</h2>
+
+        <p>
+          Khi hành tinh khối lượng $m$ chuyển động quanh Mặt Trời khối lượng $M$, lực hấp dẫn $\vec{F}$ luôn đi xuyên qua tâm Mặt Trời nên cánh tay đòn bằng $0$. Mômen lực $\vec{M} = \vec{r} \times \vec{F} = \vec{0}$ dẫn tới <strong>mômen động lượng $\vec{L} = \vec{r} \times m\vec{v}$ bảo toàn cả hướng lẫn độ lớn</strong>: quỹ đạo hành tinh bị khóa chặt trong một mặt phẳng cố định. Từ kho số liệu quan sát của Tycho Brahe, Johannes Kepler đã đúc kết ba định luật kinh điển:
+        </p>
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 820 350" role="img" aria-label="Quỹ đạo elip Kepler với Mặt Trời tại tiêu điểm, cận điểm r, viễn điểm R và định luật diện tích">
+              <!-- Major and minor axes -->
+              <line x1="70" y1="165" x2="750" y2="165" stroke="var(--border-bright)" stroke-width="1.3" stroke-dasharray="5 4"/>
+              <line x1="410" y1="35" x2="410" y2="295" stroke="var(--border-bright)" stroke-width="1.3" stroke-dasharray="5 4"/>
+
+              <!-- Swept Area 1 (near Perihelion: fat & short arc) -->
+              <path data-ref="kepler-area" d="M 250 165 L 140 165 A 270 122 0 0 1 178 102 Z" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="1.2"/>
+              <text x="172" y="148" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">ΔS₁</text>
+
+              <!-- Swept Area 2 (near Aphelion: long & narrow wedge) -->
+              <path data-ref="kepler-area" d="M 250 165 L 672 135 A 270 122 0 0 1 672 195 Z" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.2"/>
+              <text x="530" y="169" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">ΔS₂ = ΔS₁ (cùng Δt)</text>
+
+              <!-- Ellipse Orbit (center at 410,165; a=270, b=122; c=160 -> Focus S at 250,165) -->
+              <ellipse cx="410" cy="165" rx="270" ry="122" fill="none" stroke="var(--text)" stroke-width="2.2"/>
+
+              <!-- Center O and Empty Focus S' -->
+              <circle cx="410" cy="165" r="3.5" fill="var(--text-dim)"/>
+              <text x="416" y="156" font-family="var(--font-mono)" font-size="12" fill="var(--text-dim)">O (tâm elip)</text>
+              <circle cx="570" cy="165" r="3.5" fill="var(--text-muted)"/>
+              <text x="562" y="184" font-family="var(--font-mono)" font-size="11" fill="var(--text-muted)">S' (tiêu điểm trống)</text>
+
+              <!-- Sun at Focus S -->
+              <g data-ref="kepler-sun">
+                <circle cx="250" cy="165" r="18" fill="var(--warn-dim)" stroke="var(--warn)" stroke-width="2.5"/>
+                <circle cx="250" cy="165" r="8" fill="var(--accent)"/>
+                <text x="220" y="202" font-family="var(--font-serif)" font-size="14" font-weight="700" fill="var(--text)">Mặt Trời S (M)</text>
+              </g>
+
+              <!-- Perihelion P (x=140, y=165) & vmax -->
+              <g data-ref="kepler-peri">
+                <circle cx="140" cy="165" r="7" fill="var(--accent)"/>
+                <line x1="140" y1="165" x2="140" y2="82" stroke="var(--accent)" stroke-width="2.6" marker-end="url(#arr-acc)"/>
+                <text x="82" y="96" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">v_max</text>
+                <text x="64" y="170" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Cận điểm P</text>
+              </g>
+
+              <!-- Aphelion A (x=680, y=165) & vmin -->
+              <g data-ref="kepler-aphe">
+                <circle cx="680" cy="165" r="7" fill="var(--blueprint)"/>
+                <line x1="680" y1="165" x2="680" y2="205" stroke="var(--blueprint)" stroke-width="2.4" marker-end="url(#arr-bp)"/>
+                <text x="692" y="204" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">v_min</text>
+                <text x="692" y="168" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Viễn điểm A</text>
+              </g>
+
+              <!-- Dimension lines for r, R, and 2a = r + R -->
+              <g data-ref="kepler-axis">
+                <line x1="140" y1="175" x2="140" y2="328" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+                <line x1="250" y1="208" x2="250" y2="302" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+                <line x1="680" y1="175" x2="680" y2="328" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+
+                <!-- r (perihelion distance) -->
+                <line x1="144" y1="296" x2="246" y2="296" stroke="var(--accent)" stroke-width="1.6" marker-start="url(#arr-acc)" marker-end="url(#arr-acc)"/>
+                <text x="174" y="290" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">r (cực tiểu)</text>
+
+                <!-- R (aphelion distance) -->
+                <line x1="254" y1="296" x2="676" y2="296" stroke="var(--blueprint)" stroke-width="1.6" marker-start="url(#arr-bp)" marker-end="url(#arr-bp)"/>
+                <text x="435" y="290" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">R (cực đại)</text>
+
+                <!-- Total major axis 2a = r + R -->
+                <line x1="144" y1="324" x2="676" y2="324" stroke="var(--text)" stroke-width="1.6" marker-start="url(#arr-dim)" marker-end="url(#arr-dim)"/>
+                <text x="322" y="342" font-family="var(--font-mono)" font-size="13" font-weight="600" fill="var(--text)">Trục lớn 2a = r + R  ⇒  a = (r + R) / 2</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 6.3</span>
+            Mặt Trời nằm lệch tại tiêu điểm $S$: tổng khoảng cách cận điểm $r$ và viễn điểm $R$ luôn bằng trục lớn $2a$, còn tốc độ quét diện tích không đổi buộc hành tinh lao nhanh ở $P$ và trôi chậm ở $A$.
+          </figcaption>
+        </figure>
+
+        <div class="cases-grid">
+          <div class="case-card">
+            <span class="chip star">Định luật I Kepler</span>
+            <h4>Định luật quỹ đạo elip</h4>
+            <p>
+              Mọi hành tinh đều chuyển động theo quỹ đạo elip mà <span class="ve-ref" data-ref="kepler-sun">Mặt Trời nằm tại một tiêu điểm</span> (không phải ở tâm $O$). Nhìn dọc trục ngang, <span class="ve-ref" data-ref="kepler-axis">bán trục lớn $a$</span> liên hệ với khoảng cách cực tiểu $r$ và cực đại $R$ qua hệ thức vàng:
+            </p>
+            $$2a = r + R \implies a = \frac{r + R}{2}$$
+          </div>
+
+          <div class="case-card">
+            <span class="chip info">Định luật II Kepler</span>
+            <h4>Định luật diện tích không đổi</h4>
+            <p>
+              Bán kính vectơ nối Mặt Trời tới hành tinh <span class="ve-ref" data-ref="kepler-area">quét những diện tích bằng nhau</span> trong những khoảng thời gian bằng nhau: $\frac{dS}{dt} = \frac{L}{2m} = \text{hằng số}$. Do đó tại <span class="ve-ref" data-ref="kepler-peri">cận điểm $P$</span> và <span class="ve-ref" data-ref="kepler-aphe">viễn điểm $A$</span>:
+            </p>
+            $$r \cdot v_{\max} = R \cdot v_{\min}$$
+          </div>
+
+          <div class="case-card">
+            <span class="chip ok">Định luật III Kepler</span>
+            <h4>Định luật chu kỳ quay</h4>
+            <p>
+              Bình phương chu kỳ quay $T$ của hành tinh quanh Mặt Trời (khối lượng $M$) tỷ lệ thuận với lập phương bán trục lớn $a$ của quỹ đạo elip:
+            </p>
+            $$\frac{T^2}{a^3} = \frac{4\pi^2}{GM} \implies T = 2\pi\sqrt{\frac{a^3}{GM}}$$
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== LIVE SIMULATOR ==================== -->
+      <section id="sec-6-sim">
+        <p class="sec-label">Thực hành trực quan · Mô phỏng Bài 6.4*</p>
+        <h2>Thử nghiệm Quỹ đạo Elip Kepler &amp; Định luật Diện tích</h2>
+        <p>
+          Kéo thanh trượt thay đổi khoảng cách cận điểm $r$ và viễn điểm $R$ (đơn vị thiên văn $\text{AU}$, với $1\text{ AU} = 1,496\cdot 10^{11}\text{ m}$ là khoảng cách trung bình Trái Đất – Mặt Trời). Quan sát hành tinh tự động tăng tốc vút qua cận điểm, trôi chậm ở viễn điểm và đối chiếu hai quạt diện tích quét trong cùng khoảng thời gian $\Delta t = T/10$.
+        </p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div class="sim-title">
+              <span class="chip info">Live Simulator</span>
+              Quỹ đạo Elip Kepler, Quạt Diện Tích Bằng Nhau &amp; Chu Kỳ Bài 6.4*
+            </div>
+            <div class="sim-btn-row">
+              <button type="button" class="btn-sim secondary" id="kp-preset-earth">Trái Đất (gần tròn)</button>
+              <button type="button" class="btn-sim secondary" id="kp-preset-comet">Sao chổi dẹt (Bài 6.4*)</button>
+              <button type="button" class="btn-sim" id="kp-btn-toggle">Tạm dừng</button>
+            </div>
+          </div>
+
+          <div class="sim-canvas-wrap">
+            <canvas id="kepler-canvas" width="780" height="390" aria-label="Mô phỏng chuyển động hành tinh theo quỹ đạo elip Kepler"></canvas>
+          </div>
+
+          <div class="sim-controls">
+            <div class="ctrl-group">
+              <label for="kp-r-min">Cận điểm $r$ (AU) <span class="val-readout" id="kp-r-val">0.50 AU</span></label>
+              <input type="range" id="kp-r-min" min="0.30" max="2.00" step="0.02" value="0.50">
+            </div>
+            <div class="ctrl-group">
+              <label for="kp-r-max">Viễn điểm $R$ (AU) <span class="val-readout" id="kp-R-val">2.50 AU</span></label>
+              <input type="range" id="kp-r-max" min="0.50" max="3.70" step="0.02" value="2.50">
+            </div>
+            <div class="ctrl-group">
+              <label for="kp-speed">Tốc độ tua mô phỏng <span class="val-readout" id="kp-spd-val">1.0x</span></label>
+              <input type="range" id="kp-speed" min="0.3" max="2.5" step="0.1" value="1.0">
+            </div>
+          </div>
+
+          <div class="sim-readout-bar">
+            <span>Bán trục lớn $a$: <strong id="kp-out-a">1.500 AU</strong></span>
+            <span>Tâm sai $e$: <strong id="kp-out-e">0.667</strong></span>
+            <span>Chu kỳ $T$: <strong id="kp-out-T">1.837 năm (671 ngày)</strong></span>
+            <span>Vận tốc tức thời $v$: <strong id="kp-out-v">24.3 km/s</strong></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 6.4 COSMIC VELOCITIES ==================== -->
+      <section id="sec-6-4">
+        <p class="sec-label">Mục 6.4 · Cơ học phóng vệ tinh</p>
+        <h2>Vận tốc vũ trụ cấp I giữ vật bay tròn quanh Trái Đất, còn cấp II giải phóng vật khỏi giếng thế năng</h2>
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 820 310" role="img" aria-label="Phổ quỹ đạo phóng vật từ Trái Đất ứng với các ngưỡng vận tốc vũ trụ cấp I và cấp II">
+              <!-- Earth -->
+              <circle cx="245" cy="168" r="68" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2.2"/>
+              <circle cx="245" cy="168" r="3" fill="var(--blueprint)"/>
+              <text x="218" y="173" font-family="var(--font-serif)" font-size="14" font-weight="700" fill="var(--text)">Trái Đất</text>
+              <text x="220" y="191" font-family="var(--font-mono)" font-size="11" fill="var(--text-dim)">R ≈ 6370 km</text>
+
+              <!-- Launch tower at top of Earth (245, 96) -->
+              <line x1="245" y1="100" x2="245" y2="88" stroke="var(--text)" stroke-width="2.5"/>
+              <circle cx="245" cy="88" r="4" fill="var(--accent)"/>
+              <line x1="249" y1="88" x2="305" y2="88" stroke="var(--accent)" stroke-width="2.2" marker-end="url(#arr-acc)"/>
+              <text x="165" y="77" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--accent)">Điểm phóng ngang v₀</text>
+
+              <!-- 1. Sub-orbital v < v1 -->
+              <path d="M 245 88 Q 305 88, 309 146" fill="none" stroke="var(--text-muted)" stroke-width="1.7" stroke-dasharray="4 3"/>
+              <text x="316" y="148" font-family="var(--font-mono)" font-size="11" fill="var(--text-muted)">v &lt; v_I (rơi xuống đất)</text>
+
+              <!-- 2. Circular orbit v = v1 -->
+              <circle cx="245" cy="168" r="80" fill="none" stroke="var(--ok)" stroke-width="2.4"/>
+              <text x="86" y="268" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--ok)">v_I = 7,9 km/s (tròn)</text>
+
+              <!-- 3. Elliptical orbit v1 < v < v2 -->
+              <ellipse cx="335" cy="168" rx="170" ry="80" fill="none" stroke="var(--blueprint)" stroke-width="2"/>
+              <text x="395" y="266" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">7,9 &lt; v &lt; 11,2 km/s (elip kín)</text>
+
+              <!-- 4. Parabolic escape v = v2 -->
+              <path d="M 245 88 Q 470 88, 735 225" fill="none" stroke="var(--accent)" stroke-width="2.6"/>
+              <text x="530" y="218" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">v_II = 11,2 km/s (parabol thoát ly)</text>
+
+              <!-- 5. Hyperbolic v > v2 -->
+              <path d="M 245 88 Q 495 88, 765 142" fill="none" stroke="var(--warn)" stroke-width="2" stroke-dasharray="6 4"/>
+              <text x="555" y="118" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--warn)">v &gt; 11,2 km/s (hyperbol)</text>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 6.4</span>
+            Tăng dần vận tốc phóng ngang sát bề mặt Trái Đất sẽ mở rộng quỹ đạo từ tròn ($v_I$) sang elip rồi cắt đứt dây trói hấp dẫn thành nhánh hở parabol ($v_{II}$).
+          </figcaption>
+        </figure>
+
+        <div class="ve-table-wrap">
+          <table class="ve-table">
+            <thead>
+              <tr>
+                <th>Đại lượng</th>
+                <th>Mục đích vật lý</th>
+                <th>Phương trình gốc</th>
+                <th>Công thức &amp; Giá trị (Trái Đất)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Vận tốc vũ trụ cấp I ($v_I$)</strong></td>
+                <td>Biến vật thành vệ tinh bay tròn ngay sát bề mặt hành tinh ($r \approx R$).</td>
+                <td>Lực hấp dẫn = Lực hướng tâm:<br>$G\dfrac{Mm}{R^2} = m\dfrac{v_I^2}{R}$</td>
+                <td class="num">$v_I = \sqrt{\dfrac{GM}{R}} = \sqrt{g_0 R} \approx 7,9\text{ km/s}$</td>
+              </tr>
+              <tr>
+                <td><strong>Vận tốc vũ trụ cấp II ($v_{II}$)</strong></td>
+                <td>Vật thoát hoàn toàn khỏi lực hút hành tinh, bay ra vô cực ($W_t(\infty)=0, v_\infty \ge 0$).</td>
+                <td>Cơ năng toàn phần chạm ngưỡng $0$:<br>$\dfrac{1}{2}mv_{II}^2 - G\dfrac{Mm}{R} = 0$</td>
+                <td class="num">$v_{II} = \sqrt{\dfrac{2GM}{R}} = \sqrt{2}\,v_I \approx 11,2\text{ km/s}$</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout trap-alert">
+          <div class="callout-head">
+            <span class="chip risk">Bẫy Thi Cử</span>
+            Độ cao $h$ của vệ tinh tính từ mặt đất, nhưng công thức hấp dẫn tính từ TÂM Trái Đất!
+          </div>
+          <p>
+            Nếu đề bài cho vệ tinh bay tròn ở độ cao $h$ so với mặt đất, bán kính quỹ đạo phải là $r = R + h$. Khi đó vận tốc bay tròn giảm xuống còn $v = \sqrt{\frac{GM}{R + h}} = R\sqrt{\frac{g_0}{R + h}} &lt; v_I$ (vệ tinh ở càng cao thì vận tốc dài trên quỹ đạo càng nhỏ, chu kỳ quay càng dài).
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================== MANDATORY PROBLEMS 6.1* - 6.4* ==================== -->
+      <section id="sec-6-problems">
+        <p class="sec-label">Luyện tập thực chiến · Giải chi tiết 100% bài tập bắt buộc</p>
+        <h2>Hướng dẫn từng bước 4 bài tập bắt buộc Chương 6 &amp; bài mẫu vận tốc vũ trụ</h2>
+        <p>
+          Hãy tự nháp hướng giải hoặc mở phần <em>Gợi ý mở nút thắt</em> trước khi xem toàn bộ lời giải chi tiết để não ghi nhớ lâu nhất.
+        </p>
+
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (5)</button>
+          <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài sao (*) bắt buộc (3)</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+
+        <!-- BÀI 6.1* -->
+        <article class="problem-card is-star" id="prob-6-1">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 6.1* — Lực hấp dẫn của thanh dài đồng chất lên quả cầu nhỏ</h3>
+            <span class="chip star">Bài sao bắt buộc · Tích phân</span>
+          </div>
+          <div class="problem-statement">
+            Tính lực hấp dẫn của một thanh đồng tính có chiều dài $L$, khối lượng $m_1$, lên một quả cầu nhỏ khối lượng $m_2$ đặt trên đường thẳng kéo dài của thanh và cách đầu gần nhất của thanh một khoảng $a$.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-6-1">Gợi ý mở nút thắt</button>
+            <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-6-1" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-1">Lời giải chi tiết từng bước</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-6-1" aria-expanded="false">▶ Xem video thầy chữa (2:06:00)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=7560s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:06:00">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-6-1" data-vid="v09" data-sec="7560" data-label="Bài 6.1 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel draw-panel" id="draw-6-1">
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ vi phân Bài 6.1* (Lực hấp dẫn của thanh dài lên quả cầu nhỏ)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 09 · 2:06:00)</span></div>
+            <div class="draw-grid">
+              <div class="draw-svg-box">
+                <svg viewBox="0 0 390 155" role="img" aria-label="Sơ đồ tích phân lực hấp dẫn thanh dài Bài 6.1" style="font-family:var(--font-sans);font-size:12px;">
+<defs>
+  <marker id="arr-acc-61" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
+  <marker id="arr-blu-61" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
+  <marker id="arr-ok-61" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--ok)"/></marker>
+  <marker id="arr-wrn-61" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--warn)"/></marker>
+  <marker id="arr-txt-61" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--text-dim)"/></marker>
+</defs>
+
+  <!-- Axis Ox -->
+  <line x1="35" y1="85" x2="365" y2="85" stroke="var(--text-dim)" stroke-width="1.4" marker-end="url(#arr-txt-61)"/>
+  <text x="368" y="89" fill="var(--text)" font-weight="700">x</text>
+  <!-- Ball m2 at origin O (55,85) -->
+  <circle cx="55" cy="85" r="8" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="55" y="112" text-anchor="middle" fill="var(--accent)" font-weight="700">O (m₂)</text>
+  <!-- Rod from x=130 to x=330 -->
+  <rect x="130" y="75" width="200" height="20" rx="2" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.8"/>
+  <text x="230" y="66" text-anchor="middle" fill="var(--blueprint)" font-weight="700">Thanh đồng chất m₁, dài L</text>
+  <!-- Element dx -->
+  <rect x="210" y="75" width="16" height="20" fill="var(--warn)" stroke="var(--text)" stroke-width="1.2"/>
+  <text x="218" y="112" text-anchor="middle" fill="var(--warn)" font-weight="700" font-size="11">dm (dx)</text>
+  <!-- dF arrow on m2 toward rod -->
+  <line x1="63" y1="85" x2="112" y2="85" stroke="var(--ok)" stroke-width="2.4" marker-end="url(#arr-ok-61)"/>
+  <text x="90" y="74" text-anchor="middle" fill="var(--ok)" font-weight="700">dF</text>
+  <!-- Dimensions d, x, d+L -->
+  <line x1="55" y1="132" x2="130" y2="132" stroke="var(--text-dim)" stroke-width="1.2"/>
+  <text x="92" y="146" text-anchor="middle" fill="var(--text-dim)" font-size="11">d</text>
+  <line x1="55" y1="36" x2="218" y2="36" stroke="var(--warn)" stroke-width="1.4" marker-end="url(#arr-wrn-61)"/>
+  <text x="136" y="30" text-anchor="middle" fill="var(--warn)" font-weight="700" font-size="11">tọa độ x</text>
+  <text x="130" y="112" text-anchor="middle" fill="var(--text-dim)" font-size="10">x=d</text>
+  <text x="330" y="112" text-anchor="middle" fill="var(--text-dim)" font-size="10">x=d+L</text>
+
+</svg>
+                <p class="draw-svg-caption">Đặt gốc O tại quả cầu m₂! Khi đó phần tử dx ở tọa độ x cách m₂ đúng một khoảng x ⇒ tích phân siêu gọn từ d đến d+L.</p>
+              </div>
+              <div class="draw-steps-box">
+                <h4>Các bước vẽ chuẩn trên giấy thi:</h4>
+                <ol class="sol-steps">
+              <li><strong>Chọn trục $Ox$ nằm dọc theo thanh</strong> với gốc $O$ đặt ngay tại quả cầu nhỏ $m_2$, chiều dương hướng về phía thanh.</li>
+              <li><strong>Vẽ thanh dài $L$ nằm từ cận $x = d$ đến $x = d + L$.</strong></li>
+              <li><strong>Cắt 1 lát vi phân $dx$ tô đậm ở tọa độ $x$:</strong> ghi ngay $dm = \dfrac{m_1}{L}dx$.</li>
+              <li><strong>Vẽ lực hút $d\vec{F}$ đặt lên $m_2$ hướng theo $+Ox$:</strong> mọi $d\vec{F}$ đều cùng phương cùng chiều nên chỉ cần lấy tích phân đại số $F = \int_d^{d+L} G\dfrac{m_2 \cdot (m_1/L)dx}{x^2}$.</li>
+                </ol>
+                <div class="draw-tip"><strong>Mẹo chọn gốc tọa độ:</strong> Luôn đặt gốc $O$ tại chất điểm $m_2$ để mẫu số là $x^2$ thuần (nguyên hàm $-1/x$), tránh đặt gốc ở đầu thanh sẽ thành $(d+x)^2$ dễ nhầm cận!</div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-panel" id="hint-6-1">
+            <p>
+              Không được đặt cả khối lượng $m_1$ tại trung điểm thanh! Hãy chọn trục $Ox$ dọc theo thanh, gốc $O$ tại tâm quả cầu nhỏ $m_2$. Cắt một lát thanh dày $dx$ ở tọa độ $x$ (với $a \le x \le a+L$), viết khối lượng lát cắt $dm = \frac{m_1}{L}dx$ rồi lấy tích phân lực $dF$ từ $a$ tới $a+L$.
+            </p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-6-1">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Chọn trục tọa độ và chia vi phân:</strong> Đặt trục $Ox$ trùng với thanh, gốc tọa độ $O$ ($x = 0$) tại vị trí quả cầu nhỏ $m_2$. Khi đó đầu gần của thanh có tọa độ $x = a$, đầu xa có tọa độ $x = a + L$.
+              </li>
+              <li>
+                <strong>Tính lực hút của một lát mỏng $dx$:</strong> Xét phần tử rất ngắn chiều dài $dx$ nằm tại tọa độ $x$. Vì thanh đồng tính nên khối lượng phần tử này là $dm = \frac{m_1}{L}\,dx$. Coi $dm$ và $m_2$ là hai chất điểm cách nhau $x$, lực hấp dẫn vi phân giữa chúng có độ lớn:
+                $$dF = G \frac{m_2\,dm}{x^2} = G \frac{m_1 m_2}{L} \cdot \frac{dx}{x^2}$$
+              </li>
+              <li>
+                <strong>Lấy tích phân trên toàn bộ chiều dài thanh:</strong> Mọi vectơ $d\vec{F}$ tác dụng lên $m_2$ đều hướng dọc theo trục $Ox$ về phía thanh (cùng phương, cùng chiều), nên độ lớn hợp lực bằng tổng tích phân:
+                $$F = \int_{a}^{a+L} G \frac{m_1 m_2}{L} \frac{dx}{x^2} = G \frac{m_1 m_2}{L} \left[ -\frac{1}{x} \right]_{a}^{a+L}$$
+              </li>
+              <li>
+                <strong>Thay cận và rút gọn đại số:</strong>
+                $$F = G \frac{m_1 m_2}{L} \left( \frac{1}{a} - \frac{1}{a+L} \right) = G \frac{m_1 m_2}{L} \cdot \frac{(a + L) - a}{a(a + L)} = G \frac{m_1 m_2}{a(a + L)}$$
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn đề cương:</strong> $F = G\dfrac{m_1 m_2}{a(a + L)}$.
+              <br><em>Kiểm tra nhanh:</em> Khi đặt ở rất xa thanh ($a \gg L$), $a(a+L) \approx a^2 \implies F \approx G\frac{m_1 m_2}{a^2}$ (thanh thu về đúng một chất điểm!).
+            </div>
+          </div>
+        </article>
+
+        <!-- BÀI 6.2 -->
+        <article class="problem-card" id="prob-6-2">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 6.2 — Quả cầu đồng tính bị khoét lỗ hình cầu bán kính $R/2$</h3>
+            <span class="chip info">Bài bắt buộc · Nguyên lý chồng chất</span>
+          </div>
+          <div class="problem-statement">
+            Bên trong một quả cầu đồng tính tâm $O$, bán kính $R$, khối lượng $M$, có một lỗ hình cầu bán kính $r = \dfrac{R}{2}$ tiếp xúc với tâm $O$ và mặt ngoài của quả cầu lớn. Tính lực hút của phần còn lại của quả cầu đó lên một quả cầu nhỏ khối lượng $m$ đặt tại điểm $A$ trên đường thẳng nối hai tâm $O, O'$ (phía gần lỗ khoét) và cách tâm $O$ một khoảng $d = 2R$.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-6-2">Gợi ý mở nút thắt</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-2">Lời giải chi tiết từng bước</button>
+          </div>
+          <div class="problem-panel" id="hint-6-2">
+            <p>
+              Dùng phương pháp "Bù rồi trừ": Ta giả sử lấp đầy lỗ rỗng bằng cùng chất liệu để có quả cầu đặc nguyên vẹn khối lượng $M$ tâm $O$. Khi đó: $\vec{F}_{\text{còn lại}} = \vec{F}_{\text{đặc}} - \vec{F}_{\text{lỗ}}$. Nhớ rằng khối lượng hình cầu tỷ lệ với $R^3$ nên $M_{\text{lỗ}} = M/8$, và tâm lỗ $O'$ cách $A$ một đoạn $2R - R/2 = 3R/2$.
+            </p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-6-2">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <figure style="margin: 0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 640 190" role="img" aria-label="Sơ đồ hình học Bài 6.2 quả cầu bán kính R khoét lỗ bán kính R/2">
+                  <line x1="60" y1="95" x2="590" y2="95" stroke="var(--border-bright)" stroke-dasharray="4 3"/>
+                  <!-- Big sphere center O(170,95), R=76 -->
+                  <circle cx="170" cy="95" r="76" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+                  <!-- Cavity sphere center O'(208,95), r=38 -->
+                  <circle cx="208" cy="95" r="38" fill="var(--bg)" stroke="var(--risk)" stroke-width="2" stroke-dasharray="4 3"/>
+                  <circle cx="170" cy="95" r="3.5" fill="var(--blueprint)"/>
+                  <text x="156" y="85" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">O</text>
+                  <circle cx="208" cy="95" r="3.5" fill="var(--risk)"/>
+                  <text x="202" y="85" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--risk)">O'</text>
+                  <text x="188" y="122" font-family="var(--font-mono)" font-size="11" fill="var(--risk)">r = R/2</text>
+
+                  <!-- Small mass m at A (170 + 2*76 = 322? Let's scale: R=76 -> 2R=152 -> x=322, let's place A at x=420 and label distances proportionally: R=125? Let's adjust: O at 160, R=80 -> surface at 240, O' at 200, A at 160+160=320!) -->
+                  <circle cx="322" cy="95" r="7" fill="var(--accent)"/>
+                  <text x="316" y="78" font-family="var(--font-serif)" font-size="14" font-weight="700" fill="var(--text)">A (m)</text>
+
+                  <!-- Dimensions -->
+                  <line x1="170" y1="100" x2="170" y2="178" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+                  <line x1="208" y1="100" x2="208" y2="152" stroke="var(--risk)" stroke-dasharray="3 3"/>
+                  <line x1="322" y1="102" x2="322" y2="178" stroke="var(--border-bright)" stroke-dasharray="3 3"/>
+
+                  <line x1="212" y1="148" x2="318" y2="148" stroke="var(--risk)" stroke-width="1.4" marker-start="url(#arr-acc)" marker-end="url(#arr-acc)"/>
+                  <text x="234" y="142" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--risk)">O'A = 3R/2</text>
+
+                  <line x1="174" y1="174" x2="318" y2="174" stroke="var(--blueprint)" stroke-width="1.4" marker-start="url(#arr-bp)" marker-end="url(#arr-bp)"/>
+                  <text x="218" y="169" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--blueprint)">OA = d = 2R</text>
+
+                  <text x="370" y="88" font-family="var(--font-mono)" font-size="12" fill="var(--text)">F_còn_lại = F_đặc - F_lỗ</text>
+                  <text x="370" y="112" font-family="var(--font-mono)" font-size="12" fill="var(--ok)">M_lỗ = M·(1/2)³ = M/8</text>
+                </svg>
+              </div>
+            </figure>
+
+            <ol class="sol-steps">
+              <li>
+                <strong>Phương pháp chồng chất (khối lượng âm):</strong> Xem quả cầu bị khoét là sự chồng chất của quả cầu đặc nguyên vẹn tâm $O$, bán kính $R$, khối lượng $M$ (mật độ khối lượng $\rho = \dfrac{M}{\frac{4}{3}\pi R^3}$) trừ đi phần quả cầu nhỏ bị khoét tâm $O'$, bán kính $r = R/2$.
+              </li>
+              <li>
+                <strong>Tính khối lượng $M_\ell$ của phần bị khoét và khoảng cách đến $m$:</strong> Vì cùng mật độ đồng đều $\rho$:
+                $$M_\ell = M\left(\frac{r}{R}\right)^3 = M\left(\frac{1}{2}\right)^3 = \frac{M}{8}$$
+                Theo hình vẽ, lỗ cầu tiếp xúc trong với mặt cầu lớn về phía đặt chất điểm $m$, nên khoảng cách giữa hai tâm là $OO' = R - r = R/2$. Quả cầu nhỏ $m$ đặt cách tâm $O$ khoảng $d = 2R$ nên cách tâm $O'$ của lỗ khoét một khoảng:
+                $$d' = d - OO' = 2R - \frac{R}{2} = \frac{3R}{2}$$
+              </li>
+              <li>
+                <strong>Áp dụng định lý vỏ cầu Newton và nguyên lý chồng chất:</strong> Vì $m$ nằm ngoài cả hai quả cầu, lực hút của mỗi quả cầu đặc tương đương lực hút của chất điểm đặt tại tâm của nó. Hai lực cùng phương dọc đường nối $OO'm$, nên lực hút của phần còn lại bằng hiệu:
+                $$F = F_{\text{nguyên}} - F_{\text{lỗ}} = \frac{GMm}{d^2} - \frac{GM_\ell m}{{d'}^2} = \frac{GMm}{(2R)^2} - \frac{G(M/8)m}{(3R/2)^2}$$
+                $$F = \left(\frac{1}{4} - \frac{1}{8 \cdot 9/4}\right)\frac{GMm}{R^2} = \left(\frac{1}{4} - \frac{1}{18}\right)\frac{GMm}{R^2} = \frac{7}{36}\frac{GMm}{R^2}$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> $F = \dfrac{7}{36}\dfrac{GMm}{R^2}$ (hướng về tâm $O$).</div>
+          </div>
+        </article>
+
+        <!-- BÀI 6.3* -->
+        <article class="problem-card is-star" id="prob-6-3">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 6.3* — Điểm cân bằng hấp dẫn giữa Trái Đất và Mặt Trăng</h3>
+            <span class="chip star">Bài sao bắt buộc · Triệt tiêu trường</span>
+          </div>
+          <div class="problem-statement">
+            Một điểm phải cách tâm Trái Đất một khoảng bao nhiêu để lực hấp dẫn tổng hợp của Trái Đất và Mặt Trăng tại đó bằng không? Cho biết khối lượng Trái Đất lớn hơn khối lượng Mặt Trăng $81$ lần ($M_{\text{Đ}} = 81 M_{\text{T}}$), còn khoảng cách giữa tâm các thiên thể này lớn hơn bán kính $R$ của Trái Đất là $60$ lần ($D = 60R$).
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-6-3">Gợi ý mở nút thắt</button>
+            <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-6-3" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-3">Lời giải chi tiết từng bước</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-6-3" aria-expanded="false">▶ Xem video thầy chữa (2:16:00)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=8160s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:16:00">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-6-3" data-vid="v09" data-sec="8160" data-label="Bài 6.3 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel draw-panel" id="draw-6-3">
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực Bài 6.3* (Điểm cân bằng hấp dẫn giữa Trái Đất & Mặt Trăng)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 09 · 2:16:00)</span></div>
+            <div class="draw-grid">
+              <div class="draw-svg-box">
+                <svg viewBox="0 0 380 145" role="img" aria-label="Sơ đồ điểm cân bằng hấp dẫn Bài 6.3" style="font-family:var(--font-sans);font-size:12px;">
+<defs>
+  <marker id="arr-acc-63" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
+  <marker id="arr-blu-63" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
+  <marker id="arr-ok-63" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--ok)"/></marker>
+  <marker id="arr-wrn-63" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--warn)"/></marker>
+  <marker id="arr-txt-63" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--text-dim)"/></marker>
+</defs>
+
+  <line x1="40" y1="75" x2="340" y2="75" stroke="var(--border-bright)" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <!-- Earth -->
+  <circle cx="65" cy="75" r="26" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+  <text x="65" y="79" text-anchor="middle" fill="var(--text)" font-weight="700" font-size="11">TĐ (M₁)</text>
+  <!-- Moon -->
+  <circle cx="325" cy="75" r="14" fill="var(--surface-elevated)" stroke="var(--text-dim)" stroke-width="2"/>
+  <text x="325" y="106" text-anchor="middle" fill="var(--text-dim)" font-weight="700" font-size="11">MT (M₂)</text>
+  <!-- Equilibrium point M (closer to Moon, e.g. x=265) -->
+  <circle cx="265" cy="75" r="4.5" fill="var(--accent)"/>
+  <text x="265" y="60" text-anchor="middle" fill="var(--accent)" font-weight="700">M (m)</text>
+  <!-- F1 left, F2 right (equal length) -->
+  <line x1="265" y1="75" x2="215" y2="75" stroke="var(--blueprint)" stroke-width="2.4" marker-end="url(#arr-blu-63)"/>
+  <text x="235" y="66" text-anchor="middle" fill="var(--blueprint)" font-weight="700">F₁</text>
+  <line x1="265" y1="75" x2="315" y2="75" stroke="var(--warn)" stroke-width="2.4" marker-end="url(#arr-wrn-63)"/>
+  <text x="292" y="66" text-anchor="middle" fill="var(--warn)" font-weight="700">F₂</text>
+  <!-- Distances x and d-x -->
+  <line x1="65" y1="120" x2="265" y2="120" stroke="var(--blueprint)" stroke-width="1.4"/>
+  <text x="165" y="135" text-anchor="middle" fill="var(--blueprint)" font-weight="700" font-size="11">x</text>
+  <line x1="265" y1="120" x2="325" y2="120" stroke="var(--warn)" stroke-width="1.4"/>
+  <text x="295" y="135" text-anchor="middle" fill="var(--warn)" font-weight="700" font-size="11">d - x</text>
+
+</svg>
+                <p class="draw-svg-caption">Điểm cân bằng M phải nằm TRÊN ĐOẠN NỐI TÂM (và gần Mặt Trăng hơn) để F_TĐ và F_MT ngược chiều triệt tiêu nhau.</p>
+              </div>
+              <div class="draw-steps-box">
+                <h4>Các bước vẽ chuẩn trên giấy thi:</h4>
+                <ol class="sol-steps">
+              <li><strong>Vẽ Trái Đất ($M_1$ lớn) bên trái và Mặt Trăng ($M_2$ nhỏ) bên phải</strong>, cách nhau khoảng $d$.</li>
+              <li><strong>Chấm điểm $M$ nằm TRONG đoạn nối tâm</strong> và lệch gần về phía Mặt Trăng (vì $M_1 = 81 M_2$).</li>
+              <li><strong>Vẽ 2 mũi tên bằng nhau, ngược chiều tại $M$:</strong> $\vec{F}_1$ hướng về Trái Đất và $\vec{F}_2$ hướng về Mặt Trăng.</li>
+              <li><strong>Ghi khoảng cách $x$ và $d - x$ ngay dưới hình:</strong> cân bằng lực cho $\dfrac{M_1}{x^2} = \dfrac{M_2}{(d-x)^2} \Rightarrow \dfrac{x}{d-x} = \sqrt{\dfrac{M_1}{M_2}} = 9$!</li>
+                </ol>
+                <div class="draw-tip"><strong>Mẹo giải phương trình siêu nhanh:</strong> Khai căn bậc hai trực tiếp hai vế ($\sqrt{81} = 9$) thay vì nhân chéo giải phương trình bậc hai!</div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-panel" id="hint-6-3">
+            <p>
+              Hai lực hút muốn triệt tiêu nhau phải cùng phương, ngược chiều và bằng độ lớn — do đó điểm cần tìm bắt buộc nằm <strong>trên đoạn thẳng nối hai tâm</strong> và nằm <strong>ở giữa</strong> Trái Đất và Mặt Trăng ($0 &lt; x &lt; 60R$). Khi giải phương trình $\frac{81}{x^2} = \frac{1}{(60R-x)^2}$, hãy khai căn bậc hai ngay cả hai vế thay vì nhân phá bình phương!
+            </p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-6-3">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Xác định vị trí hình học của điểm cân bằng:</strong> Đặt vật thử khối lượng $m$ tại điểm $P$. Để $\vec{F}_{\text{Đ}} + \vec{F}_{\text{T}} = \vec{0}$, hai lực hút hướng về hai tâm phải ngược chiều nhau, nên $P$ phải nằm trên đoạn thẳng nối tâm Trái Đất với tâm Mặt Trăng. Gọi $x$ là khoảng cách từ $P$ đến tâm Trái Đất ($0 &lt; x &lt; 60R$), suy ra khoảng cách từ $P$ đến tâm Mặt Trăng là $60R - x$.
+              </li>
+              <li>
+                <strong>Thiết lập phương trình cân bằng độ lớn:</strong>
+                $$F_{\text{Đ}} = F_{\text{T}} \iff G \frac{M_{\text{Đ}}\,m}{x^2} = G \frac{M_{\text{T}}\,m}{(60R - x)^2}$$
+              </li>
+              <li>
+                <strong>Thay tỷ số khối lượng $M_{\text{Đ}} = 81 M_{\text{T}}$ và khai căn dương hai vế:</strong>
+                $$\frac{81 M_{\text{T}}}{x^2} = \frac{M_{\text{T}}}{(60R - x)^2} \implies \frac{81}{x^2} = \frac{1}{(60R - x)^2}$$
+                Vì $x &gt; 0$ và $60R - x &gt; 0$, lấy căn bậc hai dương hai vế ta tránh được phương trình bậc hai:
+                $$\frac{9}{x} = \frac{1}{60R - x} \implies 9(60R - x) = x \implies 540R = 10x \implies x = 54R$$
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn đề cương:</strong> $x = 54R$ (điểm trung hòa lực hấp dẫn nằm cách tâm Trái Đất $54R$ và chỉ cách tâm Mặt Trăng $6R$, do Trái Đất nặng gấp $81$ lần Mặt Trăng).
+            </div>
+          </div>
+        </article>
+
+        <!-- BÀI 6.4* -->
+        <article class="problem-card is-star" id="prob-6-4">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 6.4* — Chu kỳ quay của hành tinh theo khoảng cách cực tiểu $r$ và cực đại $R$</h3>
+            <span class="chip star">Bài sao bắt buộc · Định luật Kepler</span>
+          </div>
+          <div class="problem-statement">
+            Một hành tinh chuyển động xung quanh Mặt Trời theo một elip sao cho khoảng cách cực tiểu giữa nó và Mặt Trời bằng $r$, còn khoảng cách cực đại là $R$. Tìm chu kỳ quay $T$ của nó xung quanh Mặt Trời (khối lượng Mặt Trời là $M$).
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-6-4">Gợi ý mở nút thắt</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-4">Lời giải chi tiết từng bước</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-6-4" aria-expanded="false">▶ Xem video thầy chữa (2:29:45)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=8985s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:29:45">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-6-4" data-vid="v09" data-sec="8985" data-label="Bài 6.4 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-6-4">
+            <p>
+              Nhìn lại Hình 6.3: Mặt Trời nằm tại tiêu điểm $S$ trên trục lớn. Nối từ cận điểm qua Mặt Trời tới viễn điểm chính là toàn bộ chiều dài trục lớn $2a = r + R \implies a = \frac{r+R}{2}$. Thay thẳng $a$ vào Định luật III Kepler $\frac{T^2}{a^3} = \frac{4\pi^2}{GM}$ là ra đáp số! (Bên dưới có kèm cả cách chứng minh gốc từ bảo toàn cơ năng và mômen động lượng nếu giám khảo hỏi tự luận sâu).
+            </p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-6-4">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Tìm bán trục lớn $a$ của elip từ hình học tiêu điểm:</strong> Theo Định luật I Kepler, Mặt Trời nằm tại một tiêu điểm $S$ của elip. Cận điểm và viễn điểm là hai đầu mút của trục lớn đối diện nhau qua $S$, nên tổng khoảng cách cực tiểu và cực đại đúng bằng độ dài trục lớn $2a$:
+                $$2a = r + R \implies a = \frac{r + R}{2}$$
+              </li>
+              <li>
+                <strong>Áp dụng Định luật III Kepler trong trường hấp dẫn của Mặt Trời:</strong>
+                $$\frac{T^2}{a^3} = \frac{4\pi^2}{GM} \implies T = 2\pi \sqrt{\frac{a^3}{GM}}$$
+              </li>
+              <li>
+                <strong>Thay $a = \dfrac{r + R}{2}$ và rút gọn hằng số dưới căn:</strong>
+                $$T = 2\pi \sqrt{\frac{\left(\dfrac{r + R}{2}\right)^3}{GM}} = 2\pi \sqrt{\frac{(r + R)^3}{8GM}} = \pi \sqrt{\frac{4(r + R)^3}{8GM}} = \pi \sqrt{\frac{(r + R)^3}{2GM}}$$
+              </li>
+              <li>
+                <strong>(Mở rộng tự luận) Chứng minh gốc không cần thuộc sẵn hệ số Định luật III Kepler:</strong>
+                Tại cận điểm ($\vec{r} \perp \vec{v}_1$) và viễn điểm ($\vec{R} \perp \vec{v}_2$), áp dụng bảo toàn mômen động lượng $L = m r v_1 = m R v_2 \implies v_2 = \frac{r}{R}v_1$ và bảo toàn cơ năng:
+                $$\frac{1}{2}mv_1^2 - \frac{GMm}{r} = \frac{1}{2}m\left(\frac{r}{R}v_1\right)^2 - \frac{GMm}{R} \implies v_1^2\frac{R^2 - r^2}{2R^2} = GM\frac{R - r}{rR} \implies v_1 = \sqrt{\frac{2GMR}{r(r + R)}}$$
+                Tốc độ quét diện tích không đổi $\frac{dS}{dt} = \frac{L}{2m} = \frac{1}{2}r v_1 = \sqrt{\frac{GMrR}{2(r + R)}}$. Mà diện tích toàn bộ hình elip (bán trục lớn $a = \frac{r+R}{2}$, bán trục nhỏ $b = \sqrt{a^2 - c^2} = \sqrt{\left(\frac{r+R}{2}\right)^2 - \left(\frac{R-r}{2}\right)^2} = \sqrt{rR}$) là $S_{\text{elip}} = \pi a b = \frac{\pi}{2}(r + R)\sqrt{rR}$. Chia tổng diện tích cho tốc độ quét diện tích:
+                $$T = \frac{S_{\text{elip}}}{dS/dt} = \frac{\frac{\pi}{2}(r + R)\sqrt{rR}}{\sqrt{\dfrac{GMrR}{2(r + R)}}} = \pi \sqrt{\frac{(r + R)^3}{2GM}}$$
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn đề cương:</strong> $T = \pi\sqrt{\dfrac{(r + R)^3}{2GM}}$.
+            </div>
+          </div>
+        </article>
+
+        <!-- BÀI 6.5 (SAMPLE COSMIC VELOCITY) -->
+        <article class="problem-card" id="prob-6-5">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 6.5 (Thực hành) — Tính vận tốc vũ trụ cấp I &amp; cấp II trên Mặt Trăng</h3>
+            <span class="chip ok">Bài mẫu tự luyện · Mục 6.4</span>
+          </div>
+          <div class="problem-statement">
+            Biết trên mặt đất gia tốc trọng trường là $g_0 = 9,81\text{ m/s}^2$, bán kính Trái Đất $R_{\text{Đ}} = 6370\text{ km}$. Khối lượng Mặt Trăng nhỏ hơn Trái Đất $81$ lần ($M_{\text{T}} = M_{\text{Đ}}/81$) và bán kính Mặt Trăng bằng $R_{\text{T}} = 1737\text{ km}$. Hãy tính vận tốc vũ trụ cấp I và cấp II ngay sát bề mặt Mặt Trăng, từ đó giải thích vì sao Mặt Trăng không giữ được bầu khí quyển.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-6-5">Gợi ý mở nút thắt</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-5">Lời giải chi tiết từng bước</button>
+          </div>
+          <div class="problem-panel" id="hint-6-5">
+            <p>
+              Không cần tra hằng số $G$ hay khối lượng Trái Đất theo kg! Hãy lập tỷ số $\frac{v_{I,\text{T}}}{v_{I,\text{Đ}}} = \sqrt{\frac{M_{\text{T}}}{M_{\text{Đ}}} \cdot \frac{R_{\text{Đ}}}{R_{\text{T}}}}$, rồi nhân thêm $\sqrt{2}$ để ra $v_{II,\text{T}}$.
+            </p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-6-5">
+            <ol class="sol-steps">
+              <li>
+                <strong>Tính vận tốc vũ trụ cấp I của Trái Đất làm mốc chuẩn:</strong>
+                $$v_{I,\text{Đ}} = \sqrt{\frac{GM_{\text{Đ}}}{R_{\text{Đ}}}} = \sqrt{g_0 R_{\text{Đ}}} = \sqrt{9,81 \times 6,37 \cdot 10^6} \approx 7905\text{ m/s} \approx 7,91\text{ km/s}$$
+              </li>
+              <li>
+                <strong>Dùng phương pháp lập tỷ số để tìm $v_{I,\text{T}}$ trên Mặt Trăng:</strong>
+                $$\frac{v_{I,\text{T}}}{v_{I,\text{Đ}}} = \sqrt{\frac{M_{\text{T}}}{M_{\text{Đ}}} \cdot \frac{R_{\text{Đ}}}{R_{\text{T}}}} = \sqrt{\frac{1}{81} \cdot \frac{6370}{1737}} = \frac{1}{9}\sqrt{3,667} \approx 0,2128$$
+                $$v_{I,\text{T}} \approx 0,2128 \times 7,91 \approx 1,68\text{ km/s}$$
+              </li>
+              <li>
+                <strong>Suy ra vận tốc vũ trụ cấp II (vận tốc thoát ly) trên Mặt Trăng:</strong>
+                $$v_{II,\text{T}} = \sqrt{2}\,v_{I,\text{T}} \approx 1,414 \times 1,68 \approx 2,38\text{ km/s}$$
+              </li>
+              <li>
+                <strong>Ý nghĩa vật lý về khí quyển:</strong> Ban ngày bề mặt Mặt Trăng bị Mặt Trời nung nóng tới hơn $120^\circ\text{C}$; một tỷ lệ đáng kể các phân tử khí nhẹ ($\text{H}_2, \text{He}, \text{N}_2, \text{O}_2$) trong phân bố nhiệt Maxwell đạt tốc độ vượt ngưỡng $2,38\text{ km/s}$ và thất thoát dần hết ra ngoài vũ trụ.
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số:</strong> $v_{I,\text{T}} \approx 1,68\text{ km/s}$ và $v_{II,\text{T}} \approx 2,38\text{ km/s}$ (nhỏ hơn gần 5 lần so với Trái Đất).
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== QUIZ ==================== -->
+      <section id="sec-6-quiz">
+        <p class="sec-label">Kiểm tra trí nhớ dài hạn · Retrieval Practice</p>
+        <h2>Trắc nghiệm phản xạ nhanh Chương 6 (4 câu)</h2>
+
+        <div class="quiz-box">
+          <!-- Q1 -->
+          <div class="quiz-q" data-correct="1" data-explain="Vì $W_t(r) = -G\frac{Mm}{r}$ mang dấu âm, khi $r$ tăng từ $R$ lên $2R$, độ lớn giảm một nửa từ $\frac{GMm}{R}$ còn $\frac{GMm}{2R}$, tức giá trị đại số tăng từ số âm sâu lên số ít âm hơn (gần $0$ hơn).">
+            <div class="quiz-prompt">Câu 1. Chọn mốc thế năng hấp dẫn bằng $0$ ở xa vô cùng. Khi đưa một vệ tinh từ mặt đất ($r = R$) lên quỹ đạo có bán kính $r = 2R$, thế năng hấp dẫn của nó thay đổi thế nào?</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">Giảm đi hai lần vì thế năng tỷ lệ nghịch khoảng cách $r$.</button>
+              <button type="button" class="quiz-opt">Tăng lên từ $-G\dfrac{Mm}{R}$ thành $-G\dfrac{Mm}{2R}$ (ít âm hơn).</button>
+              <button type="button" class="quiz-opt">Giảm đi bốn lần vì trường hấp dẫn giảm theo bình phương $r$.</button>
+              <button type="button" class="quiz-opt">Tăng lên gấp đôi từ $+G\dfrac{Mm}{2R}$ thành $+G\dfrac{Mm}{R}$.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="quiz-q" data-correct="3" data-explain="Khối lượng hình cầu đồng chất tỷ lệ với thể tích $V \propto R^3$. Khi bán kính lỗ $r = R/3$ thì khối lượng phần bị khoét là $M(1/3)^3 = M/27$, phần còn lại là $26M/27$.">
+            <div class="quiz-prompt">Câu 2. Từ một quả cầu chì đặc đồng chất bán kính $R$, khối lượng $M$, người ta khoét bỏ một lỗ hình cầu bán kính $r = R/3$. Khối lượng phần vật chất bị khoét bỏ bằng bao nhiêu?</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">Bằng $M/3$ vì bán kính của lỗ cầu giảm đi đúng ba lần.</button>
+              <button type="button" class="quiz-opt">Bằng $M/9$ vì tiết diện hình tròn của lỗ giảm đi chín lần.</button>
+              <button type="button" class="quiz-opt">Bằng $M/6$ vì thể tích hình cầu có hệ số bốn phần ba.</button>
+              <button type="button" class="quiz-opt">Bằng $M/27$ vì thể tích hình cầu tỷ lệ với lập phương bán kính.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="quiz-q" data-correct="0" data-explain="Theo Định luật II Kepler (bảo toàn mômen động lượng $L = m r v_{\max} = m R v_{\min}$), tại cận điểm và viễn điểm vận tốc vuông góc bán kính vectơ nên $\frac{v_{\max}}{v_{\min}} = \frac{R}{r} = 3$.">
+            <div class="quiz-prompt">Câu 3. Một sao chổi chuyển động quanh Mặt Trời theo quỹ đạo elip có khoảng cách viễn điểm lớn gấp $3$ lần khoảng cách cận điểm ($R = 3r$). Tỷ số tốc độ tại cận điểm so với viễn điểm $v_{\max}/v_{\min}$ bằng:</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">Bằng $3$, do bảo toàn mômen động lượng $r \cdot v_{\max} = R \cdot v_{\min}$.</button>
+              <button type="button" class="quiz-opt">Bằng $9$, do lực hấp dẫn của Mặt Trời tỷ lệ nghịch với $r^2$.</button>
+              <button type="button" class="quiz-opt">Bằng $\sqrt{3}$, do vận tốc quỹ đạo tròn tỷ lệ nghịch với $\sqrt{r}$.</button>
+              <button type="button" class="quiz-opt">Bằng $1$, do tốc độ quét diện tích trên toàn quỹ đạo không đổi.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="quiz-q" data-correct="2" data-explain="Ta luôn có $v_{II} = \sqrt{\frac{2GM}{R}} = \sqrt{2}\sqrt{\frac{GM}{R}} = \sqrt{2}\,v_I$. Với $v_I = 5,0\text{ km/s}$ thì $v_{II} = 5,0\sqrt{2} \approx 7,07\text{ km/s}$.">
+            <div class="quiz-prompt">Câu 4. Một hành tinh giả định có vận tốc vũ trụ cấp I ngay sát bề mặt là $v_I = 5,0\text{ km/s}$. Vận tốc vũ trụ cấp II (vận tốc thoát ly) tại bề mặt hành tinh đó bằng bao nhiêu?</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">Bằng $10,0\text{ km/s}$, tức gấp đúng $2$ lần vận tốc vũ trụ cấp I.</button>
+              <button type="button" class="quiz-opt">Bằng $25,0\text{ km/s}$, tức bằng bình phương của vận tốc vũ trụ cấp I.</button>
+              <button type="button" class="quiz-opt">Bằng $5\sqrt{2} \approx 7,07\text{ km/s}$, tức gấp $\sqrt{2}$ lần vận tốc cấp I.</button>
+              <button type="button" class="quiz-opt">Bằng $5/\sqrt{2} \approx 3,54\text{ km/s}$, tức nhỏ hơn vận tốc cấp I.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== AI TEACHER & SOURCES ==================== -->
+      <!-- ================================================================
+           SECTION: MẸO GHI NHỚ PHẢN XẠ, FLASHCARD LÝ THUYẾT & BLOGS ĐỌC THÊM
+           ================================================================ -->
+      <section id="sec-study-guide">
+        <p class="sec-label">Chiến Thuật Ôn Thi &amp; Đào Sâu Trực Giác</p>
+        <h2>Mẹo Nhớ Phản Xạ 3 Giây, Câu Tủ Lý Thuyết &amp; Blogs Đọc Thêm</h2>
+
+        <div class="callout key-insight">
+          <div class="callout-head"><span class="chip ok">Khẩu Quyết Giải Nhanh &amp; Tự Bắt Lỗi Chương Này</span></div>
+          <p><strong>Phản xạ 3 giây &amp; Bẫy số chiều:</strong> (1) Thanh dài $L$ hút chất điểm $\to$ không được gom thanh về trung điểm, phải <strong>chia lát $dm = (m_1/L)dx$ lấy tích phân</strong> ra $\frac{Gm_1 m_2}{a(a+L)}$; (2) <strong>Quả cầu đặc 3D khoét lỗ $r = R/2$</strong> $\to$ khối lượng lỗ tỉ lệ lập phương bán kính $(1/2)^3 = 1/8$ (đừng nhầm 
+      <div class="teacher-box"/4$ của đĩa tròn!); (3) Elip biết cận điểm $r$, viễn điểm $R$ $\to$ bán trục lớn $a = \dfrac{r+R}{2}$, ráp thẳng vào Kepler III!</p>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-top:1.5rem;">
+          <h3 style="margin:0;">Thẻ Lật Flashcard Câu Hỏi Lý Thuyết Tự Luận Tủ (Khung Đ – B – C – Hệ)</h3>
+          <button type="button" class="btn-toggle" data-flip-all="1">Mở toàn bộ dàn ý Flashcard</button>
+        </div>
+        <p style="margin-top:0.4rem;color:var(--text-dim);font-size:0.9rem;">Tự nhẩm công thức gốc và cách đọc thành lời trước khi bấm vào thẻ để đối chiếu dàn ý chấm thi (xem trọn bộ 12 câu tủ toàn khóa tại <a href="../reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo Nhớ &amp; Lý Thuyết</a>):</p>
+
+        <div class="flashcard-grid">
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ Lý Thuyết · Chương 6</span>
+              <h4>Định luật hấp dẫn vũ trụ, Thế năng trong trường hấp dẫn và cách tính vận tốc vũ trụ cấp 1, cấp 2?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Định luật hấp dẫn &amp; Thế năng:</strong> $F = G\dfrac{Mm}{r^2}$. Chọn gốc thế năng $W_t(\infty) = 0$, công lực hấp dẫn đưa $m$ từ $r_1 \to r_2$ cho thế năng âm $W_t(r) = -G\dfrac{Mm}{r}$ (biểu thị hệ liên kết).</li>
+                <li><strong>Vận tốc vũ trụ cấp I ($v_I$):</strong> Để vệ tinh bay tròn sát mặt đất ($r \approx R$), lực hấp dẫn đóng vai trò hướng tâm: $G\dfrac{Mm}{R^2} = \dfrac{mv_I^2}{R} \implies v_I = \sqrt{\dfrac{GM}{R}} = \sqrt{gR} \approx 7{,}9\text{ km/s}$.</li>
+                <li><strong>Vận tốc vũ trụ cấp II ($v_{II}$):</strong> Để vật thoát hẳn khỏi trường hấp dẫn ra xa vô cùng ($W_{\infty} \ge 0$): $\frac{1}{2}mv_{II}^2 - G\dfrac{Mm}{R} = 0 \implies v_{II} = \sqrt{\dfrac{2GM}{R}} = \sqrt{2}v_I \approx 11{,}2\text{ km/s}$.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ Lý Thuyết · Chương 6</span>
+              <h4>Phát biểu ba định luật Kepler về chuyển động của các hành tinh trong trường lực xuyên tâm?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Định luật I (Định luật quỹ đạo):</strong> Mọi hành tinh chuyển động quanh Mặt Trời theo quỹ đạo hình elip mà Mặt Trời nằm tại một tiêu điểm ($r_{\min} + r_{\max} = 2a$).</li>
+                <li><strong>Định luật II (Định luật diện tích):</strong> Bán kính véc-tơ nối Mặt Trời với hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau ($\frac{dS}{dt} = \frac{L}{2m} = \text{const}$ do lực xuyên tâm có $\vec{M} = \vec{0}$ nên $\vec{L}$ bảo toàn $\implies$ qua cận điểm bay nhanh, qua viễn điểm bay chậm).</li>
+                <li><strong>Định luật III (Định luật chu kỳ):</strong> Bình phương chu kỳ quay tỉ lệ với lập phương bán trục lớn của quỹ đạo: $\dfrac{T^2}{a^3} = \dfrac{4\pi^2}{GM}$.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <h3>Blogs Tương Tác, Mô Phỏng PhET &amp; Tài Liệu Khuyên Xem Riêng Cho Chương Này</h3>
+        <div class="ext-resource-grid">
+
+          <a class="ext-resource-card" href="https://phet.colorado.edu/vi/simulations/gravity-and-orbits" target="_blank" rel="noopener">
+            <span class="ext-tag">PhET Colorado · Thí nghiệm ảo Tiếng Việt</span>
+            <strong>Lực hấp dẫn và Quỹ đạo (Gravity and Orbits)</strong>
+            <span class="ext-desc">Thay đổi vận tốc phóng vệ tinh để tận mắt thấy quỹ đạo chuyển từ tròn (v_I) sang elip rồi văng thoát (v_II).</span>
+          </a>
+
+          <a class="ext-resource-card" href="https://ciechanow.ski/gps/" target="_blank" rel="noopener">
+            <span class="ext-tag">Blog Tương Tác 3D · Bartosz Ciechanowski</span>
+            <strong>Ciechanowski — GPS & Satellite Orbits</strong>
+            <span class="ext-desc">Phần đầu bài viết có mô hình 3D tương tác tuyệt đẹp giải thích các định luật Kepler trên quỹ đạo vệ tinh.</span>
+          </a>
+
+          <a class="ext-resource-card" href="https://www.feynmanlectures.caltech.edu/I_07.html" target="_blank" rel="noopener">
+            <span class="ext-tag">Feynman Lectures · Bản chất Hấp dẫn</span>
+            <strong>The Feynman Lectures Vol. I — Ch. 7: The Theory of Gravitation</strong>
+            <span class="ext-desc">Câu chuyện lịch sử từ dữ liệu quan sát của Tycho Brahe, 3 định luật Kepler đến khám phá của Newton.</span>
+          </a>
+        </div>
+      </section>
+
+
+      <div class="teacher-box">
+        <div class="callout-head">
+          <span class="chip star">Hỏi Giảng Viên AI</span>
+          Chỗ nào còn lấn cấn? Đừng giữ trong đầu!
+        </div>
+        <p>
+          Bạn vẫn chưa rõ vì sao lực hấp dẫn của một vỏ cầu rỗng tác dụng lên chất điểm nằm <em>bên trong</em> nó lại bằng $0$, hoặc muốn thử giải thêm đề thi cuối kỳ HUS dạng hai ngôi sao đôi quay quanh khối tâm chung? Hãy gõ câu hỏi trực tiếp cho trợ giảng AI trong khung trò chuyện — mình sẽ vẽ sơ đồ và gỡ từng bước cho bạn.
+        </p>
+      </div>
+
+      <footer class="sources-box">
+        <p>
+          <strong>Tài liệu tham khảo chính thức (HUS – ĐHQGHN):</strong>
+          Đề cương Học phần Vật lý đại cương I – Cơ Nhiệt (Mục 6.1 – 6.4); Bài tập Cơ – Nhiệt bắt buộc (Trang 8–9, Bài 6.1* → 6.4*); Nguyễn Viết Kính, Bạch Thành Công, Phan Văn Thích, <em>Vật lý học đại cương Tập 1 – Cơ Nhiệt</em>, NXB ĐHQGHN (Chương Trường hấp dẫn).
+          Xem thêm liên kết với <a href="0004-chuong-04-cong-va-nang-luong.html">Chương 04 — Công và Năng lượng</a>, <a href="0005-chuong-05-chuyen-dong-cua-vat-ran.html">Chương 05 — Mômen động lượng</a> và <a href="../reference/bang-cong-thuc-toan-khoa.html">Sổ tay Công thức Toàn khóa</a>.
+        </p>
+      </footer>
+
+      <div class="chapter-pager" id="chapter-pager"></div>
+    </main>
+  </div>
+
+  <!-- ==================== CHAPTER 6 LIVE SIMULATOR JS ==================== -->
+  <script>
+    (function () {
+      const canvas = document.getElementById('kepler-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const rInput = document.getElementById('kp-r-min');
+      const RInput = document.getElementById('kp-r-max');
+      const spdInput = document.getElementById('kp-speed');
+      const btnToggle = document.getElementById('kp-btn-toggle');
+      const btnEarth = document.getElementById('kp-preset-earth');
+      const btnComet = document.getElementById('kp-preset-comet');
+
+      const rValEl = document.getElementById('kp-r-val');
+      const RValEl = document.getElementById('kp-R-val');
+      const spdValEl = document.getElementById('kp-spd-val');
+      const outA = document.getElementById('kp-out-a');
+      const outE = document.getElementById('kp-out-e');
+      const outT = document.getElementById('kp-out-T');
+      const outV = document.getElementById('kp-out-v');
+
+      let running = true;
+      let meanAnomaly = 0; // radians [0, 2*pi]
+      let lastTime = performance.now();
+
+      function solveKepler(M, e) {
+        let E = M;
+        for (let i = 0; i < 6; i++) {
+          E = E - (E - e * Math.sin(E) - M) / (1 - e * Math.cos(E));
+        }
+        return E;
+      }
+
+      // Position relative to Sun at Focus S (0, 0), perihelion on LEFT (-r, 0), aphelion on RIGHT (+R, 0)
+      function posFromMeanAnomaly(M, a, b, e) {
+        const E = solveKepler(M, e);
+        // Standard ellipse with perihelion at E=0: x_rel_center = -a*cos(E), focus S at (-c, 0) => x_rel_sun = a*(e - cos(E))
+        const x = a * (e - Math.cos(E));
+        const y = -b * Math.sin(E);
+        return { x, y, E };
+      }
+
+      function syncSliders(changedMin) {
+        let r = parseFloat(rInput.value);
+        let R = parseFloat(RInput.value);
+        if (r > R) {
+          if (changedMin) {
+            R = r;
+            RInput.value = R.toFixed(2);
+          } else {
+            r = R;
+            rInput.value = r.toFixed(2);
+          }
+        }
+        rValEl.textContent = r.toFixed(2) + ' AU';
+        RValEl.textContent = R.toFixed(2) + ' AU';
+        spdValEl.textContent = parseFloat(spdInput.value).toFixed(1) + 'x';
+      }
+
+      rInput.addEventListener('input', function () { syncSliders(true); });
+      RInput.addEventListener('input', function () { syncSliders(false); });
+      spdInput.addEventListener('input', function () { syncSliders(false); });
+
+      btnToggle.addEventListener('click', function () {
+        running = !running;
+        btnToggle.textContent = running ? 'Tạm dừng' : 'Tiếp tục chạy';
+      });
+
+      btnEarth.addEventListener('click', function () {
+        rInput.value = '0.98';
+        RInput.value = '1.02';
+        syncSliders(true);
+      });
+
+      btnComet.addEventListener('click', function () {
+        rInput.value = '0.50';
+        RInput.value = '2.50';
+        syncSliders(true);
+      });
+
+      function drawSector(sunX, sunY, scale, a, b, e, mStart, mEnd, fillColor, strokeColor) {
+        ctx.beginPath();
+        ctx.moveTo(sunX, sunY);
+        const steps = 28;
+        for (let i = 0; i <= steps; i++) {
+          const m = mStart + (mEnd - mStart) * (i / steps);
+          const p = posFromMeanAnomaly(m, a, b, e);
+          ctx.lineTo(sunX + p.x * scale, sunY + p.y * scale);
+        }
+        ctx.closePath();
+        ctx.fillStyle = fillColor;
+        ctx.fill();
+        ctx.strokeStyle = strokeColor;
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+      }
+
+      function frame(now) {
+        const dt = Math.min((now - lastTime) / 1000, 0.08);
+        lastTime = now;
+
+        const r = parseFloat(rInput.value);
+        const R = parseFloat(RInput.value);
+        const speedMul = parseFloat(spdInput.value);
+
+        const a = 0.5 * (r + R);
+        const e = (R - r) / (R + r);
+        const b = Math.sqrt(r * R);
+        const T_years = Math.pow(a, 1.5); // Kepler III in AU & years
+
+        if (running) {
+          // Base visual period: 1 AU orbit takes 6 seconds at 1.0x
+          const omega = (2 * Math.PI) / (6.0 * T_years);
+          meanAnomaly = (meanAnomaly + omega * dt * speedMul) % (2 * Math.PI);
+        }
+
+        const styles = getComputedStyle(document.documentElement);
+        const cText = styles.getPropertyValue('--text').trim() || '#1B1D21';
+        const cDim = styles.getPropertyValue('--text-dim').trim() || '#5A606A';
+        const cBorder = styles.getPropertyValue('--border-bright').trim() || '#BFB7A8';
+        const cAccent = styles.getPropertyValue('--accent').trim() || '#C84B31';
+        const cAccentDim = styles.getPropertyValue('--accent-dim').trim() || 'rgba(200,75,49,0.16)';
+        const cBp = styles.getPropertyValue('--blueprint').trim() || '#1A6B7C';
+        const cBpDim = styles.getPropertyValue('--blueprint-dim').trim() || 'rgba(26,107,124,0.15)';
+        const cOk = styles.getPropertyValue('--ok').trim() || '#237A4B';
+        const cWarn = styles.getPropertyValue('--warn').trim() || '#A8620A';
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Auto-fit scale so major axis (r + R) and minor axis 2b fit comfortably
+        const padX = 95;
+        const padY = 58;
+        const scaleX = (canvas.width - 2 * padX) / Math.max(2 * a, 1.2);
+        const scaleY = (canvas.height - 2 * padY) / Math.max(2 * b, 1.0);
+        const scale = Math.min(scaleX, scaleY);
+
+        const centerX = canvas.width * 0.5;
+        const centerY = canvas.height * 0.48;
+        const sunX = centerX - a * e * scale;
+        const sunY = centerY;
+
+        // Draw equal-time sectors (delta M = 2*pi / 10 => delta t = T / 10)
+        const dM = (2 * Math.PI) / 10;
+        // Sector 1 centered at Perihelion (M = 0)
+        drawSector(sunX, sunY, scale, a, b, e, -dM / 2, dM / 2, cAccentDim, cAccent);
+        // Sector 2 centered at Aphelion (M = pi)
+        drawSector(sunX, sunY, scale, a, b, e, Math.PI - dM / 2, Math.PI + dM / 2, cBpDim, cBp);
+        // Live trailing sector behind the planet (same delta t = T / 10!)
+        drawSector(sunX, sunY, scale, a, b, e, meanAnomaly - dM, meanAnomaly, 'rgba(35, 122, 75, 0.16)', cOk);
+
+        // Major & minor axes dashed
+        ctx.save();
+        ctx.setLineDash([5, 4]);
+        ctx.strokeStyle = cBorder;
+        ctx.lineWidth = 1.1;
+        ctx.beginPath();
+        ctx.moveTo(centerX - a * scale - 24, centerY);
+        ctx.lineTo(centerX + a * scale + 24, centerY);
+        ctx.moveTo(centerX, centerY - b * scale - 16);
+        ctx.lineTo(centerX, centerY + b * scale + 16);
+        ctx.stroke();
+        ctx.restore();
+
+        // Ellipse path
+        ctx.beginPath();
+        ctx.ellipse(centerX, centerY, a * scale, b * scale, 0, 0, 2 * Math.PI);
+        ctx.strokeStyle = cText;
+        ctx.lineWidth = 2.0;
+        ctx.stroke();
+
+        // Center O & Empty focus S'
+        ctx.fillStyle = cDim;
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, 3, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.font = '11px JetBrains Mono, monospace';
+        ctx.fillText('O', centerX + 5, centerY - 6);
+
+        const emptyFocusX = centerX + a * e * scale;
+        if (e > 0.06) {
+          ctx.beginPath();
+          ctx.arc(emptyFocusX, centerY, 2.8, 0, 2 * Math.PI);
+          ctx.fill();
+          ctx.fillText("S'", emptyFocusX + 5, centerY - 6);
+        }
+
+        // Perihelion & Aphelion markers
+        const periX = sunX - r * scale;
+        const apheX = sunX + R * scale;
+        ctx.fillStyle = cAccent;
+        ctx.font = '600 11px Be Vietnam Pro, sans-serif';
+        ctx.fillText('Cận điểm (r)', periX - 18, centerY - 14);
+        ctx.fillStyle = cBp;
+        ctx.fillText('Viễn điểm (R)', apheX - 36, centerY - 14);
+
+        // Sun at Focus S
+        ctx.beginPath();
+        ctx.arc(sunX, sunY, 13, 0, 2 * Math.PI);
+        ctx.fillStyle = cWarn;
+        ctx.globalAlpha = 0.25;
+        ctx.fill();
+        ctx.globalAlpha = 1.0;
+        ctx.beginPath();
+        ctx.arc(sunX, sunY, 7.5, 0, 2 * Math.PI);
+        ctx.fillStyle = cAccent;
+        ctx.fill();
+        ctx.fillStyle = cText;
+        ctx.font = '600 12px Be Vietnam Pro, sans-serif';
+        ctx.fillText('Mặt Trời S', sunX - 28, sunY + 27);
+
+        // Planet current position & velocity vector
+        const cur = posFromMeanAnomaly(meanAnomaly, a, b, e);
+        const px = sunX + cur.x * scale;
+        const py = sunY + cur.y * scale;
+        const distAU = Math.hypot(cur.x, cur.y);
+
+        // Earth's circular speed at 1 AU is 29.78 km/s; Vis-viva equation: v = 29.78 * sqrt(2/dist - 1/a)
+        const vKms = 29.78 * Math.sqrt(Math.max(0, 2 / distAU - 1 / a));
+
+        // Tangent direction from derivative of pos wrt E: dx/dE = a*sin(E), dy/dE = -b*cos(E)
+        const txRaw = a * Math.sin(cur.E);
+        const tyRaw = -b * Math.cos(cur.E);
+        const tNorm = Math.hypot(txRaw, tyRaw) || 1;
+        const ux = txRaw / tNorm;
+        const uy = tyRaw / tNorm;
+        const vecLen = Math.min(72, Math.max(18, vKms * 1.15));
+
+        // Radius vector Sun -> Planet
+        ctx.beginPath();
+        ctx.moveTo(sunX, sunY);
+        ctx.lineTo(px, py);
+        ctx.strokeStyle = cOk;
+        ctx.lineWidth = 1.6;
+        ctx.stroke();
+
+        // Velocity arrow
+        const vxEnd = px + ux * vecLen;
+        const vyEnd = py + uy * vecLen;
+        ctx.beginPath();
+        ctx.moveTo(px, py);
+        ctx.lineTo(vxEnd, vyEnd);
+        ctx.strokeStyle = cAccent;
+        ctx.lineWidth = 2.4;
+        ctx.stroke();
+
+        const ang = Math.atan2(uy, ux);
+        ctx.beginPath();
+        ctx.moveTo(vxEnd, vyEnd);
+        ctx.lineTo(vxEnd - 8 * Math.cos(ang - 0.45), vyEnd - 8 * Math.sin(ang - 0.45));
+        ctx.lineTo(vxEnd - 8 * Math.cos(ang + 0.45), vyEnd - 8 * Math.sin(ang + 0.45));
+        ctx.closePath();
+        ctx.fillStyle = cAccent;
+        ctx.fill();
+
+        // Planet body
+        ctx.beginPath();
+        ctx.arc(px, py, 7, 0, 2 * Math.PI);
+        ctx.fillStyle = cBp;
+        ctx.fill();
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.lineWidth = 1.8;
+        ctx.stroke();
+
+        // Legend & dimension line at bottom of canvas
+        const dimY = canvas.height - 24;
+        ctx.strokeStyle = cDim;
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.moveTo(periX, dimY);
+        ctx.lineTo(apheX, dimY);
+        ctx.moveTo(periX, dimY - 5);
+        ctx.lineTo(periX, dimY + 5);
+        ctx.moveTo(sunX, dimY - 5);
+        ctx.lineTo(sunX, dimY + 5);
+        ctx.moveTo(apheX, dimY - 5);
+        ctx.lineTo(apheX, dimY + 5);
+        ctx.stroke();
+
+        ctx.fillStyle = cText;
+        ctx.font = '11px JetBrains Mono, monospace';
+        ctx.fillText('2a = r + R = ' + (r + R).toFixed(2) + ' AU  |  Ba quạt màu đều có cùng diện tích ΔS = S_elip / 10', 18, 22);
+
+        // Update readouts
+        outA.textContent = a.toFixed(3) + ' AU';
+        outE.textContent = e.toFixed(3);
+        const days = Math.round(T_years * 365.25);
+        outT.textContent = T_years.toFixed(3) + ' năm (' + days + ' ngày)';
+        outV.textContent = vKms.toFixed(1) + ' km/s';
+
+        requestAnimationFrame(frame);
+      }
+
+      syncSliders(true);
+      requestAnimationFrame(frame);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mẹo Ghi Nhớ Cách Giải Bài Tập & Câu Hỏi Lý Thuyết Tủ | Cơ – Nhiệt HUS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/course.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../assets/course.js"></script>
+  <style>
+    .trigger-table td:first-child {
+      font-weight: 600;
+      color: var(--accent);
+      width: 32%;
+    }
+    .flashcard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: var(--s-4);
+      margin-top: var(--s-4);
+    }
+    .flashcard {
+      background: var(--surface-elevated);
+      border: 1.5px solid var(--border-bright);
+      border-radius: var(--r-2);
+      padding: var(--s-4) var(--s-5);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: var(--s-3);
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+      break-inside: avoid;
+    }
+    .flashcard:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-lift);
+    }
+    .flashcard.is-flipped {
+      border-color: var(--ok);
+      background: var(--surface);
+    }
+    .fc-front h4 {
+      margin: var(--s-2) 0 0;
+      font-family: var(--font-serif);
+      font-size: 1.14rem;
+      line-height: 1.35;
+    }
+    .fc-hint {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--blueprint);
+    }
+    .fc-back {
+      display: none;
+      padding-top: var(--s-3);
+      border-top: 1px dashed var(--border-bright);
+      font-size: 0.9rem;
+    }
+    .flashcard.is-flipped .fc-back {
+      display: block;
+    }
+    .fc-back ol, .fc-back ul {
+      padding-left: 1.2rem;
+      margin: 0;
+    }
+    .fc-back li {
+      margin-bottom: 0.4rem;
+    }
+    @media print {
+      .fc-back { display: block !important; }
+      .fc-hint { display: none !important; }
+    }
+  </style>
+</head>
+<body data-chapter="tips">
+  <div class="mobile-topbar" id="mobile-topbar"></div>
+  <div class="course-shell">
+    <aside class="course-sidebar" id="course-sidebar"></aside>
+    <main class="course-main">
+      <header class="lesson-header">
+        <p class="eyebrow">Chiến Thuật Ghi Nhớ Sâu (Active Recall &amp; Pattern Triggers)</p>
+        <h1>Mẹo Nhớ Phản Xạ Giải Bài Tập &amp; Công Thức Trả Lời Mọi Câu Lý Thuyết</h1>
+        <p class="lead">
+          Người mất gốc không thất bại vì thiếu thông minh, mà vì cố học thuộc lòng rời rạc từng bài. Trang này gom toàn bộ <strong>61 bài tập</strong> về <strong>12 từ khóa kích hoạt phản xạ 3 giây</strong> và gom <strong>11 chương lý thuyết</strong> về <strong>Khung xương 4 bước + Thẻ lật Flashcard tự khảo bài</strong>.
+        </p>
+        <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+          <button type="button" class="btn-sim" data-flip-all="1">Mở toàn bộ dàn ý Flashcard</button>
+          <a class="btn-sim secondary" style="text-decoration:none;" href="./tai-lieu-va-blogs-chon-loc.html">Xem Kho Blogs &amp; Phương Pháp MIT 8.01 →</a>
+          <button type="button" class="btn-sim secondary" onclick="window.print()">In Bản Mẹo Nhớ (A4 / PDF)</button>
+        </div>
+      </header>
+
+      <!-- PART 1: PROBLEM-SOLVING TRIGGERS -->
+      <section id="phan-xa-bai-tap">
+        <p class="sec-label">Phần 1 · Mẹo Nhớ Cách Giải Bài Tập</p>
+        <h2>Bảng "Đọc Đề Bắt Từ Khóa → Phản Xạ Trong 3 Giây"</h2>
+        <p>Khi đọc đề thi, đừng cố nhớ cả lời giải dài. Hãy gạch chân đúng <strong>cụm từ khóa nhận diện</strong> ở cột trái và viết ngay dòng phương trình ở cột phải ra nháp:</p>
+
+        <div class="ve-table-wrap">
+          <table class="ve-table trigger-table">
+            <thead>
+              <tr>
+                <th>Đọc đề thấy dấu hiệu / từ khóa...</th>
+                <th>Phản xạ viết ra giấy ngay lập tức</th>
+                <th>Áp dụng cho bài</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cho đồ thị $v(t)$, $p(V)$ hoặc $T(S)$</td>
+                <td><strong>"Tính Diện Tích Hình Phẳng!"</strong><br>• $v-t \to$ Quãng đường $s$ (nửa elip: $\frac{\pi v_0 t_0}{4}$).<br>• $p-V \to$ Công $A$ ; $T-S \to$ Nhiệt $Q$.<br>• Vòng kín thuận kim đồng hồ mang dấu <code>+</code>, ngược mang dấu <code>−</code>.</td>
+                <td class="num">2.1, 2.2*, 9.3*–9.5*, 11.7–11.9</td>
+              </tr>
+              <tr>
+                <td>"Qua độ cao $h$ hai lần cách nhau $t_0$" hoặc "2 vật ném cùng lúc"</td>
+                <td>• Qua $h$ hai lần: Lập PT bậc hai $gt^2 - 2v_0 t + 2h = 0$, dùng <strong>Viète</strong> ($t_1+t_2 = \Delta t$, $t_1 t_2 = 2h/g$).<br>• Hai vật cùng bay: Gia tốc tương đối $\vec{g}-\vec{g}=\vec{0} \implies$ chuyển động <strong>thẳng đều</strong> đối với nhau: $d = |\vec{v}_{01}-\vec{v}_{02}|t$.</td>
+                <td class="num">2.4*, 2.5*</td>
+              </tr>
+              <tr>
+                <td>"Tìm bán kính cong $R$ của quỹ đạo"</td>
+                <td>Viết ngay $\mathbf{R = \dfrac{v^2}{a_n}}$ (chỉ lấy phần gia tốc <strong>vuông góc</strong> với $\vec{v}$).<br>• Tại đỉnh: $\vec{v}$ ngang $\perp \vec{g} \implies a_n = g$.<br>• Tại đất: $\vec{v}$ lệch góc $\alpha \implies a_n = g\cos\alpha$.</td>
+                <td class="num">2.6*</td>
+              </tr>
+              <tr>
+                <td>Vật trên mặt phẳng nghiêng góc $\alpha$, có ma sát $\mu$</td>
+                <td>Khẩu quyết: <strong>"Dọc sin, Vuông cos, Công ma sát bằng chiếu ngang"</strong><br>• Kéo dọc dốc: $mg\sin\alpha$ ; Ép vuông dốc: $N = mg\cos\alpha$.<br>• Công ma sát trên cả con dốc dài: $A_{ms} = -\mu mg \cdot x_{\text{chiếu ngang}}$.</td>
+                <td class="num">3.1*, 3.2*, 4.1*, 4.2*</td>
+              </tr>
+              <tr>
+                <td>Hệ ròng rọc / Người ngồi sàn tự kéo dây</td>
+                <td>Hỏi ngay: <strong>"Ròng rọc có khối lượng không?"</strong><br>• <em>Không KL (Ch.3):</em> $T$ bằng nhau. Ròng rọc động lợi 2 lần lực, thiệt 2 lần đường ($T_2 = 2T_1, a_1 = 2a_2$). Người trên sàn: khoanh hệ (người+sàn) treo bởi <strong>2 nhánh dây</strong> ($2F - Mg = Ma$).<br>• <em>Có KL $m$ (Ch.5):</em> $T_1 \ne T_2$, mẫu số gia tốc cộng thêm $\frac{m}{2}$.</td>
+                <td class="num">3.1*, 3.5*, 3.6*, 5.5*, 5.6</td>
+              </tr>
+              <tr>
+                <td>Thang máy, nêm chạy ngang $a_0$, chậu nước trượt dốc, cốc nước quay</td>
+                <td><strong>"Ngồi lên nó, gắn lực ảo ngược chiều gia tốc"</strong> ($\vec{F}_{qt} = -m\vec{a}_0$ hoặc ly tâm $m\omega^2 r$ văng ra ngoài).<br>• Có mặt thoáng chất lỏng: Mặt nước luôn <strong>vuông góc</strong> với trọng lực hiệu dụng $\vec{P}' = m\vec{g} + \vec{F}_{qt}$.</td>
+                <td class="num">3.4*, 3.8*–3.10, 3.14</td>
+              </tr>
+              <tr>
+                <td>Sông chảy / Tàu chạy trên Trái Đất quay</td>
+                <td>Lực Coriolis $F_c = 2mv\omega\sin\varphi$: <strong>"Bắc Phải – Nam Trái"</strong>.<br>• Bắc bán cầu luôn ép vật lệch sang bên <strong>phải</strong> theo hướng nhìn xuôi chiều chạy (sông Bắc $\to$ Nam lệch sang bờ Tây).</td>
+                <td class="num">3.12, 3.13</td>
+              </tr>
+              <tr>
+                <td>"Không rời khỏi máng tròn" hoặc "Tìm độ cao rời rãnh"</td>
+                <td><strong>"Rời rãnh = Hết ép = Phản lực $N = 0$"</strong>.<br>• Qua đỉnh an toàn: $H \ge 2,5R$.<br>• Rời lưng chừng khi $H' &lt; 2,5R$: $h' = \dfrac{2H' + R}{3}$.</td>
+                <td class="num">4.6*</td>
+              </tr>
+              <tr>
+                <td>Đạn găm vào gỗ / Người ném đá giật lùi / Hai đĩa rơi chập vào nhau</td>
+                <td><strong>"Va chạm mềm = CẤM dùng cơ năng lúc va chạm! Tách 2 hiệp:"</strong><br>• Hiệp 1 (va chạm cực ngắn): Chỉ bảo toàn <strong>Động lượng</strong> $mv = (m+M)V$ (hoặc Mômen ĐL $I_1\omega_1 + I_2\omega_2 = (I_1+I_2)\omega$).<br>• Hiệp 2 (sau khi dính xong): Mới dùng Cơ năng hoặc Công ma sát!</td>
+                <td class="num">4.8*, 4.9*, 5.7*</td>
+              </tr>
+              <tr>
+                <td>Vật bị khoét lỗ (tấm phẳng, đĩa tròn, quả cầu)</td>
+                <td><strong>"Vật còn lại = Vật nguyên vẹn − Phần lấp lỗ"</strong>.<br>• Nhớ bẫy số mũ khối lượng lỗ: Tấm/Đĩa 2D tỉ lệ diện tích $(r/R)^2$; Quả cầu 3D tỉ lệ thể tích $(r/R)^3$! Lỗ lệch tâm nhớ cộng $m_{\text{lỗ}}a^2$ (Steiner).</td>
+                <td class="num">5.1*, 5.4*, 6.2</td>
+              </tr>
+              <tr>
+                <td>Viên bi / khối trụ lăn không trượt trên dốc</td>
+                <td>Ma sát nghỉ không sinh công $\implies a = \dfrac{g\sin\alpha}{1 + c}$ (với $c = \dfrac{I_0}{mR^2}$).<br>• Bi cầu đặc ($c = 2/5 \implies \frac{5}{7}g\sin\alpha$) &gt; Trụ đặc ($c = 1/2 \implies \frac{2}{3}g\sin\alpha$) &gt; Vành rỗng ($c = 1 \implies \frac{1}{2}g\sin\alpha$).</td>
+                <td class="num">5.8*</td>
+              </tr>
+              <tr>
+                <td>Chu trình khí lý tưởng, Hiệu suất $\eta$ &amp; Entropy $\Delta S$</td>
+                <td>Khẩu quyết 3 bước:<br>1. Đổi $T(\text{K}) = t + 273$; chọn bậc tự do <strong>"Đơn 3 – Lưỡng 5 – Đa 6"</strong>.<br>2. Tính riêng $Q$ từng đoạn: chỉ cộng các đoạn <strong>$Q &gt; 0$</strong> vào $Q_1$ ($\eta = A/Q_1$).<br>3. Entropy: Chuyển pha ($T$ cố định) $\Delta S = \frac{mL}{T}$; tăng nhiệt ($T$ đổi) $\Delta S = mc\ln\frac{T_2}{T_1}$.</td>
+                <td class="num">10.1*–10.6, 11.2*–11.6</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- PART 2: THEORY MEMORIZATION FRAMEWORK -->
+      <section id="khung-ly-thuyet">
+        <p class="sec-label">Phần 2 · Mẹo Học Thuộc Lý Thuyết Tự Luận Không Cần Học Vẹt</p>
+        <h2>1. Quy Tắc "Khung Xương 4 Bước (Đ – B – C – Hệ)" Cho Mọi Câu Tự Luận</h2>
+        <p>Đề thi cuối kỳ chiếm 60% điểm thường có câu lý thuyết ("Phát biểu và chứng minh định lý/nguyên lý..."). Đừng học thuộc lòng từng câu văn dài — giám khảo chấm theo <strong>4 ý ăn điểm</strong> sau:</p>
+
+        <div class="kpi-strip">
+          <div class="kpi-item">
+            <span class="kpi-label">Bước 1 · Đ (Điều kiện &amp; Hình)</span>
+            <span class="kpi-val">Mô hình</span>
+            <span class="kpi-note">Nêu đối tượng &amp; phạm vi đúng (VD: chất điểm trong HQC quán tính, khí lý tưởng, quá trình thuận nghịch) + vẽ hình nhỏ.</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Bước 2 · B (Biểu thức Toán)</span>
+            <span class="kpi-val">Công thức</span>
+            <span class="kpi-note">Đóng khung phương trình cốt lõi trước, chú thích rõ tên và đơn vị SI của từng ký hiệu trong công thức.</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Bước 3 · C (Chứng minh &amp; Đọc lời)</span>
+            <span class="kpi-val">Dịch từ Toán</span>
+            <span class="kpi-note">Biến đổi 3–4 dòng từ định nghĩa gốc, rồi <strong>đọc thẳng biểu thức Toán thành lời văn</strong> (không sợ quên chữ!).</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Bước 4 · Hệ (Hệ quả chốt điểm)</span>
+            <span class="kpi-val">Ý nghĩa</span>
+            <span class="kpi-note">Chốt 1 trường hợp đặc biệt (khi ngoại lực $= 0$ thì bảo toàn; sau 1 chu trình $\Delta U = 0 \implies$ cấm động cơ vĩnh cửu).</span>
+          </div>
+        </div>
+
+        <div class="callout key-insight">
+          <div class="callout-head"><span class="chip ok">Mẹo "4 Cặp Sinh Đôi" — Học 1 Thuộc 2 Chương Cùng Lúc</span></div>
+          <ul>
+            <li><strong>Cặp sinh đôi 1 (Chương 3 ↔ Chương 5):</strong> Chỉ cần thuộc Chương 3 ($\vec{F}=m\vec{a}$, $\vec{P}=m\vec{v}$, $\frac{d\vec{P}}{dt}=\vec{F}$, $W_đ=\frac{1}{2}mv^2$), rồi dùng bảng dịch chữ <strong>$m \to I$, $\vec{a} \to \vec{\beta}$, $\vec{v} \to \vec{\omega}$, $\vec{F} \to \vec{M}$, $\vec{P} \to \vec{L}$</strong> là tự động viết được toàn bộ chứng minh Chương 5!</li>
+            <li><strong>Cặp sinh đôi 2 (Định lý Động năng ↔ Thế năng ↔ Cơ năng ở Chương 4):</strong> Lấy $W_{đ2} - W_{đ1} = A_{\text{thế}} + A_{\text{không thế}}$ ghép với $A_{\text{thế}} = W_{t1} - W_{t2}$, chuyển vế 1 dòng ra ngay $(W_{đ2}+W_{t2}) - (W_{đ1}+W_{t1}) = A_{\text{không thế}}$!</li>
+            <li><strong>Cặp sinh đôi 3 (Nguyên lý I ↔ Nguyên lý II NĐLH):</strong> Nguyên lý I nói về <em>Số lượng năng lượng bảo toàn</em> ($\Delta U = Q - A \to$ bác bỏ động cơ vĩnh cửu loại I); Nguyên lý II nói về <em>Chiều biến đổi tự phát và Hiệu suất</em> ($\eta \le 1 - T_2/T_1 &lt; 1 \to$ bác bỏ động cơ vĩnh cửu loại II).</li>
+            <li><strong>Cặp sinh đôi 4 (Giản đồ $p-V$ ↔ Giản đồ $T-S$):</strong> $\delta A = p\,dV$ (diện tích = Công) đối xứng 1–1 với $\delta Q = T\,dS$ (diện tích = Nhiệt).</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PART 3: INTERACTIVE ACTIVE-RECALL FLASHCARDS FOR 12 CORE THEORY QUESTIONS -->
+      <section id="flashcard-ly-thuyet">
+        <p class="sec-label">Phần 3 · 12 Thẻ Lật Flashcard Câu Hỏi Lý Thuyết Trọng Tâm Đề Cương HUS</p>
+        <h2>Tự Khảo Bài Trước Khi Bấm Mở Đáp Án (Active Recall)</h2>
+        <p>Nhẩm nhanh trong đầu <strong>Biểu thức gốc + Cách chứng minh 3 dòng</strong> của từng câu hỏi, sau đó bấm vào thẻ để lật kiểm tra dàn ý ăn trọn điểm:</p>
+
+        <div class="flashcard-grid">
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip info">Câu Tủ 01 · Chương 2</span>
+              <h4>Gia tốc tiếp tuyến $\vec{a}_t$ và gia tốc pháp tuyến $\vec{a}_n$: định nghĩa, công thức, ý nghĩa?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Mô hình:</strong> Chất điểm đi trên đường cong bất kỳ, chia cung nhỏ $MM'$ coi như cung tròn bán kính cong $R$.</li>
+                <li><strong>Công thức:</strong> $\vec{a} = \dfrac{d\vec{v}}{dt} = \vec{a}_t + \vec{a}_n$ với $a_t = \dfrac{dv}{dt}$ và $a_n = \dfrac{v^2}{R} = \omega^2 R \implies a = \sqrt{a_t^2 + a_n^2}$.</li>
+                <li><strong>Ý nghĩa (ăn điểm):</strong> $\vec{a}_t$ nằm dọc tiếp tuyến, đặc trưng cho sự thay đổi <strong>độ lớn</strong> vận tốc; $\vec{a}_n$ hướng vào tâm cong, đặc trưng cho sự thay đổi <strong>phương chiều</strong> vận tốc.</li>
+                <li><strong>Hệ quả:</strong> Quỹ đạo thẳng $\implies a_n = 0$; Chuyển động tròn đều $\implies a_t = 0$.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip info">Câu Tủ 02 · Chương 3</span>
+              <h4>Định lý biến thiên động lượng, Bảo toàn động lượng &amp; Phương trình tên lửa Xiôncôpxki?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Từ ĐL II Newton tổng quát:</strong> $\vec{F} = \dfrac{d\vec{P}}{dt}$ (với $\vec{P} = m\vec{v}$) $\implies d\vec{P} = \vec{F}dt$.</li>
+                <li><strong>Lấy tích phân $t_1 \to t_2$:</strong> $\Delta\vec{P} = \vec{P}_2 - \vec{P}_1 = \int_{t_1}^{t_2}\vec{F}dt = \vec{J}$ (Độ biến thiên động lượng bằng xung lượng của lực). Khi hệ cô lập ($\vec{F}=\vec{0}$) $\implies \vec{P} = \text{const}$.</li>
+                <li><strong>Tên lửa:</strong> Trước khi phụt: $m\vec{v}$. Sau khi phụt $dm$ với vận tốc tương đối $\vec{u}$: $(m-dm)(\vec{v}+d\vec{v}) + dm(\vec{v}+\vec{u})$. Bảo toàn ĐL rút gọn ra $m\,d\vec{v} = -\vec{u}\,dm$.</li>
+                <li><strong>Tích phân $m_0 \to m$ (với $v_0 = 0$):</strong> $v = u\ln\dfrac{m_0}{m}$.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip info">Câu Tủ 03 · Chương 3</span>
+              <h4>Hệ quy chiếu phi quán tính: Lực quán tính tịnh tiến, Lực quán tính ly tâm &amp; Lực Coriolis?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Định nghĩa:</strong> HQC chuyển động có gia tốc so với HQC quán tính (ĐL I Newton không còn nghiệm đúng nếu chỉ xét lực thực).</li>
+                <li><strong>HQC tịnh tiến gia tốc $\vec{a}_0$:</strong> Từ $\vec{a} = \vec{a}' + \vec{a}_0 \implies m\vec{a}' = \vec{F} - m\vec{a}_0 = \vec{F} + \vec{F}_{qt}$ với $\vec{F}_{qt} = -m\vec{a}_0$.</li>
+                <li><strong>HQC quay đều $\vec{\omega}$:</strong> Xuất hiện 2 lực ảo hướng văng ra ngoài: Lực ly tâm $\vec{F}_{lt} = -m\omega^2 R\vec{n}$ và Lực Coriolis $\vec{F}_c = 2m[\vec{v}'\times\vec{\omega}]$.</li>
+                <li><strong>Chốt bản chất:</strong> Lực quán tính là lực ảo (không do vật nào tác dụng), nên <strong>không có phản lực</strong> theo ĐL III Newton. Giải thích bờ sông bên lở bên bồi &amp; vật rơi lệch Đông.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ 04 · Chương 4</span>
+              <h4>Định lý động năng, Trường lực thế – Thế năng, Định luật biến thiên &amp; bảo toàn cơ năng?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Chứng minh ĐL Động năng (3 dòng):</strong> $A = \int_{(1)}^{(2)}\vec{F}\cdot d\vec{r} = \int m\dfrac{d\vec{v}}{dt}\cdot d\vec{r} = \int m\vec{v}\cdot d\vec{v} = \frac{1}{2}mv_2^2 - \frac{1}{2}mv_1^2 = W_{đ2} - W_{đ1}$.</li>
+                <li><strong>Lực thế &amp; ĐL Thế năng:</strong> Lực có công không phụ thuộc đường đi, chỉ phụ thuộc điểm đầu-cuối: $A_t = W_{t1} - W_{t2}$ (Trọng lực: $mgh$; Đàn hồi: $\frac{1}{2}kx^2$).</li>
+                <li><strong>Ghép 2 định lý:</strong> $W_{đ2} - W_{đ1} = A_t + A_{kt} = (W_{t1} - W_{t2}) + A_{kt} \implies (W_{đ2}+W_{t2}) - (W_{đ1}+W_{t1}) = W_2 - W_1 = A_{kt}$.</li>
+                <li><strong>Bảo toàn:</strong> Nếu không có lực không thế ($A_{kt} = A_{ms} = 0$) thì cơ năng $W = W_đ + W_t = \text{const}$.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ 05 · Chương 5</span>
+              <h4>Phương trình cơ bản của vật rắn quay quanh trục cố định &amp; Định lý Steiner–Huygens?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Chia vật rắn thành các chất điểm $m_i$:</strong> Từ $\vec{F}_i = m_i\vec{a}_i$, nhân có hướng với $\vec{r}_i$: $\sum [\vec{r}_i \times \vec{F}_i] = \sum m_i[\vec{r}_i \times [\vec{\beta}\times\vec{r}_i]]$.</li>
+                <li><strong>Khai triển tích kép (với $\vec{r}_i \perp \vec{\beta}$):</strong> Thu được $\vec{M} = \left(\sum m_i r_i^2\right)\vec{\beta} = I\vec{\beta}$, với mômen quán tính $I = \sum m_i r_i^2 = \int r^2 dm$.</li>
+                <li><strong>Định lý Steiner–Huygens:</strong> Trục $\Delta \parallel \Delta_0$ (qua khối tâm $C$), cách nhau đoạn $d$: $\vec{r}_i = \vec{r}_{0i} + \vec{d} \implies \int r_i^2 dm = \int r_{0i}^2 dm + d^2\int dm + 2\vec{d}\cdot\int \vec{r}_{0i}dm$.</li>
+                <li>Vì $\Delta_0$ đi qua khối tâm nên $\int \vec{r}_{0i}dm = m\vec{r}_C = \vec{0} \implies \mathbf{I = I_0 + md^2}$.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ 06 · Chương 5</span>
+              <h4>Mômen động lượng, Định luật biến thiên &amp; bảo toàn mômen động lượng?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Định nghĩa:</strong> Chất điểm $\vec{l} = [\vec{r}\times\vec{p}] = m[\vec{r}\times\vec{v}]$; hệ chất điểm $\vec{L} = \sum \vec{l}_i$; vật rắn quay quanh trục cố định $\vec{L} = I\vec{\omega}$.</li>
+                <li><strong>Đạo hàm theo $t$:</strong> $\dfrac{d\vec{L}}{dt} = \sum \left[\dfrac{d\vec{r}_i}{dt}\times m_i\vec{v}_i\right] + \sum \left[\vec{r}_i \times m_i\dfrac{d\vec{v}_i}{dt}\right] = \vec{0} + \sum [\vec{r}_i \times (\vec{f}_i + \vec{F}_i)]$.</li>
+                <li>Tổng mômen nội lực $\sum [\vec{r}_i\times\vec{f}_i] = \vec{0}$ (xuất hiện từng cặp trực đối theo ĐL III Newton) $\implies \dfrac{d\vec{L}}{dt} = \vec{M}_{\text{ngoại}}$.</li>
+                <li><strong>Bảo toàn:</strong> Khi $\vec{M}_{\text{ngoại}} = \vec{0} \implies \vec{L} = I\vec{\omega} = \text{const}$ (giải thích VĐV trượt băng thu tay vào thì $I$ giảm nên $\omega$ tăng!).</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip info">Câu Tủ 07 · Chương 6 &amp; 7</span>
+              <h4>Ba định luật Kepler, Vận tốc vũ trụ cấp 1–2 &amp; Hai tiên đề Thuyết tương đối hẹp?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>3 ĐL Kepler:</strong> (I) Quỹ đạo elip, Mặt Trời ở 1 tiêu điểm; (II) Bán kính véc-tơ quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau (do bảo toàn $\vec{L}$); (III) $\dfrac{T^2}{a^3} = \dfrac{4\pi^2}{GM}$.</li>
+                <li><strong>Vận tốc vũ trụ:</strong> Cấp 1 (bay tròn sát mặt đất, $G\frac{Mm}{R^2} = \frac{mv_I^2}{R} \implies v_I = \sqrt{\frac{GM}{R}} \approx 7,9\text{ km/s}$); Cấp 2 (thoát khỏi sức hút ra vô cùng, $\frac{1}{2}mv_{II}^2 - G\frac{Mm}{R} = 0 \implies v_{II} = \sqrt{2}v_I \approx 11,2\text{ km/s}$).</li>
+                <li><strong>2 Tiên đề Einstein:</strong> (1) Mọi định luật vật lý có cùng dạng trong mọi HQC quán tính; (2) Vận tốc ánh sáng trong chân không $c$ không đổi trong mọi HQC quán tính, không phụ thuộc nguồn hay máy thu.</li>
+                <li><strong>Hệ quả Lorentz ($\gamma = (1-v^2/c^2)^{-1/2}$):</strong> Co độ dài $\ell = \ell_0/\gamma$, Giãn thời gian $\Delta t = \gamma\Delta t_0$, $E = \gamma m_0 c^2$.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ 08 · Chương 9</span>
+              <h4>Nội năng, Công, Nhiệt lượng &amp; Ba cách phát biểu Nguyên lý I Nhiệt động lực học?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Phân biệt bản chất:</strong> Nội năng $U$ là <strong>hàm trạng thái</strong> (tổng động năng chuyển động nhiệt và thế năng tương tác phân tử); Công $A = \int p\,dV$ và Nhiệt $Q$ là <strong>hàm quá trình</strong>.</li>
+                <li><strong>Biểu thức &amp; Quy ước dấu:</strong> $\Delta U = Q - A \iff Q = \Delta U + A$ (vi phân: $dU = \delta Q - \delta A$). Nhận nhiệt $Q&gt;0$, tỏa nhiệt $Q&lt;0$; sinh công $A&gt;0$, nhận công $A&lt;0$.</li>
+                <li><strong>3 cách phát biểu (Slide Ch.9):</strong> (1) Nhiệt lượng hệ nhận dùng để biến đổi nội năng và sinh công; (2) Nội năng là hàm đơn giá của trạng thái; (3) Sau 1 chu trình $\Delta U = 0 \implies A = Q$: <strong>Không thể chế tạo động cơ vĩnh cửu loại I</strong>.</li>
+                <li><strong>Áp dụng nhanh:</strong> Đoạn nhiệt ($Q=0 \implies \Delta U = -A$); Đẳng tích ($A=0 \implies \Delta U = Q$); Dãn nở tự do chân không ($A=Q=0 \implies \Delta U=0$).</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ 09 · Chương 10</span>
+              <h4>Phương trình cơ bản của thuyết động học phân tử &amp; Ý nghĩa thống kê của nhiệt độ?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Mô hình hộp lập phương cạnh $L$:</strong> Phân tử khối lượng $m$ đập đàn hồi vuông góc thành bình: $\Delta K_{ix} = -2mv_{ix}$, thời gian giữa 2 va chạm $\Delta t = \frac{2L}{v_{ix}} \implies$ lực trung bình lên thành $f_{ix} = \frac{mv_{ix}^2}{L}$.</li>
+                <li><strong>Cộng $N$ phân tử &amp; tính đẳng hướng:</strong> $\overline{v_x^2} = \overline{v_y^2} = \overline{v_z^2} = \frac{1}{3}\overline{v^2} \implies p = \dfrac{Nm}{3V}\overline{v^2} = \dfrac{n\mu}{3V}v_{rms}^2 = \dfrac{2}{3}n_0 \bar{E}_{đ,\text{tt}}$.</li>
+                <li><strong>Đối chiếu với $pV = nRT$ (hay $p = n_0 kT$):</strong> Rút ra $v_{rms} = \sqrt{\dfrac{3RT}{\mu}}$ và động năng tịnh tiến trung bình 1 phân tử $\mathbf{\bar{E}_{đ,\text{tt}} = \dfrac{3}{2}kT}$.</li>
+                <li><strong>Ý nghĩa vật lý:</strong> Nhiệt độ tuyệt đối $T$ là thước đo động năng chuyển động tịnh tiến trung bình của phân tử (ở cùng $T$, mọi khí nặng nhẹ đều có cùng $\frac{3}{2}kT$!).</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ 10 · Chương 10</span>
+              <h4>Định luật phân bố đều năng lượng theo bậc tự do, Nhiệt dung mol $C_V, C_P$ &amp; Phương trình đoạn nhiệt?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Bậc tự do $i$:</strong> Số tọa độ độc lập xác định vị trí phân tử (Đơn nguyên tử $i=3$; Lưỡng nguyên tử $i=5$; Đa nguyên tử $i=6$). Mỗi bậc tự do ứng với năng lượng trung bình $\frac{1}{2}kT \implies$ nội năng $n$ mol khí: $U = n\dfrac{i}{2}RT$.</li>
+                <li><strong>Nhiệt dung mol:</strong> Đẳng tích ($A=0$): $Q = \Delta U \implies nC_V\Delta T = n\frac{i}{2}R\Delta T \implies \mathbf{C_V = \frac{i}{2}R}$. Đẳng áp ($A = p\Delta V = nR\Delta T$): $Q = \Delta U + A \implies \mathbf{C_P = C_V + R = \frac{i+2}{2}R}$ (Hệ thức Mayer). Đặt $\gamma = \frac{C_P}{C_V} = \frac{i+2}{i}$.</li>
+                <li><strong>Chứng minh PT đoạn nhiệt ($Q=0$):</strong> $dU = -p\,dV \implies nC_V dT = -p\,dV$. Lấy vi phân $pV = nRT \implies p\,dV + V\,dp = nR\,dT = -(C_P - C_V)\frac{p\,dV}{C_V} = (1-\gamma)p\,dV$.</li>
+                <li>Rút gọn: $\dfrac{dp}{p} + \gamma\dfrac{dV}{V} = 0 \implies \mathbf{pV^\gamma = \text{const}}$ (hay $TV^{\gamma-1} = \text{const}$).</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ 11 · Chương 11</span>
+              <h4>Hai cách phát biểu Nguyên lý II (Thomson &amp; Clausius), Chu trình Carnot &amp; Định lý Carnot?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Phát biểu Thomson (Động cơ nhiệt):</strong> Nhiệt không thể tự biến hoàn toàn thành công mà không kèm theo sự biến đổi nào khác ở môi trường (không tồn tại động cơ vĩnh cửu loại II, $\eta = 1 - \frac{|Q_2|}{Q_1} &lt; 100\%$).</li>
+                <li><strong>Phát biểu Clausius (Máy lạnh):</strong> Nhiệt không thể tự truyền từ vật lạnh hơn sang vật nóng hơn mà không kèm theo biến đổi khác (phải tốn công $A$, hệ số làm lạnh $K = \frac{|Q_2|}{|A|}$).</li>
+                <li><strong>Chu trình Carnot thuận nghịch:</strong> Gồm 2 đẳng nhiệt ($T_1, T_2$) xen kẽ 2 đoạn nhiệt. Từ $Q_1 = nRT_1\ln\frac{V_B}{V_A}$, $|Q_2| = nRT_2\ln\frac{V_C}{V_D}$ và 2 đoạn nhiệt cho $\frac{V_B}{V_A} = \frac{V_C}{V_D} \implies \mathbf{\eta_C = \dfrac{T_1 - T_2}{T_1}}$.</li>
+                <li><strong>Định lý Carnot:</strong> Không động cơ thực nào làm việc với cùng 2 nguồn nhiệt có hiệu suất lớn hơn chu trình Carnot ($\eta \le \eta_C$, chỉ phụ thuộc $T_1, T_2$, không phụ thuộc tác nhân).</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ 12 · Chương 11</span>
+              <h4>Bất đẳng thức Clausius, Hàm trạng thái Entropy, Nguyên lý tăng Entropy &amp; Ý nghĩa vật lý?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Biểu thức định lượng NL II:</strong> Từ $\eta \le \eta_C \implies 1 - \frac{|Q_2|}{Q_1} \le 1 - \frac{T_2}{T_1} \implies \frac{Q_1}{T_1} + \frac{Q_2}{T_2} \le 0$. Tổng quát hóa cho mọi chu trình: $\mathbf{\oint \dfrac{\delta Q}{T} \le 0}$ (dấu `=` khi thuận nghịch).</li>
+                <li><strong>Định nghĩa Entropy $S$:</strong> Trong chu trình thuận nghịch, tích phân $\int_{(1)}^{(2)}\frac{\delta Q}{T}$ không phụ thuộc đường đi $\implies$ định nghĩa hàm trạng thái $dS = \dfrac{\delta Q}{T}$ (đơn vị $\text{J/K}$). Với quá trình bất kỳ: $dS \ge \dfrac{\delta Q}{T}$.</li>
+                <li><strong>Nguyên lý tăng Entropy:</strong> Trong <strong>hệ cô lập</strong> ($\delta Q = 0$), luôn có $\mathbf{dS \ge 0}$ (quá trình thực tế bất thuận nghịch làm Entropy của hệ cô lập luôn tăng đến cực đại ở trạng thái cân bằng).</li>
+                <li><strong>Ý nghĩa thống kê (Boltzmann $S = k\ln W$):</strong> Entropy là thước đo <strong>mức độ hỗn độn vi mô</strong> của hệ và chỉ <strong>hướng mũi tên thời gian</strong> của các quá trình tự phát.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Flashcard toggle handled globally by ../assets/course.js -->
+</body>
+</html>

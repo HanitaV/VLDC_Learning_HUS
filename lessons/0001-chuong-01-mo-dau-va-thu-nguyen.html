@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chương 01 — Mở đầu Vật lý học &amp; Thứ nguyên SI | Cơ – Nhiệt HUS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/course.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../assets/course.js"></script>
+</head>
+<body data-chapter="ch01">
+  <div class="mobile-topbar" id="mobile-topbar"></div>
+  <div class="course-shell">
+    <aside class="course-sidebar" id="course-sidebar"></aside>
+    <main class="course-main">
+
+      <header class="lesson-header">
+        <p class="eyebrow">Phần I · Cơ Học · Chương 01</p>
+        <h1>Mở đầu Vật lý học &amp; Phép kiểm tra Thứ nguyên SI</h1>
+        <p class="lead">
+          Trước khi giải bất kỳ phương trình nào của Cơ – Nhiệt, bạn cần một "máy dò lỗi tự động": <strong>Thứ nguyên</strong>. Chỉ cần nhìn đơn vị và bậc lũy thừa của $[M], [L], [T]$, bạn có thể gạch bỏ ngay công thức chép nhầm trong phòng thi chỉ sau 10 giây.
+        </p>
+        <div class="meta-strip">
+          <span class="chip info">7 đơn vị gốc SI</span>
+          <span class="chip star">Vũ khí chống học vẹt</span>
+          <span>Thời lượng tự học: ~25 phút</span>
+        </div>
+      </header>
+
+      <nav class="page-toc" aria-label="Mục lục chương 1">
+        <a href="#sec-ban-chat">1. Chu trình thực nghiệm &amp; 7 gốc SI</a>
+        <a href="#sec-va-goc-toan">2. Vá gốc Toán: Tiền tố $10^n$ &amp; Đại số thứ nguyên</a>
+        <a href="#sec-simulator">3. Mô phỏng: Máy kiểm tra thứ nguyên công thức</a>
+        <a href="#sec-bai-tap">4. Bài tập mẫu rèn kỹ năng (4 bài)</a>
+        <a href="#sec-quiz">5. Trắc nghiệm củng cố</a>
+          <a href="#sec-ly-thuyet">Giải câu hỏi lý thuyết</a>
+          <a href="#sec-video">Video Bài Giảng &amp; Chữa BT</a>
+          <a href="#sec-study-guide">Mẹo nhớ &amp; Câu tủ lý thuyết</a>
+      </nav>
+      <!-- LY-THUYET-START -->
+      <section id="sec-ly-thuyet">
+        <p class="sec-label">Giải Câu Hỏi Lý Thuyết Đề Cương · Chương 1</p>
+        <h2>Bài giải tự luận mẫu 2 câu hỏi lý thuyết Chương 1</h2>
+        <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 1. Mở đầu vật lý học</strong> · 1 tiết lý thuyết / 0 tiết bài tập · gồm các mục: <a href="#lt-1-1">1.1</a>, <a href="#lt-1-1">1.2</a>.</p>
+        <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+        <article class="problem-card theory-card" id="lt-1-1">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip info">Câu LT 1.1</span><span>Đối tượng, phương pháp Vật lý học, hệ SI và phép phân tích thứ nguyên</span></h3>
+            <span class="chip info">Mục 1.1, 1.2</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>1.1.</strong> Đối tượng, phương pháp của vật lý học. Quan hệ giữa vật lý học và các ngành khoa học, kỹ thuật khác</li><li><strong>1.2.</strong> Đo lường và thứ nguyên của các đại lượng vật lý. Hệ đơn vị quốc tế SI</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Trình bày đối tượng, phương pháp nghiên cứu của Vật lý học. Nêu hệ đơn vị SI, định nghĩa thứ nguyên và ý nghĩa của phép kiểm tra thứ nguyên (cho ví dụ).</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-1-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-1-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+          </div>
+          <div class="problem-panel" id="lto-1-1">
+            <ol class="sol-steps"><li>Đối tượng: các dạng vận động cơ bản của vật chất (cơ, nhiệt, điện từ, nguyên tử…).</li><li>Phương pháp: quan sát → giả thuyết → thí nghiệm kiểm chứng → định luật/lý thuyết.</li><li>SI có 7 đơn vị cơ bản: m, kg, s, A, K, mol, cd. Thứ nguyên $[X] = L^p M^q T^r$.</li><li>Hai vế một phương trình vật lý phải cùng thứ nguyên → phát hiện công thức sai.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-1-1">
+            <ol class="sol-steps"><li><strong>Đối tượng:</strong> Vật lý học nghiên cứu các dạng vận động cơ bản, tổng quát nhất của vật chất (chuyển động cơ, nhiệt, điện từ, ánh sáng, nguyên tử – hạt nhân) cùng các quy luật chi phối chúng. Vì là các quy luật tổng quát nhất nên Vật lý là nền tảng của các ngành khoa học tự nhiên và kỹ thuật.</li>
+<li><strong>Phương pháp:</strong> Vật lý là khoa học thực nghiệm: <em>quan sát hiện tượng → đề ra giả thuyết/mô hình (chất điểm, khí lý tưởng…) → làm thí nghiệm định lượng kiểm chứng → phát biểu định luật bằng ngôn ngữ toán học → dùng lý thuyết tiên đoán hiện tượng mới</em>. Lý thuyết chỉ được chấp nhận khi phù hợp thực nghiệm.</li>
+<li><strong>Quan hệ với các ngành khoa học, kỹ thuật khác:</strong> Vật lý cung cấp cơ sở cho Hóa học (cấu tạo nguyên tử, liên kết), Sinh học (lý sinh, tia X, cộng hưởng từ), Địa chất – Thiên văn (trọng trường, quang phổ sao). Mọi ngành kỹ thuật đều là ứng dụng của Vật lý: cơ khí (cơ học), động cơ – nhiệt điện (nhiệt học), điện tử – viễn thông (điện từ), năng lượng hạt nhân. Ngược lại, kỹ thuật cung cấp thiết bị đo hiện đại giúp Vật lý phát triển; Toán học là ngôn ngữ của Vật lý.</li>
+<li><strong>Hệ SI:</strong> gồm 7 đơn vị cơ bản: mét (m – độ dài), kilôgam (kg – khối lượng), giây (s – thời gian), ampe (A – cường độ dòng điện), kelvin (K – nhiệt độ), mol (lượng chất), candela (cd – cường độ sáng). Mọi đơn vị khác là đơn vị dẫn xuất, ví dụ 
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS\text{ N} = 1\text{ kg·m/s}^2$, 
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS\text{ J} = 1\text{ N·m}$, 
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS\text{ Pa} = 1\text{ N/m}^2$.</li>
+<li><strong>Thứ nguyên:</strong> là biểu thức cho biết đại lượng được xây dựng từ các đại lượng cơ bản thế nào: $[X] = L^p M^q T^r$. Ví dụ: $[v] = LT^{-1}$, $[a] = LT^{-2}$, $[F] = [m][a] = MLT^{-2}$, $[A] = [F][s] = ML^2T^{-2}$, $[p] = [F]/[S] = ML^{-1}T^{-2}$.</li>
+<li><strong>Ý nghĩa kiểm tra thứ nguyên:</strong> hai vế của một phương trình vật lý (và các số hạng cộng với nhau) bắt buộc cùng thứ nguyên. Ví dụ kiểm tra chu kỳ con lắc lò xo $T = 2\pi\sqrt{m/k}$: $[k] = [F]/[\Delta\ell] = MT^{-2}$ nên $[\sqrt{m/k}] = \sqrt{M/(MT^{-2})} = T$ ✔. Nếu viết nhầm $T = 2\pi\sqrt{k/m}$ thì thứ nguyên ra $T^{-1}$ → sai ngay. Phép thứ nguyên còn giúp “đoán” dạng công thức (vd $R \sim v^2/a_n$), nhưng không xác định được hằng số không thứ nguyên như $2\pi$.</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+        </article>
+        <article class="problem-card theory-card" id="lt-1-2">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip info">Câu LT 1.2</span><span>Sai số phép đo, chữ số có nghĩa và ước lượng bậc độ lớn</span></h3>
+            <span class="chip info">Mục 1.2</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>1.2.</strong> Đo lường và thứ nguyên của các đại lượng vật lý. Hệ đơn vị quốc tế SI</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Trình bày sai số phép đo (hệ thống, ngẫu nhiên), cách viết kết quả đo, quy tắc chữ số có nghĩa và phép ước lượng bậc độ lớn.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-1-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-1-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+          </div>
+          <div class="problem-panel" id="lto-1-2">
+            <ol class="sol-steps"><li>Sai số hệ thống (dụng cụ, phương pháp) vs ngẫu nhiên (thăng giáng).</li><li>Kết quả: $x = \bar{x} \pm \Delta x$, sai số tỉ đối $\delta = \Delta x/\bar{x}$.</li><li>Phép nhân/chia: cộng sai số tỉ đối; kết quả giữ số chữ số có nghĩa ít nhất.</li><li>Bậc độ lớn: làm tròn về lũy thừa 10 gần nhất để kiểm tra kết quả hợp lý.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-1-2">
+            <ol class="sol-steps"><li><strong>Phân loại sai số:</strong> <em>Sai số hệ thống</em> do dụng cụ lệch (chưa chỉnh về 0) hoặc phương pháp chưa hoàn hảo, luôn lệch về một phía, khắc phục bằng hiệu chỉnh. <em>Sai số ngẫu nhiên</em> do thăng giáng không kiểm soát được, lúc lớn lúc nhỏ, giảm bằng cách đo nhiều lần lấy trung bình.</li>
+<li><strong>Cách viết kết quả:</strong> đo $n$ lần: $\bar{x} = \frac{1}{n}\sum x_i$, sai số tuyệt đối trung bình $\Delta x = \frac{1}{n}\sum|x_i - \bar{x}|$ (cộng thêm sai số dụng cụ). Viết $x = \bar{x} \pm \Delta x$ và sai số tỉ đối $\delta x = \dfrac{\Delta x}{\bar{x}} \cdot 100\%$.</li>
+<li><strong>Truyền sai số:</strong> với $y = x_1 \pm x_2$: $\Delta y = \Delta x_1 + \Delta x_2$. Với $y = x_1^a x_2^b$: $\dfrac{\Delta y}{y} = |a|\dfrac{\Delta x_1}{x_1} + |b|\dfrac{\Delta x_2}{x_2}$.</li>
+<li><strong>Chữ số có nghĩa:</strong> là các chữ số đáng tin cậy cộng 1 chữ số ước lượng cuối (số 0 đứng đầu không tính). Kết quả nhân/chia giữ số chữ số có nghĩa bằng thừa số kém chính xác nhất; cộng/trừ giữ số chữ số thập phân ít nhất.</li>
+<li><strong>Ước lượng bậc độ lớn:</strong> làm tròn các đại lượng về lũy thừa 10 gần nhất rồi tính nhẩm (vd khối lượng không khí trong phòng $\sim 1\text{ kg/m}^3 \times 10^2\text{ m}^3 = 10^2\text{ kg}$). Dùng để kiểm tra nhanh đáp số có hợp lý không trước khi nộp bài.</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+        </article>
+      </section>
+      <!-- LY-THUYET-END -->
+
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS (YOUTUBE + OFFLINE MKV)
+           ================================================================ -->
+      <section id="sec-video">
+        <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
+        <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
+        <p>Trong bộ 12 bản ghi lớp học thực tế năm 2021 (<code>docs/videos</code>), giảng viên đi thẳng vào Động lực học từ Buổi 01 và chữa bài tập Động học ở Buổi 02. Bạn có thể xem trước buổi mở đầu bên dưới hoặc tra toàn bộ 74 mốc thời gian tại <a href="../reference/video-bai-giang-va-chua-bai-tap.html">Mục lục 12 Video toàn khóa</a>.</p>
+
+        <div class="video-theater" data-default-vid="v01" data-default-sec="30" data-default-label="Buổi 01 (04/10/2021) — Mở đầu chuỗi bài giảng Cơ – Nhiệt HUS">
+          <div data-theater-mount></div>
+          <div class="video-playlist-wrap">
+
+            <div class="video-session-box">
+              <h4>Khởi động khóa học trên lớp HUS</h4>
+              <div class="video-session-meta">Buổi 01 (04/10/2021) & Buổi 02 (11/10/2021)</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v01" data-seek-sec="30" data-seek-label="Buổi 01: Mở đầu Động lực học & Vectơ lực"><span class="ts-time">▶ 0:30</span><span>Buổi 01: Mở đầu Động lực học & Vectơ lực</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v02" data-seek-sec="370" data-seek-label="Buổi 02: Mở đầu chữa bài tập Động học"><span class="ts-time">▶ 6:10</span><span>Buổi 02: Mở đầu chữa bài tập Động học</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           SECTION 1: BẢN CHẤT VẬT LÝ & HỆ SI
+           ================================================================ -->
+      <section id="sec-ban-chat">
+        <p class="sec-label">Phần 1 · Bức tranh toàn cảnh</p>
+        <h2>Mọi công thức Vật lý đều mọc ra từ đo lường và quy về 7 viên gạch gốc SI</h2>
+
+        <p>
+          Vật lý học nghiên cứu các dạng vận động tổng quát nhất của thế giới vật chất và là một <strong>khoa học thực nghiệm</strong>. Không một định luật nào được công nhận chỉ vì nghe hợp lý: nó phải đi qua chu trình <span class="ve-ref" data-ref="exp-loop">Quan sát &rarr; Thí nghiệm định lượng &rarr; Giả thuyết &rarr; Học thuyết &rarr; Thực tiễn</span>.
+        </p>
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 860 400" role="img" aria-label="Quy trình thực nghiệm Vật lý và 7 đại lượng cơ bản hệ SI">
+              <defs>
+                <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--blueprint)" />
+                </marker>
+                <marker id="arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
+                </marker>
+              </defs>
+
+              <!-- Top Panel: Experimental Method Pipeline -->
+              <g data-ref="exp-loop">
+                <text x="24" y="28" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--blueprint)" letter-spacing="0.06em">A. CHU TRÌNH NGHIÊN CỨU VẬT LÝ THỰC NGHIỆM</text>
+
+                <!-- Step 1 -->
+                <rect x="24" y="46" width="128" height="68" rx="6" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.5"/>
+                <text x="88" y="72" text-anchor="middle" font-family="var(--font-sans)" font-size="13" font-weight="700" fill="var(--text)">1. Quan sát</text>
+                <text x="88" y="92" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">Hiện tượng tự nhiên</text>
+
+                <line x1="152" y1="80" x2="180" y2="80" stroke="var(--blueprint)" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+                <!-- Step 2 -->
+                <rect x="184" y="46" width="152" height="68" rx="6" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.5"/>
+                <text x="260" y="72" text-anchor="middle" font-family="var(--font-sans)" font-size="13" font-weight="700" fill="var(--text)">2. Thí nghiệm đo</text>
+                <text x="260" y="92" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">Định tính &amp; định lượng</text>
+
+                <line x1="336" y1="80" x2="364" y2="80" stroke="var(--blueprint)" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+                <!-- Step 3 -->
+                <rect x="368" y="46" width="144" height="68" rx="6" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.5"/>
+                <text x="440" y="72" text-anchor="middle" font-family="var(--font-sans)" font-size="13" font-weight="700" fill="var(--text)">3. Xử lý &amp; Giả thuyết</text>
+                <text x="440" y="92" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">Tìm quy luật số liệu</text>
+
+                <line x1="512" y1="80" x2="540" y2="80" stroke="var(--blueprint)" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+                <!-- Step 4 -->
+                <rect x="544" y="46" width="144" height="68" rx="6" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.5"/>
+                <text x="616" y="72" text-anchor="middle" font-family="var(--font-sans)" font-size="13" font-weight="700" fill="var(--text)">4. Thuyết Vật lý</text>
+                <text x="616" y="92" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">Khái niệm &amp; Định luật</text>
+
+                <line x1="688" y1="80" x2="716" y2="80" stroke="var(--accent)" stroke-width="1.8" marker-end="url(#arr-accent)"/>
+
+                <!-- Step 5 -->
+                <rect x="720" y="46" width="116" height="68" rx="6" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="1.5"/>
+                <text x="778" y="72" text-anchor="middle" font-family="var(--font-sans)" font-size="13" font-weight="700" fill="var(--text)">5. Ứng dụng</text>
+                <text x="778" y="92" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">Kiểm chứng lại</text>
+
+                <!-- Feedback loop arrow -->
+                <path d="M 778 114 L 778 136 L 260 136 L 260 118" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arr-accent)"/>
+                <text x="519" y="131" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" fill="var(--accent)">Thực tiễn phát hiện sai lệch &rarr; đo lại để mở rộng thuyết</text>
+              </g>
+
+              <line x1="24" y1="166" x2="836" y2="166" stroke="var(--border)" stroke-width="1"/>
+
+              <!-- Bottom Panel: 7 SI Base Units -->
+              <text x="24" y="192" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--accent)" letter-spacing="0.06em">B. 7 ĐẠI LƯỢNG CƠ BẢN HỆ QUỐC TẾ SI (MỌI ĐƠN Vị KHÁC ĐỀU LÀ ĐƠN VỊ DẪN XUẤT)</text>
+
+              <!-- 3 Core Mechanics Pillars -->
+              <g data-ref="si-mech">
+                <rect x="24" y="208" width="356" height="168" rx="8" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="1.5"/>
+                <text x="40" y="230" font-family="var(--font-mono)" font-size="10.5" font-weight="700" fill="var(--accent)">3 TRỤ CỘT CƠ HỌC (CHƯƠNG 1 &rarr; 7)</text>
+
+                <!-- Length -->
+                <rect x="38" y="244" width="104" height="116" rx="6" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.2"/>
+                <text x="90" y="272" text-anchor="middle" font-family="var(--font-mono)" font-size="20" font-weight="700" fill="var(--accent)">m</text>
+                <text x="90" y="294" text-anchor="middle" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Chiều dài</text>
+                <text x="90" y="314" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">mét</text>
+                <text x="90" y="344" text-anchor="middle" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">[L]</text>
+
+                <!-- Mass -->
+                <rect x="150" y="244" width="104" height="116" rx="6" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.2"/>
+                <text x="202" y="272" text-anchor="middle" font-family="var(--font-mono)" font-size="20" font-weight="700" fill="var(--accent)">kg</text>
+                <text x="202" y="294" text-anchor="middle" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Khối lượng</text>
+                <text x="202" y="314" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">kilôgam (!)</text>
+                <text x="202" y="344" text-anchor="middle" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">[M]</text>
+
+                <!-- Time -->
+                <rect x="262" y="244" width="104" height="116" rx="6" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.2"/>
+                <text x="314" y="272" text-anchor="middle" font-family="var(--font-mono)" font-size="20" font-weight="700" fill="var(--accent)">s</text>
+                <text x="314" y="294" text-anchor="middle" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Thời gian</text>
+                <text x="314" y="314" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">giây</text>
+                <text x="314" y="344" text-anchor="middle" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">[T]</text>
+              </g>
+
+              <!-- 2 Thermodynamics Pillars -->
+              <g data-ref="si-thermo">
+                <rect x="394" y="208" width="224" height="168" rx="8" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.5"/>
+                <text x="408" y="230" font-family="var(--font-mono)" font-size="10.5" font-weight="700" fill="var(--blueprint)">+2 TRỤ NHIỆT HỌC (CH. 8 &rarr; 11)</text>
+
+                <!-- Kelvin -->
+                <rect x="408" y="244" width="94" height="116" rx="6" fill="var(--surface-elevated)" stroke="var(--blueprint)" stroke-width="1.2"/>
+                <text x="455" y="272" text-anchor="middle" font-family="var(--font-mono)" font-size="20" font-weight="700" fill="var(--blueprint)">K</text>
+                <text x="455" y="294" text-anchor="middle" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Nhiệt độ</text>
+                <text x="455" y="314" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">kelvin</text>
+                <text x="455" y="344" text-anchor="middle" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">[&Theta;]</text>
+
+                <!-- Mole -->
+                <rect x="510" y="244" width="94" height="116" rx="6" fill="var(--surface-elevated)" stroke="var(--blueprint)" stroke-width="1.2"/>
+                <text x="557" y="272" text-anchor="middle" font-family="var(--font-mono)" font-size="19" font-weight="700" fill="var(--blueprint)">mol</text>
+                <text x="557" y="294" text-anchor="middle" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Lượng chất</text>
+                <text x="557" y="314" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">mol</text>
+                <text x="557" y="344" text-anchor="middle" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">[N]</text>
+              </g>
+
+              <!-- Remaining 2 SI Units -->
+              <g data-ref="si-other">
+                <rect x="632" y="208" width="204" height="168" rx="8" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.2"/>
+                <text x="644" y="230" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--text-dim)">ĐIỆN TỪ &amp; QUANG HỌC</text>
+
+                <!-- Ampere -->
+                <rect x="644" y="244" width="84" height="116" rx="6" fill="var(--surface-elevated)" stroke="var(--border-bright)" stroke-width="1"/>
+                <text x="686" y="272" text-anchor="middle" font-family="var(--font-mono)" font-size="20" font-weight="700" fill="var(--text)">A</text>
+                <text x="686" y="294" text-anchor="middle" font-family="var(--font-sans)" font-size="11.5" font-weight="600" fill="var(--text)">Dòng điện</text>
+                <text x="686" y="314" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">ampe</text>
+                <text x="686" y="344" text-anchor="middle" font-family="var(--font-mono)" font-size="12" fill="var(--text-dim)">[I]</text>
+
+                <!-- Candela -->
+                <rect x="738" y="244" width="84" height="116" rx="6" fill="var(--surface-elevated)" stroke="var(--border-bright)" stroke-width="1"/>
+                <text x="780" y="272" text-anchor="middle" font-family="var(--font-mono)" font-size="20" font-weight="700" fill="var(--text)">cd</text>
+                <text x="780" y="294" text-anchor="middle" font-family="var(--font-sans)" font-size="11.5" font-weight="600" fill="var(--text)">Độ sáng</text>
+                <text x="780" y="314" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text-dim)">candela</text>
+                <text x="780" y="344" text-anchor="middle" font-family="var(--font-mono)" font-size="12" fill="var(--text-dim)">[J]</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 1.1</span>
+            Chu trình nghiên cứu thực nghiệm (trên) và hệ thống 7 đơn vị cơ bản SI (dưới). Toàn bộ học phần Cơ – Nhiệt chỉ xoay quanh 5 ô đầu tiên: <span class="ve-ref" data-ref="si-mech">ba trụ cột Cơ học $[L], [M], [T]$</span> và <span class="ve-ref" data-ref="si-thermo">hai trụ cột Nhiệt học $[\Theta], [N]$</span>.
+          </figcaption>
+        </figure>
+
+        <p>
+          <strong>Đo lường</strong> một đại lượng vật lý nghĩa là đem nó so sánh với một đại lượng cùng loại được quốc tế chọn làm chuẩn (gọi là <strong>đơn vị</strong>). Những đơn vị như Newton ($\text{N}$), Joule ($\text{J}$), Pascal ($\text{Pa}$) hay Watt ($\text{W}$) thực chất chỉ là <em>tên viết tắt</em> ghép từ 7 đơn vị gốc ở trên — gọi là <strong>đơn vị dẫn xuất</strong>.
+        </p>
+
+        <div class="callout trap-alert">
+          <div class="callout-head">
+            <span class="chip risk">Bẫy chết người số 1</span>
+            <span>Đơn vị gốc của khối lượng là kilôgam ($\text{kg}$), KHÔNG phải gam ($\text{g}$)!</span>
+          </div>
+          <p>
+            Trong hệ SI, $\text{kg}$ là đơn vị cơ bản duy nhất mang sẵn tiền tố "kilo" trong tên gốc. Vì vậy đề bài cho viên đạn $m = 20\text{ g}$ hay miếng nước đá $m = 720\text{ g}$ (như Bài 9.1*), việc đầu tiên trước khi bấm máy là phải đổi ngay sang $\text{kg}$: $720\text{ g} = 0{,}72\text{ kg}$. Quên bước này, đáp số sai lệch đúng $1000$ lần!
+          </p>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 2: VÁ GỐC TOÁN — LŨY THỪA 10 & ĐẠI SỐ THỨ NGUYÊN
+           ================================================================ -->
+      <section id="sec-va-goc-toan">
+        <p class="sec-label">Phần 2 · Công cụ nền tảng</p>
+        <h2>Thứ nguyên là "mã ADN" của đại lượng: không phụ thuộc bạn đo bằng mét hay dặm</h2>
+
+        <p>
+          Khi đo vận tốc $v = s/t$, bạn có thể dùng $\text{m/s}$, $\text{km/h}$ hoặc $\text{cm/phút}$. Dù số đo thay đổi, bản chất của vận tốc luôn là <strong>lấy một Chiều dài $[L]$ chia cho một Thời gian $[T]$</strong>. Công thức nêu lên sự phụ thuộc của một đại lượng vào các đại lượng cơ bản gọi là <strong>thứ nguyên</strong>, ký hiệu trong ngoặc vuông:
+        </p>
+        <p>
+          $$[v] = \frac{[s]}{[t]} = \frac{L}{T} = L \cdot T^{-1}$$
+        </p>
+
+        <div class="callout math-bridge">
+          <div class="callout-head">
+            <span class="chip info">Vá gốc Toán</span>
+            <span>Bảng tiền tố lũy thừa $10^n$ &amp; Ba quy tắc đại số với Thứ nguyên</span>
+          </div>
+
+          <p><strong>1. Bảng bậc thang lũy thừa 10 (nhảy mỗi bậc là $10^3 = 1000$ lần):</strong></p>
+          <div class="ve-table-wrap">
+            <table class="ve-table">
+              <thead>
+                <tr>
+                  <th>Tiền tố lớn</th>
+                  <th>Ký hiệu</th>
+                  <th>Hệ số $10^n$</th>
+                  <th>Tiền tố nhỏ</th>
+                  <th>Ký hiệu</th>
+                  <th>Hệ số $10^n$</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Tera</td>
+                  <td class="num"><strong>T</strong></td>
+                  <td class="num">$10^{12}$</td>
+                  <td>mili</td>
+                  <td class="num"><strong>m</strong></td>
+                  <td class="num">$10^{-3}$</td>
+                </tr>
+                <tr>
+                  <td>Giga</td>
+                  <td class="num"><strong>G</strong></td>
+                  <td class="num">$10^{9}$</td>
+                  <td>micrô</td>
+                  <td class="num"><strong>$\mu$</strong></td>
+                  <td class="num">$10^{-6}$</td>
+                </tr>
+                <tr>
+                  <td>Mega</td>
+                  <td class="num"><strong>M</strong></td>
+                  <td class="num">$10^{6}$</td>
+                  <td>nanô</td>
+                  <td class="num"><strong>n</strong></td>
+                  <td class="num">$10^{-9}$</td>
+                </tr>
+                <tr>
+                  <td>kilô</td>
+                  <td class="num"><strong>k</strong></td>
+                  <td class="num">$10^{3}$</td>
+                  <td>picô / femtô</td>
+                  <td class="num"><strong>p / f</strong></td>
+                  <td class="num">$10^{-12} \;/\; 10^{-15}$</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            <em>Mẹo đổi diện tích &amp; thể tích không bao giờ nhầm:</em> Đừng học thuộc lòng số $0$, hãy <strong>bình phương hoặc lập phương cả cụm lũy thừa</strong>! Ví dụ $1\text{ cm} = 10^{-2}\text{ m}$, suy ra:
+            $$1\text{ cm}^2 = (10^{-2}\text{ m})^2 = 10^{-4}\text{ m}^2, \qquad 1\text{ cm}^3 = (10^{-2}\text{ m})^3 = 10^{-6}\text{ m}^3, \qquad 1\text{ lít} = 1\text{ dm}^3 = (10^{-1}\text{ m})^3 = 10^{-3}\text{ m}^3$$
+          </p>
+
+          <p><strong>2. Ba quy tắc đại số sống còn với Thứ nguyên $[M], [L], [T]$:</strong></p>
+          <ol>
+            <li>
+              <strong>Quy tắc Cộng – Trừ – Dấu bằng (Tính thuần nhất):</strong> Bạn không thể lấy $3\text{ kg}$ cộng với $2\text{ giây}$. Trong biểu thức $A = B + C$, bắt buộc cả ba vế phải có <strong>cùng một thứ nguyên</strong>: $[A] = [B] = [C]$.
+            </li>
+            <li>
+              <strong>Quy tắc Nhân – Chia – Khai căn (Y hệt rút gọn phân số):</strong> Nhân hai đại lượng thì cộng số mũ; đưa từ mẫu lên tử thì đổi dấu số mũ; lấy căn bậc hai thì chia đôi số mũ:
+              $$\frac{L}{T^2} = L \cdot T^{-2}, \qquad \sqrt{\frac{L}{L \cdot T^{-2}}} = \sqrt{T^2} = T^1$$
+            </li>
+            <li>
+              <strong>Quy tắc Hàm siêu việt &amp; Hằng số thuần túy:</strong> Các con số ($2, \pi, \frac{1}{2}$) và các hàm toán học như $\sin(\dots), \cos(\dots), \tan(\dots), \ln(\dots), e^{(\dots)}$ đều <strong>không có thứ nguyên</strong> (thứ nguyên bằng $1$), đồng thời <strong>biểu thức bên trong ruột</strong> của chúng cũng phải không có thứ nguyên! Ví dụ thấy $\ln(m_0/m)$ là hợp lệ vì $\text{kg}/\text{kg}$ triệt tiêu hết; còn thấy $\ln(m)$ là biết chắc chắn viết sai!
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 3: LIVE SIMULATOR — MÁY KIỂM TRA THỨ NGUYÊN
+           ================================================================ -->
+      <section id="sec-simulator">
+        <p class="sec-label">Phần 3 · Phòng thí nghiệm tương tác</p>
+        <h2>Máy Kiểm Tra Thứ Nguyên Công Thức Vật Lý</h2>
+        <p>
+          Chọn nhanh một công thức mẫu (bao gồm các đại lượng hỏi trong Slide bài giảng Chương 1 và những công thức "bẫy" dễ nhớ nhầm trong phòng thi) hoặc tự gõ số mũ của $m, g, v, \ell, t$ ở vế phải. Máy sẽ phân tích bậc của $[M]^a [L]^b [T]^c$ ở hai vế để phán quyết ngay công thức <strong>hợp lệ</strong> hay <strong>bịa sai</strong>.
+        </p>
+
+        <div class="sim-box" id="dim-checker-sim">
+          <div class="sim-header">
+            <div class="sim-title">Bộ phân tích đối chiếu $[M]^a [L]^b [T]^c$ hai vế</div>
+            <span class="chip info" id="sim-verdict-chip">Đang kiểm tra</span>
+          </div>
+
+          <div class="sim-canvas-wrap">
+            <svg id="dim-svg" viewBox="0 0 820 270" role="img" aria-label="Biểu đồ so sánh số mũ thứ nguyên vế trái và vế phải">
+              <!-- Rendered dynamically by script below -->
+            </svg>
+          </div>
+
+          <div class="sim-controls">
+            <div class="ctrl-group" style="grid-column: 1 / -1;">
+              <label for="preset-select">Chọn nhanh công thức mẫu hoặc tự chỉnh bên dưới</label>
+              <select id="preset-select">
+                <option value="pendulum_ok">1. Chu kỳ con lắc đơn (ĐÚNG): T = 2π √(ℓ / g)</option>
+                <option value="pendulum_bad">2. Bẫy chép ngược con lắc đơn (SAI): T = 2π √(g / ℓ)</option>
+                <option value="force_ok">3. Lực (Định luật II Newton - Slide Ch.1): F = m · a</option>
+                <option value="work_ok">4. Công cơ học / Thế năng (Slide Ch.1): A = F · s = m · g · ℓ</option>
+                <option value="pressure_ok">5. Áp suất p = F / S (Slide Ch.1): p ~ m · g / ℓ²</option>
+                <option value="curvature_ok">6. Bán kính cong quỹ đạo (Chương 2): R = v² / a_n</option>
+                <option value="kinematics_bad">7. Bẫy quên bình phương thời gian (SAI): s = ½ · a · t</option>
+              </select>
+            </div>
+
+            <div class="ctrl-group">
+              <label for="lhs-select">Vế trái (Đại lượng cần tính)</label>
+              <select id="lhs-select">
+                <option value="T">Chu kỳ / Thời gian T — [T]¹</option>
+                <option value="L">Quãng đường / Bán kính s, R — [L]¹</option>
+                <option value="v">Vận tốc v — [L]¹[T]⁻¹</option>
+                <option value="a">Gia tốc a — [L]¹[T]⁻²</option>
+                <option value="F">Lực F — [M]¹[L]¹[T]⁻²</option>
+                <option value="A">Công / Năng lượng A — [M]¹[L]²[T]⁻²</option>
+                <option value="p">Áp suất p — [M]¹[L]⁻¹[T]⁻²</option>
+              </select>
+            </div>
+
+            <div class="ctrl-group">
+              <label for="exp-m">Mũ của khối lượng $m$: <span class="val-readout" id="val-m">0</span></label>
+              <input type="range" id="exp-m" min="-2" max="2" step="0.5" value="0">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="exp-g">Mũ của gia tốc $g$ (hoặc $a$): <span class="val-readout" id="val-g">-0.5</span></label>
+              <input type="range" id="exp-g" min="-2" max="2" step="0.5" value="-0.5">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="exp-v">Mũ của vận tốc $v$: <span class="val-readout" id="val-v">0</span></label>
+              <input type="range" id="exp-v" min="-2" max="2" step="0.5" value="0">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="exp-l">Mũ của chiều dài $\ell$ (hoặc $R$): <span class="val-readout" id="val-l">0.5</span></label>
+              <input type="range" id="exp-l" min="-3" max="3" step="0.5" value="0.5">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="exp-t">Mũ của thời gian $t$: <span class="val-readout" id="val-t">0</span></label>
+              <input type="range" id="exp-t" min="-2" max="2" step="0.5" value="0">
+            </div>
+          </div>
+
+          <div class="sim-readout-bar" id="dim-readout">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="callout key-insight">
+          <div class="callout-head">
+            <span class="chip ok">Chốt bản chất</span>
+            <span>Thứ nguyên đúng là điều kiện CẦN (nhưng chưa đủ)</span>
+          </div>
+          <p>
+            Nếu hai vế <strong>lệch thứ nguyên</strong>, công thức đó <strong>chắc chắn sai 100%</strong> — khỏi cần bấm máy tính tiếp. Ngược lại, nếu hai vế khớp thứ nguyên, phần biến chữ đã đúng dạng, nhưng phép thứ nguyên không kiểm tra được hằng số không đơn vị ở đầu (ví dụ không phân biệt được $\frac{1}{2}mv^2$ với $mv^2$).
+          </p>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 4: BÀI TẬP MẪU RÈN KỸ NĂNG (4 BÀI)
+           ================================================================ -->
+      <section id="sec-bai-tap">
+        <p class="sec-label">Phần 4 · Thực hành giải bài tập</p>
+        <h2>4 bài tập cốt lõi: Từ câu hỏi Slide Chương 1 đến kỹ năng đoán công thức</h2>
+        <p>
+          Chương 1 không có bài riêng trong tờ PDF bài tập bắt buộc, nhưng giảng viên đặt câu hỏi trực tiếp ở trang cuối Slide Chương 1 (tìm thứ nguyên gia tốc, chu kỳ con lắc lò xo, lực, công, áp suất). Hãy tự nhẩm trong 10 giây trước khi bấm xem lời giải.
+        </p>
+
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài mẫu (4)</button>
+          <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài trọng tâm (*)</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+
+        <!-- Bài 1.1 -->
+        <article class="problem-card" id="prob-1-1">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 1.1 — Thứ nguyên và đơn vị SI của Vận tốc &amp; Gia tốc</h3>
+            <span class="chip info">Câu hỏi Slide Ch.1</span>
+          </div>
+          <div class="problem-statement">
+            Từ định nghĩa tốc độ $v = \dfrac{s}{t}$ và gia tốc $a = \dfrac{\Delta v}{\Delta t}$, hãy xác định công thức thứ nguyên theo $[L], [M], [T]$ và đơn vị chuẩn trong hệ SI của vận tốc và gia tốc. Giải thích tại sao gia tốc có số mũ thời gian là $-2$.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-1-1" aria-expanded="false">Gợi ý 10 giây</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-1" aria-expanded="false">Lời giải từng bước</button>
+          </div>
+          <div class="problem-panel" id="hint-1-1">
+            Hiệu hai vận tốc $\Delta v = v_2 - v_1$ vẫn mang thứ nguyên của vận tốc $[v]$. Thay $[v] = L/T$ vào tử số của $[a]$ rồi chia tiếp cho $T$.
+          </div>
+          <div class="problem-panel sol-panel" id="sol-1-1">
+            <ol class="sol-steps">
+              <li>
+                <strong>Thứ nguyên của vận tốc $v$:</strong> Quãng đường $s$ là độ dài nên $[s] = L$; thời gian $t$ có thứ nguyên $[t] = T$. Do đó:
+                $$[v] = \frac{[s]}{[t]} = \frac{L}{T} = L \cdot T^{-1}$$
+                Đơn vị chuẩn SI: $\text{m}/\text{s}$ (hay $\text{m}\cdot\text{s}^{-1}$).
+              </li>
+              <li>
+                <strong>Thứ nguyên của gia tốc $a$:</strong> Gia tốc đo <em>tốc độ thay đổi của vận tốc trong mỗi giây</em>. Tử số $\Delta v$ có cùng thứ nguyên với $v$, mẫu số $\Delta t$ có thứ nguyên $T$:
+                $$[a] = \frac{[\Delta v]}{[\Delta t]} = \frac{L/T}{T} = \frac{L}{T^2} = L \cdot T^{-2}$$
+              </li>
+              <li>
+                <strong>Ý nghĩa vật lý của $T^{-2}$:</strong> Viết $\text{m/s}^2$ thực chất là $\dfrac{\text{m/s}}{\text{s}}$ — ví dụ $g = 9{,}8\text{ m/s}^2$ nghĩa là cứ mỗi $1\text{ giây}$ rơi tự do, vận tốc của vật lại tăng thêm $9{,}8\text{ m/s}$. Vì chia cho giây hai lần nên số mũ của $T$ là $-2$.
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn:</strong> $[v] = L T^{-1}$ ($\text{m}\cdot\text{s}^{-1}$); $\quad [a] = L T^{-2}$ ($\text{m}\cdot\text{s}^{-2}$).
+            </div>
+          </div>
+        </article>
+
+        <!-- Bài 1.2* -->
+        <article class="problem-card is-star" id="prob-1-2">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 1.2* — Bộ ba Thứ nguyên Cơ – Nhiệt: Lực $F$, Công $A$ và Áp suất $p$</h3>
+            <span class="chip star">Trọng tâm Slide Ch.1 (*)</span>
+          </div>
+          <div class="problem-statement">
+            Dựa vào Định luật II Newton ($F = ma$), công thức công cơ học ($A = F \cdot s \cos\alpha$) và định nghĩa áp suất ($p = F/S$), hãy tìm thứ nguyên của <strong>Lực $F$</strong>, <strong>Công $A$</strong> và <strong>Áp suất $p$</strong> theo $[M], [L], [T]$. Từ đó chứng minh tích $p \cdot V$ (áp suất nhân thể tích khí ở Phần Nhiệt học) có cùng bản chất thứ nguyên với Công cơ học $A$.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-1-2" aria-expanded="false">Gợi ý 10 giây</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-2" aria-expanded="false">Lời giải từng bước</button>
+          </div>
+          <div class="problem-panel" id="hint-1-2">
+            Hàm $\cos\alpha$ không có thứ nguyên ($[\cos\alpha] = 1$). Diện tích mặt bị ép $S$ là tích hai chiều dài nên $[S] = L^2$, còn thể tích khí $[V] = L^3$.
+          </div>
+          <div class="problem-panel sol-panel" id="sol-1-2">
+            <ol class="sol-steps">
+              <li>
+                <strong>Thứ nguyên của Lực $F$ (đơn vị Newton, $\text{N}$):</strong> Từ $F = m \cdot a$, với $[m] = M$ và $[a] = L T^{-2}$:
+                $$[F] = [m]\cdot[a] = M \cdot L \cdot T^{-2} \qquad (1\text{ N} = 1\text{ kg}\cdot\text{m}\cdot\text{s}^{-2})$$
+              </li>
+              <li>
+                <strong>Thứ nguyên của Công $A$ và Năng lượng (đơn vị Joule, $\text{J}$):</strong> Từ $A = F \cdot s \cos\alpha$, vì $[\cos\alpha] = 1$ và $[s] = L$:
+                $$[A] = [F]\cdot[s] = (M L T^{-2}) \cdot L = M \cdot L^2 \cdot T^{-2} \qquad (1\text{ J} = 1\text{ N}\cdot\text{m} = 1\text{ kg}\cdot\text{m}^2\cdot\text{s}^{-2})$$
+                <em>Ghi nhớ vàng:</em> Mọi dạng năng lượng (động năng $\frac{1}{2}mv^2$, thế năng $mgh$, nhiệt lượng $Q$, nội năng $U$) đều có chung thứ nguyên $M L^2 T^{-2}$!
+              </li>
+              <li>
+                <strong>Thứ nguyên của Áp suất $p$ (đơn vị Pascal, $\text{Pa}$):</strong> Từ $p = \dfrac{F}{S}$ với diện tích $[S] = L^2$:
+                $$[p] = \frac{[F]}{[S]} = \frac{M L T^{-2}}{L^2} = M \cdot L^{-1} \cdot T^{-2} \qquad (1\text{ Pa} = 1\text{ N/m}^2 = 1\text{ kg}\cdot\text{m}^{-1}\cdot\text{s}^{-2})$$
+              </li>
+              <li>
+                <strong>Kiểm chứng cầu nối sang Nhiệt học ($p \cdot V$):</strong> Nhân thứ nguyên áp suất $[p]$ với thể tích $[V] = L^3$:
+                $$[p \cdot V] = (M L^{-1} T^{-2}) \cdot L^3 = M \cdot L^2 \cdot T^{-2} = [A]$$
+                Đó là lý do ở Chương 9–11, diện tích dưới giản đồ $p\text{–}V$ ($A = \int p\,dV$, với $p$ tính bằng $\text{Pa}$ và $V$ tính bằng $\text{m}^3$) ra thẳng đơn vị công là <strong>Joule ($\text{J}$)</strong>!
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn:</strong> $[F] = M L T^{-2}$; $\quad [A] = M L^2 T^{-2}$; $\quad [p] = M L^{-1} T^{-2}$; $\quad [pV] = [A] = M L^2 T^{-2}$.
+            </div>
+          </div>
+        </article>
+
+        <!-- Bài 1.3* -->
+        <article class="problem-card is-star" id="prob-1-3">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 1.3* — Độ cứng lò xo $k$ và Chu kỳ con lắc lò xo</h3>
+            <span class="chip star">Câu hỏi Slide Ch.1 (*)</span>
+          </div>
+          <div class="problem-statement">
+            Theo Định luật Hooke, lực đàn hồi của lò xo có độ lớn $F_{\text{đh}} = k \cdot |\Delta \ell|$ (với $\Delta \ell$ là độ biến dạng chiều dài). Hãy tìm thứ nguyên của độ cứng $k$, từ đó kiểm tra xem trong hai công thức chu kỳ dao động $T_1 = 2\pi\sqrt{\dfrac{m}{k}}$ và $T_2 = 2\pi\sqrt{\dfrac{k}{m}}$, công thức nào đúng thứ nguyên thời gian.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-1-3" aria-expanded="false">Gợi ý 10 giây</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-3" aria-expanded="false">Lời giải từng bước</button>
+          </div>
+          <div class="problem-panel" id="hint-1-3">
+            Rút $k = F_{\text{đh}} / |\Delta \ell|$. Bạn sẽ thấy chiều dài $L$ ở tử và mẫu triệt tiêu nhau hoàn toàn!
+          </div>
+          <div class="problem-panel sol-panel" id="sol-1-3">
+            <ol class="sol-steps">
+              <li>
+                <strong>Tìm thứ nguyên độ cứng $k$:</strong> Từ $k = \dfrac{F_{\text{đh}}}{|\Delta \ell|}$, thay $[F] = M L T^{-2}$ và $[|\Delta \ell|] = L$:
+                $$[k] = \frac{M L T^{-2}}{L} = M \cdot T^{-2}$$
+                (Đơn vị quen thuộc $\text{N/m}$ khi đổi ra gốc SI chính là $\text{kg/s}^2$).
+              </li>
+              <li>
+                <strong>Thử công thức $T_1 = 2\pi\sqrt{m/k}$:</strong> Hệ số $2\pi$ không có thứ nguyên ($[2\pi] = 1$). Xét phần dưới dấu căn:
+                $$\left[2\pi\sqrt{\frac{m}{k}}\right] = \left(\frac{[m]}{[k]}\right)^{1/2} = \left(\frac{M}{M \cdot T^{-2}}\right)^{1/2} = \left(T^2\right)^{1/2} = T$$
+                Khớp hoàn toàn với thứ nguyên thời gian $[T]$ của chu kỳ!
+              </li>
+              <li>
+                <strong>Thử công thức $T_2 = 2\pi\sqrt{k/m}$:</strong> Tương tự ta được $(T^{-2})^{1/2} = T^{-1}$ (đơn vị $\text{s}^{-1} = \text{Hz}$). Đây là thứ nguyên của <em>tần số</em> $f$, không phải chu kỳ $T$.
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn:</strong> $[k] = M T^{-2}$; công thức đúng là $T = 2\pi\sqrt{m/k}$ (mẹo nhớ: "tình hình là <strong>m</strong>ình trên <strong>k</strong>ẻ dưới").
+            </div>
+          </div>
+        </article>
+
+        <!-- Bài 1.4* -->
+        <article class="problem-card is-star" id="prob-1-4">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 1.4* — Dùng thứ nguyên "đoán" công thức Bán kính cong quỹ đạo $R$</h3>
+            <span class="chip star">Chuẩn bị cho Bài 2.6* (*)</span>
+          </div>
+          <div class="problem-statement">
+            Giả sử trong phòng thi Chương 2 (Bài 2.6*), bạn quên mất công thức liên hệ giữa bán kính cong quỹ đạo $R$, tốc độ tức thời $v$ và gia tốc pháp tuyến (hướng tâm) $a_n$ (biết hệ số tỷ lệ bằng $1$). Hãy đặt $R = v^\alpha \cdot a_n^\beta$ và giải hệ phương trình số mũ thứ nguyên để tìm lại chính xác công thức này.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-1-4" aria-expanded="false">Gợi ý 10 giây</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-4" aria-expanded="false">Lời giải từng bước</button>
+          </div>
+          <div class="problem-panel" id="hint-1-4">
+            Vế trái là bán kính nên $[R] = L^1 \cdot T^0$. Thay $[v] = L T^{-1}$ và $[a_n] = L T^{-2}$ vào vế phải rồi cho số mũ của $L$ và $T$ ở hai vế bằng nhau.
+          </div>
+          <div class="problem-panel sol-panel" id="sol-1-4">
+            <ol class="sol-steps">
+              <li>
+                <strong>Viết thứ nguyên của hai vế:</strong>
+                <ul>
+                  <li>Vế trái: $[R] = L^1 \cdot T^0$.</li>
+                  <li>Vế phải: $[v^\alpha \cdot a_n^\beta] = (L \cdot T^{-1})^\alpha \cdot (L \cdot T^{-2})^\beta = L^{\alpha + \beta} \cdot T^{-\alpha - 2\beta}$.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Đồng nhất số mũ của $L$ và $T$ ở hai vế:</strong>
+                $$\begin{cases} \alpha + \beta = 1 &amp; \text{(số mũ của } L\text{)} \\ -\alpha - 2\beta = 0 &amp; \text{(số mũ của } T\text{)} \end{cases}$$
+              </li>
+              <li>
+                <strong>Giải hệ bậc nhất 2 ẩn trong 5 giây:</strong> Cộng hai phương trình vế theo vế ta được $-\beta = 1 \implies \beta = -1$. Thay lại phương trình đầu: $\alpha + (-1) = 1 \implies \alpha = 2$.
+              </li>
+              <li>
+                <strong>Kết luận công thức:</strong> $R = v^2 \cdot a_n^{-1} = \dfrac{v^2}{a_n}$ (hay $a_n = \dfrac{v^2}{R}$). Không bao giờ sợ nhầm thành $v/a_n$ hay $v^2 a_n$ nữa!
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn:</strong> $\alpha = 2,\; \beta = -1 \implies R = \dfrac{v^2}{a_n}$.
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ================================================================
+           SECTION 5: TRẮC NGHIỆM CỦNG CỐ (3 CÂU)
+           ================================================================ -->
+      <section id="sec-quiz">
+        <p class="sec-label">Phần 5 · Tự kiểm tra trí nhớ dài hạn</p>
+        <h2>Trắc nghiệm phản xạ Thứ nguyên (3 câu)</h2>
+
+        <div class="quiz-box">
+          <!-- Câu 1 -->
+          <div class="quiz-q" data-correct="2" data-explain="Áp suất $p = F/S$ có thứ nguyên $[p] = \dfrac{M L T^{-2}}{L^2} = M L^{-1} T^{-2}$, tương ứng đơn vị gốc SI là $\text{kg}\cdot\text{m}^{-1}\cdot\text{s}^{-2}$ (chính là $1\text{ Pa}$).">
+            <div class="quiz-prompt">Câu 1. Thứ nguyên chuẩn của Áp suất $p$ biểu diễn qua ba đại lượng cơ bản Cơ học $[M], [L], [T]$ là:</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. $M \cdot L^2 \cdot T^{-2}$ (tương ứng $\text{kg}\cdot\text{m}^2\cdot\text{s}^{-2}$)</button>
+              <button type="button" class="quiz-opt">B. $M \cdot L^1 \cdot T^{-2}$ (tương ứng $\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$)</button>
+              <button type="button" class="quiz-opt">C. $M \cdot L^{-1} \cdot T^{-2}$ (tương ứng $\text{kg}\cdot\text{m}^{-1}\cdot\text{s}^{-2}$)</button>
+              <button type="button" class="quiz-opt">D. $M \cdot L^{-2} \cdot T^{-1}$ (tương ứng $\text{kg}\cdot\text{m}^{-2}\cdot\text{s}^{-1}$)</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <!-- Câu 2 -->
+          <div class="quiz-q" data-correct="0" data-explain="Ta có $1\text{ cm} = 10^{-2}\text{ m}$ nên khi nâng lên lũy thừa 3: $1\text{ cm}^3 = (10^{-2}\text{ m})^3 = 10^{-6}\text{ m}^3$. Suy ra $50\text{ cm}^3 = 50 \cdot 10^{-6}\text{ m}^3 = 5 \cdot 10^{-5}\text{ m}^3$ (dữ kiện này xuất hiện y hệt trong Bài 10.5!).">
+            <div class="quiz-prompt">Câu 2. Trong một bài tập Nhiệt học (Bài 10.5), thể tích khối khí ban đầu là $V_1 = 50\text{ cm}^3$. Khi đổi sang đơn vị chuẩn SI ($\text{m}^3$) để tính công bằng Joule, giá trị đúng là:</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. $V_1 = 50 \cdot 10^{-6}\text{ m}^3 = 5 \cdot 10^{-5}\text{ m}^3$</button>
+              <button type="button" class="quiz-opt">B. $V_1 = 50 \cdot 10^{-2}\text{ m}^3 = 5 \cdot 10^{-1}\text{ m}^3$</button>
+              <button type="button" class="quiz-opt">C. $V_1 = 50 \cdot 10^{-3}\text{ m}^3 = 5 \cdot 10^{-2}\text{ m}^3$</button>
+              <button type="button" class="quiz-opt">D. $V_1 = 50 \cdot 10^{-4}\text{ m}^3 = 5 \cdot 10^{-3}\text{ m}^3$</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <!-- Câu 3 -->
+          <div class="quiz-q" data-correct="3" data-explain="Ở phương án D, $[g] = L T^{-2}$ và $[h] = L$ nên $[\sqrt{2gh}] = (L^2 T^{-2})^{1/2} = L T^{-1}$, khớp hoàn toàn với $[v]$. Ở A ra $L^2 T^{-2}$ (thiếu căn), ở B ra $T^{-1}$, ở C cộng $v_0$ ($L T^{-1}$) với $a t^2$ ($L$) bị lệch thứ nguyên!">
+            <div class="quiz-prompt">Câu 3. Khi kiểm tra nháp bài thi cuối kỳ bằng phương pháp thứ nguyên, biểu thức tính vận tốc $v$ nào dưới đây là biểu thức <strong>DUY NHẤT hợp lệ</strong> về mặt thứ nguyên?</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. $v = 2 g h$ (với $g$ là gia tốc, $h$ là độ cao)</button>
+              <button type="button" class="quiz-opt">B. $v = \sqrt{2 g / h}$ (với $g$ là gia tốc, $h$ là độ cao)</button>
+              <button type="button" class="quiz-opt">C. $v = v_0 + \frac{1}{2} a t^2$ (với $a$ là gia tốc, $t$ là thời gian)</button>
+              <button type="button" class="quiz-opt">D. $v = \sqrt{2 g h}$ (với $g$ là gia tốc, $h$ là độ cao)</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Teacher Box & Sources -->
+      <!-- ================================================================
+           SECTION: MẸO GHI NHỚ PHẢN XẠ, FLASHCARD LÝ THUYẾT & BLOGS ĐỌC THÊM
+           ================================================================ -->
+      <section id="sec-study-guide">
+        <p class="sec-label">Chiến Thuật Ôn Thi &amp; Đào Sâu Trực Giác</p>
+        <h2>Mẹo Nhớ Phản Xạ 3 Giây, Câu Tủ Lý Thuyết &amp; Blogs Đọc Thêm</h2>
+
+        <div class="callout key-insight">
+          <div class="callout-head"><span class="chip ok">Khẩu Quyết Giải Nhanh &amp; Tự Bắt Lỗi Chương Này</span></div>
+          <p><strong>Phản xạ 3 giây &amp; Tuyệt kỹ MIT 8.01:</strong> Trước khi đặt bút biến đổi phức tạp hoặc trước khi nộp bài thi bất kỳ chương nào, luôn kiểm tra <strong>đồng nhất thứ nguyên hai vế</strong> ($[M]^a[L]^b[T]^c$). Ghi nhớ: mọi biểu thức nằm bên trong $\sin(\dots), \cos(\dots), \ln(\dots), e^{(\dots)}$ bắt buộc phải <strong>không có thứ nguyên</strong> (triệt tiêu sạch đơn vị), và hai số hạng chỉ cộng/trừ được với nhau khi cùng thứ nguyên!</p>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-top:1.5rem;">
+          <h3 style="margin:0;">Thẻ Lật Flashcard Câu Hỏi Lý Thuyết Tự Luận Tủ (Khung Đ – B – C – Hệ)</h3>
+          <button type="button" class="btn-toggle" data-flip-all="1">Mở toàn bộ dàn ý Flashcard</button>
+        </div>
+        <p style="margin-top:0.4rem;color:var(--text-dim);font-size:0.9rem;">Tự nhẩm công thức gốc và cách đọc thành lời trước khi bấm vào thẻ để đối chiếu dàn ý chấm thi (xem trọn bộ 12 câu tủ toàn khóa tại <a href="../reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo Nhớ &amp; Lý Thuyết</a>):</p>
+
+        <div class="flashcard-grid">
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Lý thuyết 1.1 · Đề cương HUS</span>
+              <h4>Đối tượng và phương pháp nghiên cứu thực nghiệm của Vật lý học?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Đối tượng:</strong> Nghiên cứu các dạng vận động tổng quát nhất của thế giới vật chất (cơ, nhiệt, điện từ, quang, nguyên tử – hạt nhân).</li>
+                <li><strong>Chu trình thực nghiệm:</strong> Quan sát hiện tượng $\to$ Thí nghiệm định tính &amp; định lượng $\to$ Xử lý số liệu $\to$ Đề xuất giả thuyết $\to$ Xây dựng Định luật / Thuyết vật lý $\to$ Ứng dụng và kiểm chứng thực tiễn.</li>
+                <li><strong>Vai trò nền tảng:</strong> Cung cấp cơ sở lý thuyết và công cụ đo lường cho Hóa học, Sinh học, Khoa học Trái Đất và các ngành Kỹ thuật.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Lý thuyết 1.2 · Đề cương HUS</span>
+              <h4>Hệ đơn vị quốc tế SI gồm những đơn vị cơ bản nào? Ý nghĩa của việc phân tích thứ nguyên?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>7 đơn vị SI cơ bản:</strong> Độ dài ($\text{m}$, $[L]$), Khối lượng ($\text{kg}$, $[M]$ — lưu ý không phải gam!), Thời gian ($\text{s}$, $[T]$), Cường độ dòng điện ($\text{A}$, $[I]$), Nhiệt độ nhiệt động ($\text{K}$, $[\Theta]$), Lượng chất ($\text{mol}$, $[N]$), Cường độ sáng ($\text{cd}$, $[J]$).</li>
+                <li><strong>Thứ nguyên:</strong> Quy luật biểu diễn sự phụ thuộc của đại lượng dẫn xuất vào các đại lượng cơ bản (VD: $[F] = MLT^{-2}$, $[A] = ML^2T^{-2}$, $[p] = ML^{-1}T^{-2}$).</li>
+                <li><strong>Ứng dụng:</strong> Kiểm tra tính đúng đắn của công thức vừa suy diễn và thiết lập dạng phụ thuộc định tính giữa các đại lượng vật lý.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <h3>Blogs Tương Tác, Mô Phỏng PhET &amp; Tài Liệu Khuyên Xem Riêng Cho Chương Này</h3>
+        <div class="ext-resource-grid">
+
+          <a class="ext-resource-card" href="https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/" target="_blank" rel="noopener">
+            <span class="ext-tag">MIT 8.01SC · Chiến thuật kiểm tra công thức</span>
+            <strong>MIT OCW 8.01SC — Chapter 1: Units & Dimensional Analysis</strong>
+            <span class="ext-desc">Hướng dẫn cách sinh viên MIT dùng phân tích thứ nguyên để tự bắt lỗi biến đổi đại số ngay trong phòng thi.</span>
+          </a>
+
+          <a class="ext-resource-card" href="https://www.feynmanlectures.caltech.edu/I_05.html" target="_blank" rel="noopener">
+            <span class="ext-tag">Feynman Lectures · Trực giác đo lường</span>
+            <strong>The Feynman Lectures Vol. I — Ch. 5: Time and Distance</strong>
+            <span class="ext-desc">Richard Feynman kể chuyện cực kỳ dễ hiểu về cách con người đo thời gian và khoảng cách từ thang nguyên tử đến thiên văn.</span>
+          </a>
+
+          <a class="ext-resource-card" href="../reference/tai-lieu-va-blogs-chon-loc.html#sec-vn-books">
+            <span class="ext-tag">Giáo trình Tiếng Việt · ĐHQGHN</span>
+            <strong>Nguyễn Viết Kính & Lương Duyên Bình (Tập 1 — Chương Mở Đầu)</strong>
+            <span class="ext-desc">Đối chiếu bảng tiếp đầu ngữ SI và cách trình bày sai số trong môn Thí nghiệm Vật lý đại cương.</span>
+          </a>
+        </div>
+      </section>
+
+
+      <div class="teacher-box">
+        <strong>Hỏi thêm trợ giảng AI bất cứ lúc nào:</strong> Nếu bạn gặp một công thức lạ ở các chương sau (như công thức tên lửa Xiôncôpxki $v = u\ln(m_0/m)$ ở <a href="0003-chuong-03-dong-luc-hoc-chat-diem.html">Chương 3</a> hay quãng đường tự do trung bình $\lambda$ ở <a href="0010-chuong-10-thuyet-dong-hoc-chat-khi.html">Chương 10</a>) và chưa chắc cách đổi đơn vị sang SI, hãy gửi công thức đó cho trợ giảng để cùng tách thứ nguyên từng bước.
+      </div>
+
+      <footer class="sources-box">
+        <strong>Tài liệu tham chiếu chính của chương:</strong>
+        <ul>
+          <li>Slide bài giảng <em>Chương 1: Mở đầu Vật lý học</em> — TS. Nguyễn Thu Hường (Khoa Vật lý, Trường ĐHKHTN – ĐHQGHN / HUS).</li>
+          <li>David Halliday, Robert Resnick, Jearl Walker, <em>Cơ sở Vật lý – Tập 1: Cơ học I</em> (Chương 1: Đo lường), NXB Giáo dục.</li>
+          <li>Tra cứu nhanh toàn khóa: <a href="../reference/bang-cong-thuc-toan-khoa.html">Sổ tay Công thức &amp; Đơn vị SI toàn khóa Cơ – Nhiệt</a> · Tiếp tục sang <a href="0002-chuong-02-dong-hoc-chat-diem.html">Chương 02: Động học chất điểm</a>.</li>
+        </ul>
+      </footer>
+
+      <div class="chapter-pager" id="chapter-pager"></div>
+    </main>
+  </div>
+
+  <script>
+  (function () {
+    const LHS_DEFS = {
+      T: { label: 'T (Thời gian / Chu kỳ)', sym: 'T', dim: [0, 0, 1] },
+      L: { label: 's, R (Độ dài / Bán kính)', sym: 'R', dim: [0, 1, 0] },
+      v: { label: 'v (Vận tốc)', sym: 'v', dim: [0, 1, -1] },
+      a: { label: 'a (Gia tốc)', sym: 'a', dim: [0, 1, -2] },
+      F: { label: 'F (Lực)', sym: 'F', dim: [1, 1, -2] },
+      A: { label: 'A (Công / Năng lượng)', sym: 'A', dim: [1, 2, -2] },
+      p: { label: 'p (Áp suất)', sym: 'p', dim: [1, -1, -2] }
+    };
+
+    const PRESETS = {
+      pendulum_ok:    { lhs: 'T', m: 0, g: -0.5, v: 0, l: 0.5, t: 0, note: '√(ℓ/g) = ℓ^(0.5) · g^(-0.5) triệt tiêu sạch [L], còn lại đúng [T]¹.' },
+      pendulum_bad:   { lhs: 'T', m: 0, g: 0.5,  v: 0, l: -0.5, t: 0, note: '√(g/ℓ) ra [T]⁻¹ (đơn vị 1/s của tần số), ngược dấu mũ với chu kỳ [T]¹!' },
+      force_ok:       { lhs: 'F', m: 1, g: 1,    v: 0, l: 0,   t: 0, note: 'F = m · a ghép trực tiếp [M]¹ với [L]¹[T]⁻² tạo thành Newton (kg·m·s⁻²).' },
+      work_ok:        { lhs: 'A', m: 1, g: 1,    v: 0, l: 1,   t: 0, note: 'A = m · g · ℓ nhân thêm một chiều dài [L] vào Lực, ra Joule (kg·m²·s⁻²).' },
+      pressure_ok:    { lhs: 'p', m: 1, g: 1,    v: 0, l: -2,  t: 0, note: 'p = F / S chia lực cho diện tích ℓ² nên số mũ [L] giảm từ +1 xuống -1.' },
+      curvature_ok:   { lhs: 'L', m: 0, g: -1,   v: 2, l: 0,   t: 0, note: 'R = v² / a_n: [L² T⁻²] chia cho [L T⁻²] khử sạch thời gian, còn đúng [L]¹.' },
+      kinematics_bad: { lhs: 'L', m: 0, g: 1,    v: 0, l: 0,   t: 1, note: 'Quên bình phương t khiến vế phải có thứ nguyên [L][T]⁻¹ (vận tốc) chứ không phải quãng đường [L]!' }
+    };
+
+    const presetEl = document.getElementById('preset-select');
+    const lhsEl = document.getElementById('lhs-select');
+    const sliders = {
+      m: document.getElementById('exp-m'),
+      g: document.getElementById('exp-g'),
+      v: document.getElementById('exp-v'),
+      l: document.getElementById('exp-l'),
+      t: document.getElementById('exp-t')
+    };
+    const readouts = {
+      m: document.getElementById('val-m'),
+      g: document.getElementById('val-g'),
+      v: document.getElementById('val-v'),
+      l: document.getElementById('val-l'),
+      t: document.getElementById('val-t')
+    };
+    const svg = document.getElementById('dim-svg');
+    const chip = document.getElementById('sim-verdict-chip');
+    const barReadout = document.getElementById('dim-readout');
+
+    function fmtNum(x) {
+      const r = Math.round(x * 100) / 100;
+      return r > 0 ? '+' + r : String(r);
+    }
+
+    function buildFormulaText(lhsSym, exps) {
+      const parts = [];
+      const names = [['m', exps.m], ['g', exps.g], ['v', exps.v], ['ℓ', exps.l], ['t', exps.t]];
+      names.forEach(function (pair) {
+        if (Math.abs(pair[1]) > 1e-6) {
+          parts.push(pair[1] === 1 ? pair[0] : pair[0] + '^(' + pair[1] + ')');
+        }
+      });
+      return lhsSym + '  ~  ' + (parts.length ? parts.join(' · ') : '1 (hằng số không thứ nguyên)');
+    }
+
+    function updateSim(customNote) {
+      const lhsKey = lhsEl.value;
+      const lhs = LHS_DEFS[lhsKey];
+      const em = parseFloat(sliders.m.value);
+      const eg = parseFloat(sliders.g.value);
+      const ev = parseFloat(sliders.v.value);
+      const el = parseFloat(sliders.l.value);
+      const et = parseFloat(sliders.t.value);
+
+      readouts.m.textContent = fmtNum(em);
+      readouts.g.textContent = fmtNum(eg);
+      readouts.v.textContent = fmtNum(ev);
+      readouts.l.textContent = fmtNum(el);
+      readouts.t.textContent = fmtNum(et);
+
+      // RHS dimensions:
+      // m -> [1, 0, 0]
+      // g -> [0, 1, -2]
+      // v -> [0, 1, -1]
+      // l -> [0, 1, 0]
+      // t -> [0, 0, 1]
+      const rhsDim = [
+        em,
+        eg + ev + el,
+        -2 * eg - ev + et
+      ];
+
+      const matchM = Math.abs(lhs.dim[0] - rhsDim[0]) < 1e-6;
+      const matchL = Math.abs(lhs.dim[1] - rhsDim[1]) < 1e-6;
+      const matchT = Math.abs(lhs.dim[2] - rhsDim[2]) < 1e-6;
+      const allMatch = matchM && matchL && matchT;
+
+      chip.className = 'chip ' + (allMatch ? 'ok' : 'risk');
+      chip.textContent = allMatch ? 'KHỚP THỨ NGUYÊN (HỢP LỆ)' : 'LỆCH THỨ NGUYÊN (CÔNG THỨC SAI!)';
+
+      const formulaStr = buildFormulaText(lhs.sym, { m: em, g: eg, v: ev, l: el, t: et });
+      const axes = [
+        { name: 'Khối lượng [M]', lVal: lhs.dim[0], rVal: rhsDim[0], ok: matchM },
+        { name: 'Chiều dài [L]',   lVal: lhs.dim[1], rVal: rhsDim[1], ok: matchL },
+        { name: 'Thời gian [T]',   lVal: lhs.dim[2], rVal: rhsDim[2], ok: matchT }
+      ];
+
+      const zeroX = 500;
+      const scale = 42; // px per exponent unit
+
+      let svgHtml = '';
+      svgHtml += `<rect x="16" y="14" width="788" height="44" rx="6" fill="${allMatch ? 'var(--ok-dim)' : 'var(--risk-dim)'}" stroke="${allMatch ? 'var(--ok)' : 'var(--risk)'}" stroke-width="1.4"/>`;
+      svgHtml += `<text x="32" y="41" font-family="var(--font-mono)" font-size="13.5" font-weight="700" fill="var(--text)">Đang thử: ${formulaStr}</text>`;
+      svgHtml += `<text x="788" y="41" text-anchor="end" font-family="var(--font-mono)" font-size="12.5" font-weight="700" fill="${allMatch ? 'var(--ok)' : 'var(--risk)'}">${allMatch ? '✓ Hai vế đồng nhất' : '✗ Phát hiện sai bậc mũ'}</text>`;
+
+      // Axis ticks
+      for (let k = -4; k <= 4; k++) {
+        const tx = zeroX + k * scale;
+        svgHtml += `<line x1="${tx}" y1="74" x2="${tx}" y2="236" stroke="var(--border)" stroke-width="${k === 0 ? 1.6 : 1}" stroke-dasharray="${k === 0 ? '' : '3 3'}"/>`;
+        svgHtml += `<text x="${tx}" y="254" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" fill="var(--text-muted)">${k > 0 ? '+' + k : k}</text>`;
+      }
+
+      axes.forEach(function (ax, idx) {
+        const yBase = 86 + idx * 52;
+        const statusColor = ax.ok ? 'var(--ok)' : 'var(--risk)';
+
+        svgHtml += `<text x="24" y="${yBase + 16}" font-family="var(--font-sans)" font-size="13" font-weight="700" fill="var(--text)">${ax.name}</text>`;
+        svgHtml += `<text x="24" y="${yBase + 34}" font-family="var(--font-mono)" font-size="11" fill="${statusColor}">${ax.ok ? 'Khớp (' + fmtNum(ax.lVal) + ')' : 'Lệch: VT ' + fmtNum(ax.lVal) + ' ≠ VP ' + fmtNum(ax.rVal)}</text>`;
+
+        // LHS bar (blueprint)
+        const lClamped = Math.max(-4.5, Math.min(4.5, ax.lVal));
+        const lx = lClamped >= 0 ? zeroX : zeroX + lClamped * scale;
+        const lw = Math.max(3, Math.abs(lClamped) * scale);
+        svgHtml += `<rect x="${lx}" y="${yBase + 3}" width="${lw}" height="13" rx="2" fill="var(--blueprint)"/>`;
+        svgHtml += `<text x="315" y="${yBase + 14}" text-anchor="end" font-family="var(--font-mono)" font-size="10.5" fill="var(--blueprint)">VT: ${fmtNum(ax.lVal)}</text>`;
+
+        // RHS bar (ok or risk)
+        const rClamped = Math.max(-4.5, Math.min(4.5, ax.rVal));
+        const rx = rClamped >= 0 ? zeroX : zeroX + rClamped * scale;
+        const rw = Math.max(3, Math.abs(rClamped) * scale);
+        svgHtml += `<rect x="${rx}" y="${yBase + 20}" width="${rw}" height="13" rx="2" fill="${statusColor}"/>`;
+        svgHtml += `<text x="315" y="${yBase + 31}" text-anchor="end" font-family="var(--font-mono)" font-size="10.5" fill="${statusColor}">VP: ${fmtNum(ax.rVal)}</text>`;
+      });
+
+      svg.innerHTML = svgHtml;
+
+      const lhsStr = `[M]^(${lhs.dim[0]}) [L]^(${lhs.dim[1]}) [T]^(${lhs.dim[2]})`;
+      const rhsStr = `[M]^(${Math.round(rhsDim[0]*100)/100}) [L]^(${Math.round(rhsDim[1]*100)/100}) [T]^(${Math.round(rhsDim[2]*100)/100})`;
+      const note = typeof customNote === 'string' ? customNote : (allMatch ? 'Số mũ của [M], [L], [T] khớp tuyệt đối ở hai vế.' : 'Hãy điều chỉnh lại thanh trượt số mũ cho đến khi cả 3 thanh VT và VP bằng nhau.');
+      barReadout.innerHTML = `
+        <span><strong>Vế trái:</strong> ${lhsStr}</span>
+        <span><strong>Vế phải:</strong> ${rhsStr}</span>
+        <span style="color:${allMatch ? 'var(--ok)' : 'var(--risk)'};font-family:var(--font-sans);">${note}</span>
+      `;
+    }
+
+    function applyPreset(key) {
+      const p = PRESETS[key];
+      if (!p) return;
+      lhsEl.value = p.lhs;
+      sliders.m.value = p.m;
+      sliders.g.value = p.g;
+      sliders.v.value = p.v;
+      sliders.l.value = p.l;
+      sliders.t.value = p.t;
+      updateSim(p.note);
+    }
+
+    presetEl.addEventListener('change', function () {
+      applyPreset(presetEl.value);
+    });
+    lhsEl.addEventListener('change', function () { updateSim(); });
+    Object.keys(sliders).forEach(function (k) {
+      sliders[k].addEventListener('input', function () { updateSim(); });
+    });
+
+    applyPreset('pendulum_ok');
+  })();
+  </script>
+</body>
+</html>

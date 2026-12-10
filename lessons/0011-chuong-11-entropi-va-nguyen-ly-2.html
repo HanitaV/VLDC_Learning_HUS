@@ -1,0 +1,1671 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chương 11 — Entropi và Nguyên lý II Nhiệt động lực học | Cơ – Nhiệt HUS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/course.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../assets/course.js"></script>
+</head>
+<body data-chapter="ch11">
+  <div class="mobile-topbar" id="mobile-topbar"></div>
+  <div class="course-shell">
+    <aside class="course-sidebar" id="course-sidebar"></aside>
+    <main class="course-main">
+      <!-- LY-THUYET-START -->
+      <section id="sec-ly-thuyet">
+        <p class="sec-label">Giải Câu Hỏi Lý Thuyết Đề Cương · Chương 11</p>
+        <h2>Bài giải tự luận mẫu 3 câu hỏi lý thuyết Chương 11</h2>
+        <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 11. Entropi và nguyên lý thứ hai của nhiệt động lực học</strong> · 4 tiết lý thuyết / 2 tiết bài tập · gồm các mục: <a href="#lt-11-1">11.1</a>, <a href="#lt-11-1">11.2</a>, <a href="#lt-11-2">11.3</a>, <a href="#lt-11-2">11.4</a>, <a href="#lt-11-3">11.5</a>, <a href="#lt-11-3">11.6</a>.</p>
+        <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+        <article class="problem-card theory-card is-star" id="lt-11-1">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 11.1 ★</span><span>Quá trình thuận nghịch, động cơ nhiệt, máy lạnh và Nguyên lý thứ hai</span></h3>
+            <span class="chip info">Mục 11.1, 11.2</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>11.1.</strong> Quá trình thuận nghịch và bất thuận nghịch</li><li><strong>11.2.</strong> Động cơ nhiệt và máy lạnh. Hai cách phát biểu nguyên lý thứ 2 nhiệt động lực học theo Thomson và theo Clausius</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Phân biệt quá trình thuận nghịch và bất thuận nghịch. Nêu nguyên tắc, hiệu suất động cơ nhiệt và hệ số làm lạnh. Phát biểu nguyên lý thứ hai theo Thomson và Clausius, nêu sự tương đương.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-11-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-11-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-11-1" aria-expanded="false">▶ Xem thầy giảng (1:08:30)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=ZfdMU9nhZXI&amp;t=4110s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-11-1">
+            <ol class="sol-steps"><li>Thuận nghịch: đi ngược lại qua đúng các trạng thái cũ, môi trường không đổi; bất thuận nghịch: ma sát, truyền nhiệt, dãn tự do.</li><li>Động cơ: nhận $Q_1$ từ nguồn nóng, sinh $A$, nhả $|Q_2|$: $\eta = A/Q_1 = 1 - |Q_2|/Q_1$.</li><li>Máy lạnh: tốn $A$ lấy $|Q_2|$ từ nguồn lạnh: $K = |Q_2|/|A|$.</li><li>Thomson: không thể biến toàn bộ nhiệt thành công; Clausius: nhiệt không tự truyền từ lạnh sang nóng; vi phạm cái này ⇒ vi phạm cái kia.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-11-1">
+            <ol class="sol-steps"><li><strong>Thuận nghịch – bất thuận nghịch:</strong> quá trình thuận nghịch là quá trình có thể diễn ra theo chiều ngược lại, đi qua đúng các trạng thái trung gian như chiều thuận, và khi hệ trở về trạng thái đầu thì môi trường xung quanh không bị biến đổi gì. Đó là quá trình lý tưởng: rất chậm (chuẩn tĩnh), không ma sát. Mọi quá trình thực đều bất thuận nghịch: có ma sát, truyền nhiệt khi chênh lệch nhiệt độ hữu hạn, dãn nở tự do, khuếch tán.</li>
+<li><strong>Động cơ nhiệt:</strong> tác nhân (khí) làm việc theo chu trình: nhận nhiệt $Q_1$ từ nguồn nóng $T_1$, sinh công $A$, nhả nhiệt $|Q_2|$ cho nguồn lạnh $T_2$. Sau chu trình $\Delta U = 0 \Rightarrow A = Q_1 - |Q_2|$. Hiệu suất: $\eta = \frac{A}{Q_1} = 1 - \frac{|Q_2|}{Q_1} \lt 1.$ Bẫy: $Q_1$ chỉ gồm các đoạn khí <strong>nhận</strong> nhiệt ($Q \gt 0$) (Bài 11.2*, 11.3*).</li>
+<li><strong>Máy lạnh:</strong> chu trình ngược: nhận công $A$ từ ngoài để lấy nhiệt $|Q_2|$ từ nguồn lạnh, nhả $|Q_1| = |Q_2| + |A|$ ra nguồn nóng. Hệ số làm lạnh $K = \dfrac{|Q_2|}{|A|}$ (có thể lớn hơn 1) (Bài 11.1).</li>
+<li><strong>Nguyên lý II:</strong> <em>Thomson (Kelvin – Planck):</em> Không thể chế tạo được một máy hoạt động tuần hoàn biến đổi liên tục nhiệt thành công mà chỉ tiếp xúc với một nguồn nhiệt duy nhất (không có động cơ vĩnh cửu loại II, $\eta \lt 100\%$). <em>Clausius:</em> Nhiệt không thể tự động truyền từ vật lạnh sang vật nóng hơn (muốn vậy phải tốn công).</li>
+<li><strong>Tương đương:</strong> giả sử có máy vi phạm Thomson (biến hết $Q$ từ nguồn nóng thành công $A$). Dùng $A$ đó chạy một máy lạnh lấy $|Q_2|$ từ nguồn lạnh và nhả $|Q_2| + A$ vào nguồn nóng. Ghép lại: kết quả duy nhất là nhiệt $|Q_2|$ tự truyền từ lạnh sang nóng → vi phạm Clausius. Ngược lại cũng chứng minh tương tự. Vậy hai phát biểu tương đương. Ý nghĩa: Nguyên lý I cho biết số lượng năng lượng bảo toàn; Nguyên lý II cho biết <strong>chiều</strong> diễn biến tự nhiên của quá trình.</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-11-1" data-vid="v11" data-sec="4110" data-label="Câu LT 11.1 — Buổi 11 (20/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
+        </article>
+        <article class="problem-card theory-card is-star" id="lt-11-2">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 11.2 ★</span><span>Chu trình Carnot và định lý Carnot</span></h3>
+            <span class="chip info">Mục 11.3, 11.4</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>11.3.</strong> Chu trình Carnot</li><li><strong>11.4.</strong> Định lý Carnot về hiệu suất của động cơ nhiệt</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Mô tả chu trình Carnot thuận nghịch với khí lý tưởng, chứng minh hiệu suất $\eta_C = 1 - T_2/T_1$. Phát biểu định lý Carnot và nêu cách nâng cao hiệu suất động cơ.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-11-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-11-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-11-2" aria-expanded="false">▶ Xem thầy giảng (1:16:30)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=ZfdMU9nhZXI&amp;t=4590s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-11-2">
+            <ol class="sol-steps"><li>2 đẳng nhiệt ($T_1$, $T_2$) xen kẽ 2 đoạn nhiệt: A→B→C→D→A.</li><li>$Q_1 = nRT_1\ln\frac{V_B}{V_A}$, $|Q_2| = nRT_2\ln\frac{V_C}{V_D}$.</li><li>Đoạn nhiệt: $T_1V_B^{\gamma-1} = T_2V_C^{\gamma-1}$, $T_1V_A^{\gamma-1} = T_2V_D^{\gamma-1}$ → $\frac{V_B}{V_A} = \frac{V_C}{V_D}$.</li><li>$\eta_C = 1 - \frac{T_2}{T_1}$; mọi động cơ cùng 2 nguồn: $\eta \le \eta_C$.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-11-2">
+            <ol class="sol-steps"><li><strong>Chu trình Carnot</strong> gồm 4 quá trình thuận nghịch (giản đồ $p-V$ là “hình thang cong”, giản đồ $T-S$ là hình chữ nhật): A→B dãn đẳng nhiệt ở $T_1$ (nhận $Q_1$); B→C dãn đoạn nhiệt, nhiệt độ giảm từ $T_1$ xuống $T_2$; C→D nén đẳng nhiệt ở $T_2$ (nhả $|Q_2|$); D→A nén đoạn nhiệt, nhiệt độ tăng về $T_1$.</li>
+<li><strong>Nhiệt trao đổi:</strong> đẳng nhiệt khí lý tưởng $\Delta U = 0 \Rightarrow Q = A$: $Q_1 = nRT_1\ln\frac{V_B}{V_A}, \qquad |Q_2| = nRT_2\ln\frac{V_C}{V_D}.$ Hai đoạn nhiệt không trao đổi nhiệt.</li>
+<li><strong>Liên hệ thể tích:</strong> áp dụng $TV^{\gamma-1} = $ const: B→C: $T_1V_B^{\gamma-1} = T_2V_C^{\gamma-1}$; D→A: $T_1V_A^{\gamma-1} = T_2V_D^{\gamma-1}$. Chia vế với vế: $\left(\dfrac{V_B}{V_A}\right)^{\gamma-1} = \left(\dfrac{V_C}{V_D}\right)^{\gamma-1} \Rightarrow \dfrac{V_B}{V_A} = \dfrac{V_C}{V_D}$.</li>
+<li><strong>Hiệu suất:</strong> $\eta_C = 1 - \frac{|Q_2|}{Q_1} = 1 - \frac{T_2\ln(V_C/V_D)}{T_1\ln(V_B/V_A)} = 1 - \frac{T_2}{T_1} = \frac{T_1 - T_2}{T_1}.$ Chỉ phụ thuộc nhiệt độ hai nguồn (Kelvin), không phụ thuộc tác nhân.</li>
+<li><strong>Định lý Carnot:</strong> (1) Mọi động cơ thuận nghịch làm việc giữa cùng hai nguồn $T_1$, $T_2$ đều có cùng hiệu suất $\eta_C$. (2) Động cơ bất thuận nghịch có hiệu suất nhỏ hơn: $\eta \le 1 - \dfrac{T_2}{T_1}$. <strong>Nâng cao hiệu suất:</strong> tăng $T_1$ (nhiên liệu cháy nóng hơn, vật liệu chịu nhiệt), giảm $T_2$ (làm mát tốt), giảm ma sát và rò nhiệt để động cơ gần thuận nghịch. Vì $T_2 \gt 0$ nên luôn $\eta \lt 1$ (Bài 11.8).</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-11-2" data-vid="v11" data-sec="4590" data-label="Câu LT 11.2 — Buổi 11 (20/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
+        </article>
+        <article class="problem-card theory-card is-star" id="lt-11-3">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 11.3 ★</span><span>Bất đẳng thức Clausius, Entropy và nguyên lý tăng Entropy</span></h3>
+            <span class="chip info">Mục 11.5, 11.6</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>11.5.</strong> Entropy. Nguyên lý tăng Entropy</li><li><strong>11.6.</strong> Ý nghĩa của Entropy</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Thiết lập bất đẳng thức Clausius, định nghĩa Entropy và tính $\Delta S$ cho các quá trình cơ bản. Phát biểu, chứng minh nguyên lý tăng Entropy và nêu ý nghĩa thống kê.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-11-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-11-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+          </div>
+          <div class="problem-panel" id="lto-11-3">
+            <ol class="sol-steps"><li>$\eta \le \eta_C$ → $\frac{Q_1}{T_1} + \frac{Q_2}{T_2} \le 0$ → $\oint\frac{\delta Q}{T} \le 0$.</li><li>Thuận nghịch: $\oint = 0$ → $dS = \frac{\delta Q_{tn}}{T}$ là hàm trạng thái.</li><li>$\Delta S = nC_V\ln\frac{T_2}{T_1} + nR\ln\frac{V_2}{V_1}$; chuyển pha $\frac{Lm}{T}$; đun $mc\ln\frac{T_2}{T_1}$.</li><li>Cô lập: $\delta Q = 0$ → $dS \ge 0$; $S = k\ln W$: độ hỗn loạn.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-11-3">
+            <ol class="sol-steps"><li><strong>Bất đẳng thức Clausius:</strong> từ định lý Carnot 
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS - \dfrac{|Q_2|}{Q_1} \le 1 - \dfrac{T_2}{T_1}$. Dùng giá trị đại số ($Q_2 = -|Q_2| \lt 0$): $\dfrac{Q_1}{T_1} + \dfrac{Q_2}{T_2} \le 0$. Một chu trình bất kỳ có thể chia thành vô số chu trình Carnot nhỏ, cộng lại: $\oint\frac{\delta Q}{T} \le 0$ (dấu “=” với chu trình thuận nghịch, “&lt;” với bất thuận nghịch).</li>
+<li><strong>Định nghĩa Entropy:</strong> với chu trình thuận nghịch $\oint\frac{\delta Q}{T} = 0$, nên $\int_{(1)}^{(2)}\frac{\delta Q}{T}$ theo mọi đường thuận nghịch đều bằng nhau → tồn tại hàm trạng thái $S$ (Entropy, J/K): $dS = \frac{\delta Q_{tn}}{T}, \qquad \Delta S = S_2 - S_1 = \int_{(1)}^{(2)}\frac{\delta Q_{tn}}{T}.$ Với quá trình bất thuận nghịch: $dS \gt \dfrac{\delta Q}{T}$. Gộp lại: $dS \ge \dfrac{\delta Q}{T}$.</li>
+<li><strong>Tính $\Delta S$:</strong> vì $S$ là hàm trạng thái, luôn tính theo một đường thuận nghịch tưởng tượng nối hai trạng thái. Khí lý tưởng: $\delta Q = nC_VdT + p\,dV$, chia $T$: $\Delta S = nC_V\ln\frac{T_2}{T_1} + nR\ln\frac{V_2}{V_1}.$ Đẳng nhiệt: $nR\ln\frac{V_2}{V_1}$; đẳng tích: $nC_V\ln\frac{T_2}{T_1}$; đẳng áp: $nC_P\ln\frac{T_2}{T_1}$; đoạn nhiệt thuận nghịch: $\Delta S = 0$. Đun nóng chất rắn/lỏng: $mc\ln\frac{T_2}{T_1}$; chuyển pha: $\Delta S = \frac{Lm}{T}$ (Bài 11.5*, 11.6). Trên giản đồ $T-S$, diện tích dưới đường cong là nhiệt lượng.</li>
+<li><strong>Nguyên lý tăng Entropy:</strong> hệ cô lập không trao đổi nhiệt với bên ngoài: $\delta Q = 0 \Rightarrow dS \ge 0$. <em>Entropy của hệ cô lập không bao giờ giảm: giữ nguyên trong quá trình thuận nghịch và tăng trong quá trình bất thuận nghịch, đạt cực đại khi hệ cân bằng.</em> Ví dụ hai vật nóng – lạnh tiếp xúc: $\Delta S = \frac{|Q|}{T_l} - \frac{|Q|}{T_n} \gt 0$ → nhiệt chỉ tự truyền từ nóng sang lạnh (đúng Clausius).</li>
+<li><strong>Ý nghĩa thống kê (Boltzmann):</strong> $S = k\ln W$, với $W$ là xác suất nhiệt động (số trạng thái vi mô ứng với một trạng thái vĩ mô). Entropy là thước đo <strong>mức độ hỗn loạn</strong> của hệ. Quá trình tự nhiên diễn ra theo chiều từ trạng thái ít xác suất (trật tự) sang trạng thái nhiều xác suất (hỗn loạn) – Entropy cho biết “mũi tên thời gian” của các quá trình vĩ mô.</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+        </article>
+      </section>
+      <!-- LY-THUYET-END -->
+
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS (YOUTUBE + OFFLINE MKV)
+           ================================================================ -->
+      <section id="sec-video">
+        <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
+        <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
+        <p>Chương kết thúc khóa học gồm phần giảng Nguyên lý II &amp; Chu trình Carnot của TS. Trần Hải Đức (cuối Buổi 11) và 55 phút cuối Buổi 12 nơi ThS. Phạm Thế An giải chi tiết 3 bài toán tính hiệu suất &amp; công suất chu trình động cơ nhiệt phức tạp nhất đề cương (<code>11.2*</code>, <code>11.3*</code>, <code>11.4*</code>):</p>
+
+        <div class="video-theater" data-default-vid="v12" data-default-sec="4480" data-default-label="Buổi 12 (27/12/2021) — Chữa Bài 11.2*: Hiệu suất chu trình 3 quá trình">
+          <div data-theater-mount></div>
+          <div class="video-playlist-wrap">
+
+            <div class="video-session-box">
+              <h4>Video Giảng Lý Thuyết Chương 11 (TS. Trần Hải Đức)</h4>
+              <div class="video-session-meta">Cuối Buổi 11 · 20/12/2021 · YouTube ID: ZfdMU9nhZXI</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v11" data-seek-sec="4110" data-seek-label="Hai phát biểu Nguyên lý II (Động cơ & Máy lạnh)"><span class="ts-time">▶ 1:08:30</span><span>Hai phát biểu Nguyên lý II (Động cơ & Máy lạnh)</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v11" data-seek-sec="4590" data-seek-label="Chu trình Carnot & Hiệu suất η_C = 1 - T_C/T_H"><span class="ts-time">▶ 1:16:30</span><span>Chu trình Carnot & Hiệu suất η_C = 1 - T_C/T_H</span></button>
+              </div>
+            </div>
+
+            <div class="video-session-box">
+              <h4>Video Chữa Bài Tập Chương 11 (ThS. Phạm Thế An)</h4>
+              <div class="video-session-meta">Cuối Buổi 12 · 27/12/2021 · YouTube ID: _QQGWvUBhrU</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="4480" data-seek-label="Bài 11.2* — Hiệu suất chu trình Đẳng tích–nhiệt–áp"><span class="ts-time">▶ 1:14:40</span><span>Bài 11.2* — Hiệu suất chu trình Đẳng tích–nhiệt–áp</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="5660" data-seek-label="Bài 11.3* — Hiệu suất chu trình có nhánh đoạn nhiệt"><span class="ts-time">▶ 1:34:20</span><span>Bài 11.3* — Hiệu suất chu trình có nhánh đoạn nhiệt</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="6620" data-seek-label="Bài 11.4* — Công suất & Hiệu suất động cơ Stirling"><span class="ts-time">▶ 1:50:20</span><span>Bài 11.4* — Công suất & Hiệu suất động cơ Stirling</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- HEADER -->
+      <header class="lesson-header">
+        <p class="eyebrow">Phần II · Nhiệt Học &amp; Nhiệt Động Lực Học · Chương 11 (Chương Cuối)</p>
+        <h1>Entropi &amp; Nguyên Lý Thứ Hai Của Nhiệt Động Lực Học</h1>
+        <p class="lead">
+          Nguyên lý I chỉ là nhân viên kế toán kiểm tra năng lượng không tự sinh ra hay mất đi, nhưng không giải thích được vì sao cốc trà nóng tự nguội đi chứ không bao giờ tự sôi lên nhờ hút nhiệt từ phòng lạnh. <strong>Nguyên lý II và hàm trạng thái Entropi $S$ chỉ định "mũi tên một chiều" của tự nhiên, đặt trần hiệu suất tối đa cho mọi động cơ nhiệt và biến mọi đường cong Carnot phức tạp thành hình chữ nhật phẳng lì trên giản đồ $T-S$</strong>.
+        </p>
+        <div class="meta-strip">
+          <span class="chip info">9 bài tập bắt buộc (11.1 → 11.9)</span>
+          <span class="chip star">4 bài trọng tâm dấu sao (*)</span>
+          <span class="chip ok">1 Mô phỏng kép đối xứng p-V ↔ T-S</span>
+          <span class="chip risk">Chống bẫy tính Q₁ trong hiệu suất η</span>
+        </div>
+      </header>
+
+      <!-- IN-PAGE TOC -->
+      <nav class="page-toc" aria-label="Mục lục chương 11">
+        <a href="#sec-engines">1. Động cơ nhiệt vs Máy làm lạnh</a>
+        <a href="#sec-carnot">2. Chu trình &amp; Định lý Carnot</a>
+        <a href="#sec-entropy">3. Entropi S &amp; Đối xứng vàng p-V ↔ T-S</a>
+        <a href="#sec-sim">4. Mô phỏng song song p-V và T-S</a>
+        <a href="#sec-problems">5. Giải chi tiết Bài 11.1 → 11.9</a>
+        <a href="#sec-quiz">6. Trắc nghiệm củng cố</a>
+          <a href="#sec-ly-thuyet">Giải câu hỏi lý thuyết</a>
+          <a href="#sec-video">Video Bài Giảng &amp; Chữa BT</a>
+          <a href="#sec-study-guide">Mẹo nhớ &amp; Câu tủ lý thuyết</a>
+      </nav>
+
+      <!-- SECTION 1: DONG CO NHIET VS MAY LAM LANH -->
+      <section id="sec-engines">
+        <p class="sec-label">Mục 11.1 &amp; 11.2 · Chiều Tự Nhiên &amp; Hai Loại Máy Nhiệt</p>
+        <h2>Động cơ nhiệt ($\eta &lt; 1$) và Tủ lạnh ($K$ có thể lớn hơn $1$!)</h2>
+
+        <p>
+          Một quá trình gọi là <strong>thuận nghịch</strong> nếu hệ có thể quay ngược về trạng thái đầu qua đúng chuỗi trạng thái cân bằng trung gian mà không để lại bất kỳ biến đổi nào cho môi trường ($A_{\text{thuận}} = -A_{\text{nghịch}}$, $Q_{\text{thuận}} = -Q_{\text{nghịch}}$). Mọi quá trình thực tế có ma sát hay truyền nhiệt qua chênh lệch nhiệt độ hữu hạn đều là <strong>bất thuận nghịch</strong>.
+        </p>
+        <p>
+          Mọi máy nhiệt hoạt động tuần hoàn theo chu trình ($\Delta U = 0$) đều cần một <strong>tác nhân</strong> (khối khí làm việc) trao đổi nhiệt giữa <strong>nguồn nóng $T_1$</strong> và <strong>nguồn lạnh $T_2$</strong> theo một trong hai chiều đối lập nhau:
+        </p>
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 850 320" aria-label="Đối chiếu dòng chảy năng lượng của Động cơ nhiệt (trái) và Máy làm lạnh / Tủ lạnh (phải)">
+              <defs>
+                <marker id="c11-arr-verm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#C84B31"/>
+                </marker>
+                <marker id="c11-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A6B7C"/>
+                </marker>
+                <marker id="c11-arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#237A4B"/>
+                </marker>
+              </defs>
+
+              <!-- LEFT: HEAT ENGINE -->
+              <rect x="24" y="18" width="385" height="284" rx="8" fill="#FFFFFF" stroke="#C84B31" stroke-width="1.8"/>
+              <text x="216" y="44" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#C84B31">ĐỘNG CƠ NHIỆT (THUẬN KĐH: A &gt; 0)</text>
+
+              <!-- Hot reservoir T1 -->
+              <rect x="86" y="60" width="210" height="40" rx="5" fill="#FAEAE6" stroke="#C84B31" stroke-width="1.6"/>
+              <text x="191" y="85" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="#C84B31">Nguồn nóng T₁</text>
+
+              <!-- Q1 down -->
+              <line x1="191" y1="100" x2="191" y2="136" stroke="#C84B31" stroke-width="4" marker-end="url(#c11-arr-verm)"/>
+              <text x="152" y="124" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#C84B31">Q₁ (&gt;0)</text>
+
+              <!-- Working substance circle -->
+              <circle cx="191" cy="168" r="28" fill="#F2EFE9" stroke="#1B1D21" stroke-width="1.8"/>
+              <text x="191" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">Tác nhân</text>
+
+              <!-- Work A out -->
+              <line x1="219" y1="168" x2="302" y2="168" stroke="#237A4B" stroke-width="4" marker-end="url(#c11-arr-ok)"/>
+              <text x="348" y="164" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#237A4B">Sinh công A</text>
+              <text x="348" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#237A4B">A = Q₁ − |Q₂|</text>
+
+              <!-- Q2 down to cold reservoir -->
+              <line x1="191" y1="196" x2="191" y2="232" stroke="#1A6B7C" stroke-width="3" marker-end="url(#c11-arr-teal)"/>
+              <text x="145" y="220" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1A6B7C">Tỏa |Q₂|</text>
+
+              <rect x="86" y="236" width="210" height="38" rx="5" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="1.6"/>
+              <text x="191" y="260" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="#1A6B7C">Nguồn lạnh T₂</text>
+
+              <text x="216" y="292" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1B1D21">Hiệu suất: η = A / Q₁ = 1 − |Q₂| / Q₁ &lt; 1</text>
+
+              <!-- RIGHT: REFRIGERATOR -->
+              <rect x="441" y="18" width="385" height="284" rx="8" fill="#FFFFFF" stroke="#1A6B7C" stroke-width="1.8"/>
+              <text x="633" y="44" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#1A6B7C">MÁY LÀM LẠNH / TỦ LẠNH (NGƯỢC KĐH)</text>
+
+              <!-- Hot reservoir T1 (room air) -->
+              <rect x="503" y="60" width="210" height="40" rx="5" fill="#FAEAE6" stroke="#C84B31" stroke-width="1.6"/>
+              <text x="608" y="85" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="#C84B31">Nguồn nóng T₁ (Phòng)</text>
+
+              <!-- Q1 pushed UP -->
+              <line x1="608" y1="140" x2="608" y2="104" stroke="#C84B31" stroke-width="4" marker-end="url(#c11-arr-verm)"/>
+              <text x="536" y="125" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#C84B31">Xả |Q₁|=|Q₂|+|A|</text>
+
+              <!-- Working substance circle -->
+              <circle cx="608" cy="168" r="28" fill="#F2EFE9" stroke="#1B1D21" stroke-width="1.8"/>
+              <text x="608" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">Máy nén</text>
+
+              <!-- Work |A| IN -->
+              <line x1="726" y1="168" x2="640" y2="168" stroke="#237A4B" stroke-width="4" marker-end="url(#c11-arr-ok)"/>
+              <text x="772" y="164" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#237A4B">Nhận công</text>
+              <text x="772" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#237A4B">điện |A|</text>
+
+              <!-- Q2 pulled UP from cold -->
+              <line x1="608" y1="236" x2="608" y2="200" stroke="#1A6B7C" stroke-width="3.5" marker-end="url(#c11-arr-teal)"/>
+              <text x="556" y="222" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1A6B7C">Hút |Q₂|</text>
+
+              <rect x="503" y="236" width="210" height="38" rx="5" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="1.6"/>
+              <text x="608" y="260" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="#1A6B7C">Buồng lạnh T₂</text>
+
+              <text x="633" y="292" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1B1D21">Hệ số làm lạnh: K = |Q₂| / |A| (Có thể &gt; 1!)</text>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 11.1</span>
+            Hai cách phát biểu tương đương của Nguyên lý II: (1) <strong>Thomson (Kelvin):</strong> Không thể biến hoàn toàn nhiệt thành công mà không xả nhiệt thừa $|Q_2| &gt; 0$ cho nguồn lạnh ($\eta &lt; 100\%$, không có động cơ vĩnh cửu loại II); (2) <strong>Clausius:</strong> Nhiệt không thể tự truyền từ vật lạnh sang vật nóng nếu không tốn công $|A| &gt; 0$ từ bên ngoài (không có máy lạnh vĩnh cửu).
+          </figcaption>
+        </figure>
+
+        <div class="callout trap-alert">
+          <div class="callout-head">
+            <span class="chip risk">Bẫy Thi Cử Số 1 Môn Nhiệt Học HUS</span>
+            <span>Tính hiệu suất $\eta = \frac{A}{Q_1}$: Mẫu số $Q_1$ CHỈ cộng các nhánh nhận nhiệt ($Q_k &gt; 0$)!</span>
+          </div>
+          <p>
+            Giả sử một chu trình gồm 3 quá trình có $Q_{12} = +3739{,}5\text{ J}$, $Q_{23} = +3456{,}0\text{ J}$, và $Q_{31} = -6232{,}5\text{ J}$ (như <strong>Bài 11.2*</strong>). Khi đó:
+          </p>
+          <ul>
+            <li><strong>Tổng nhiệt nhận từ nguồn nóng ("tiền xăng đổ vào máy"):</strong> $Q_1 = Q_{12} + Q_{23} = 7195{,}5\text{ J}$ (tuyệt đối KHÔNG cộng số âm $Q_{31}$ vào $Q_1$!).</li>
+            <li><strong>Nhiệt xả ra nguồn lạnh:</strong> $|Q_2| = |Q_{31}| = 6232{,}5\text{ J}$.</li>
+            <li><strong>Công có ích của cả chu trình:</strong> $A = Q_{\text{cả chu trình}} = Q_1 - |Q_2| = 963\text{ J} \implies \eta = \frac{A}{Q_1} = \frac{963}{7195{,}5} = 13{,}4\%$. (Nếu bạn lỡ thay $Q_1$ bằng $Q_{\text{chu trình}}$ thì $\eta$ lúc nào cũng ra $100\%$ — sai ngay từ gốc!).</li>
+          </ul>
+        </div>
+
+        <div class="callout key-insight">
+          <div class="callout-head">
+            <span class="chip ok">Giải Ngố Vật Lý</span>
+            <span>Vì sao hệ số làm lạnh $K = \frac{|Q_2|}{|A|}$ của tủ lạnh bằng $3{,}7$ ($370\%$) mà không vi phạm bảo toàn năng lượng?</span>
+          </div>
+          <p>
+            Tủ lạnh <strong>không tự chế tạo ra nhiệt lượng $|Q_2|$</strong> từ công điện $|A|$, mà chỉ dùng $150\text{ J}$ tiền điện thuê "anh bốc vác máy nén" khuân $560\text{ J}$ nhiệt có sẵn trong ngăn đá quăng ra dàn nóng sau lưng tủ (tổng nhiệt nhả ra phòng là $560 + 150 = 710\text{ J}$, bảo toàn năng lượng 100%!). Giống như bỏ 1 đồng tiền công thuê xe tải chở được kiện hàng trị giá 3,7 đồng, tỷ số $K = \frac{560}{150} = 3{,}7 &gt; 1$ là hoàn toàn bình thường; chừng nào $|A| &gt; 0$ ($K &lt; \infty$) thì Nguyên lý II hoàn toàn được tôn trọng!
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 2: CHU TRINH CARNOT & DINH LY CARNOT -->
+      <section id="sec-carnot">
+        <p class="sec-label">Mục 11.3 &amp; 11.4 · Trần Hiệu Suất Của Tự Nhiên</p>
+        <h2>Chu trình Carnot và Định lý Carnot</h2>
+
+        <p>
+          Chu trình Carnot thuận nghịch gồm đúng <strong>4 quá trình xen kẽ</strong>: (1) $A \to B$ dãn đẳng nhiệt ở $T_1$ (nhận nhiệt $Q_1 = nRT_1 \ln\frac{V_B}{V_A}$); (2) $B \to C$ dãn đoạn nhiệt làm nhiệt độ hạ từ $T_1 \to T_2$ ($Q_{BC} = 0$); (3) $C \to D$ nén đẳng nhiệt ở $T_2$ (tỏa nhiệt $|Q_2| = nRT_2 \ln\frac{V_C}{V_D}$); và (4) $D \to A$ nén đoạn nhiệt đưa nhiệt độ từ $T_2 \to T_1$ ($Q_{DA} = 0$).
+        </p>
+        <p>
+          Chia hai phương trình đoạn nhiệt $T_1 V_B^{\gamma-1} = T_2 V_C^{\gamma-1}$ và $T_1 V_A^{\gamma-1} = T_2 V_D^{\gamma-1}$ cho nhau, ta được tỷ lệ vàng $\frac{V_B}{V_A} = \frac{V_C}{V_D}$, triệt tiêu hoàn toàn logarit thể tích để cho ra công thức hiệu suất Carnot chỉ phụ thuộc vào nhiệt độ tuyệt đối Kelvin:
+        </p>
+
+        <div class="kpi-strip">
+          <div class="kpi-item">
+            <span class="kpi-label">Hiệu suất Động cơ Carnot</span>
+            <span class="kpi-val">$\eta_C = 1 - \dfrac{T_2}{T_1}$</span>
+            <span class="kpi-note">Bắt buộc tính $T_1, T_2$ theo Kelvin ($\text{K}$)</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Hệ số Máy lạnh Carnot</span>
+            <span class="kpi-val">$K_C = \dfrac{T_2}{T_1 - T_2}$</span>
+            <span class="kpi-note">$T_1$ và $T_2$ càng gần nhau, $K_C$ càng lớn</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Định lý Carnot</span>
+            <span class="kpi-val">$\eta_{\text{thực}} \le \eta_C$</span>
+            <span class="kpi-note">Dấu $=$ khi thuận nghịch; $&lt;$ khi bất TN</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: ENTROPY S & DOI XUNG VANG P-V <-> T-S -->
+      <section id="sec-entropy">
+        <p class="sec-label">Mục 11.5 &amp; 11.6 · Hàm Trạng Thái Entropi &amp; Giản Đồ T-S</p>
+        <h2>Entropi $S$ và Sự đối xứng vàng: $p-V$ đo Công $A$ $\leftrightarrow$ $T-S$ đo Nhiệt $Q$</h2>
+
+        <p>
+          Từ định lý Carnot $\eta \le 1 - \frac{T_2}{T_1}$, Clausius chứng minh được rằng với mọi chu trình bất kỳ, tích phân vòng $\oint \frac{\delta Q}{T} \le 0$ (bằng $0$ khi chu trình là thuận nghịch). Nhờ tích phân vòng thuận nghịch bằng $0$, tích phân $\int_{(1)}^{(2)} \frac{\delta Q_{\text{tn}}}{T}$ không phụ thuộc đường đi mà xác định độ biến thiên của một <strong>hàm trạng thái mới gọi là Entropi $S$</strong> (đơn vị SI: $\text{J/K}$):
+        </p>
+
+        $$dS = \frac{\delta Q_{\text{tn}}}{T} \iff \Delta S = S_2 - S_1 = \int_{(1)}^{(2)} \frac{\delta Q_{\text{tn}}}{T} \quad \left(\text{Quá trình bất kỳ: } dS \ge \frac{\delta Q}{T}\right)$$
+
+        <ul>
+          <li><strong>Nguyên lý tăng Entropi cho hệ cô lập ($\delta Q = 0$):</strong> $dS \ge 0$ — mọi quá trình thực tế tự phát trong hệ cô lập luôn diễn biến theo chiều làm <strong>Entropi tăng lên</strong> ($\Delta S &gt; 0$) và đạt cực đại khi hệ tới trạng thái cân bằng. Vì vậy, Entropi chính là <strong>mũi tên chỉ chiều thời gian</strong>.</li>
+          <li><strong>Ý nghĩa thống kê Boltzmann ($S = k \ln W$):</strong> Entropi là thước đo <strong>mức độ hỗn độn vi mô</strong> (số trạng thái vi mô $W$). Đá rắn trật tự $\to$ nước lỏng $\to$ hơi nước bay tán loạn: độ hỗn độn tăng vọt nên $\Delta S &gt; 0$ rất lớn (như <strong>Bài 11.5*</strong>).</li>
+          <li><strong>Ba công thức tính $\Delta S$ dùng làm bài tập:</strong>
+            <ol>
+              <li><em>Chuyển pha ở nhiệt độ không đổi $T$:</em> $\Delta S = \dfrac{Q}{T} = \dfrac{m L}{T}$.</li>
+              <li><em>Đun nóng chất rắn/lỏng có nhiệt dung riêng $c$ từ $T_1 \to T_2$:</em> $\Delta S = \int_{T_1}^{T_2} \dfrac{m c\,dT}{T} = m c \ln\dfrac{T_2}{T_1}$.</li>
+              <li><em>Khí lý tưởng biến đổi giữa hai trạng thái bất kỳ $(p_1, V_1, T_1) \to (p_2, V_2, T_2)$</em> (từ $\delta Q = dU + p\,dV = n C_V dT + \frac{nRT}{V}dV$ chia hai vế cho $T$):
+                $$\Delta S = n C_V \ln\frac{T_2}{T_1} + n R \ln\frac{V_2}{V_1} = n C_V \ln\frac{p_2}{p_1} + n C_P \ln\frac{V_2}{V_1}$$
+              </li>
+            </ol>
+          </li>
+        </ul>
+
+        <h3>Bí kíp đọc Giản đồ $T-S$ trong 10 giây (Giải gọn Bài 11.7, 11.8, 11.9)</h3>
+        <p>
+          Từ $dS = \frac{\delta Q_{\text{tn}}}{T}$, nhân chéo lên ta có $\mathbf{\delta Q_{\text{tn}} = T\,dS \implies Q = \int_{S_1}^{S_2} T\,dS}$ — biểu thức đối xứng hoàn hảo từng ký tự với $\mathbf{A = \int_{V_1}^{V_2} p\,dV}$!
+        </p>
+
+        <div class="ve-table-wrap">
+          <table class="ve-table">
+            <thead>
+              <tr>
+                <th>Đặc điểm hình học</th>
+                <th>Trên giản đồ $p-V$ ($\delta A = p\,dV$)</th>
+                <th>Trên giản đồ $T-S$ ($\delta Q = T\,dS$)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Diện tích dưới một nhánh đồ thị</strong></td>
+                <td>Độ lớn <strong>Công $A$</strong><br>($V$ tăng: $A &gt; 0$; $V$ giảm: $A &lt; 0$)</td>
+                <td>Độ lớn <strong>Nhiệt lượng $Q$</strong><br>($S$ tăng: $Q &gt; 0$ nhận nhiệt; $S$ giảm: $Q &lt; 0$ tỏa nhiệt)</td>
+              </tr>
+              <tr>
+                <td><strong>Đoạn thẳng đứng</strong></td>
+                <td>Đẳng tích ($dV = 0 \implies A = 0$)</td>
+                <td>Đoạn nhiệt thuận nghịch / Đẳng entropi ($dS = 0 \implies Q = 0$)</td>
+              </tr>
+              <tr>
+                <td><strong>Đoạn nằm ngang</strong></td>
+                <td>Đẳng áp ($p = \text{const} \implies A = p(V_2 - V_1)$)</td>
+                <td>Đẳng nhiệt ($T = \text{const} \implies Q = T(S_2 - S_1)$)</td>
+              </tr>
+              <tr>
+                <td><strong>Diện tích khép kín của 1 chu trình</strong></td>
+                <td>Công cả chu trình $A_{\text{chu trình}}$</td>
+                <td>Nhiệt cả chu trình $Q_{\text{chu trình}}$ — mà $\Delta U = 0$ nên <strong>$Q_{\text{chu trình}} = A_{\text{chu trình}}$</strong>!</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 4: DUAL P-V <-> T-S LIVE SIMULATOR -->
+      <section id="sec-sim">
+        <p class="sec-label">Thực Nghiệm Tương Tác · Đối Chiếu Song Song</p>
+        <h2>Phòng Thí Nghiệm Kép: Biến Đường Cong $p-V$ Thành Hình Phẳng Trên $T-S$</h2>
+
+        <div class="sim-box" id="sim-ch11">
+          <div class="sim-header">
+            <div class="sim-title">
+              <span class="chip info">Dual Live Simulator</span>
+              <span>Đối chiếu trực tiếp Chu trình Carnot &amp; Stirling ($n = 1{,}0\text{ mol}$ khí đơn nguyên tử)</span>
+            </div>
+            <div class="sim-btn-row">
+              <button type="button" class="btn-sim" id="ch11-btn-carnot">Chu trình Carnot (Bài 11.8)</button>
+              <button type="button" class="btn-sim secondary" id="ch11-btn-stirling">Chu trình Stirling (Bài 11.4*)</button>
+            </div>
+          </div>
+
+          <div class="sim-canvas-wrap">
+            <canvas id="ch11-canvas" width="840" height="360" aria-label="Đối chiếu song song giản đồ p-V bên trái và giản đồ T-S bên phải"></canvas>
+          </div>
+
+          <div class="sim-controls">
+            <div class="ctrl-group">
+              <label for="ch11-t1">Nguồn nóng $T_1$ <span class="val-readout" id="ch11-t1-val">600 K</span></label>
+              <input type="range" id="ch11-t1" min="400" max="800" step="10" value="600">
+            </div>
+            <div class="ctrl-group">
+              <label for="ch11-t2">Nguồn lạnh $T_2$ <span class="val-readout" id="ch11-t2-val">300 K</span></label>
+              <input type="range" id="ch11-t2" min="180" max="380" step="10" value="300">
+            </div>
+            <div class="ctrl-group">
+              <label for="ch11-vr">Tỉ số dãn đẳng nhiệt $V_B / V_A$ <span class="val-readout" id="ch11-vr-val">2,0</span></label>
+              <input type="range" id="ch11-vr" min="1.4" max="3.5" step="0.1" value="2.0">
+            </div>
+          </div>
+
+          <div class="sim-readout-bar">
+            <span><strong>Nhiệt nhận $Q_1$:</strong> <span id="ch11-out-q1" style="color:var(--accent);">3456 J</span></span>
+            <span><strong>Nhiệt tỏa $|Q_2|$:</strong> <span id="ch11-out-q2" style="color:var(--blueprint);">1728 J</span></span>
+            <span><strong>Công sinh ra $A$:</strong> <span id="ch11-out-a" style="color:var(--ok);">1728 J</span></span>
+            <span><strong>$\Delta S_{AB} = S_2 - S_1$:</strong> <span id="ch11-out-ds">5,76 J/K</span></span>
+            <span><strong>Hiệu suất $\eta$:</strong> <span id="ch11-out-eta" style="color:var(--accent);font-weight:700;">50,0%</span></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: 100% MANDATORY PROBLEMS 11.1 -> 11.9 -->
+      <section id="sec-problems">
+        <p class="sec-label">Luyện Tập Thực Chiến · 100% Bài Tập Bắt Buộc HUS</p>
+        <h2>Giải chi tiết từng bước Bài 11.1 đến Bài 11.9</h2>
+
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả 9 bài (11.1 → 11.9)</button>
+          <button type="button" class="filter-btn" data-problem-filter="star">Chỉ 4 bài dấu sao (*)</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+
+        <!-- PROBLEM 11.1 -->
+        <article class="problem-card" id="prob-11-1">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip info">Bài 11.1</span>
+              <span>Tính hệ số làm lạnh và nhiệt tỏa ra phòng của tủ lạnh</span>
+            </h3>
+            <span class="chip info">Máy làm lạnh</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một tủ lạnh dùng công $150\text{ J}$ để lấy nhiệt lượng $560\text{ J}$ từ buồng lạnh. Tính:<br>
+              a) Hệ số làm lạnh của tủ.<br>
+              b) Nhiệt lượng đã tỏa ra môi trường.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-1">Gợi ý công thức</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-1">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-11-1">
+            <p><strong>Gợi ý:</strong> Với tủ lạnh, công nhận vào là $|A| = 150\text{ J}$, nhiệt hút khỏi buồng lạnh là $|Q_2| = 560\text{ J}$. Hệ số làm lạnh $K = \frac{|Q_2|}{|A|}$, và bảo toàn năng lượng cho 1 chu trình: $|Q_1| = |Q_2| + |A|$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-1">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Câu (a) — Tính hệ số làm lạnh $K$ của tủ lạnh:</strong> Tủ lạnh nhận công cơ học từ bên ngoài $|A| = 150\text{ J}$ để lấy nhiệt lượng $|Q_{\text{lạnh}}| = 560\text{ J}$ từ buồng lạnh. Theo định nghĩa, hệ số làm lạnh là tỉ số giữa nhiệt lượng hữu ích lấy từ nguồn lạnh và công phải tiêu tốn:
+                $$K = \frac{|Q_{\text{lạnh}}|}{|A|} = \frac{560}{150} \approx 3{,}73$$
+              </li>
+              <li>
+                <strong>Câu (b) — Tính nhiệt lượng tỏa ra môi trường ngoài:</strong> Áp dụng Nguyên lý I nhiệt động lực học cho một chu trình kín của máy lạnh ($\Delta U_{\text{chu trình}} = 0$), nhiệt lượng nhả cho nguồn nóng (môi trường ngoài) bằng tổng nhiệt hút từ buồng lạnh cộng với công điện cung cấp vào máy:
+                $$|Q_{\text{nóng}}| = |Q_{\text{lạnh}}| + |A| = 560 + 150 = 710\text{ J}$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> (a) $K \approx 3{,}73$; (b) Nhiệt tỏa ra môi trường $Q_{\text{nóng}} = 710\text{ J}$.</div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 11.2* -->
+        <article class="problem-card is-star" id="prob-11-2">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 11.2*</span>
+              <span>Chu trình 3 quá trình (Đẳng tích – Đẳng nhiệt – Đẳng áp) và bẫy tính $Q_1$</span>
+            </h3>
+            <span class="chip info">Hiệu suất chu trình</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một mol khí đơn nguyên tử được đun nóng đẳng tích từ nhiệt độ $300\text{ K}$ đến nhiệt độ $600\text{ K}$, sau đó dãn đẳng nhiệt đến áp suất ban đầu rồi được nén đẳng áp đến thể tích ban đầu. Hãy tính:<br>
+              a) Nhiệt lượng hệ hấp thụ trong một chu trình.<br>
+              b) Công hệ sinh ra trong một chu trình.<br>
+              c) Hiệu suất của chu trình.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-2">Gợi ý 3 chặng</button>
+            <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-11-2" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-2">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-11-2" aria-expanded="false">▶ Xem video thầy chữa (1:14:40)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=4480s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:14:40">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-11-2" data-vid="v12" data-sec="4480" data-label="Bài 11.2 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel draw-panel" id="draw-11-2">
+            <div class="draw-panel-bar"><span><strong>Cách vẽ giản đồ p–V Bài 11.2* (Chu trình 3 quá trình: Đẳng tích – Đẳng nhiệt – Đẳng áp)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 12 · 1:14:40)</span></div>
+            <div class="draw-grid">
+              <div class="draw-svg-box">
+                <svg viewBox="0 0 380 225" role="img" aria-label="Giản đồ p-V chu trình 3 quá trình Bài 11.2" style="font-family:var(--font-sans);font-size:12px;">
+<defs>
+  <marker id="arr-acc-112" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
+  <marker id="arr-blu-112" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
+  <marker id="arr-ok-112" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--ok)"/></marker>
+  <marker id="arr-wrn-112" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--warn)"/></marker>
+  <marker id="arr-txt-112" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--text-dim)"/></marker>
+</defs>
+
+  <!-- Axes -->
+  <line x1="55" y1="190" x2="345" y2="190" stroke="var(--text)" stroke-width="1.8" marker-end="url(#arr-txt-112)"/>
+  <line x1="55" y1="190" x2="55" y2="20" stroke="var(--text)" stroke-width="1.8" marker-end="url(#arr-txt-112)"/>
+  <text x="342" y="206" fill="var(--text)" font-weight="700">V</text>
+  <text x="38" y="28" fill="var(--text)" font-weight="700">p</text>
+  <text x="42" y="204" fill="var(--text-dim)">O</text>
+  <!-- Cycle fill -->
+  <path d="M115,140 L115,48 Q185,120 295,140 Z" fill="var(--ok-dim)" stroke="none"/>
+  <!-- Projections -->
+  <line x1="55" y1="48" x2="115" y2="48" stroke="var(--border-bright)" stroke-dasharray="3,2"/>
+  <line x1="55" y1="140" x2="115" y2="140" stroke="var(--border-bright)" stroke-dasharray="3,2"/>
+  <line x1="115" y1="140" x2="115" y2="190" stroke="var(--border-bright)" stroke-dasharray="3,2"/>
+  <line x1="295" y1="140" x2="295" y2="190" stroke="var(--border-bright)" stroke-dasharray="3,2"/>
+  <!-- 1->2 Isochoric heating (vertical UP) -->
+  <line x1="115" y1="140" x2="115" y2="52" stroke="var(--accent)" stroke-width="2.5" marker-end="url(#arr-acc-112)"/>
+  <text x="64" y="96" fill="var(--accent)" font-weight="700" font-size="11">Q₁₂ &gt; 0</text>
+  <!-- 2->3 Isothermal expansion (hyperbola) -->
+  <path d="M115,48 Q185,120 292,140" fill="none" stroke="var(--warn)" stroke-width="2.5" marker-end="url(#arr-wrn-112)"/>
+  <text x="200" y="84" fill="var(--warn)" font-weight="700" font-size="11">2→3: Đẳng nhiệt T₂=600K</text>
+  <text x="200" y="100" fill="var(--warn)" font-weight="700" font-size="11">(Q₂₃ = A₂₃ &gt; 0)</text>
+  <!-- 3->1 Isobaric compression (horizontal LEFT) -->
+  <line x1="295" y1="140" x2="119" y2="140" stroke="var(--blueprint)" stroke-width="2.5" marker-end="url(#arr-blu-112)"/>
+  <text x="205" y="158" text-anchor="middle" fill="var(--blueprint)" font-weight="700" font-size="11">3→1: Đẳng áp (Q₃₁ &lt; 0, tỏa nhiệt)</text>
+  <!-- Points -->
+  <circle cx="115" cy="140" r="4" fill="var(--blueprint)"/>
+  <text x="103" y="152" fill="var(--text)" font-weight="700">1</text>
+  <circle cx="115" cy="48" r="4" fill="var(--accent)"/>
+  <text x="103" y="44" fill="var(--accent)" font-weight="700">2</text>
+  <circle cx="295" cy="140" r="4" fill="var(--warn)"/>
+  <text x="303" y="138" fill="var(--warn)" font-weight="700">3</text>
+  <!-- Axis ticks -->
+  <text x="48" y="52" text-anchor="end" fill="var(--text-dim)" font-size="11">2p₁</text>
+  <text x="48" y="144" text-anchor="end" fill="var(--text-dim)" font-size="11">p₁</text>
+  <text x="115" y="206" text-anchor="middle" fill="var(--text-dim)" font-size="11">V₁</text>
+  <text x="295" y="206" text-anchor="middle" fill="var(--text-dim)" font-size="11">2V₁</text>
+  <text x="160" y="128" fill="var(--ok)" font-weight="700" font-size="11">A_ct &gt; 0</text>
+
+</svg>
+                <p class="draw-svg-caption">Chu trình chạy THUẬN chiều kim đồng hồ (1→2→3→1) ⇒ đây là động cơ nhiệt sinh công dương A > 0; nhận nhiệt trên CẢ HAI nhánh 1→2 và 2→3!</p>
+              </div>
+              <div class="draw-steps-box">
+                <h4>Các bước vẽ chuẩn trên giấy thi:</h4>
+                <ol class="sol-steps">
+              <li><strong>Vẽ hệ trục $OpV$ và nhánh (1) Đẳng tích (theo Thầy An):</strong> Đun nóng đẳng tích từ $T_1 = 300\text{ K}$ lên $T_2 = 600\text{ K}$ $\Rightarrow$ vẽ đoạn thẳng đứng <strong>song song trục $p$</strong> tại $V_1$ không đổi, mũi tên đi lên từ $p_1$ đến $p_2 = 2p_1$.</li>
+              <li><strong>Vẽ nhánh (2) Dãn đẳng nhiệt:</strong> Từ điểm $(V_1, p_2)$, vẽ <strong>đường cong hyperbol đi xuống sang phải</strong> về đúng mức áp suất ban đầu $p_1$ (thể tích tăng lên $V_2 = 2V_1$).</li>
+              <li><strong>Vẽ nhánh (3) Nén đẳng áp:</strong> Từ $(V_2, p_1)$, kẻ đoạn thẳng nằm ngang hướng sang trái về lại thể tích ban đầu $V_1$ $\Rightarrow$ khép thành <strong>chu trình kín</strong> chạy thuận chiều kim đồng hồ.</li>
+              <li><strong>Đánh số $(1), (2), (3)$ cạnh 3 nhánh và lọc dấu $Q$ (lưu ý quan trọng của Thầy An):</strong> Câu (a) hỏi nhiệt lượng hệ <em>hấp thụ</em> nên chỉ cộng các quá trình có $Q > 0$: nhánh (1) $Q_1 = nC_V\Delta T > 0$ và nhánh (2) $Q_2 = A_2 > 0$; loại nhánh (3) vì $Q_3 < 0$ (tỏa nhiệt)!</li>
+                </ol>
+                <div class="draw-tip"><strong>Bẫy kinh điển mất nửa số điểm câu 11.2*:</strong> Quên cộng $Q_{23}$ vào nhiệt lượng hấp thụ $Q_1$! Nhìn đồ thị thấy nhánh $2\to 3$ dãn nở sinh công trong khi $\Delta U = 0$, nên hệ <em>bắt buộc phải nhận thêm nhiệt</em> $Q_{23} = RT_2\ln 2$.</div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-panel" id="hint-11-2">
+            <p><strong>Gợi ý:</strong> Khí đơn nguyên tử ($i = 3 \implies C_V = 1{,}5R, C_P = 2{,}5R$). Lập bảng $Q$ và $A$ cho từng chặng: $1 \to 2$ đẳng tích ($p_2 = 2p_1$, $Q_{12} &gt; 0$); $2 \to 3$ dãn đẳng nhiệt ở $600\text{ K}$ về $p_3 = p_1$ nên $V_3 = 2V_1$ ($Q_{23} = A_{23} &gt; 0$); $3 \to 1$ nén đẳng áp ($Q_{31} &lt; 0$). Nhớ $Q_1$ hấp thụ chỉ cộng hai số dương $Q_{12} + Q_{23}$!</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-2">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Khảo sát từng quá trình cho $n = 1\text{ mol}$ khí đơn nguyên tử ($C_V = 1{,}5 R, C_P = 2{,}5 R, R = 8{,}31\text{ J/mol}\cdot\text{K}$):</strong>
+                <ul>
+                  <li><em>Quá trình $1 \to 2$ (Đun nóng đẳng tích $V_2 = V_1$, từ $T_1 = 300\text{ K}$ lên $T_2 = 600\text{ K}$):</em><br>
+                    Áp suất tăng gấp đôi: $\frac{p_2}{p_1} = \frac{T_2}{T_1} = 2 \implies p_2 = 2 p_1$.<br>
+                    Công $A_{12} = 0$; Nhiệt trao đổi:
+                    $$Q_{12} = n C_V (T_2 - T_1) = 1 \times 1{,}5 \times 8{,}31 \times (600 - 300) = +3739{,}5\text{ J} &gt; 0 \quad (\text{nhận nhiệt})$$
+                  </li>
+                  <li><em>Quá trình $2 \to 3$ (Dãn đẳng nhiệt ở $T_3 = T_2 = 600\text{ K}$ tới áp suất ban đầu $p_3 = p_1$):</em><br>
+                    Do $p_2 V_2 = p_3 V_3 \implies \frac{V_3}{V_2} = \frac{p_2}{p_3} = 2$ ($V_3 = 2 V_1$). Biến thiên nội năng $\Delta U_{23} = 0$:
+                    $$Q_{23} = A_{23} = n R T_2 \ln\frac{V_3}{V_2} = 1 \times 8{,}31 \times 600 \times \ln 2 \approx +3456{,}0\text{ J} &gt; 0 \quad (\text{nhận nhiệt})$$
+                  </li>
+                  <li><em>Quá trình $3 \to 1$ (Nén đẳng áp ở $p_1$ từ $V_3 = 2V_1$ về $V_1$, nhiệt độ giảm từ $600\text{ K}$ về $300\text{ K}$):</em><br>
+                    Công nén: $A_{31} = p_1(V_1 - V_3) = n R (T_1 - T_3) = 1 \times 8{,}31 \times (300 - 600) = -2493{,}0\text{ J}$.<br>
+                    Nhiệt tỏa ra: $Q_{31} = n C_P (T_1 - T_3) = 1 \times 2{,}5 \times 8{,}31 \times (-300) = -6232{,}5\text{ J} &lt; 0$.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Tính $Q_1$, công $A$ và hiệu suất $\eta$:</strong>
+                <ul>
+                  <li>a) Tổng nhiệt lượng hệ hấp thụ ($Q &gt; 0$):
+                    $$Q_1 = Q_{12} + Q_{23} = 3739{,}5 + 3456{,}0 = 7195{,}5\text{ J}$$
+                  </li>
+                  <li>b) Công hệ sinh ra trong cả chu trình:
+                    $$A = A_{12} + A_{23} + A_{31} = 0 + 3456{,}0 - 2493{,}0 = 963\text{ J} \quad (= Q_1 + Q_{31})$$
+                  </li>
+                  <li>c) Hiệu suất của chu trình:
+                    $$\eta = \frac{A}{Q_1} = \frac{963}{7195{,}5} \approx 0{,}1338 \approx 13{,}4\%$$
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn HUS:</strong> a) $Q_1 = 7195{,}5\text{ J}$; b) $A = 963\text{ J}$; c) $\eta = 13{,}4\%$.
+            </div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 11.3* -->
+        <article class="problem-card is-star" id="prob-11-3">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 11.3*</span>
+              <span>Chu trình có nhánh dãn đoạn nhiệt — Mẹo đổi $n R \Delta T$ sang $\Delta(pV)$ (Hình 1)</span>
+            </h3>
+            <span class="chip info">Poisson pV^γ = const</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một hệ khí đơn nguyên tử thực hiện chu trình $A \to B \to C \to A$ như Hình 1 ($AB$ đẳng tích, $BC$ đoạn nhiệt, $CA$ đẳng áp). Quá trình $BC$ là đoạn nhiệt với $p_B = 10\text{ atm}$, $V_B = 10^{-3}\text{ m}^3$ và $V_C = 8 \times 10^{-3}\text{ m}^3$. Tính:<br>
+              a) Nhiệt lượng hệ hấp thụ được trong một chu trình.<br>
+              b) Nhiệt lượng hệ tỏa ra môi trường trong một chu trình.<br>
+              c) Hiệu suất của chu trình.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-3">Gợi ý không cần biết n và T</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-3">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-11-3" aria-expanded="false">▶ Xem video thầy chữa (1:34:20)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=5660s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:34:20">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-11-3" data-vid="v12" data-sec="5660" data-label="Bài 11.3 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-11-3">
+            <p><strong>Gợi ý:</strong> Khí đơn nguyên tử có $\gamma = \frac{5}{3}$. Dùng $p_B V_B^\gamma = p_C V_C^\gamma$ với $\frac{V_B}{V_C} = \frac{1}{8}$ suy ra ngay $p_C = p_B (1/8)^{5/3} = \frac{p_B}{32}$! Sau đó thay $nR(T_B - T_A) = V_B(p_B - p_A)$ và $nR(T_A - T_C) = p_C(V_A - V_C)$ là ra kết quả ngay mà không cần biết số mol $n$!</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-3">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 500 245" aria-label="Hình 1 Bài 11.3*: Chu trình AB đẳng tích, BC đoạn nhiệt, CA đẳng áp">
+                  <line x1="75" y1="205" x2="450" y2="205" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="75" y1="215" x2="75" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="462" y="209" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">V (m³)</text>
+                  <text x="64" y="18" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">p</text>
+
+                  <line x1="75" y1="48" x2="140" y2="48" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="140" y1="178" x2="140" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="390" y1="178" x2="390" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <text x="66" y="52" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11.5">p_B=10atm</text>
+                  <text x="140" y="223" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5">10⁻³</text>
+                  <text x="390" y="223" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5">8·10⁻³</text>
+
+                  <path d="M 140 178 L 140 48 Q 205 152 390 178 Z" fill="rgba(26, 107, 124, 0.13)"/>
+                  <line x1="140" y1="178" x2="140" y2="48" stroke="#C84B31" stroke-width="2.8" marker-end="url(#c11-arr-verm)"/>
+                  <path d="M 140 48 Q 205 152 390 178" fill="none" stroke="#1A6B7C" stroke-width="2.8" marker-end="url(#c11-arr-teal)"/>
+                  <line x1="390" y1="178" x2="140" y2="178" stroke="#237A4B" stroke-width="2.8" marker-end="url(#c11-arr-ok)"/>
+
+                  <circle cx="140" cy="178" r="4.5" fill="#1B1D21"/>
+                  <circle cx="140" cy="48" r="4.5" fill="#1B1D21"/>
+                  <circle cx="390" cy="178" r="4.5" fill="#1B1D21"/>
+                  <text x="122" y="185" font-family="Newsreader, serif" font-size="16" font-weight="700">A</text>
+                  <text x="150" y="46" font-family="Newsreader, serif" font-size="16" font-weight="700">B</text>
+                  <text x="400" y="180" font-family="Newsreader, serif" font-size="16" font-weight="700">C</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 1 (Bài 11.3*)</span>Chu trình chỉ nhận nhiệt trên nhánh đun đẳng tích $AB$ ($Q_1 = 1472\text{ J}$) và chỉ tỏa nhiệt trên nhánh nén đẳng áp $CA$ ($Q_2 = -554\text{ J}$).</figcaption>
+            </figure>
+            <ol class="sol-steps">
+              <li>
+                <strong>Tìm áp suất $p_C = p_A$ từ phương trình đoạn nhiệt $BC$:</strong>
+                Khí đơn nguyên tử ($i = 3$) có $\gamma = \frac{i+2}{i} = \frac{5}{3}$, $C_V = \frac{3}{2}R$, $C_P = \frac{5}{2}R$. Đổi $p_B = 10\text{ atm} = 10 \times 1{,}013 \times 10^5 = 1{,}013 \times 10^6\text{ Pa}$.<br>
+                Trên nhánh đoạn nhiệt $BC$:
+                $$p_B V_B^\gamma = p_C V_C^\gamma \implies p_C = p_B \left(\frac{V_B}{V_C}\right)^\gamma = p_B \left(\frac{1}{8}\right)^{5/3} = p_B \cdot \frac{1}{32}$$
+                Vì $CA$ đẳng áp và $AB$ đẳng tích nên $p_A = p_C = \frac{p_B}{32}$, và $V_A = V_B = 10^{-3}\text{ m}^3$.
+              </li>
+              <li>
+                <strong>Câu a — Nhiệt lượng hệ hấp thụ $Q_1$ (chỉ có nhánh đun đẳng tích $AB$ nhận nhiệt, còn $Q_{BC} = 0$):</strong>
+                Dùng $pV = nRT \implies nR(T_B - T_A) = V_B(p_B - p_A)$:
+                $$Q_1 = Q_{AB} = n C_V (T_B - T_A) = \frac{3}{2} V_B (p_B - p_A) = \frac{3}{2} \times 10^{-3} \times 1{,}013 \times 10^6 \times \left(1 - \frac{1}{32}\right)$$
+                $$Q_1 = 1{,}5 \times 1013 \times \frac{31}{32} \approx 1472\text{ J}$$
+              </li>
+              <li>
+                <strong>Câu b — Nhiệt lượng hệ tỏa ra môi trường $Q_2$ (trên nhánh nén đẳng áp $CA$):</strong>
+                Dùng $nR(T_A - T_C) = p_C(V_A - V_C)$:
+                $$Q_2 = Q_{CA} = n C_P (T_A - T_C) = \frac{5}{2} p_C (V_A - V_C) = 2{,}5 \times \frac{1{,}013 \times 10^6}{32} \times (1 - 8) \times 10^{-3} \approx -554\text{ J}$$
+              </li>
+              <li>
+                <strong>Câu c — Hiệu suất của chu trình:</strong>
+                $$\eta = 1 - \frac{|Q_2|}{Q_1} = 1 - \frac{553{,}98}{1472{,}02} = 1 - \frac{35}{93} = \frac{58}{93} \approx 0{,}6237 \approx 62{,}4\%$$
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số chuẩn HUS:</strong> a) $Q_1 = 1472\text{ J}$; b) $Q_2 = -554\text{ J}$; c) $\eta = 62{,}4\%$.
+            </div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 11.4* -->
+        <article class="problem-card is-star" id="prob-11-4">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 11.4*</span>
+              <span>Động cơ nhiệt chạy theo chu trình Stirling (Hình 2)</span>
+            </h3>
+            <span class="chip info">Chu trình Stirling</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một động cơ nhiệt chạy theo chu trình Stirling như Hình 2. Các quá trình $AB$ và $CD$ là đẳng nhiệt. Các quá trình $BC$ và $DA$ là đẳng tích. Động cơ sử dụng $n = 8{,}1 \times 10^{-3}\text{ mol}$ khí lý tưởng đơn nguyên tử, thực hiện $0{,}7$ chu trình trong $1\text{ s}$. Nhiệt độ các nguồn nhiệt của động cơ là $T_1 = 95^\circ\text{C}$ và $T_2 = 24^\circ\text{C}$, $V_B = 1{,}5 V_A$. Tính:<br>
+              a) Công động cơ thực hiện trong một chu trình.<br>
+              b) Công suất của động cơ.<br>
+              c) Nhiệt lượng cung cấp cho khí trong một chu trình.<br>
+              d) Hiệu suất của động cơ.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-4">Gợi ý 4 nhánh Stirling</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-4">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-11-4" aria-expanded="false">▶ Xem video thầy chữa (1:50:20)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=6620s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:50:20">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-11-4" data-vid="v12" data-sec="6620" data-label="Bài 11.4 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-11-4">
+            <p><strong>Gợi ý:</strong> Đổi $T_1 = 368\text{ K}$, $T_2 = 297\text{ K}$. Chỉ có hai nhánh đẳng nhiệt $AB$ và $CD$ sinh công: $A = A_{AB} + A_{CD} = n R (T_1 - T_2) \ln(1{,}5)$. Công suất $P = f \cdot A$ với $f = 0{,}7\text{ Hz}$. Hai nhánh nhận nhiệt là $DA$ (đun đẳng tích) và $AB$ (dãn đẳng nhiệt).</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-4">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 500 245" aria-label="Hình 2 Bài 11.4*: Chu trình Stirling gồm 2 đẳng nhiệt AB, CD và 2 đẳng tích BC, DA">
+                  <line x1="75" y1="205" x2="450" y2="205" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="75" y1="215" x2="75" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="462" y="209" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">V</text>
+                  <text x="64" y="18" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">p</text>
+
+                  <line x1="150" y1="142" x2="150" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="355" y1="180" x2="355" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <text x="150" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">V_A</text>
+                  <text x="355" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">V_B = 1,5V_A</text>
+
+                  <path d="M 150 48 Q 235 88 355 104 L 355 180 Q 235 168 150 142 Z" fill="rgba(200, 75, 49, 0.13)"/>
+
+                  <!-- A -> B isotherm T1 -->
+                  <path d="M 150 48 Q 235 88 355 104" fill="none" stroke="#C84B31" stroke-width="2.8" marker-end="url(#c11-arr-verm)"/>
+                  <!-- B -> C isochoric -->
+                  <line x1="355" y1="104" x2="355" y2="180" stroke="#1A6B7C" stroke-width="2.8" marker-end="url(#c11-arr-teal)"/>
+                  <!-- C -> D isotherm T2 -->
+                  <path d="M 355 180 Q 235 168 150 142" fill="none" stroke="#1A6B7C" stroke-width="2.8" marker-end="url(#c11-arr-teal)"/>
+                  <!-- D -> A isochoric -->
+                  <line x1="150" y1="142" x2="150" y2="48" stroke="#C84B31" stroke-width="2.8" marker-end="url(#c11-arr-verm)"/>
+
+                  <circle cx="150" cy="48" r="4.5" fill="#1B1D21"/>
+                  <circle cx="355" cy="104" r="4.5" fill="#1B1D21"/>
+                  <circle cx="355" cy="180" r="4.5" fill="#1B1D21"/>
+                  <circle cx="150" cy="142" r="4.5" fill="#1B1D21"/>
+
+                  <text x="132" y="46" font-family="Newsreader, serif" font-size="16" font-weight="700">A</text>
+                  <text x="366" y="106" font-family="Newsreader, serif" font-size="16" font-weight="700">B</text>
+                  <text x="366" y="185" font-family="Newsreader, serif" font-size="16" font-weight="700">C</text>
+                  <text x="132" y="146" font-family="Newsreader, serif" font-size="16" font-weight="700">D</text>
+
+                  <text x="260" y="72" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#C84B31">T₁ = 368 K (Nhận Q_AB)</text>
+                  <text x="260" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#1A6B7C">T₂ = 297 K (Tỏa Q_CD)</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 2 (Bài 11.4*)</span>Chu trình Stirling gồm hai đường đẳng nhiệt $AB, CD$ sinh công ròng $A = nR(T_1 - T_2)\ln(1{,}5)$ và hai đường đẳng tích $BC, DA$ không sinh công.</figcaption>
+            </figure>
+            <ol class="sol-steps">
+              <li>
+                <strong>Đổi nhiệt độ sang Kelvin:</strong> $T_1 = 95 + 273 = 368\text{ K}$, $T_2 = 24 + 273 = 297\text{ K} \implies T_1 - T_2 = 71\text{ K}$; $n = 8{,}1 \times 10^{-3}\text{ mol}$, $V_B / V_A = V_C / V_D = 1{,}5$.
+              </li>
+              <li>
+                <strong>Câu a — Công thực hiện trong một chu trình:</strong>
+                Hai quá trình đẳng tích $BC$ và $DA$ có công bằng $0$, nên:
+                $$A = A_{AB} + A_{CD} = n R T_1 \ln\frac{V_B}{V_A} + n R T_2 \ln\frac{V_A}{V_B} = n R (T_1 - T_2) \ln(1{,}5)$$
+                $$A = 8{,}1 \times 10^{-3} \times 8{,}31 \times 71 \times \ln(1{,}5) \approx 1{,}938\text{ J} \approx 1{,}9\text{ J}$$
+              </li>
+              <li>
+                <strong>Câu b — Công suất của động cơ ($f = 0{,}7\text{ chu trình/s}$):</strong>
+                $$P = f \cdot A = 0{,}7 \times 1{,}938 \approx 1{,}36\text{ W}$$
+              </li>
+              <li>
+                <strong>Câu c &amp; d — Nhiệt lượng cung cấp $Q_1$ và hiệu suất $\eta$:</strong>
+                Khí nhận nhiệt trên hai nhánh: dãn đẳng nhiệt $AB$ ($Q_{AB} = n R T_1 \ln 1{,}5 \approx 10{,}04\text{ J}$) và đun nóng đẳng tích $DA$ ($Q_{DA} = n C_V (T_1 - T_2)$).
+                <ul>
+                  <li><em>Theo đúng chữ "khí đơn nguyên tử" ($i = 3 \implies C_V = 1{,}5 R$) in trong đề:</em><br>
+                    $Q_{DA} = 8{,}1 \times 10^{-3} \times 1{,}5 \times 8{,}31 \times 71 \approx 7{,}17\text{ J} \implies Q_1 = Q_{AB} + Q_{DA} = 10{,}04 + 7{,}17 = 17{,}21\text{ J}$, và $\eta = \frac{1{,}938}{17{,}21} \approx 11{,}26\%$.
+                  </li>
+                  <li><em>Giải mã đáp số in trong tờ đề ($11{,}95\text{ J}$ và $8{,}66\%$):</em><br>
+                    Bài này dịch từ sách <em>Halliday &amp; Resnick</em> với bản gốc tiếng Anh là <strong>diatomic gas (khí lưỡng nguyên tử, $i = 5 \implies C_V = 2{,}5 R$)</strong>: khi đó $Q_{DA} = 8{,}1 \times 10^{-3} \times 2{,}5 \times 8{,}31 \times 71 = \mathbf{11{,}95\text{ J}}$ (tờ đề in nhầm riêng $Q_{DA}$ vào chỗ $Q$), và tổng nhiệt nhận $Q_1 = 10{,}04 + 11{,}95 = 21{,}99\text{ J} \implies \eta = \frac{1{,}90}{21{,}95} = \mathbf{8{,}66\%}$! Khi làm bài kiểm tra tại HUS, bạn dùng đúng $C_V = 1{,}5 R$ theo chữ "đơn nguyên tử" của đề phát ra là chuẩn xác 100% về mặt vật lý.
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số:</strong> a) $A = 1{,}94\text{ J}$ (làm tròn $1{,}9\text{ J}$); b) $P = 1{,}36\text{ W}$; c–d) Với khí đơn nguyên tử ($i=3$): $Q_1 = 17{,}21\text{ J}, \eta = 11{,}3\%$ (Đáp số in trong tờ đề gốc $Q_{DA} = 11{,}95\text{ J}, \eta = 8{,}66\%$ ứng với bản gốc tiếng Anh $i=5$).
+            </div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 11.5* -->
+        <article class="problem-card is-star" id="prob-11-5">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip star">Bài 11.5*</span>
+              <span>Độ tăng Entropi khi đun nóng và hóa hơi nước</span>
+            </h3>
+            <span class="chip info">Tích phân Entropi</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Tính độ tăng Entropi trong quá trình biến đổi $1\text{ g}$ nước ở $0^\circ\text{C}$ thành hơi nước ở $100^\circ\text{C}$. Biết nhiệt hóa hơi của nước là $2{,}25 \times 10^6\text{ J/kg}$ và nhiệt dung riêng của nước là $4{,}18 \times 10^3\text{ J/kg}\cdot\text{K}$.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-5">Gợi ý tách 2 giai đoạn</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-5">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-11-5">
+            <p><strong>Gợi ý:</strong> Đổi $m = 1\text{ g} = 10^{-3}\text{ kg}$, $T_1 = 273\text{ K}$, $T_2 = 373\text{ K}$. Tách thành 2 quá trình cộng được: (1) Đun nước lỏng từ $273\text{ K} \to 373\text{ K}$ có $T$ thay đổi nên $\Delta S_1 = m c \ln\frac{T_2}{T_1}$; (2) Hóa hơi ở nhiệt độ cố định $T_2 = 373\text{ K}$ nên $\Delta S_2 = \frac{m L}{T_2}$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-5">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Chọn quá trình thuận nghịch hai giai đoạn để tính $\Delta S$:</strong> Vì Entropi là hàm trạng thái, độ biến thiên $\Delta S$ chỉ phụ thuộc trạng thái đầu (nước lỏng ở $T_1 = 273{,}15\text{ K}$) và trạng thái cuối (hơi nước ở $T_2 = 373{,}15\text{ K}$). Đổi khối lượng $m = 1\text{ g} = 10^{-3}\text{ kg}$.
+              </li>
+              <li>
+                <strong>Giai đoạn 1 — Đun nước lỏng từ $0^\circ\mathrm{C}$ lên $100^\circ\mathrm{C}$:</strong> Nhiệt vi phân thuận nghịch là $\delta Q = mc\,\mathrm{d}T$, suy ra:
+                $$\Delta S_1 = \int_{T_1}^{T_2} \frac{mc\,\mathrm{d}T}{T} = mc\ln\frac{T_2}{T_1} = 10^{-3}\cdot 4{,}18\times 10^3 \cdot \ln\frac{373{,}15}{273{,}15} \approx 1{,}304\text{ J/K}$$
+              </li>
+              <li>
+                <strong>Giai đoạn 2 — Hóa hơi đẳng nhiệt ở $T_2 = 373{,}15\text{ K}$:</strong> Nhiệt lượng chuyển pha là $Q_2 = mL$, nên:
+                $$\Delta S_2 = \frac{mL}{T_2} = \frac{10^{-3}\cdot 2{,}25\times 10^6}{373{,}15} \approx 6{,}030\text{ J/K}$$
+              </li>
+              <li>
+                <strong>Cộng độ tăng Entropi toàn quá trình:</strong>
+                $$\Delta S = \Delta S_1 + \Delta S_2 \approx 1{,}304 + 6{,}030 \approx 7{,}33\text{ J/K}$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> $\Delta S = mc\ln\dfrac{T_2}{T_1} + \dfrac{mL}{T_2} \approx 7{,}33\text{ J/K}$.</div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 11.6 -->
+        <article class="problem-card" id="prob-11-6">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip info">Bài 11.6</span>
+              <span>Độ biến thiên Entropi của khí $\text{H}_2$ khi cả áp suất và thể tích cùng đổi</span>
+            </h3>
+            <span class="chip info">Hàm trạng thái S(p, V)</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Tính độ biến thiên Entropi của một quá trình thuận nghịch khi biến đổi $6\text{ g}$ khí $\text{H}_2$ từ thể tích $V_1 = 10\text{ l}$, áp suất $p_1 = 1{,}5\text{ atm}$ đến thể tích $V_2 = 60\text{ l}$ và áp suất $p_2 = 1\text{ atm}$.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-6">Gợi ý chọn đường đi giả tưởng</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-6">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-11-6">
+            <p><strong>Gợi ý:</strong> Khí $\text{H}_2$ ($\mu = 2\text{ g/mol} \implies n = \frac{6}{2} = 3\text{ mol}$) là khí lưỡng nguyên tử ($i = 5 \implies C_V = 2{,}5R, C_P = 3{,}5R$). Vì $S$ là hàm trạng thái, ta nối $(p_1, V_1) \to (p_2, V_1) \to (p_2, V_2)$ bằng 1 quá trình đẳng tích và 1 quá trình đẳng áp để được $\Delta S = n\left(C_V \ln\frac{p_2}{p_1} + C_P \ln\frac{V_2}{V_1}\right)$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-6">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Xác định số mol và nhiệt dung mol của khí $\mathrm{H_2}$:</strong> Hiđrô ($\mathrm{H_2}$) là khí lưỡng nguyên tử ($i = 5$, $C_V = \dfrac{5}{2}R$), khối lượng mol $\mu = 2\text{ g/mol}$, nên số mol khí là:
+                $$n = \frac{m}{\mu} = \frac{6}{2} = 3\text{ mol}$$
+              </li>
+              <li>
+                <strong>Lập các tỉ số trạng thái từ phương trình khí lý tưởng:</strong> Không cần tính riêng $T_1, T_2$, từ $pV = nRT$ ta rút ngay tỉ số nhiệt độ tuyệt đối:
+                $$\frac{T_2}{T_1} = \frac{p_2 V_2}{p_1 V_1} = \frac{1 \cdot 60}{1{,}5 \cdot 10} = 4, \qquad \frac{V_2}{V_1} = \frac{60}{10} = 6$$
+              </li>
+              <li>
+                <strong>Áp dụng công thức biến thiên Entropi của khí lý tưởng:</strong>
+                $$\Delta S = n C_V \ln\frac{T_2}{T_1} + nR\ln\frac{V_2}{V_1} = nR\left(\frac{5}{2}\ln\frac{T_2}{T_1} + \ln\frac{V_2}{V_1}\right)$$
+                Thay số với $n = 3\text{ mol}$, $R = 8{,}314\text{ J/(mol}\cdot\text{K)}$:
+                $$\Delta S = 3 \cdot 8{,}314\left(\frac{5}{2}\ln 4 + \ln 6\right) \approx 24{,}942(3{,}4657 + 1{,}7918) \approx 131{,}1\text{ J/K}$$
+              </li>
+            </ol>
+            <div class="sol-note"><strong>Lưu ý hiệu đính PDF gốc:</strong> Tệp bài tập gốc in đáp số $1{,}31\text{ J/K}$ bị lệch đúng hệ số $100$ (lỗi gõ dấu phẩy); với $6\text{ g H}_2 = 3\text{ mol}$, giá trị đúng là $\approx 131{,}1\text{ J/K}$.</div>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> $\Delta S = 3R\left(\dfrac{5}{2}\ln 4 + \ln 6\right) \approx 131{,}1\text{ J/K}$.</div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 11.7 -->
+        <article class="problem-card" id="prob-11-7">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip info">Bài 11.7</span>
+              <span>Đọc diện tích hình thang vuông trên giản đồ $T-S$ (Hình 3)</span>
+            </h3>
+            <span class="chip info">Giản đồ T-S</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một hệ gồm $n\text{ mol}$ khí lưỡng nguyên tử thực hiện một chu trình gồm các quá trình $AB, BC, CD, DA$ như trong Hình 3 trên giản đồ $T-S$. Hãy tính công hệ sinh ra, nhiệt hệ nhận được và biến thiên nội năng của hệ trong từng quá trình theo các giá trị nhiệt độ $T_1, T_2$ và các giá trị Entropi $S_1, S_2, S_3$ của hệ.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-7">Gợi ý quy trình 3 bước mỗi nhánh</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-7">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-11-7">
+            <p><strong>Gợi ý:</strong> Với khí lưỡng nguyên tử ($i = 5$), $\Delta U = 2{,}5 n R \Delta T$ luôn tính được ngay từ nhiệt độ đầu-cuối! Trên giản đồ $T-S$, tính $Q = \int T\,dS$ bằng diện tích dưới từng đoạn ($S$ tăng thì $Q &gt; 0$, $S$ giảm thì $Q &lt; 0$, thẳng đứng thì $Q = 0$). Cuối cùng rút ra công bằng $A = Q - \Delta U$!</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-7">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 520 245" aria-label="Hình 3 Bài 11.7: Chu trình hình thang vuông ABCD trên giản đồ T-S">
+                  <line x1="70" y1="205" x2="465" y2="205" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="70" y1="215" x2="70" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="476" y="209" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">S</text>
+                  <text x="58" y="18" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">T</text>
+
+                  <!-- S1=145, S2=285, S3=385; T1=55, T2=165 -->
+                  <line x1="70" y1="55" x2="145" y2="55" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="70" y1="165" x2="145" y2="165" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="145" y1="165" x2="145" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="285" y1="55" x2="285" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="385" y1="165" x2="385" y2="205" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+
+                  <text x="60" y="59" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">T₁</text>
+                  <text x="60" y="169" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">T₂</text>
+                  <text x="145" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">S₁</text>
+                  <text x="285" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">S₂</text>
+                  <text x="385" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">S₃</text>
+
+                  <polygon points="145,55 285,55 385,165 145,165" fill="rgba(26, 107, 124, 0.13)"/>
+                  <line x1="145" y1="55" x2="285" y2="55" stroke="#C84B31" stroke-width="2.8" marker-end="url(#c11-arr-verm)"/>
+                  <line x1="285" y1="55" x2="385" y2="165" stroke="#C84B31" stroke-width="2.8" marker-end="url(#c11-arr-verm)"/>
+                  <line x1="385" y1="165" x2="145" y2="165" stroke="#1A6B7C" stroke-width="2.8" marker-end="url(#c11-arr-teal)"/>
+                  <line x1="145" y1="165" x2="145" y2="55" stroke="#237A4B" stroke-width="2.8" marker-end="url(#c11-arr-ok)"/>
+
+                  <circle cx="145" cy="55" r="4.5" fill="#1B1D21"/>
+                  <circle cx="285" cy="55" r="4.5" fill="#1B1D21"/>
+                  <circle cx="385" cy="165" r="4.5" fill="#1B1D21"/>
+                  <circle cx="145" cy="165" r="4.5" fill="#1B1D21"/>
+
+                  <text x="135" y="45" font-family="Newsreader, serif" font-size="16" font-weight="700">A</text>
+                  <text x="288" y="45" font-family="Newsreader, serif" font-size="16" font-weight="700">B</text>
+                  <text x="396" y="170" font-family="Newsreader, serif" font-size="16" font-weight="700">C</text>
+                  <text x="126" y="180" font-family="Newsreader, serif" font-size="16" font-weight="700">D</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 3 (Bài 11.7)</span>Chu trình hình thang vuông trên giản đồ $T-S$: diện tích dưới mỗi đoạn chính là nhiệt lượng $Q$ trao đổi trong quá trình đó.</figcaption>
+            </figure>
+
+            <ol class="sol-steps">
+              <li>
+                <strong>Nguyên tắc tính trên giản đồ $T\text{–}S$ cho $n\text{ mol}$ khí lưỡng nguyên tử ($C_V = \dfrac{5}{2}R$):</strong>
+                <ul>
+                  <li>Nhiệt lượng trao đổi trong quá trình thuận nghịch bằng diện tích có dấu dưới đường quá trình: $Q = \int T\,\mathrm{d}S$.</li>
+                  <li>Biến thiên nội năng chỉ phụ thuộc nhiệt độ: $\Delta U = n C_V \Delta T = \dfrac{5}{2}nR\Delta T$.</li>
+                  <li>Theo Nguyên lý I (quy ước HUS), công khí sinh ra ở từng đoạn là $A_{ij} = Q_{ij} - \Delta U_{ij}$.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Tính $(Q, \Delta U, A)$ chi tiết cho từng quá trình:</strong>
+                <ul>
+                  <li><em>Quá trình $AB$ (đẳng nhiệt ở $T_1$, $S: S_1 \to S_2$):</em>
+                    $$Q_{AB} = T_1(S_2 - S_1), \quad \Delta U_{AB} = 0, \quad A_{AB} = T_1(S_2 - S_1)$$</li>
+                  <li><em>Quá trình $BC$ (đoạn thẳng nối $(S_2, T_1)$ tới $(S_3, T_2)$ — diện tích hình thang):</em>
+                    $$Q_{BC} = \frac{T_1 + T_2}{2}(S_3 - S_2), \quad \Delta U_{BC} = \frac{5}{2}nR(T_2 - T_1), \quad A_{BC} = \frac{T_1 + T_2}{2}(S_3 - S_2) - \frac{5}{2}nR(T_2 - T_1)$$</li>
+                  <li><em>Quá trình $CD$ (đẳng nhiệt ở $T_2$, $S: S_3 \to S_1$):</em>
+                    $$Q_{CD} = T_2(S_1 - S_3), \quad \Delta U_{CD} = 0, \quad A_{CD} = T_2(S_1 - S_3)$$</li>
+                  <li><em>Quá trình $DA$ (đẳng Entropi $\mathrm{d}S = 0$ — đoạn nhiệt thuận nghịch, $T: T_2 \to T_1$):</em>
+                    $$Q_{DA} = 0, \quad \Delta U_{DA} = \frac{5}{2}nR(T_1 - T_2), \quad A_{DA} = -\Delta U_{DA} = \frac{5}{2}nR(T_2 - T_1)$$</li>
+                </ul>
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> Toàn bộ $(Q_{ij}, \Delta U_{ij}, A_{ij} = Q_{ij} - \Delta U_{ij})$ của 4 đoạn $AB, BC, CD, DA$ như trên.</div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 11.8 -->
+        <article class="problem-card" id="prob-11-8">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip info">Bài 11.8</span>
+              <span>Hình chữ nhật Carnot trên giản đồ $T-S$ — Chứng minh $\eta_C$ trong 2 dòng (Hình 4)</span>
+            </h3>
+            <span class="chip info">Carnot trên T-S</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Một hệ khí thực hiện chu trình hình chữ nhật $A \to B \to C \to D \to A$ trên giản đồ $T-S$ như trong Hình 4 (hai cạnh ngang ở $T_1, T_2$ và hai cạnh đứng ở $S_1, S_2$). Tính:<br>
+              a) Công sinh ra trong một chu trình.<br>
+              b) Nhiệt lượng hệ nhận từ nguồn nhiệt độ cao trong một chu trình.<br>
+              c) Hiệu suất của chu trình.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-8">Gợi ý hình chữ nhật</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-8">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-11-8">
+            <p><strong>Gợi ý:</strong> Hai cạnh thẳng đứng $BC$ và $DA$ có $dS = 0 \implies Q_{BC} = Q_{DA} = 0$. Nhánh trên $AB$ nhận nhiệt bằng diện tích hình chữ nhật lớn từ $AB$ xuống trục hoành: $Q_1 = T_1(S_2 - S_1)$. Công cả chu trình $A = Q_{\text{chu trình}}$ đúng bằng diện tích hình chữ nhật $ABCD$!</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-8">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 480 235" aria-label="Hình 4 Bài 11.8: Chu trình hình chữ nhật Carnot trên giản đồ T-S">
+                  <line x1="70" y1="195" x2="430" y2="195" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="70" y1="205" x2="70" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="442" y="199" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">S</text>
+                  <text x="58" y="18" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">T</text>
+
+                  <line x1="70" y1="55" x2="150" y2="55" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="70" y1="150" x2="150" y2="150" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="150" y1="150" x2="150" y2="195" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="335" y1="150" x2="335" y2="195" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+
+                  <text x="60" y="59" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">T₁</text>
+                  <text x="60" y="154" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">T₂</text>
+                  <text x="150" y="214" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">S₁</text>
+                  <text x="335" y="214" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">S₂</text>
+
+                  <rect x="150" y="55" width="185" height="95" fill="rgba(35, 122, 75, 0.16)"/>
+                  <line x1="150" y1="55" x2="335" y2="55" stroke="#C84B31" stroke-width="2.8" marker-end="url(#c11-arr-verm)"/>
+                  <line x1="335" y1="55" x2="335" y2="150" stroke="#237A4B" stroke-width="2.8" marker-end="url(#c11-arr-ok)"/>
+                  <line x1="335" y1="150" x2="150" y2="150" stroke="#1A6B7C" stroke-width="2.8" marker-end="url(#c11-arr-teal)"/>
+                  <line x1="150" y1="150" x2="150" y2="55" stroke="#237A4B" stroke-width="2.8" marker-end="url(#c11-arr-ok)"/>
+
+                  <text x="135" y="48" font-family="Newsreader, serif" font-size="16" font-weight="700">A</text>
+                  <text x="344" y="48" font-family="Newsreader, serif" font-size="16" font-weight="700">B</text>
+                  <text x="344" y="162" font-family="Newsreader, serif" font-size="16" font-weight="700">C</text>
+                  <text x="132" y="164" font-family="Newsreader, serif" font-size="16" font-weight="700">D</text>
+                  <text x="242" y="108" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#237A4B">A = (T₁−T₂)(S₂−S₁)</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 4 (Bài 11.8)</span>Chu trình Carnot thuận nghịch biến thành hình chữ nhật phẳng trên giản đồ $T-S$ với công sinh ra bằng diện tích $(T_1 - T_2)(S_2 - S_1)$.</figcaption>
+            </figure>
+
+            <ol class="sol-steps">
+              <li>
+                <strong>Nhận dạng chu trình trên giản đồ $T\text{–}S$:</strong> Hình chữ nhật $ABCD$ gồm hai đoạn đẳng nhiệt ($AB$ ở nhiệt độ cao $T_1$, $CD$ ở nhiệt độ thấp $T_2$) và hai đoạn thẳng đứng đẳng Entropi ($BC$ và $DA$, tức đoạn nhiệt thuận nghịch, $Q_{BC} = Q_{DA} = 0$). Đây chính là <strong>chu trình Carnot thuận nghịch</strong>.
+              </li>
+              <li>
+                <strong>Câu (b) — Nhiệt lượng hệ nhận từ nguồn nóng trong một chu trình:</strong> Hệ chỉ thu nhiệt trên cạnh trên $AB$ ($S$ tăng từ $S_1$ đến $S_2$ ở $T_1$):
+                $$Q_1 = Q_{AB} = \int_{S_1}^{S_2} T_1\,\mathrm{d}S = T_1(S_2 - S_1)$$
+              </li>
+              <li>
+                <strong>Câu (a) — Công hệ sinh ra trong một chu trình:</strong> Trên cạnh dưới $CD$, hệ tỏa nhiệt $Q_2 = T_2(S_1 - S_2) = -T_2(S_2 - S_1)$. Do chu trình kín có $\Delta U = 0$, công sinh ra bằng tổng nhiệt trao đổi (chính bằng diện tích hình chữ nhật $ABCD$):
+                $$A = Q_1 + Q_2 = Q_1 - |Q_2| = (T_1 - T_2)(S_2 - S_1)$$
+              </li>
+              <li>
+                <strong>Câu (c) — Hiệu suất của chu trình:</strong>
+                $$\eta = \frac{A}{Q_1} = \frac{(T_1 - T_2)(S_2 - S_1)}{T_1(S_2 - S_1)} = 1 - \frac{T_2}{T_1}$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> (a) $A = (T_1 - T_2)(S_2 - S_1)$; (b) $Q_1 = T_1(S_2 - S_1)$; (c) $\eta = 1 - \dfrac{T_2}{T_1}$.</div>
+          </div>
+        </article>
+
+        <!-- PROBLEM 11.9 -->
+        <article class="problem-card" id="prob-11-9">
+          <div class="problem-head">
+            <h3 class="problem-title">
+              <span class="chip info">Bài 11.9</span>
+              <span>Chu trình cong trên giản đồ $T-S$ và lưu ý dấu công $A_{BC}$ (Hình 5)</span>
+            </h3>
+            <span class="chip info">Khí đa nguyên tử</span>
+          </div>
+          <div class="problem-statement">
+            <p>
+              Quá trình biến đổi của $1\text{ mol}$ khí đa nguyên tử được trình bày trên giản đồ $T-S$ như trên Hình 5 ($AB$ đẳng nhiệt ở $T_1$, $BC$ là đường cong hạ từ $(S_2, T_1)$ về $(S_1, T_2)$, $CA$ thẳng đứng ở $S_1$). Biết rằng nhiệt lượng hệ nhận trong quá trình $AB$ gấp đôi nhiệt lượng hệ tỏa ra trong quá trình $BC$. Tính:<br>
+              a) Nhiệt lượng hệ trao đổi trong một chu trình.<br>
+              b) Công hệ nhận được trong quá trình $BC$.
+            </p>
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-11-9">Gợi ý dấu Q_BC và A_BC</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-11-9">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-11-9">
+            <p><strong>Gợi ý:</strong> Nhánh $AB$ nhận nhiệt $Q_{AB} = T_1(S_2 - S_1) &gt; 0$; nhánh $CA$ thẳng đứng nên $Q_{CA} = 0$. Nhánh $BC$ tỏa nhiệt bằng một nửa $Q_{AB}$ nên độ lớn $|Q_{BC}| = \frac{T_1}{2}(S_2 - S_1)$ và giá trị đại số là $Q_{BC} = -\frac{T_1}{2}(S_2 - S_1) = \frac{T_1}{2}(S_1 - S_2)$. Sau đó áp dụng Nguyên lý I cho nhánh $BC$: $A_{BC} = Q_{BC} - \Delta U_{BC}$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-11-9">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <figure style="margin:0 0 1rem;">
+              <div class="diagram-frame">
+                <svg viewBox="0 0 470 235" aria-label="Hình 5 Bài 11.9: Chu trình cong ABCA trên giản đồ T-S">
+                  <line x1="70" y1="195" x2="425" y2="195" stroke="#1B1D21" stroke-width="1.8"/>
+                  <line x1="70" y1="205" x2="70" y2="20" stroke="#1B1D21" stroke-width="1.8"/>
+                  <text x="436" y="199" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">S</text>
+                  <text x="58" y="18" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">T</text>
+
+                  <line x1="70" y1="52" x2="145" y2="52" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="70" y1="158" x2="145" y2="158" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="145" y1="158" x2="145" y2="195" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+                  <line x1="335" y1="52" x2="335" y2="195" stroke="#BFB7A8" stroke-dasharray="4 3"/>
+
+                  <text x="60" y="56" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">T₁</text>
+                  <text x="60" y="162" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12">T₂</text>
+                  <text x="145" y="214" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12">S₁</text>
+                  <text x="335" y="214" text-anchor="middle" font-size="12" font-weight="600">S₂</text>
+
+                  <path d="M 145 52 L 335 52 C 330 115, 210 92, 145 158 Z" fill="rgba(200, 75, 49, 0.14)"/>
+                  <!-- A -> B -->
+                  <line x1="145" y1="52" x2="335" y2="52" stroke="#C84B31" stroke-width="2.8" marker-end="url(#c11-arr-verm)"/>
+                  <!-- B -> C curve -->
+                  <path d="M 335 52 C 330 115, 210 92, 145 158" fill="none" stroke="#1A6B7C" stroke-width="2.8" marker-end="url(#c11-arr-teal)"/>
+                  <!-- C -> A vertical -->
+                  <line x1="145" y1="158" x2="145" y2="52" stroke="#237A4B" stroke-width="2.8" marker-end="url(#c11-arr-ok)"/>
+
+                  <circle cx="145" cy="52" r="4.5" fill="#1B1D21"/>
+                  <circle cx="335" cy="52" r="4.5" fill="#1B1D21"/>
+                  <circle cx="145" cy="158" r="4.5" fill="#1B1D21"/>
+                  <text x="132" y="44" font-family="Newsreader, serif" font-size="16" font-weight="700">A</text>
+                  <text x="344" y="46" font-family="Newsreader, serif" font-size="16" font-weight="700">B</text>
+                  <text x="128" y="172" font-family="Newsreader, serif" font-size="16" font-weight="700">C</text>
+                </svg>
+              </div>
+              <figcaption><span class="fig-num">Hình 5 (Bài 11.9)</span>Chu trình $ABCA$ trên giản đồ $T-S$: nhánh ngang $AB$ nhận nhiệt $T_1(S_2 - S_1)$, nhánh cong $BC$ tỏa nhiệt bằng nửa $Q_{AB}$, nhánh đứng $CA$ đoạn nhiệt ($Q_{CA} = 0$).</figcaption>
+            </figure>
+
+            <ol class="sol-steps">
+              <li>
+                <strong>Câu (a) — Tính nhiệt lượng hệ trao đổi trong một chu trình:</strong>
+                <ul>
+                  <li><em>Đoạn $AB$ (đẳng nhiệt ở $T_1$, $S: S_1 \to S_2$):</em> khí nhận nhiệt lượng $Q_{AB} = T_1(S_2 - S_1) \gt 0$.</li>
+                  <li><em>Đoạn $CA$ (đẳng Entropi $\mathrm{d}S = 0$):</em> quá trình đoạn nhiệt thuận nghịch nên $Q_{CA} = 0$.</li>
+                  <li><em>Đoạn $BC$:</em> theo giả thiết, nhiệt lượng nhận trong $AB$ gấp đôi độ lớn nhiệt lượng tỏa ra trong $BC$, nên:
+                    $$Q_{BC} = -\frac{1}{2}Q_{AB} = -\frac{1}{2}T_1(S_2 - S_1)$$</li>
+                </ul>
+                Tổng nhiệt lượng khí trao đổi trong cả chu trình kín là:
+                $$Q_{\text{chu trình}} = Q_{AB} + Q_{BC} + Q_{CA} = T_1(S_2 - S_1) - \frac{1}{2}T_1(S_2 - S_1) + 0 = \frac{1}{2}T_1(S_2 - S_1)$$
+              </li>
+              <li>
+                <strong>Câu (b) — Tính công trong quá trình $BC$:</strong> Với $n = 1\text{ mol}$ khí đa nguyên tử ($i = 6 \implies C_V = \dfrac{6}{2}R = 3R$; tổng quát viết $n C_V$), độ biến thiên nội năng trên đoạn $BC$ (nhiệt độ giảm từ $T_1$ xuống $T_2$) là:
+                $$\Delta U_{BC} = n C_V (T_2 - T_1) = 3R(T_2 - T_1)$$
+                Theo Nguyên lý I nhiệt động lực học (quy ước HUS: $Q = \Delta U + A$):
+                <ul>
+                  <li><em>Công do khí sinh ra trong $BC$:</em>
+                    $$A_{BC} = Q_{BC} - \Delta U_{BC} = -\frac{1}{2}T_1(S_2 - S_1) + n C_V(T_1 - T_2)$$</li>
+                  <li><em>Công hệ nhận được (tác dụng lên khí, $A'_{BC} = -A_{BC}$):</em>
+                    $$A'_{BC} = \Delta U_{BC} - Q_{BC} = \frac{1}{2}T_1(S_2 - S_1) - n C_V(T_1 - T_2)$$
+                    (Với $n = 1\text{ mol}$ khí đa nguyên tử, thay $n C_V = 3R$).</li>
+                </ul>
+              </li>
+            </ol>
+            <div class="sol-note"><strong>Lưu ý dấu của câu (b):</strong> Đề hỏi "công hệ nhận được" nên cần nêu rõ cả $A_{BC}$ (công khí sinh ra theo quy ước HUS) và $A'_{BC} = -A_{BC}$ (công tác dụng lên khí) để tránh mất điểm do quy ước dấu.</div>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> (a) $Q_{\text{chu trình}} = \dfrac{T_1}{2}(S_2 - S_1)$; (b) Công khí sinh ra $A_{BC} = -\dfrac{T_1}{2}(S_2 - S_1) + 3R(T_1 - T_2)$ (công hệ nhận $A'_{BC} = -A_{BC}$).</div>
+          </div>
+        </article>
+      </section>
+
+      <!-- SECTION 6: RETRIEVAL PRACTICE QUIZ -->
+      <section id="sec-quiz">
+        <p class="sec-label">Kiểm Tra Trí Nhớ Dài Hạn · Retrieval Practice</p>
+        <h2>Trắc nghiệm tự đánh giá Chương 11 (4 câu)</h2>
+
+        <div class="quiz-box">
+          <div class="quiz-q" data-correct="1" data-explain="Phải đổi sang Kelvin: $T_1 = 227 + 273 = 500\text{ K}$, $T_2 = 27 + 273 = 300\text{ K}$. Hiệu suất tối đa là hiệu suất Carnot $\eta_{\max} = 1 - \frac{300}{500} = 0{,}40 = 40\%$ (ai quên đổi sang Kelvin lấy $1 - 27/227 = 88\%$ là sập bẫy!).">
+            <p class="quiz-prompt">Câu 1. Một kỹ sư thiết kế động cơ nhiệt làm việc giữa nguồn nóng $227^\circ\text{C}$ và nguồn lạnh $27^\circ\text{C}$. Theo Định lý Carnot, hiệu suất cực đại lý thuyết mà động cơ này có thể đạt tới là bao nhiêu?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. Hiệu suất cực đại lý thuyết bằng $88{,}1\%$.</button>
+              <button type="button" class="quiz-opt">B. Hiệu suất cực đại lý thuyết bằng $40{,}0\%$.</button>
+              <button type="button" class="quiz-opt">C. Hiệu suất cực đại lý thuyết bằng $60{,}0\%$.</button>
+              <button type="button" class="quiz-opt">D. Hiệu suất cực đại lý thuyết bằng $66{,}7\%$.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-correct="3" data-explain="Trong quá trình đoạn nhiệt thuận nghịch, $\delta Q = 0 \implies dS = \frac{\delta Q}{T} = 0 \implies S = \text{const}$ (đẳng entropi), nên trên giản đồ $T-S$ với trục hoành là $S$, quá trình này là một đoạn thẳng đứng vuông góc trục $OS$.">
+            <p class="quiz-prompt">Câu 2. Trên giản đồ trạng thái $T-S$ (trục tung là nhiệt độ tuyệt đối $T$, trục hoành là Entropi $S$), quá trình đoạn nhiệt thuận nghịch của một khối khí được biểu diễn bằng đường nào?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. Một đường hypebol cong dốc xuống về phía phải.</button>
+              <button type="button" class="quiz-opt">B. Một đoạn thẳng nằm ngang song song với trục $OS$.</button>
+              <button type="button" class="quiz-opt">C. Một đường thẳng đi xiên qua gốc tọa độ $O$.</button>
+              <button type="button" class="quiz-opt">D. Một đoạn thẳng đứng vuông góc với trục hoành $OS$.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-correct="0" data-explain="Dãn nở tự do đoạn nhiệt của khí vào chân không trong một bình cô lập là quá trình bất thuận nghịch tự phát trong hệ cô lập ($\delta Q = 0$), nên theo Nguyên lý tăng Entropi, độ hỗn độn tăng và $\Delta S &gt; 0$ (cụ thể $\Delta S = n R \ln\frac{V_2}{V_1} &gt; 0$).">
+            <p class="quiz-prompt">Câu 3. Một bình cứng cách nhiệt hoàn toàn được ngăn đôi: một nửa chứa khí lý tưởng, nửa kia là chân không. Khi rút vách ngăn cho khí tự tràn đầy cả bình, Entropi của hệ biến đổi thế nào?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. Entropi của khối khí tăng lên ($\Delta S &gt; 0$) vì quá trình bất thuận nghịch.</button>
+              <button type="button" class="quiz-opt">B. Entropi của khối khí bằng không ($\Delta S = 0$) vì bình cách nhiệt $Q = 0$.</button>
+              <button type="button" class="quiz-opt">C. Entropi của khối khí giảm xuống ($\Delta S &lt; 0$) vì áp suất khí bị giảm.</button>
+              <button type="button" class="quiz-opt">D. Entropi của khối khí giảm lúc đầu rồi quay trở lại giá trị ban đầu.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-correct="2" data-explain="Nếu mở toang cửa tủ lạnh đang cắm điện trong phòng kín cách nhiệt, mỗi chu trình tủ hút $|Q_2|$ từ phòng rồi lại xả $|Q_1| = |Q_2| + |A|$ ngay ra chính căn phòng đó, nên tổng nội năng không khí trong phòng tăng thêm một lượng bằng đúng điện năng $|A|$ tiêu thụ, làm phòng nóng dần lên!">
+            <p class="quiz-prompt">Câu 4. Trong một căn phòng đóng kín và cách nhiệt hoàn toàn với bên ngoài, nếu bạn mở toang cánh cửa của một chiếc tủ lạnh đang cắm điện chạy liên tục thì nhiệt độ trung bình của phòng sẽ ra sao?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">A. Nhiệt độ trung bình của căn phòng hạ xuống đều đặn.</button>
+              <button type="button" class="quiz-opt">B. Nhiệt độ trung bình của căn phòng giữ nguyên không đổi.</button>
+              <button type="button" class="quiz-opt">C. Nhiệt độ trung bình của căn phòng tăng dần lên do công điện $|A|$.</button>
+              <button type="button" class="quiz-opt">D. Nhiệt độ phòng giảm xuống tới $0^\circ\text{C}$ rồi dừng lại cân bằng.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI TEACHER REMINDER & SOURCES -->
+      <!-- ================================================================
+           SECTION: MẸO GHI NHỚ PHẢN XẠ, FLASHCARD LÝ THUYẾT & BLOGS ĐỌC THÊM
+           ================================================================ -->
+      <section id="sec-study-guide">
+        <p class="sec-label">Chiến Thuật Ôn Thi &amp; Đào Sâu Trực Giác</p>
+        <h2>Mẹo Nhớ Phản Xạ 3 Giây, Câu Tủ Lý Thuyết &amp; Blogs Đọc Thêm</h2>
+
+        <div class="callout key-insight">
+          <div class="callout-head"><span class="chip ok">Khẩu Quyết Giải Nhanh &amp; Tự Bắt Lỗi Chương Này</span></div>
+          <p><strong>Phản xạ 3 giây Chương 11:</strong> (1) Tính hiệu suất $\eta = A / Q_1$: tách riêng từng đoạn, <strong>$Q_1$ CHỈ cộng các đoạn có $Q &gt; 0$</strong> (tuyệt đối không cộng đoạn âm vào mẫu số!); (2) Tủ lạnh: $K = |Q_2| / |A|$ (nhiệt xả ra phòng $|Q_1| = |Q_2| + |A|$); (3) Entropy $\Delta S = \int \frac{\delta Q}{T}$: chuyển pha ($T$ cố định) lấy $\frac{mL}{T}$, đun tăng nhiệt lấy $mc\ln\frac{T_2}{T_1}$; (4) <strong>Giản đồ $T-S$</strong>: Diện tích dưới đường đi là <strong>Nhiệt $Q$</strong>, diện tích vòng kín là <strong>Công $A$</strong>!</p>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-top:1.5rem;">
+          <h3 style="margin:0;">Thẻ Lật Flashcard Câu Hỏi Lý Thuyết Tự Luận Tủ (Khung Đ – B – C – Hệ)</h3>
+          <button type="button" class="btn-toggle" data-flip-all="1">Mở toàn bộ dàn ý Flashcard</button>
+        </div>
+        <p style="margin-top:0.4rem;color:var(--text-dim);font-size:0.9rem;">Tự nhẩm công thức gốc và cách đọc thành lời trước khi bấm vào thẻ để đối chiếu dàn ý chấm thi (xem trọn bộ 12 câu tủ toàn khóa tại <a href="../reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo Nhớ &amp; Lý Thuyết</a>):</p>
+
+        <div class="flashcard-grid">
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ Lý Thuyết · Chương 11</span>
+              <h4>Hai cách phát biểu Nguyên lý II Nhiệt động lực học (Thomson & Clausius), Chu trình Carnot và Định lý Carnot?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Phát biểu Thomson (Động cơ nhiệt):</strong> Nhiệt không thể tự biến hoàn toàn thành công mà không để lại sự biến đổi nào khác ở môi trường ($\implies$ không tồn tại động cơ vĩnh cửu loại II; hiệu suất $\eta = \frac{A}{Q_1} = 1 - \frac{|Q_2|}{Q_1} &lt; 1$).</li>
+                <li><strong>Phát biểu Clausius (Máy làm lạnh):</strong> Nhiệt không thể tự truyền từ nơi lạnh hơn sang nơi nóng hơn mà không kèm theo biến đổi khác (phải nhận công $A$; hệ số làm lạnh $K = \frac{|Q_2|}{|A|} = \frac{|Q_2|}{|Q_1|-|Q_2|}$).</li>
+                <li><strong>Chu trình &amp; Định lý Carnot:</strong> Gồm 2 đẳng nhiệt thuận nghịch ($T_1, T_2$) và 2 đoạn nhiệt thuận nghịch, cho hiệu suất $\mathbf{\eta_C = 1 - \dfrac{T_2}{T_1}}$. Định lý Carnot: Mọi động cơ thực chạy giữa 2 nguồn $T_1, T_2$ đều có $\eta \le \eta_C$ (dấu `=` khi thuận nghịch, không phụ thuộc tác nhân).</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ Lý Thuyết · Chương 11</span>
+              <h4>Biểu thức định lượng Nguyên lý II, định nghĩa hàm trạng thái Entropy, Nguyên lý tăng Entropy và ý nghĩa vật lý?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Bất đẳng thức Clausius:</strong> Từ $\eta \le \eta_C$ suy ra cho chu trình bất kỳ: $\mathbf{\oint \dfrac{\delta Q}{T} \le 0}$ (dấu `=` ứng với chu trình thuận nghịch, `&lt;` ứng với bất thuận nghịch).</li>
+                <li><strong>Hàm Entropy $S$:</strong> Với quá trình thuận nghịch, tích phân $\int_{(1)}^{(2)}\frac{\delta Q}{T}$ không phụ thuộc đường đi $\implies$ định nghĩa hàm trạng thái $dS = \dfrac{\delta Q}{T}$ (đơn vị $\text{J/K}$). Với quá trình bất kỳ: $dS \ge \dfrac{\delta Q}{T}$.</li>
+                <li><strong>Nguyên lý tăng Entropy:</strong> Trong một <strong>hệ cô lập</strong> ($\delta Q = 0$), luôn có $\mathbf{dS \ge 0}$: mọi quá trình thực tế trong hệ cô lập đều diễn biến theo chiều tăng Entropy cho tới khi đạt cực đại ở trạng thái cân bằng.</li>
+                <li><strong>Ý nghĩa ($S = k\ln W$):</strong> Entropy là thước đo <strong>mức độ hỗn độn vi mô</strong> của hệ và xác định <strong>mũi tên thời gian</strong> của các quá trình tự nhiên.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <h3>Blogs Tương Tác, Mô Phỏng PhET &amp; Tài Liệu Khuyên Xem Riêng Cho Chương Này</h3>
+        <div class="ext-resource-grid">
+
+          <a class="ext-resource-card" href="https://ciechanow.ski/internal-combustion-engine/" target="_blank" rel="noopener">
+            <span class="ext-tag">Blog Tương Tác 3D · Bartosz Ciechanowski</span>
+            <strong>Ciechanowski — Internal Combustion Engine (Động cơ nhiệt thực tế)</strong>
+            <span class="ext-desc">Xem mô phỏng 3D chuyển động pittông, buồng đốt và chu trình sinh công cơ học từ giãn nở khí nóng.</span>
+          </a>
+
+          <a class="ext-resource-card" href="https://www.feynmanlectures.caltech.edu/I_44.html" target="_blank" rel="noopener">
+            <span class="ext-tag">Feynman Lectures · Đỉnh cao trực giác Nhiệt học</span>
+            <strong>The Feynman Lectures Vol. I — Ch. 44: The Laws of Thermodynamics</strong>
+            <span class="ext-desc">Cách Feynman chứng minh Định lý Carnot và giải thích Entropy hoàn toàn bằng tư duy vật lý không cần giải tích rườm rà.</span>
+          </a>
+
+          <a class="ext-resource-card" href="http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/seclaw.html" target="_blank" rel="noopener">
+            <span class="ext-tag">HyperPhysics · Sơ đồ Chu trình & Entropy</span>
+            <strong>HyperPhysics — Second Law, Carnot Cycle & Entropy</strong>
+            <span class="ext-desc">Hệ thống sơ đồ so sánh các chu trình động cơ nhiệt (Carnot, Stirling, Otto) và ý nghĩa xác suất của Entropy.</span>
+          </a>
+        </div>
+      </section>
+
+
+      <aside class="teacher-box">
+        <h3>Hỏi tiếp Gia sư AI &amp; Cộng đồng Thực hành (Wisdom)</h3>
+        <p>
+          Chúc mừng bạn đã hoàn thành trọn vẹn chương cuối cùng của phần Nhiệt học và toàn bộ học phần <strong>Vật lý đại cương I (Cơ – Nhiệt) HUS</strong>! Hãy mở ngay <a href="../reference/bang-cong-thuc-toan-khoa.html">Sổ tay Công thức &amp; Bẫy thi cử Toàn khóa</a> để tổng ôn trước kỳ thi, thử sức thảo luận đề thi các năm cùng bạn bè trong nhóm học tập HUS hoặc đối chiếu trên <em>Physics Stack Exchange</em>. Bất kỳ chỗ nào trong 9 bài tập Chương 11 cần giải thích sâu hơn, hãy gõ câu hỏi cho mình ngay nhé!
+        </p>
+      </aside>
+
+      <footer class="sources-box">
+        <p>
+          <strong>Nguồn biên soạn &amp; đối chiếu chuẩn HUS:</strong>
+          Slide bài giảng <em>Chương 11: Entropi và nguyên lý thứ hai của nhiệt động lực học</em> — TS. Nguyễn Thu Hường (HUS); Bộ bài tập bắt buộc <code>docs/problems/Bai tap Co - Nhiet (Bat buoc).pdf</code> (trang 11–13); Bản câu hỏi phân rã <code>docs/slides/B-i t-p m-n C- Nhi-t.docx.pdf</code> (trang 13–15); Giáo trình khuyên đọc thêm: <em>Cơ sở Vật lý Tập 2</em> — Halliday, Resnick, Walker (Chương 20: Entropi và Nguyên lý thứ hai của Nhiệt động lực học) &amp; <a href="../reference/bang-cong-thuc-toan-khoa.html">Sổ tay Công thức Toàn khóa</a>.
+        </p>
+      </footer>
+
+      <div class="chapter-pager" id="chapter-pager"></div>
+    </main>
+  </div>
+
+  <!-- CHAPTER 11 DUAL P-V <-> T-S SIMULATOR SCRIPT -->
+  <script>
+    (function () {
+      const canvas = document.getElementById('ch11-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const btnCarnot = document.getElementById('ch11-btn-carnot');
+      const btnStirling = document.getElementById('ch11-btn-stirling');
+      const rngT1 = document.getElementById('ch11-t1');
+      const rngT2 = document.getElementById('ch11-t2');
+      const rngVr = document.getElementById('ch11-vr');
+
+      const lblT1 = document.getElementById('ch11-t1-val');
+      const lblT2 = document.getElementById('ch11-t2-val');
+      const lblVr = document.getElementById('ch11-vr-val');
+
+      const outQ1 = document.getElementById('ch11-out-q1');
+      const outQ2 = document.getElementById('ch11-out-q2');
+      const outA = document.getElementById('ch11-out-a');
+      const outDs = document.getElementById('ch11-out-ds');
+      const outEta = document.getElementById('ch11-out-eta');
+
+      let cycleType = 'carnot'; // 'carnot' | 'stirling'
+      const R = 8.31;
+      const gamma = 5 / 3; // monatomic i = 3
+      const Cv = 1.5 * R;
+
+      function getPalette() {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        return {
+          text: dark ? '#ECEAE4' : '#1B1D21',
+          muted: dark ? '#A6AEBA' : '#5A606A',
+          grid: dark ? 'rgba(236,234,228,0.11)' : 'rgba(27,29,33,0.11)',
+          accent: dark ? '#E86A50' : '#C84B31',
+          teal: dark ? '#4BB3C7' : '#1A6B7C',
+          ok: dark ? '#46B879' : '#237A4B',
+          fillPV: dark ? 'rgba(232,106,80,0.20)' : 'rgba(200,75,49,0.16)',
+          fillTS: dark ? 'rgba(70,184,121,0.22)' : 'rgba(35,122,75,0.18)'
+        };
+      }
+
+      function drawMidArrow(pts, color) {
+        if (pts.length < 2) return;
+        const mid = Math.floor(pts.length / 2);
+        const p1 = pts[Math.max(0, mid - 1)];
+        const p2 = pts[Math.min(pts.length - 1, mid)];
+        const ang = Math.atan2(p2.y - p1.y, p2.x - p1.x);
+        const mx = (p1.x + p2.x) / 2;
+        const my = (p1.y + p2.y) / 2;
+        const sz = 6.5;
+        ctx.save();
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.moveTo(mx + sz * Math.cos(ang), my + sz * Math.sin(ang));
+        ctx.lineTo(mx - sz * Math.cos(ang - 0.55), my - sz * Math.sin(ang - 0.55));
+        ctx.lineTo(mx - sz * Math.cos(ang + 0.55), my - sz * Math.sin(ang + 0.55));
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function strokePoly(pts, color, w) {
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = w || 2.8;
+        ctx.beginPath();
+        pts.forEach((p, idx) => {
+          if (idx === 0) ctx.moveTo(p.x, p.y);
+          else ctx.lineTo(p.x, p.y);
+        });
+        ctx.stroke();
+        ctx.restore();
+        drawMidArrow(pts, color);
+      }
+
+      function render() {
+        let T1 = parseFloat(rngT1.value);
+        let T2 = parseFloat(rngT2.value);
+        if (T2 >= T1 - 30) {
+          T2 = T1 - 30;
+          rngT2.value = T2;
+        }
+        const vr = parseFloat(rngVr.value); // VB / VA
+
+        lblT1.textContent = T1 + ' K';
+        lblT2.textContent = T2 + ' K';
+        lblVr.textContent = vr.toFixed(1).replace('.', ',');
+
+        const n = 1.0;
+        const dS_iso = n * R * Math.log(vr);
+        const A_val = n * R * (T1 - T2) * Math.log(vr);
+        let Q1_val, Q2_mag, eta_val;
+
+        if (cycleType === 'carnot') {
+          Q1_val = n * R * T1 * Math.log(vr);
+          Q2_mag = n * R * T2 * Math.log(vr);
+          eta_val = (T1 - T2) / T1;
+        } else {
+          // Stirling without regenerator (matching Problem 11.4*)
+          const Q_da = n * Cv * (T1 - T2);
+          Q1_val = n * R * T1 * Math.log(vr) + Q_da;
+          Q2_mag = n * R * T2 * Math.log(vr) + Q_da;
+          eta_val = A_val / Q1_val;
+        }
+
+        outQ1.textContent = Math.round(Q1_val) + ' J';
+        outQ2.textContent = Math.round(Q2_mag) + ' J';
+        outA.textContent = Math.round(A_val) + ' J';
+        outDs.textContent = dS_iso.toFixed(2).replace('.', ',') + ' J/K';
+        outEta.textContent = (eta_val * 100).toFixed(1).replace('.', ',') + '%';
+
+        const pal = getPalette();
+        const W = canvas.width;
+        const H = canvas.height;
+        ctx.clearRect(0, 0, W, H);
+
+        // Two side-by-side panels
+        const p1X = 56, p1W = 330, pY = 44, pH = 266;
+        const p2X = 468, p2W = 330;
+
+        // Draw Axes helper
+        function drawAxes(x0, w, xlabel, ylabel, title, titleCol) {
+          ctx.strokeStyle = pal.grid;
+          ctx.lineWidth = 1;
+          for (let i = 1; i <= 4; i++) {
+            const gx = x0 + (w * i) / 4;
+            const gy = pY + (pH * i) / 4;
+            ctx.beginPath(); ctx.moveTo(gx, pY); ctx.lineTo(gx, pY + pH); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(x0, gy); ctx.lineTo(x0 + w, gy); ctx.stroke();
+          }
+          ctx.strokeStyle = pal.text;
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.moveTo(x0, pY);
+          ctx.lineTo(x0, pY + pH);
+          ctx.lineTo(x0 + w, pY + pH);
+          ctx.stroke();
+
+          ctx.fillStyle = titleCol;
+          ctx.font = 'bold 13px "JetBrains Mono", monospace';
+          ctx.fillText(title, x0, pY - 14);
+
+          ctx.fillStyle = pal.text;
+          ctx.font = 'bold 12px "JetBrains Mono", monospace';
+          ctx.fillText(ylabel, x0 - 30, pY + 10);
+          ctx.fillText(xlabel, x0 + w - 16, pY + pH + 22);
+        }
+
+        drawAxes(p1X, p1W, 'V', 'p', 'GIẢN ĐỒ p-V (Diện tích = Công A)', pal.accent);
+        drawAxes(p2X, p2W, 'S', 'T', 'GIẢN ĐỒ T-S (Diện tích = Nhiệt Q = A)', pal.ok);
+
+        // Compute curves on p-V
+        const VA = 1.0;
+        const VB = VA * vr;
+        let VC, VD;
+        if (cycleType === 'carnot') {
+          const adRatio = Math.pow(T1 / T2, 1 / (gamma - 1));
+          // Cap visual stretch slightly so diagram always stays crisp inside panel
+          const visAd = Math.min(adRatio, 3.2);
+          VC = VB * visAd;
+          VD = VA * visAd;
+        } else {
+          VC = VB;
+          VD = VA;
+        }
+
+        const Vmax = VC * 1.15;
+        const pMax = (T1 / VA) * 1.12;
+        const mapPV = (v, p) => ({
+          x: p1X + 18 + ((v - 0.6) / (Vmax - 0.6)) * (p1W - 32),
+          y: pY + pH - 14 - (p / pMax) * (pH - 28)
+        });
+
+        const segAB = [], segBC = [], segCD = [], segDA = [];
+        const N = 26;
+        for (let i = 0; i <= N; i++) {
+          const u = i / N;
+          const v = VA + (VB - VA) * u;
+          segAB.push(mapPV(v, T1 / v));
+        }
+        if (cycleType === 'carnot') {
+          const kBC = (T1 / VB) * Math.pow(VB, gamma);
+          for (let i = 0; i <= N; i++) {
+            const u = i / N;
+            const v = VB + (VC - VB) * u;
+            const p = i === N ? T2 / VC : (T1 / VB) * (1 - u) + (T2 / VC) * u - 0.16 * Math.sin(Math.PI * u) * (T1 / VB - T2 / VC);
+            void kBC;
+            segBC.push(mapPV(v, p));
+          }
+          for (let i = 0; i <= N; i++) {
+            const u = i / N;
+            const v = VC + (VD - VC) * u;
+            segCD.push(mapPV(v, T2 / v));
+          }
+          for (let i = 0; i <= N; i++) {
+            const u = i / N;
+            const v = VD + (VA - VD) * u;
+            const p = (T2 / VD) * (1 - u) + (T1 / VA) * u - 0.16 * Math.sin(Math.PI * u) * (T1 / VA - T2 / VD);
+            segDA.push(mapPV(v, p));
+          }
+        } else {
+          segBC.push(mapPV(VB, T1 / VB), mapPV(VB, T2 / VB));
+          for (let i = 0; i <= N; i++) {
+            const u = i / N;
+            const v = VB + (VA - VB) * u;
+            segCD.push(mapPV(v, T2 / v));
+          }
+          segDA.push(mapPV(VA, T2 / VA), mapPV(VA, T1 / VA));
+        }
+
+        // Fill PV loop
+        const allPV = [].concat(segAB, segBC, segCD, segDA);
+        ctx.fillStyle = pal.fillPV;
+        ctx.beginPath();
+        allPV.forEach((pt, idx) => { if (idx === 0) ctx.moveTo(pt.x, pt.y); else ctx.lineTo(pt.x, pt.y); });
+        ctx.closePath();
+        ctx.fill();
+
+        strokePoly(segAB, pal.accent, 2.8);
+        strokePoly(segBC, pal.ok, 2.6);
+        strokePoly(segCD, pal.teal, 2.8);
+        strokePoly(segDA, cycleType === 'carnot' ? pal.ok : pal.accent, 2.6);
+
+        const pvLabels = [
+          { pt: segAB[0], txt: 'A', dx: -14, dy: -4 },
+          { pt: segAB[segAB.length - 1], txt: 'B', dx: 7, dy: -4 },
+          { pt: segCD[0], txt: 'C', dx: 7, dy: 14 },
+          { pt: segCD[segCD.length - 1], txt: 'D', dx: -15, dy: 14 }
+        ];
+        pvLabels.forEach((l) => {
+          ctx.fillStyle = pal.text;
+          ctx.beginPath(); ctx.arc(l.pt.x, l.pt.y, 4.2, 0, Math.PI * 2); ctx.fill();
+          ctx.font = 'bold 13px "Newsreader", serif';
+          ctx.fillText(l.txt, l.pt.x + l.dx, l.pt.y + l.dy);
+        });
+
+        // Right panel: T-S diagram!
+        // T range: 120 to 860 K
+        const mapTS = (sNorm, t) => ({
+          x: p2X + 36 + sNorm * (p2W - 76),
+          y: pY + pH - ((t - 100) / 760) * pH
+        });
+
+        const tsAB = [], tsBC = [], tsCD = [], tsDA = [];
+        if (cycleType === 'carnot') {
+          // Pure flat rectangle on T-S!
+          const s1 = 0.12;
+          const s2 = 0.12 + ((vr - 1.0) / 2.8) * 0.76;
+          tsAB.push(mapTS(s1, T1), mapTS(s2, T1));
+          tsBC.push(mapTS(s2, T1), mapTS(s2, T2));
+          tsCD.push(mapTS(s2, T2), mapTS(s1, T2));
+          tsDA.push(mapTS(s1, T2), mapTS(s1, T1));
+
+          // Dashed projections to T and S axes
+          ctx.save();
+          ctx.setLineDash([4, 3]);
+          ctx.strokeStyle = pal.muted;
+          ctx.beginPath();
+          ctx.moveTo(p2X, tsAB[0].y); ctx.lineTo(tsAB[0].x, tsAB[0].y);
+          ctx.moveTo(p2X, tsCD[1].y); ctx.lineTo(tsCD[1].x, tsCD[1].y);
+          ctx.moveTo(tsCD[1].x, tsCD[1].y); ctx.lineTo(tsCD[1].x, pY + pH);
+          ctx.moveTo(tsBC[1].x, tsBC[1].y); ctx.lineTo(tsBC[1].x, pY + pH);
+          ctx.stroke();
+          ctx.restore();
+
+          ctx.fillStyle = pal.muted;
+          ctx.font = '11.5px "JetBrains Mono", monospace';
+          ctx.fillText('T₁', p2X - 24, tsAB[0].y + 4);
+          ctx.fillText('T₂', p2X - 24, tsCD[1].y + 4);
+          ctx.fillText('S₁', tsCD[1].x - 7, pY + pH + 18);
+          ctx.fillText('S₂', tsBC[1].x - 7, pY + pH + 18);
+        } else {
+          // Stirling on T-S: DA has S(T) = S_D + Cv ln(T/T2)
+          const dS_da = Cv * Math.log(T1 / T2);
+          const totalSpan = dS_da + dS_iso;
+          const scale = 0.82 / Math.max(totalSpan, 8);
+          const sD = 0.08;
+          const sA = sD + dS_da * scale;
+          const sB = sA + dS_iso * scale;
+          const sC = sD + dS_iso * scale;
+
+          tsAB.push(mapTS(sA, T1), mapTS(sB, T1));
+          for (let i = 0; i <= N; i++) {
+            const u = i / N;
+            const t = T1 + (T2 - T1) * u;
+            const s = sB + Cv * Math.log(t / T1) * scale;
+            tsBC.push(mapTS(s, t));
+          }
+          tsCD.push(mapTS(sC, T2), mapTS(sD, T2));
+          for (let i = 0; i <= N; i++) {
+            const u = i / N;
+            const t = T2 + (T1 - T2) * u;
+            const s = sD + Cv * Math.log(t / T2) * scale;
+            tsDA.push(mapTS(s, t));
+          }
+        }
+
+        const allTS = [].concat(tsAB, tsBC, tsCD, tsDA);
+        ctx.fillStyle = pal.fillTS;
+        ctx.beginPath();
+        allTS.forEach((pt, idx) => { if (idx === 0) ctx.moveTo(pt.x, pt.y); else ctx.lineTo(pt.x, pt.y); });
+        ctx.closePath();
+        ctx.fill();
+
+        strokePoly(tsAB, pal.accent, 2.8);
+        strokePoly(tsBC, cycleType === 'carnot' ? pal.ok : pal.teal, 2.6);
+        strokePoly(tsCD, pal.teal, 2.8);
+        strokePoly(tsDA, cycleType === 'carnot' ? pal.ok : pal.accent, 2.6);
+
+        const tsLabels = [
+          { pt: tsAB[0], txt: 'A', dx: -14, dy: -6 },
+          { pt: tsAB[tsAB.length - 1], txt: 'B', dx: 6, dy: -6 },
+          { pt: tsCD[0], txt: 'C', dx: 6, dy: 15 },
+          { pt: tsCD[tsCD.length - 1], txt: 'D', dx: -15, dy: 15 }
+        ];
+        tsLabels.forEach((l) => {
+          ctx.fillStyle = pal.text;
+          ctx.beginPath(); ctx.arc(l.pt.x, l.pt.y, 4.2, 0, Math.PI * 2); ctx.fill();
+          ctx.font = 'bold 13px "Newsreader", serif';
+          ctx.fillText(l.txt, l.pt.x + l.dx, l.pt.y + l.dy);
+        });
+
+        ctx.fillStyle = pal.ok;
+        ctx.font = 'bold 12px "JetBrains Mono", monospace';
+        if (cycleType === 'carnot') {
+          ctx.fillText('Hình chữ nhật: (T₁−T₂)(S₂−S₁) = ' + Math.round(A_val) + ' J', p2X + 14, pY + pH - 12);
+        } else {
+          ctx.fillText('Stirling: Nhánh đẳng tích cong logarit', p2X + 14, pY + pH - 12);
+        }
+      }
+
+      btnCarnot.addEventListener('click', function () {
+        cycleType = 'carnot';
+        btnCarnot.classList.remove('secondary');
+        btnStirling.classList.add('secondary');
+        render();
+      });
+
+      btnStirling.addEventListener('click', function () {
+        cycleType = 'stirling';
+        btnStirling.classList.remove('secondary');
+        btnCarnot.classList.add('secondary');
+        render();
+      });
+
+      [rngT1, rngT2, rngVr].forEach((el) => el.addEventListener('input', render));
+
+      const obs = new MutationObserver(render);
+      obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

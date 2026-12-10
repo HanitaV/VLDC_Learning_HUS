@@ -1,0 +1,2010 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chương 04 — Công và Năng lượng | Cơ – Nhiệt HUS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/course.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../assets/course.js"></script>
+</head>
+<body data-chapter="ch04">
+  <div class="mobile-topbar" id="mobile-topbar"></div>
+  <div class="course-shell">
+    <aside class="course-sidebar" id="course-sidebar"></aside>
+    <main class="course-main">
+
+      <header class="lesson-header">
+        <p class="eyebrow">Phần I · Cơ Học · Chương 04</p>
+        <h1>Công và Năng lượng: Kế toán dòng chảy Cơ năng mà không cần tính gia tốc từng giây</h1>
+        <p class="lead">
+          Ở Chương 3, hễ quỹ đạo cong hoặc lực biến đổi là định luật II Newton $\vec{F} = m\vec{a}$ trở nên rất cồng kềnh. Chương 4 trao cho bạn tư duy <strong>kiểm toán năng lượng</strong>: chỉ cần so sánh trạng thái đầu và trạng thái cuối, cộng trừ phần thất thoát qua ma sát là giải quyết gọn những bài trượt máng vòng, nảy sàn và va chạm phức tạp nhất.
+        </p>
+        <div class="meta-strip">
+          <span class="chip star">7 bài trọng tâm (*)</span>
+          <span class="chip info">10 bài tập bắt buộc (4.1* → 4.10)</span>
+          <span class="chip ok">1 mô phỏng vòng tròn đứng trực tiếp</span>
+          <span>Chuẩn ký hiệu bài giảng: TS. Nguyễn Thu Hường (HUS)</span>
+        </div>
+      </header>
+
+      <nav class="page-toc" aria-label="Mục lục trang">
+        <a href="#sec-buc-tranh">1. Bình thông nhau năng lượng</a>
+        <a href="#sec-cong-toan">2. Công, Công suất &amp; Vá gốc Toán</a>
+        <a href="#sec-co-nang">3. Động năng, Thế năng &amp; Cơ năng</a>
+        <a href="#sec-va-cham">4. Va chạm &amp; Bẫy con lắc thử đạn</a>
+        <a href="#sec-mo-phong">5. Mô phỏng vòng tròn đứng (4.6*)</a>
+        <a href="#sec-bai-tap">6. Giải trọn bộ 10 bài tập (4.1*–4.10)</a>
+        <a href="#sec-trac-nghiem">7. Trắc nghiệm củng cố</a>
+          <a href="#sec-ly-thuyet">Giải câu hỏi lý thuyết</a>
+          <a href="#sec-video">Video Bài Giảng &amp; Chữa BT</a>
+          <a href="#sec-study-guide">Mẹo nhớ &amp; Câu tủ lý thuyết</a>
+      </nav>
+      <!-- LY-THUYET-START -->
+      <section id="sec-ly-thuyet">
+        <p class="sec-label">Giải Câu Hỏi Lý Thuyết Đề Cương · Chương 4</p>
+        <h2>Bài giải tự luận mẫu 3 câu hỏi lý thuyết Chương 4</h2>
+        <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 4. Công và năng lượng</strong> · 2 tiết lý thuyết / 2 tiết bài tập · gồm các mục: <a href="#lt-4-1">4.1</a>, <a href="#lt-4-1">4.2</a>, <a href="#lt-4-2">4.3</a>, <a href="#lt-4-2">4.4</a>, <a href="#lt-4-3">4.5</a>.</p>
+        <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+        <article class="problem-card theory-card is-star" id="lt-4-1">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 4.1 ★</span><span>Công, công suất và định lý động năng</span></h3>
+            <span class="chip info">Mục 4.1, 4.2</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>4.1.</strong> Năng lượng, công và công suất</li><li><strong>4.2.</strong> Động năng. Định lý động năng</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Định nghĩa công, công suất. Phát biểu và chứng minh định lý động năng.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-4-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-4-1" aria-expanded="false">▶ Xem thầy giảng (4:30)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=FsC21fykHrM&amp;t=270s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-4-1">
+            <ol class="sol-steps"><li>$dA = \vec{F}\cdot d\vec{s} = F\,ds\cos\theta$; $A = \int\vec{F}\cdot d\vec{s}$.</li><li>$P = dA/dt = \vec{F}\cdot\vec{v}$.</li><li>$\vec{F} = m\,d\vec{v}/dt$ → $dA = m\vec{v}\cdot d\vec{v} = d(\frac{1}{2}mv^2)$.</li><li>$A_{12} = W_{đ2} - W_{đ1}$.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-4-1">
+            <ol class="sol-steps"><li><strong>Năng lượng:</strong> là số đo mức độ vận động của vật chất; mỗi dạng vận động ứng với một dạng năng lượng (cơ năng, nội năng, điện năng…). Năng lượng không tự sinh ra hay mất đi mà chỉ chuyển từ dạng này sang dạng khác. Công là số đo phần năng lượng được truyền bằng tác dụng lực (có dịch chuyển).</li>
+<li><strong>Công:</strong> công vi phân của lực $\vec{F}$ trên dịch chuyển nhỏ $d\vec{s}$: $dA = \vec{F}\cdot d\vec{s} = F\,ds\cos\theta$. Công trên đường cong (1)→(2): $A_{12} = \int_{(1)}^{(2)}\vec{F}\cdot d\vec{s}$ (J). Lực không đổi, đường thẳng: $A = Fs\cos\theta$. $\theta \lt 90^\circ$: công phát động ($A \gt 0$); $\theta \gt 90^\circ$: công cản; $\theta = 90^\circ$: lực không sinh công (vd lực hướng tâm, phản lực $N$).</li>
+<li><strong>Công suất:</strong> công thực hiện trong một đơn vị thời gian: $P = \dfrac{dA}{dt} = \vec{F}\cdot\dfrac{d\vec{s}}{dt} = \vec{F}\cdot\vec{v}$ (W). Cùng công suất, muốn lực kéo lớn phải giảm vận tốc (ô tô lên dốc về số thấp).</li>
+<li><strong>Chứng minh định lý động năng:</strong> theo ĐL II, $\vec{F} = m\dfrac{d\vec{v}}{dt}$, nên $dA = m\frac{d\vec{v}}{dt}\cdot d\vec{s} = m\,d\vec{v}\cdot\frac{d\vec{s}}{dt} = m\vec{v}\cdot d\vec{v} = d\left(\frac{mv^2}{2}\right)$ (vì $\vec{v}\cdot d\vec{v} = \frac{1}{2}d(v^2)$). Tích phân: $A_{12} = \int_{v_1}^{v_2}d\left(\frac{mv^2}{2}\right) = \frac{mv_2^2}{2} - \frac{mv_1^2}{2} = W_{\text{đ}2} - W_{\text{đ}1}.$</li>
+<li><strong>Phát biểu:</strong> <em>Độ biến thiên động năng của chất điểm trên một đoạn đường bằng tổng công của các lực tác dụng lên chất điểm trên đoạn đường đó.</em></li>
+<li><strong>Hệ quả:</strong> $A \gt 0$ → động năng tăng; $A \lt 0$ → động năng giảm. Động năng $W_{\text{đ}} = \frac{1}{2}mv^2$ là phần năng lượng ứng với chuyển động. Định lý đúng với mọi loại lực (thế và không thế).</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-4-1" data-vid="v04" data-sec="270" data-label="Câu LT 4.1 — Buổi 04 (25/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
+        </article>
+        <article class="problem-card theory-card is-star" id="lt-4-2">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 4.2 ★</span><span>Trường lực thế, thế năng và định luật bảo toàn cơ năng</span></h3>
+            <span class="chip info">Mục 4.3, 4.4</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>4.3.</strong> Lực thế. Thế năng. Định lý thế năng</li><li><strong>4.4.</strong> Cơ năng. Định luật biến thiên và bảo toàn cơ năng</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Định nghĩa trường lực thế. Chứng minh trọng lực là lực thế, thiết lập định lý thế năng và định luật biến thiên, bảo toàn cơ năng.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-4-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-4-2" aria-expanded="false">▶ Xem thầy giảng (16:30)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=FsC21fykHrM&amp;t=990s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-4-2">
+            <ol class="sol-steps"><li>Lực thế: công không phụ thuộc dạng đường đi ⇔ công trên đường kín bằng 0.</li><li>Trọng lực: $A_{12} = mg(z_1 - z_2)$ chỉ phụ thuộc độ cao đầu–cuối.</li><li>$A_{12} = W_{t1} - W_{t2}$; trọng trường $W_t = mgz$, đàn hồi $\frac{1}{2}kx^2$.</li><li>Ghép với ĐL động năng: $W_2 - W_1 = A_{\text{không thế}}$; $=0$ → bảo toàn.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-4-2">
+            <ol class="sol-steps"><li><strong>Định nghĩa:</strong> Trường lực thế là trường lực mà công của lực khi dịch chuyển chất điểm giữa hai điểm <strong>không phụ thuộc dạng đường đi</strong>, chỉ phụ thuộc vị trí đầu và cuối. Tương đương: công trên đường cong kín bằng 0: $\oint\vec{F}\cdot d\vec{s} = 0$.</li>
+<li><strong>Trọng lực là lực thế:</strong> chọn Oz thẳng đứng lên, $\vec{P} = -mg\vec{k}$, $d\vec{s} = dx\vec{i} + dy\vec{j} + dz\vec{k}$. $A_{12} = \int_{(1)}^{(2)}(-mg)\,dz = mgz_1 - mgz_2,$ không phụ thuộc đường đi → trọng lực là lực thế. Tương tự lực đàn hồi $F = -kx$: $A_{12} = \int_{x_1}^{x_2}(-kx)dx = \frac{1}{2}kx_1^2 - \frac{1}{2}kx_2^2$.</li>
+<li><strong>Thế năng và định lý thế năng:</strong> vì công chỉ phụ thuộc vị trí nên tồn tại hàm vị trí $W_t$ sao cho $A_{12} = W_{t1} - W_{t2}.$ <em>Công của lực thế bằng độ giảm thế năng.</em> Thế năng xác định sai khác một hằng số (chọn mốc): trọng trường $W_t = mgz$, đàn hồi $W_t = \frac{1}{2}kx^2$.</li>
+<li><strong>Định luật biến thiên cơ năng:</strong> tách lực thành lực thế và không thế. Định lý động năng: $W_{\text{đ}2} - W_{\text{đ}1} = A_{\text{thế}} + A_{\text{kt}} = (W_{t1} - W_{t2}) + A_{\text{kt}}$. Chuyển vế: $(W_{\text{đ}2} + W_{t2}) - (W_{\text{đ}1} + W_{t1}) = W_2 - W_1 = A_{\text{không thế}}.$</li>
+<li><strong>Bảo toàn:</strong> nếu chất điểm chỉ chịu lực thế (hoặc lực không thế không sinh công) thì cơ năng $W = W_{\text{đ}} + W_t = $ const. Khi có ma sát: $A_{ms} \lt 0$ → cơ năng giảm, chuyển thành nhiệt (Bài 4.1*, 4.2*).</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-4-2" data-vid="v04" data-sec="990" data-label="Câu LT 4.2 — Buổi 04 (25/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
+        </article>
+        <article class="problem-card theory-card is-star" id="lt-4-3">
+          <div class="problem-head">
+            <h3 class="problem-title"><span class="chip star">Câu LT 4.3 ★</span><span>Va chạm đàn hồi và va chạm mềm của hai quả cầu</span></h3>
+            <span class="chip info">Mục 4.5</span>
+          </div>
+          <ul style="margin:0 0 0.6rem;padding-left:1.2rem;font-size:0.86rem;color:var(--text-dim);"><li><strong>4.5.</strong> Va chạm</li></ul>
+          <div class="problem-statement"><strong>Đề:</strong> Thiết lập công thức vận tốc sau va chạm xuyên tâm của hai quả cầu trong trường hợp va chạm hoàn toàn đàn hồi và va chạm mềm. Tính phần động năng bị mất.</div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="lto-4-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-4-3" aria-expanded="false">▶ Xem thầy giảng (1:04:15)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=3855s" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+          <div class="problem-panel" id="lto-4-3">
+            <ol class="sol-steps"><li>Đàn hồi: bảo toàn cả động lượng và động năng.</li><li>$v_1' = \frac{(m_1-m_2)v_1 + 2m_2v_2}{m_1+m_2}$, $v_2'$ đổi chỉ số.</li><li>Mềm: chỉ bảo toàn động lượng, $V = \frac{m_1v_1 + m_2v_2}{m_1+m_2}$.</li><li>$\Delta W_đ = \frac{m_1m_2(v_1 - v_2)^2}{2(m_1+m_2)}$ → nhiệt.</li></ol>
+          </div>
+          <div class="problem-panel sol-panel" id="lta-4-3">
+            <ol class="sol-steps"><li><strong>Mô hình:</strong> hai quả cầu $m_1, m_2$ chuyển động trên cùng đường thẳng nối tâm với vận tốc $v_1, v_2$ (giá trị đại số). Thời gian va chạm rất ngắn, nội lực rất lớn → hệ coi như cô lập, <strong>động lượng luôn bảo toàn</strong>.</li>
+<li><strong>Va chạm hoàn toàn đàn hồi</strong> (bảo toàn cả động năng): $m_1v_1 + m_2v_2 = m_1v_1' + m_2v_2' \;\Rightarrow\; m_1(v_1 - v_1') = m_2(v_2' - v_2) \quad (1)$ $\tfrac{1}{2}m_1v_1^2 + \tfrac{1}{2}m_2v_2^2 = \tfrac{1}{2}m_1v_1'^2 + \tfrac{1}{2}m_2v_2'^2 \;\Rightarrow\; m_1(v_1^2 - v_1'^2) = m_2(v_2'^2 - v_2^2) \quad (2)$ Chia (2) cho (1): $v_1 + v_1' = v_2 + v_2'$. Giải hệ: $v_1' = \frac{(m_1 - m_2)v_1 + 2m_2v_2}{m_1 + m_2}, \qquad v_2' = \frac{(m_2 - m_1)v_2 + 2m_1v_1}{m_1 + m_2}.$</li>
+<li><strong>Trường hợp riêng:</strong> $m_1 = m_2$ → hai quả cầu trao đổi vận tốc. $m_2 \gg m_1$, $v_2 = 0$ → $v_1' \approx -v_1$ (bật ngược lại như đập tường).</li>
+<li><strong>Va chạm mềm</strong> (sau va chạm dính vào nhau, cùng vận tốc $V$): chỉ bảo toàn động lượng: $V = \frac{m_1v_1 + m_2v_2}{m_1 + m_2}.$ Động năng bị mất: $\Delta W_{\text{đ}} = \tfrac{1}{2}m_1v_1^2 + \tfrac{1}{2}m_2v_2^2 - \tfrac{1}{2}(m_1+m_2)V^2 = \frac{m_1m_2(v_1 - v_2)^2}{2(m_1+m_2)} \gt 0,$ chuyển thành nhiệt và công biến dạng.</li>
+<li><strong>Bẫy khi thi:</strong> trong va chạm mềm <strong>cấm</strong> dùng bảo toàn cơ năng tại lúc va chạm; phải tách 2 giai đoạn: va chạm (động lượng) → sau va chạm (cơ năng). Ví dụ con lắc thử đạn: $V = \frac{m}{m+M}v$, rồi $\frac{1}{2}(m+M)V^2 = (m+M)gh$ (Bài 4.8*).</li></ol>
+            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
+          </div>
+          <div class="problem-panel video-panel" id="ltv-4-3" data-vid="v06" data-sec="3855" data-label="Câu LT 4.3 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+        </article>
+      </section>
+      <!-- LY-THUYET-END -->
+
+
+
+      <!-- ================================================================
+           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS (YOUTUBE + OFFLINE MKV)
+           ================================================================ -->
+      <section id="sec-video">
+        <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
+        <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
+        <p>Chương 4 được phủ kín bởi <strong>2 buổi giảng Lý thuyết</strong> của TS. Trần Hải Đức (nửa sau Buổi 03 &amp; nửa đầu Buổi 04) và <strong>2 buổi chữa 7 bài tập cốt lõi</strong> của ThS. Phạm Thế An (cuối Buổi 05 &amp; trọn vẹn Buổi 06):</p>
+
+        <div class="video-theater" data-default-vid="v06" data-default-sec="2325" data-default-label="Buổi 06 (08/11/2021) — Chữa Bài 4.6*: Vòng xiếc tròn đứng">
+          <div data-theater-mount></div>
+          <div class="video-playlist-wrap">
+
+            <div class="video-session-box">
+              <h4>Video Giảng Lý Thuyết Chương 4 (TS. Trần Hải Đức)</h4>
+              <div class="video-session-meta">Buổi 03 (18/10) & Buổi 04 (25/10) · -0ANEGvY7dQ / FsC21fykHrM</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v03" data-seek-sec="2190" data-seek-label="Động năng, Thế năng hấp dẫn & Cơ năng"><span class="ts-time">▶ 36:30</span><span>Động năng, Thế năng hấp dẫn & Cơ năng</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v03" data-seek-sec="3390" data-seek-label="Thế năng đàn hồi (1/2·kx²)"><span class="ts-time">▶ 56:30</span><span>Thế năng đàn hồi (1/2·kx²)</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v03" data-seek-sec="4830" data-seek-label="Công cơ học W = F·s·cosθ"><span class="ts-time">▶ 1:20:30</span><span>Công cơ học W = F·s·cosθ</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v04" data-seek-sec="270" data-seek-label="Định lý Động năng"><span class="ts-time">▶ 4:30</span><span>Định lý Động năng</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v04" data-seek-sec="990" data-seek-label="Công trọng lực & Lực thế"><span class="ts-time">▶ 16:30</span><span>Công trọng lực & Lực thế</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v04" data-seek-sec="2670" data-seek-label="Công suất P = F·v"><span class="ts-time">▶ 44:30</span><span>Công suất P = F·v</span></button>
+              </div>
+            </div>
+
+            <div class="video-session-box">
+              <h4>Video Chữa Bài Tập Chương 4 (ThS. Phạm Thế An)</h4>
+              <div class="video-session-meta">Buổi 05 (01/11) & Buổi 06 (08/11) · 4prinpmafNs / rtz2H2m5uFo</div>
+              <div class="ts-chip-list">
+                <button type="button" class="ts-chip" data-seek-vid="v05" data-seek-sec="5390" data-seek-label="Bài 4.1* — Ném lên dốc ma sát (2 cách)"><span class="ts-time">▶ 1:29:50</span><span>Bài 4.1* — Ném lên dốc ma sát (2 cách)</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v05" data-seek-sec="6460" data-seek-label="Bài 4.2* — Trượt dốc sang ngang (μ = h/S)"><span class="ts-time">▶ 1:47:40</span><span>Bài 4.2* — Trượt dốc sang ngang (μ = h/S)</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v06" data-seek-sec="435" data-seek-label="Bài 4.4* — Vách đồi & BĐT Cauchy"><span class="ts-time">▶ 7:15</span><span>Bài 4.4* — Vách đồi & BĐT Cauchy</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v06" data-seek-sec="1335" data-seek-label="Bài 4.5* — Hai vật qua ròng rọc chạm đất"><span class="ts-time">▶ 22:15</span><span>Bài 4.5* — Hai vật qua ròng rọc chạm đất</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v06" data-seek-sec="2325" data-seek-label="Bài 4.6* (a) — Vòng xiếc H ≥ 2,5R"><span class="ts-time">▶ 38:45</span><span>Bài 4.6* (a) — Vòng xiếc H ≥ 2,5R</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v06" data-seek-sec="3005" data-seek-label="Bài 4.6* (b) — Độ cao rời máng (N = 0)"><span class="ts-time">▶ 50:05</span><span>Bài 4.6* (b) — Độ cao rời máng (N = 0)</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v06" data-seek-sec="3855" data-seek-label="Bài 4.8* — Con lắc thử đạn"><span class="ts-time">▶ 1:04:15</span><span>Bài 4.8* — Con lắc thử đạn</span></button>
+                <button type="button" class="ts-chip" data-seek-vid="v06" data-seek-sec="4695" data-seek-label="Bài 4.9* — Người trượt băng ném đá"><span class="ts-time">▶ 1:18:15</span><span>Bài 4.9* — Người trượt băng ném đá</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================================================================
+           SECTION 1: BỨC TRANH CƠ CHẾ ĐẦU TRANG
+           ================================================================ -->
+      <section id="sec-buc-tranh">
+        <p class="sec-label">01 · Trực giác cốt lõi trong 10 giây</p>
+        <h2>Cơ năng chuyển hóa qua lại như bình thông nhau; ma sát và va chạm mềm là van xả nhiệt</h2>
+
+        <p>
+          Thay vì học rời rạc năm định lý, hãy nhìn bức tranh tổng thể dưới đây: <span class="ve-ref" data-ref="tank-wd">Động năng $W_đ$</span> (năng lượng do đang chạy) và <span class="ve-ref" data-ref="tank-wt">Thế năng $W_t$</span> (năng lượng tích trữ nhờ độ cao hoặc lò xo nén) rót qua lại tự do trong một bình thông nhau. Tổng mực nước $W = W_đ + W_t$ chỉ hụt đi khi có <span class="ve-ref" data-ref="valve-ms">van xả công ma sát $A_{ms} &lt; 0$</span> hoặc cú sốc <span class="ve-ref" data-ref="stage-1">va chạm mềm</span> biến cơ năng thành nhiệt.
+        </p>
+
+        <figure>
+          <div class="diagram-frame">
+            <svg viewBox="0 0 920 390" role="img" aria-label="Sơ đồ bình thông nhau năng lượng và hai giai đoạn con lắc thử đạn">
+              <defs>
+                <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A6B7C"/>
+                </marker>
+                <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#B83227"/>
+                </marker>
+                <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#237A4B"/>
+                </marker>
+              </defs>
+
+              <!-- LEFT PANEL: BÌNH THÔNG NHAU NĂNG LƯỢNG -->
+              <rect x="14" y="14" width="420" height="362" rx="8" fill="none" stroke="#BFB7A8" stroke-dasharray="5 4"/>
+              <text x="30" y="40" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#1A6B7C">A. BÌNH THÔNG NHAU CƠ NĂNG (W = Wđ + Wt)</text>
+
+              <!-- Tank Wt -->
+              <g data-ref="tank-wt">
+                <rect x="48" y="76" width="116" height="190" rx="4" fill="#FAF8F4" stroke="#1A6B7C" stroke-width="2"/>
+                <rect x="50" y="126" width="112" height="138" fill="#E5F2F5"/>
+                <line x1="48" y1="126" x2="164" y2="126" stroke="#1A6B7C" stroke-width="2"/>
+                <text x="106" y="102" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="#1A6B7C">Thế năng Wt</text>
+                <text x="106" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#1B1D21">mgh</text>
+                <text x="106" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#1B1D21">+ ½kx²</text>
+                <text x="106" y="246" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5A606A">(Kho dự trữ vị trí)</text>
+              </g>
+
+              <!-- Connecting Pipe (Conservative Force) -->
+              <rect x="164" y="218" width="102" height="28" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="2"/>
+              <line x1="176" y1="232" x2="254" y2="232" stroke="#1A6B7C" stroke-width="2" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+              <text x="215" y="205" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="#1A6B7C">Lực thế sinh công</text>
+              <text x="215" y="189" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#5A606A">At = Wt1 − Wt2</text>
+
+              <!-- Tank Wd -->
+              <g data-ref="tank-wd">
+                <rect x="266" y="76" width="116" height="190" rx="4" fill="#FAF8F4" stroke="#237A4B" stroke-width="2"/>
+                <rect x="268" y="150" width="112" height="114" fill="#E6F4EC"/>
+                <line x1="266" y1="150" x2="382" y2="150" stroke="#237A4B" stroke-width="2"/>
+                <text x="324" y="102" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="#237A4B">Động năng Wđ</text>
+                <text x="324" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#1B1D21">½mv² ≥ 0</text>
+                <text x="324" y="246" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5A606A">(Đang chuyển động)</text>
+              </g>
+
+              <!-- Drain Valve (Friction) -->
+              <g data-ref="valve-ms">
+                <path d="M 215 246 L 215 304" stroke="#B83227" stroke-width="3.5" marker-end="url(#arr-red)"/>
+                <circle cx="215" cy="272" r="9" fill="#FCEAE8" stroke="#B83227" stroke-width="2"/>
+                <line x1="209" y1="266" x2="221" y2="278" stroke="#B83227" stroke-width="2"/>
+                <line x1="221" y1="266" x2="209" y2="278" stroke="#B83227" stroke-width="2"/>
+                <rect x="64" y="312" width="302" height="48" rx="5" fill="#FCEAE8" stroke="#B83227" stroke-width="1.5"/>
+                <text x="215" y="332" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="#B83227">Van thất thoát nhiệt do Ma sát (Lực không thế)</text>
+                <text x="215" y="350" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1B1D21">W₂ − W₁ = Ams = −Fms·s &lt; 0</text>
+              </g>
+
+              <!-- RIGHT PANEL: 2 GIAI ĐOẠN CON LẮC THỬ ĐẠN (BÀI 4.8*) -->
+              <rect x="450" y="14" width="456" height="362" rx="8" fill="none" stroke="#BFB7A8" stroke-dasharray="5 4"/>
+              <text x="466" y="40" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#C84B31">B. TÁCH BẠCH 2 GIAI ĐOẠN CON LẮC THỬ ĐẠN (BÀI 4.8*)</text>
+
+              <!-- Stage 1 Box -->
+              <g data-ref="stage-1">
+                <rect x="466" y="58" width="424" height="142" rx="6" fill="#FCEAE8" stroke="#B83227" stroke-width="1.6"/>
+                <text x="480" y="80" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="#B83227">Giai đoạn 1: Đạn m găm vào gỗ M (Δt → 0, Va chạm mềm)</text>
+                <!-- Bullet + Block drawing -->
+                <line x1="548" y1="90" x2="548" y2="132" stroke="#1B1D21" stroke-width="2"/>
+                <rect x="526" y="132" width="44" height="34" rx="4" fill="#F2EFE9" stroke="#1B1D21" stroke-width="2"/>
+                <text x="548" y="153" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1B1D21">M</text>
+                <rect x="478" y="145" width="16" height="7" rx="3" fill="#C84B31"/>
+                <line x1="496" y1="148.5" x2="520" y2="148.5" stroke="#C84B31" stroke-width="2.2" marker-end="url(#arr-red)"/>
+                <text x="496" y="139" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#C84B31">m, v</text>
+
+                <!-- Text rules stage 1 -->
+                <text x="588" y="108" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#237A4B">✓ ĐƯỢC DÙNG: Bảo toàn Động lượng</text>
+                <text x="600" y="127" font-family="JetBrains Mono, monospace" font-size="12" fill="#1B1D21">m·v = (m + M)·V</text>
+                <text x="588" y="152" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="#B83227">✗ CẤM DÙNG: Bảo toàn Cơ năng!</text>
+                <text x="600" y="172" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#1B1D21">Mất đúng tỉ phần M/(M+m) Wđ thành nhiệt!</text>
+              </g>
+
+              <!-- Arrow Stage 1 -> Stage 2 -->
+              <line x1="678" y1="200" x2="678" y2="220" stroke="#1B1D21" stroke-width="2" marker-end="url(#arr-green)"/>
+
+              <!-- Stage 2 Box -->
+              <g data-ref="stage-2">
+                <rect x="466" y="222" width="424" height="138" rx="6" fill="#E6F4EC" stroke="#237A4B" stroke-width="1.6"/>
+                <text x="480" y="244" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="#237A4B">Giai đoạn 2: Khối (m + M) cùng văng lên góc lệch α</text>
+
+                <!-- Pendulum swing drawing -->
+                <line x1="510" y1="254" x2="510" y2="334" stroke="#848B96" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <line x1="510" y1="254" x2="562" y2="314" stroke="#1B1D21" stroke-width="2"/>
+                <path d="M 510 280 A 26 26 0 0 0 527 274" fill="none" stroke="#C84B31" stroke-width="1.5"/>
+                <text x="522" y="292" font-family="JetBrains Mono, monospace" font-size="11" fill="#C84B31">α</text>
+                <circle cx="510" cy="336" r="11" fill="none" stroke="#848B96" stroke-dasharray="3 2"/>
+                <circle cx="564" cy="316" r="13" fill="#237A4B"/>
+                <text x="564" y="320" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#FFFFFF">m+M</text>
+
+                <!-- Text rules stage 2 -->
+                <text x="592" y="272" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#237A4B">✓ ĐƯỢC DÙNG: Bảo toàn Cơ năng</text>
+                <text x="602" y="293" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1B1D21">½(m+M)V² = (m+M)gℓ(1 − cosα)</text>
+                <text x="592" y="318" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#5A606A">(Vì dây căng T ⊥ v nên công AT = 0,</text>
+                <text x="592" y="336" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#5A606A">chỉ còn trọng lực là lực thế sinh công)</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption>
+            <span class="fig-num">Hình 4.1</span>
+            Trái: Cơ năng $W = W_đ + W_t$ chỉ giảm khi có lực không thế như ma sát ($A_{ms} &lt; 0$). Phải: Bài toán kinh điển Con lắc thử đạn (Bài 4.8*) phải tách làm 2 giai đoạn riêng biệt — lúc đạn xuyên gỗ chỉ bảo toàn động lượng; sau khi dính làm một khối văng lên mới bảo toàn cơ năng.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- ================================================================
+           SECTION 2: CÔNG, CÔNG SUẤT & VÁ GỐC TOÁN
+           ================================================================ -->
+      <section id="sec-cong-toan">
+        <p class="sec-label">02 · Công cơ học &amp; Công suất</p>
+        <h2>Lực có mạnh đến mấy mà vuông góc với đường đi thì công cũng bằng 0</h2>
+
+        <p>
+          Trong đời thường, bạn bưng một chồng sách nặng đi ngang hành lang sẽ thấy mỏi tay, nhưng về mặt Vật lý, lực nâng thẳng đứng của tay bạn <strong>không sinh công</strong> cho chuyển động ngang của chồng sách! Theo bài giảng của TS. Nguyễn Thu Hường, khi lực $\vec{F}$ làm chất điểm dịch chuyển một đoạn vô cùng bé $d\vec{r}$, công nguyên tố $dA$ được định nghĩa bằng <strong>tích vô hướng</strong>:
+        </p>
+
+        <p>
+          $$dA = \vec{F}\cdot d\vec{r} = F \cdot dr \cdot \cos\theta = F_r \, dr$$
+        </p>
+
+        <p>
+          Trên cả quãng đường cong từ vị trí $(1)$ đến vị trí $(2)$, ta cộng dồn (tích phân) toàn bộ các công nhỏ đó:
+          $$A_{12} = \int_{(1)}^{(2)} \vec{F}\cdot d\vec{r} = \int_{(1)}^{(2)} (F_x\,dx + F_y\,dy + F_z\,dz)$$
+          Trường hợp đặc biệt hay gặp nhất trong bài tập: nếu lực $\vec{F}$ không đổi trên đoạn đường thẳng dài $s$ hợp góc $\theta$ với hướng chuyển động thì $A = F s \cos\theta$, đơn vị là <strong>Jun ($\text{J}$)</strong> với $1\text{ J} = 1\text{ N}\cdot\text{m}$.
+        </p>
+
+        <div class="callout math-bridge">
+          <div class="callout-head">
+            <span class="chip info">Vá gốc Toán</span>
+            <span>Tích vô hướng $\vec{F}\cdot\vec{s} = Fs\cos\theta$ và Mẹo vàng tính công ma sát trên dốc</span>
+          </div>
+          <p>
+            Đừng sợ chữ "tích vô hướng"! Kết quả của nó không còn là mũi tên vectơ nữa mà chỉ là <strong>một con số có dấu</strong> (dương, âm hoặc bằng $0$) tùy theo góc $\theta$ giữa hướng lực và hướng đi:
+          </p>
+          <ul>
+            <li><strong>Góc nhọn ($0 \le \theta &lt; 90^\circ \implies \cos\theta &gt; 0 \implies A &gt; 0$, Công phát động):</strong> Lực kéo phụ giúp vật chạy nhanh lên (như trọng lực khi vật trượt xuống dốc).</li>
+            <li><strong>Góc vuông ($\theta = 90^\circ \implies \cos 90^\circ = 0 \implies A = 0$, Không sinh công):</strong> Mọi lực luôn vuông góc với vận tốc như <strong>phản lực vuông góc $\vec{N}$ của mặt máng cong</strong> hay <strong>lực căng dây $\vec{T}$ của con lắc</strong> đều có công bằng $0$! Nhờ vậy ở các bài máng cong <code>4.4*</code>, <code>4.6*</code>, ta không cần tính tích phân phản lực $N$.</li>
+            <li><strong>Góc tù / ngược chiều ($90^\circ &lt; \theta \le 180^\circ \implies \cos\theta &lt; 0 \implies A &lt; 0$, Công cản):</strong> Lực ma sát trượt $\vec{F}_{ms}$ luôn ngược hướng vận tốc ($\theta = 180^\circ \implies \cos 180^\circ = -1$), nên công ma sát luôn âm: $A_{ms} = -F_{ms}\cdot s$.</li>
+          </ul>
+          <p>
+            <strong>Mẹo vàng 5 giây cho mặt dốc phẳng (dùng ngay ở Bài 4.2*):</strong> Khi vật trượt trên mặt dốc phẳng dài $L$ nghiêng góc $\alpha$, độ lớn ma sát là $F_{ms} = \mu mg\cos\alpha$. Do đó công ma sát là:
+            $$A_{ms} = -(\mu mg\cos\alpha)\cdot L = -\mu mg (L\cos\alpha) = -\mu mg \cdot x_{\text{chiếu ngang}}$$
+            Nghĩa là công ma sát trên một con dốc phẳng bằng y hệt công ma sát khi kéo vật đi trên đoạn đường nằm ngang có độ dài bằng bóng chiếu ngang của con dốc đó!
+          </p>
+        </div>
+
+        <h3>Công suất: Tốc độ sinh công của thiết bị</h3>
+        <p>
+          Cùng nâng một kiện hàng lên tầng 3 (cùng một công $A$), cần cẩu làm trong $5\text{ s}$ còn người khuân vác mất $5\text{ phút}$. Đại lượng đo tốc độ thực hiện công nhanh hay chậm là <strong>công suất</strong>:
+        </p>
+
+        <div class="kpi-strip">
+          <div class="kpi-item">
+            <span class="kpi-label">Công suất trung bình</span>
+            <span class="kpi-val">$P_{tb} = \dfrac{\Delta A}{\Delta t}$</span>
+            <span class="kpi-note">Đơn vị SI: Oát ($1\text{ W} = 1\text{ J/s}$)</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Công suất tức thời</span>
+            <span class="kpi-val">$P_{tt} = \dfrac{dA}{dt} = \vec{F}\cdot\vec{v}$</span>
+            <span class="kpi-note">Tích vô hướng của lực và vận tốc tức thời</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Đơn vị kỹ thuật cần nhớ</span>
+            <span class="kpi-val">$1\text{ kWh} = 3600\text{ kJ}$</span>
+            <span class="kpi-note">Mã lực (ngựa): $1\text{ HP} = 736\text{ W}$</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 3: ĐỘNG NĂNG, THẾ NĂNG & CƠ NĂNG
+           ================================================================ -->
+      <section id="sec-co-nang">
+        <p class="sec-label">03 · Ba định lý năng lượng trụ cột</p>
+        <h2>Phân biệt rõ Lực thế và Lực không thế để lập phương trình không bao giờ nhầm dấu</h2>
+
+        <p>
+          Trong bài giảng HUS, mọi bài toán năng lượng đều xoay quanh 3 công cụ liên kết chặt chẽ với nhau. Hãy nắm chắc khi nào dùng công cụ nào qua bảng đối chiếu sau:
+        </p>
+
+        <div class="ve-table-wrap">
+          <table class="ve-table">
+            <thead>
+              <tr>
+                <th>Đại lượng / Định lý</th>
+                <th>Biểu thức chuẩn (Slide HUS)</th>
+                <th>Điều kiện &amp; Khi nào nên rút ra dùng?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. Động năng &amp; Định lý động năng</strong></td>
+                <td class="num">$W_đ = \dfrac{1}{2}mv^2 \ge 0$<br>$W_{đ2} - W_{đ1} = A_{\text{tổng}} = A_t + A_{kt}$</td>
+                <td><strong>Luôn luôn đúng</strong> cho mọi loại lực! Cực mạnh khi vật chuyển động trên mặt ngang có ma sát (như <code>Bài 4.9*</code> tìm quãng đường trượt dừng lại $S$).</td>
+              </tr>
+              <tr>
+                <td><strong>2. Thế năng &amp; Định lý thế năng</strong></td>
+                <td class="num">Trọng trường: $W_t = mgh + C$<br>Đàn hồi: $W_t = \dfrac{1}{2}kx^2 + C$<br>$A_t = W_{t1} - W_{t2}$</td>
+                <td>Chỉ định nghĩa được cho <strong>Lực thế</strong> (trọng lực, lực đàn hồi, lực hấp dẫn) — những lực mà công chỉ phụ thuộc điểm đầu và điểm cuối, không phụ thuộc hình dạng đường đi. <em>Chú ý thứ tự: lấy đầu trừ cuối ($W_{t1} - W_{t2}$)!</em></td>
+              </tr>
+              <tr>
+                <td><strong>3. Biến thiên &amp; Bảo toàn Cơ năng</strong></td>
+                <td class="num">$W = W_đ + W_t$<br>$W_2 - W_1 = A_{kt} = A_{ms}$<br>Nếu $A_{kt} = 0 \implies W_2 = W_1$</td>
+                <td>Dùng khi vật vừa thay đổi độ cao $h$, vừa thay đổi tốc độ $v$ (trượt dốc, máng vòng tròn <code>4.6*</code>, ròng rọc <code>4.5*</code>). Nhớ chọn rõ <strong>mốc thế năng ($h = 0$)</strong> trước khi viết phương trình!</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout key-insight">
+          <div class="callout-head">
+            <span class="chip ok">Mẹo gỡ rối dấu</span>
+            <span>Đừng cộng công của trọng lực hai lần!</span>
+          </div>
+          <p>
+            Sinh viên mới học rất hay mắc lỗi vừa đặt $mgh$ vào trong cơ năng $W = W_đ + mgh$, lại vừa cộng thêm công trọng lực $A_P$ ở vế phải! Hãy nhớ: khi đã dùng <strong>Định lý biến thiên cơ năng $W_2 - W_1 = A_{kt}$</strong>, công của trọng lực và lò xo đã nằm gọn trong hiệu thế năng $W_t$ rồi; vế phải $A_{kt}$ <strong>chỉ tính riêng các lực không thế</strong> (như ma sát $A_{ms} = -F_{ms}s$, lực kéo ngoài).
+          </p>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 4: VA CHẠM & BẪY CON LẮC THỬ ĐẠN
+           ================================================================ -->
+      <section id="sec-va-cham">
+        <p class="sec-label">04 · Lý thuyết Va chạm</p>
+        <h2>Mọi va chạm cô lập đều bảo toàn Động lượng, nhưng chỉ va chạm đàn hồi mới bảo toàn Động năng</h2>
+
+        <p>
+          <strong>Va chạm</strong> là tương tác diễn ra trong thời gian cực ngắn ($\Delta t \to 0$) với nội lực va đập cực lớn (lớn hơn rất nhiều so với trọng lực hay ma sát ngoài), nên hệ hai vật ngay lúc va chạm được coi là <strong>hệ kín</strong> — tổng động lượng $\vec{P} = m_1\vec{v}_1 + m_2\vec{v}_2$ luôn được bảo toàn. Tuy nhiên, năng lượng lại rẽ thành hai nhánh trái ngược:
+        </p>
+
+        <div class="cases-grid">
+          <div class="case-card">
+            <div><span class="chip ok">Nhánh 1 · Bảo toàn cả hai</span></div>
+            <h4>Va chạm hoàn toàn đàn hồi</h4>
+            <p>Hai vật bật ra mà không để lại biến dạng vĩnh viễn hay tỏa nhiệt (ví dụ: bi thép nảy sàn cứng ở <code>Bài 4.3</code>, hạt neutron tán xạ hạt nhân Carbon ở <code>Bài 4.7</code>).</p>
+            <p class="num">
+              $$\begin{cases} m_1\vec{v}_1 + m_2\vec{v}_2 = m_1\vec{v}'_1 + m_2\vec{v}'_2 \\ \dfrac{1}{2}m_1 v_1^2 + \dfrac{1}{2}m_2 v_2^2 = \dfrac{1}{2}m_1 v_1^{\prime 2} + \dfrac{1}{2}m_2 v_2^{\prime 2} \end{cases}$$
+            </p>
+            <p>Nếu chuyển động thẳng 1 chiều:</p>
+            <p class="num">
+              $$v'_1 = \frac{(m_1 - m_2)v_1 + 2m_2 v_2}{m_1 + m_2}$$
+              $$v'_2 = \frac{2m_1 v_1 + (m_2 - m_1)v_2}{m_1 + m_2}$$
+            </p>
+          </div>
+
+          <div class="case-card">
+            <div><span class="chip risk">Nhánh 2 · Tiêu hao động năng</span></div>
+            <h4>Va chạm mềm (không đàn hồi)</h4>
+            <p>Sau va chạm, hai vật <strong>dính chặt vào nhau</strong> và chuyển động cùng vận tốc $\vec{V}$ (ví dụ: đạn găm vào bao gỗ ở <code>Bài 4.8*</code>). Động năng bị mất biến thành nhiệt và công phá hủy cấu trúc:</p>
+            <p class="num">
+              $$\vec{V} = \frac{m_1\vec{v}_1 + m_2\vec{v}_2}{m_1 + m_2}$$
+              $$\Delta W = \frac{m_1 m_2}{2(m_1 + m_2)}(\vec{v}_1 - \vec{v}_2)^2 &gt; 0$$
+            </p>
+            <p>Đặc biệt khi bia $m_2$ ban đầu đứng yên ($\vec{v}_2 = \vec{0}$), tỉ phần động năng biến thành nhiệt là:</p>
+            <p class="num">
+              $$\frac{\Delta W}{W_{đ1}} = \frac{m_2}{m_1 + m_2}$$
+            </p>
+          </div>
+        </div>
+
+        <div class="callout trap-alert">
+          <div class="callout-head">
+            <span class="chip risk">Bẫy kinh điển số 1 môn Cơ</span>
+            <span>Tuyệt đối cấm viết $\frac{1}{2}mv^2 = (m + M)gh$ cho Con lắc thử đạn!</span>
+          </div>
+          <p>
+            Trong đề thi HUS, hơn một nửa sinh viên mất điểm ở <code>Bài 4.8*</code> vì thấy viên đạn $m$ bay vào khối gỗ $M$ làm gỗ nâng lên độ cao $h$ liền đặt ngay động năng đầu của đạn bằng thế năng cuối của cả khối: $\frac{1}{2}mv^2 = (m+M)gh$ (SAI HOÀN TOÀN!).
+          </p>
+          <p>
+            Hãy tưởng tượng: nếu khối gỗ $M = 999\text{ g}$ và viên đạn $m = 1\text{ g}$, ngay khoảnh khắc đạn xuyên phập vào thớ gỗ, tới $\frac{M}{M+m} = \frac{999}{1000} = 99,9\%$ động năng của viên đạn đã biến thành <strong>nhiệt đốt nóng thớ gỗ</strong>! Chỉ còn đúng $0,1\%$ năng lượng còn lại đưa khối gỗ đung đưa lên cao. Luôn phải giải 2 bước: (1) Bảo toàn động lượng tìm vận tốc chung $V$ ngay sau khi đạn dừng trong gỗ $\to$ (2) Bảo toàn cơ năng từ $V$ lên góc lệch $\alpha$.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 5: LIVE SIMULATOR — BÀI 4.6* MÁNG VÒNG TRÒN ĐỨNG
+           ================================================================ -->
+      <section id="sec-mo-phong">
+        <p class="sec-label">05 · Phòng thí nghiệm tương tác</p>
+        <h2>Mô phỏng Quả cầu trượt lòng máng vòng tròn đứng (Bài 4.6*)</h2>
+
+        <p>
+          Nhiều bạn thắc mắc: <em>"Để lên tới đỉnh vòng tròn cao $2R$, tại sao thả từ độ cao $H = 2R$ lại không đủ mà bắt buộc phải $H \ge 2,5R$?"</em>. Hãy kéo thanh trượt $H / R$ dưới đây và bấm <strong>Thả quả cầu</strong> để tận mắt thấy chuyện gì xảy ra khi phản lực $N$ tụt về $0$ ở nửa trên vòng tròn!
+        </p>
+
+        <div class="sim-box" id="sim-loop-box">
+          <div class="sim-header">
+            <div class="sim-title">
+              <span class="chip info">Live Simulator</span>
+              <span>Máng trượt vòng tròn bán kính $R$ — Theo dõi Phản lực $N$ và điểm rời rãnh $h'$</span>
+            </div>
+            <span class="chip star" id="sim4-verdict-chip">H = 2,70R ≥ 2,5R · Đi trọn vòng</span>
+          </div>
+
+          <div class="sim-canvas-wrap">
+            <canvas id="sim4-canvas" width="860" height="400" aria-label="Mô phỏng quả cầu trượt máng vòng tròn đứng"></canvas>
+          </div>
+
+          <div class="sim-controls">
+            <div class="ctrl-group">
+              <label for="sim4-h-slider">
+                <span>Độ cao thả ban đầu $H / R$</span>
+                <span class="val-readout" id="sim4-h-val">2,70 R</span>
+              </label>
+              <input type="range" id="sim4-h-slider" min="1.00" max="3.50" step="0.05" value="2.70">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="sim4-preset">
+                <span>Chọn nhanh kịch bản</span>
+                <span class="val-readout">Thử các mốc tới hạn</span>
+              </label>
+              <select id="sim4-preset">
+                <option value="2.70">H = 2,70R — Qua đỉnh an toàn (N_đỉnh &gt; 0)</option>
+                <option value="2.50">H = 2,50R — Ngưỡng tới hạn (N_đỉnh = 0 vừa khít)</option>
+                <option value="1.90">H = 1,90R — Rời rãnh tại h' = 1,60R rồi bay parabol!</option>
+                <option value="1.45">H = 1,45R — Rời rãnh tại h' = 1,30R rồi rơi tự do</option>
+                <option value="1.00">H = 1,00R — Vừa chạm ngang tâm O rồi trượt lùi lại</option>
+              </select>
+            </div>
+
+            <div class="sim-btn-row">
+              <button type="button" class="btn-sim" id="sim4-btn-play">Thả quả cầu</button>
+              <button type="button" class="btn-sim secondary" id="sim4-btn-reset">Đặt lại đỉnh máng</button>
+            </div>
+          </div>
+
+          <div class="sim-readout-bar">
+            <span>Độ cao tức thời: <strong id="sim4-ro-h">2,70 R</strong></span>
+            <span>Động năng $W_đ / mgR$: <strong id="sim4-ro-wd">0,00</strong></span>
+            <span>Thế năng $W_t / mgR$: <strong id="sim4-ro-wt">2,70</strong></span>
+            <span>Phản lực máng $N / mg$: <strong id="sim4-ro-n">—</strong></span>
+            <span>Dự báo lý thuyết: <strong id="sim4-ro-pred">Qua đỉnh (N_đỉnh = 0,40 mg)</strong></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 6: GIẢI CHI TIẾT 100% 10 BÀI TẬP BẮT BUỘC (4.1* -> 4.10)
+           ================================================================ -->
+      <section id="sec-bai-tap">
+        <p class="sec-label">06 · Thực chiến bộ bài tập bắt buộc HUS</p>
+        <h2>Giải chi tiết từng bước 10 bài tập Chương 4 (4.1* đến 4.10)</h2>
+
+        <p>
+          Toàn bộ 10 bài tập dưới đây được trích nguyên gốc từ tài liệu <code>Bai tap Co - Nhiet (Bat buoc).pdf</code>, kết hợp chuỗi câu hỏi chia nhỏ <code>a → b → c → d</code> từ <code>B-i t-p m-n C- Nhi-t.docx.pdf</code> để bạn tự suy luận trước khi mở lời giải chi tiết.
+        </p>
+
+        <div class="problem-filter-bar">
+          <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (10)</button>
+          <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài dấu sao trọng tâm (*)</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+        </div>
+
+        <!-- ==================== BÀI 4.1* ==================== -->
+        <article class="problem-card is-star" id="prob-4-1">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.1* — Ném vật trượt lên dốc có ma sát</h3>
+            <div>
+              <span class="chip star">Trọng tâm (*)</span>
+              <span class="chip info">Biến thiên cơ năng</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Một vật khối lượng $m$ được ném lên dọc một mặt phẳng nghiêng một góc $\alpha$ so với phương nằm ngang. Cho biết vận tốc ban đầu là $v_0$, hệ số ma sát là $\mu$, tính quãng đường đi được của vật đến khi dừng lại và công của lực ma sát trên quãng đường đó.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-1">Gợi ý hướng giải</button>
+            <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-1" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-1">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-1" aria-expanded="false">▶ Xem video thầy chữa (1:29:50)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=4prinpmafNs&amp;t=5390s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:29:50">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-4-1" data-vid="v05" data-sec="5390" data-label="Bài 4.1 — Buổi 05 (01/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel draw-panel" id="draw-4-1">
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực & 2 vị trí năng lượng Bài 4.1* (Ném vật lên dốc có ma sát)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 05 · 1:29:50)</span></div>
+            <div class="draw-grid">
+              <div class="draw-svg-box">
+                <svg viewBox="0 0 380 200" role="img" aria-label="Sơ đồ năng lượng Bài 4.1" style="font-family:var(--font-sans);font-size:12px;">
+<defs>
+  <marker id="arr-acc-41" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
+  <marker id="arr-blu-41" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
+  <marker id="arr-ok-41" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--ok)"/></marker>
+  <marker id="arr-wrn-41" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--warn)"/></marker>
+  <marker id="arr-txt-41" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--text-dim)"/></marker>
+</defs>
+
+  <polygon points="35,175 335,175 335,60" fill="var(--surface-elevated)" stroke="var(--text-dim)" stroke-width="1.8"/>
+  <text x="80" y="168" fill="var(--text-dim)" font-size="11">α</text>
+  <!-- Pos 1 at bottom -->
+  <g transform="translate(88,155) rotate(-21)">
+    <rect x="-14" y="-18" width="28" height="18" rx="2" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.6"/>
+    <line x1="14" y1="-9" x2="54" y2="-9" stroke="var(--ok)" stroke-width="2.2" marker-end="url(#arr-ok-41)"/>
+    <text x="40" y="-17" fill="var(--ok)" font-weight="700">v₀</text>
+    <line x1="-14" y1="-4" x2="-46" y2="-4" stroke="var(--warn)" stroke-width="2" marker-end="url(#arr-wrn-41)"/>
+    <text x="-52" y="-10" fill="var(--warn)" font-weight="700">Fms</text>
+  </g>
+  <!-- Pos 2 at stop -->
+  <g transform="translate(260,89) rotate(-21)">
+    <rect x="-14" y="-18" width="28" height="18" rx="2" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="3,2"/>
+  </g>
+  <text x="255" y="55" text-anchor="middle" fill="var(--accent)" font-weight="700" font-size="11">(2) v = 0</text>
+  <!-- Height h = s sin a -->
+  <line x1="265" y1="88" x2="265" y2="175" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="272" y="138" fill="var(--accent)" font-weight="700" font-size="11">h = s·sinα</text>
+  <!-- Distance s -->
+  <line x1="88" y1="130" x2="245" y2="70" stroke="var(--blueprint)" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="155" y="92" fill="var(--blueprint)" font-weight="700">s</text>
+  <text x="50" y="192" fill="var(--text-dim)" font-size="11">Mốc thế năng E_t = 0</text>
+
+</svg>
+                <p class="draw-svg-caption">Gắn mốc thế năng tại chân dốc (h₁ = 0); tại vị trí dừng h₂ = s·sinα và lực ma sát cản suốt quãng đường s.</p>
+              </div>
+              <div class="draw-steps-box">
+                <h4>Các bước vẽ chuẩn trên giấy thi:</h4>
+                <ol class="sol-steps">
+              <li><strong>Vẽ mặt phẳng nghiêng góc $\alpha$</strong> và đánh dấu 2 vị trí: (1) chân dốc có $v_0$, (2) điểm dừng trên dốc có $v = 0$, cách chân dốc đoạn $s$.</li>
+              <li><strong>Ghi chú mốc thế năng $E_t = 0$</strong> tại chân dốc và kẻ đường cao nét đứt $h = s\sin\alpha$ từ vị trí (2) xuống mặt ngang.</li>
+              <li><strong>Vẽ $\vec{P}, \vec{N}$ và $\vec{F}_{ms}$ (hướng xuống dốc)</strong> để thấy $N = mg\cos\alpha \Rightarrow A_{ms} = -\mu mg\cos\alpha \cdot s$.</li>
+              <li><strong>Áp dụng ngay định lý biến thiên cơ năng:</strong> $E_2 - E_1 = A_{ms} \Rightarrow mgs\sin\alpha - \frac{1}{2}mv_0^2 = -\mu mg s\cos\alpha$.</li>
+                </ol>
+                <div class="draw-tip"><strong>Mẹo tiết kiệm thời gian:</strong> Bài có vận tốc đầu/cuối và quãng đường $s$ luôn vẽ sơ đồ <em>2 trạng thái + mốc thế năng</em> để dùng năng lượng — nhanh gấp đôi chiếu Newton!</div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-panel" id="hint-4-1">
+            <p><strong>Chia nhỏ 3 bước:</strong> (1) Chiếu phương vuông góc mặt dốc tìm phản lực $N = mg\cos\alpha \implies F_{ms} = \mu mg\cos\alpha$. (2) Chọn mốc thế năng tại điểm ném, viết $W_2 - W_1 = A_{ms}$ để rút ngay quãng đường $S$ mà không cần tính gia tốc. (3) Thay $S$ vào $A_{ms} = -F_{ms}\cdot S$ rồi chia cả tử và mẫu cho $\cos\alpha$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-1">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Cách 1 — Phương pháp Động lực học (Định luật II Newton):</strong>
+                Chọn hệ trục tọa độ gắn với mặt phẳng nghiêng: trục $Ox$ hướng lên dọc theo mặt dốc (cùng chiều chuyển động), trục $Oy$ vuông góc với mặt dốc hướng lên. Các lực tác dụng lên vật gồm $\vec{P}, \vec{N}, \vec{F}_{ms}$:
+                $$\vec{P} + \vec{N} + \vec{F}_{ms} = m\vec{a}$$
+                <ul>
+                  <li>Chiếu lên $Oy$: $N - mg\cos\alpha = 0 \implies N = mg\cos\alpha \implies F_{ms} = \mu N = \mu mg\cos\alpha$.</li>
+                  <li>Chiếu lên $Ox$: $-mg\sin\alpha - \mu mg\cos\alpha = ma \implies a = -g(\sin\alpha + \mu\cos\alpha)$.</li>
+                  <li>Áp dụng công thức độc lập thời gian $v^2 - v_0^2 = 2aS$ (khi dừng lại thì $v = 0$):
+                    $$S = \frac{0 - v_0^2}{2a} = \frac{-v_0^2}{-2g(\sin\alpha + \mu\cos\alpha)} = \frac{v_0^2}{2g(\sin\alpha + \mu\cos\alpha)}$$</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Cách 2 — Phương pháp Năng lượng (Định lý biến thiên cơ năng):</strong>
+                Chọn mốc thế năng trọng trường ($h = 0$) tại vị trí ném ban đầu.
+                <ul>
+                  <li>Cơ năng tại thời điểm ban đầu: $E_0 = K_0 + U_0 = \dfrac{1}{2}m v_0^2$.</li>
+                  <li>Cơ năng tại thời điểm cuối (vật dừng lại ở độ cao $h = S\sin\alpha$): $E = U = mgh = mg S\sin\alpha$.</li>
+                  <li>Công của lực ma sát (ngược chiều dịch chuyển): $A_{ms} = -F_{ms}\cdot S = -\mu mg S\cos\alpha$.</li>
+                  <li>Áp dụng định lý biến thiên cơ năng $E - E_0 = A_{ms}$:
+                    $$mg S\sin\alpha - \frac{1}{2}m v_0^2 = -\mu mg S\cos\alpha \iff S\,g(\sin\alpha + \mu\cos\alpha) = \frac{1}{2}v_0^2$$
+                    $$\implies S = \frac{v_0^2}{2g(\sin\alpha + \mu\cos\alpha)}$$</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Tính công của lực ma sát trên quãng đường $S$:</strong> Thay $S$ vào $A_{ms} = -\mu mg S\cos\alpha$:
+                $$A_{ms} = -\mu mg\cos\alpha \cdot \frac{v_0^2}{2g(\sin\alpha + \mu\cos\alpha)} = -\frac{\mu m v_0^2}{2(\tan\alpha + \mu)}$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> $S = \dfrac{v_0^2}{2g(\sin\alpha + \mu\cos\alpha)}$; $A_{ms} = -\mu mg S\cos\alpha = -\dfrac{\mu m v_0^2}{2(\tan\alpha + \mu)}$.</div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.2* ==================== -->
+        <article class="problem-card is-star" id="prob-4-2">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.2* — Trượt hết dốc phẳng rồi dừng trên đường ngang</h3>
+            <div>
+              <span class="chip star">Trọng tâm (*)</span>
+              <span class="chip ok">Mẹo hình chiếu ngang</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Một vật chuyển động không vận tốc đầu từ đỉnh dốc phẳng $DC$ có độ cao $DA = h$ ($DA \perp AB$) và dừng lại sau khi đi thêm được một đoạn nằm ngang $CB$. Cho $AB = s$, $AC = \ell$, hệ số ma sát giữa xe và mặt đường trên đoạn $DC$ và $CB$ bằng nhau. Tính hệ số ma sát $\mu$ và gia tốc của xe trên các đoạn đường nói trên.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-2">Gợi ý dẫn dắt (a → d)</button>
+            <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-2" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-2">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-2" aria-expanded="false">▶ Xem video thầy chữa (1:47:40)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=4prinpmafNs&amp;t=6460s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:47:40">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-4-2" data-vid="v05" data-sec="6460" data-label="Bài 4.2 — Buổi 05 (01/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel draw-panel" id="draw-4-2">
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ hình học Bài 4.2* (Trượt hết dốc DC rồi dừng trên đoạn ngang CB)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 05 · 1:47:40)</span></div>
+            <div class="draw-grid">
+              <div class="draw-svg-box">
+                <svg viewBox="0 0 390 195" role="img" aria-label="Sơ đồ Bài 4.2" style="font-family:var(--font-sans);font-size:12px;">
+<defs>
+  <marker id="arr-acc-42" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
+  <marker id="arr-blu-42" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
+  <marker id="arr-ok-42" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--ok)"/></marker>
+  <marker id="arr-wrn-42" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--warn)"/></marker>
+  <marker id="arr-txt-42" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--text-dim)"/></marker>
+</defs>
+
+  <!-- Slope DC and horizontal CB -->
+  <line x1="45" y1="155" x2="360" y2="155" stroke="var(--text)" stroke-width="2"/>
+  <line x1="45" y1="55" x2="45" y2="155" stroke="var(--text-dim)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="45" y1="55" x2="210" y2="155" stroke="var(--blueprint)" stroke-width="2.4"/>
+  <!-- Labels D, A, C, B -->
+  <circle cx="45" cy="55" r="3.5" fill="var(--accent)"/>
+  <text x="32" y="54" fill="var(--accent)" font-weight="700">D (v=0)</text>
+  <text x="32" y="168" fill="var(--text-dim)" font-weight="700">A</text>
+  <circle cx="210" cy="155" r="3.5" fill="var(--blueprint)"/>
+  <text x="206" y="172" fill="var(--blueprint)" font-weight="700">C</text>
+  <circle cx="335" cy="155" r="4" fill="var(--accent)"/>
+  <text x="326" y="172" fill="var(--accent)" font-weight="700">B (v=0)</text>
+  <!-- h -->
+  <text x="26" y="110" fill="var(--accent)" font-weight="700">h</text>
+  <!-- alpha -->
+  <text x="174" y="148" fill="var(--text-dim)" font-size="11">α</text>
+  <!-- s1, s2, total s -->
+  <text x="125" y="170" text-anchor="middle" fill="var(--text-dim)" font-size="11">AC = l·cosα</text>
+  <text x="272" y="148" text-anchor="middle" fill="var(--warn)" font-size="11" font-weight="700">CB = s₂</text>
+  <line x1="45" y1="184" x2="335" y2="184" stroke="var(--ok)" stroke-width="1.5" marker-start="url(#arr-ok-42)" marker-end="url(#arr-ok-42)"/>
+  <text x="190" y="194" text-anchor="middle" fill="var(--ok)" font-weight="700" font-size="11">Tổng hình chiếu ngang AB = s</text>
+
+</svg>
+                <p class="draw-svg-caption">Ghi rõ 3 đoạn: độ cao DA = h, hình chiếu chân dốc AC = s₁ và đoạn ngang CB = s₂ (s₁ + s₂ = s).</p>
+              </div>
+              <div class="draw-steps-box">
+                <h4>Các bước vẽ chuẩn trên giấy thi:</h4>
+                <ol class="sol-steps">
+              <li><strong>Vẽ tam giác vuông $DAC$</strong> vuông tại $A$ (độ cao $DA = h$, góc dốc $C = \alpha$) và kéo dài $AC$ thêm đoạn ngang $CB$.</li>
+              <li><strong>Đánh dấu 2 đầu mút đều có $v = 0$:</strong> đỉnh $D$ và điểm dừng $B$. Chọn mốc thế năng tại mặt ngang $AB$.</li>
+              <li><strong>Ghi công ma sát trên từng đoạn ngay dưới hình:</strong> trên dốc $DC$ dài $\ell$: $A_{ms1} = -\mu mg\cos\alpha \cdot \ell = -\mu mg \cdot AC$; trên đoạn ngang $CB$: $A_{ms2} = -\mu mg \cdot CB$.</li>
+              <li><strong>Cộng hai đoạn lại thấy ngay điều kỳ diệu:</strong> $A_{ms} = -\mu mg(AC + CB) = -\mu mg \cdot s$ — không hề phụ thuộc góc $\alpha$!</li>
+                </ol>
+                <div class="draw-tip"><strong>Mẹo nhớ nhanh:</strong> Công ma sát trên mọi mặt nghiêng đều bằng $-\mu mg \times$ (<em>hình chiếu nằm ngang</em> của đoạn trượt)!</div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-panel" id="hint-4-2">
+            <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
+            <ul>
+              <li><strong>a.</strong> Chọn mốc thế năng tại mặt ngang $AB$, tính cơ năng của vật tại đỉnh $D$, chân dốc $C$ và điểm dừng $B$.</li>
+              <li><strong>b.</strong> Tính lực ma sát trên đoạn dốc $DC$ và đoạn ngang $CB$. Từ đó tính công của lực ma sát trên $DC$ và $CB$.</li>
+              <li><strong>c.</strong> Áp dụng biến thiên cơ năng từ $D$ đến thẳng $B$ để tìm hệ số ma sát $\mu$.</li>
+              <li><strong>d.</strong> Viết phương trình định luật II Newton trên đoạn $DC$ và $CB$ để suy ra gia tốc $a_{DC}, a_{CB}$.</li>
+            </ul>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-2">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Ý a — Cơ năng tại $D, C, B$ (chọn mốc thế năng tại mặt ngang $AB$):</strong>
+                <ul>
+                  <li>Tại đỉnh $D$ ($v_D = 0, h_D = h$): $W_D = mgh$.</li>
+                  <li>Tại chân dốc $C$ ($h_C = 0$): $W_C = \dfrac{1}{2}mv_C^2$.</li>
+                  <li>Tại điểm dừng $B$ ($v_B = 0, h_B = 0$): $W_B = 0$.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Ý b — Lực ma sát và công ma sát trên từng chặng:</strong>
+                Gọi $\alpha$ là góc nghiêng của dốc $DC$. Tam giác $DAC$ vuông tại $A$ có cạnh góc vuông $AC = \ell, DA = h$ nên chiều dài mặt dốc là $DC = \sqrt{\ell^2 + h^2}$, với $\cos\alpha = \dfrac{\ell}{\sqrt{\ell^2 + h^2}}$ và $\sin\alpha = \dfrac{h}{\sqrt{\ell^2 + h^2}}$.
+                <ul>
+                  <li>Trên dốc $DC$: $F_{ms,DC} = \mu mg\cos\alpha$. Công ma sát trên dốc là:
+                    $$A_{ms,DC} = -F_{ms,DC}\cdot DC = -\mu mg (DC\cos\alpha) = -\mu mg \ell$$
+                    <em>(Đúng bằng $-\mu mg$ nhân hình chiếu ngang $AC = \ell$!).</em>
+                  </li>
+                  <li>Trên đoạn ngang $CB$ (có độ dài $CB = AB - AC = s - \ell$): $F_{ms,CB} = \mu mg$. Công ma sát trên đoạn ngang là:
+                    $$A_{ms,CB} = -F_{ms,CB}\cdot CB = -\mu mg(s - \ell)$$
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Ý c — Tính hệ số ma sát $\mu$:</strong>
+                Áp dụng Định lý biến thiên cơ năng cho toàn bộ hành trình từ $D$ đến $B$ (bỏ qua va đập nhỏ khi chuyển tiếp tại góc $C$):
+                $$W_B - W_D = A_{ms,DC} + A_{ms,CB} \iff 0 - mgh = -\mu mg\ell - \mu mg(s - \ell) = -\mu mgs$$
+                Rút gọn $mg$ hai vế, ta được kết quả đẹp bất ngờ (không hề phụ thuộc $\ell$):
+                $$\mu = \frac{h}{s}$$
+              </li>
+              <li>
+                <strong>Ý d — Định luật II Newton tìm gia tốc trên từng đoạn:</strong>
+                <ul>
+                  <li>Trên dốc $DC$ (chọn chiều dương hướng từ $D \to C$):
+                    $$ma_{DC} = mg\sin\alpha - \mu mg\cos\alpha \implies a_{DC} = g\left(\frac{h}{\sqrt{\ell^2 + h^2}} - \frac{h}{s}\cdot\frac{\ell}{\sqrt{\ell^2 + h^2}}\right) = \frac{gh}{\sqrt{\ell^2 + h^2}}\left(1 - \frac{\ell}{s}\right)$$
+                  </li>
+                  <li>Trên đoạn ngang $CB$ (chọn chiều dương hướng từ $C \to B$):
+                    $$ma_{CB} = -F_{ms,CB} = -\mu mg \implies a_{CB} = -\mu g = -\frac{h}{s}g$$
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số:</strong> $\mu = \dfrac{h}{s}$; $\quad a_{DC} = \dfrac{gh}{\sqrt{\ell^2 + h^2}}\left(1 - \dfrac{\ell}{s}\right)$; $\quad a_{CB} = -\dfrac{h}{s}g$.
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.3 ==================== -->
+        <article class="problem-card" id="prob-4-3">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.3 — Rời máng nghiêng lơ lửng rồi nảy đàn hồi trên sàn</h3>
+            <div>
+              <span class="chip warn">Bẫy hình học &amp; vận tốc đỉnh</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Từ độ cao $H$, dọc theo mặt phẳng nghiêng ngắn có chiều dài $\ell = H/3$ và tạo với phương ngang góc $\alpha = 30^\circ$, người ta thả nhẹ cho một quả cầu trượt không ma sát và sau đó rơi xuống mặt phẳng nằm ngang. Va chạm với sàn được coi là hoàn toàn đàn hồi. Tìm độ cao cực đại $h_{\max}$ mà quả cầu nâng lên được sau va chạm.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-3">Gợi ý tránh 2 bẫy</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-3">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-4-3">
+            <p><strong>Hai chi tiết quyết định bài toán:</strong> (1) Máng chỉ dài $\ell = H/3$ nghiêng $30^\circ$, nên hết máng vật mới tụt xuống $\Delta h = \ell\sin 30^\circ = H/6$, tức mép máng đang lơ lửng ở độ cao $5H/6$ so với sàn! (2) Khi nảy lên theo quỹ đạo xiên (parabol), tại điểm cao nhất $h_{\max}$ vật <strong>vẫn còn thành phần vận tốc ngang $v_x \ne 0$</strong> nên không thể nảy lại tới độ cao $H$ ban đầu!</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-3">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Tìm vận tốc quả cầu ngay khi rời mép dưới mặt nghiêng:</strong> Trong quá trình trượt không ma sát từ đỉnh cao $H$ xuống hết đoạn máng nghiêng dài $\ell = H/3$ (nghiêng góc $\alpha = 30^\circ$), độ cao quả cầu giảm đi một lượng $\Delta h = \ell\sin\alpha$. Áp dụng Định luật bảo toàn cơ năng từ đỉnh máng đến mép dưới:
+                $$\frac{1}{2}m u^2 = mg\ell\sin\alpha \implies u^2 = 2g\ell\sin\alpha$$
+                Vận tốc $\vec{u}$ tiếp tuyến với mặt nghiêng nên thành phần nằm ngang của nó là:
+                $$u_x = u\cos\alpha \implies u_x^2 = 2g\ell\sin\alpha\cos^2\alpha$$
+                Thay $\ell = H/3$, $\sin 30^\circ = \dfrac{1}{2}$ và $\cos^2 30^\circ = \dfrac{3}{4}$:
+                $$u_x^2 = 2g\left(\frac{H}{3}\right)\cdot\frac{1}{2}\cdot\frac{3}{4} = \frac{gH}{4}$$
+              </li>
+              <li>
+                <strong>Xác định thành phần vận tốc thẳng đứng lúc chạm mặt phẳng ngang:</strong> Từ mép dốc tới mặt đất, quả cầu chỉ chịu trọng lực (không có lực theo phương ngang) nên $v_x = u_x = \text{const}$. Áp dụng bảo toàn cơ năng cho toàn bộ hành trình từ độ cao $H$ tới ngay trước lúc chạm đất ($h = 0$):
+                $$mgH = \frac{1}{2}m v^2 = \frac{1}{2}m\left(v_x^2 + v_y^2\right) \implies v_y^2 = 2gH - v_x^2 = 2gH - \frac{gH}{4} = \frac{7}{4}gH$$
+              </li>
+              <li>
+                <strong>Tính độ cao cực đại $h_{\max}$ sau va chạm hoàn toàn đàn hồi:</strong> Khi va chạm hoàn toàn đàn hồi với sàn ngang nhẵn, thành phần $v_x$ không đổi còn thành phần thẳng đứng $v_y$ đổi chiều và giữ nguyên độ lớn. Khi nảy lên điểm cao nhất, $v'_y = 0$, nên theo bảo toàn cơ năng theo phương đứng:
+                $$m g h_{\max} = \frac{1}{2}m v_y^2 \implies h_{\max} = \frac{v_y^2}{2g} = \frac{7gH/4}{2g} = \frac{7}{8}H$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> $h_{\max} = \dfrac{7}{8}H$.</div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.4* ==================== -->
+        <article class="problem-card is-star" id="prob-4-4">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.4* — Tầm bay xa cực đại khi phóng ngang khỏi vách đồi</h3>
+            <div>
+              <span class="chip star">Trọng tâm (*)</span>
+              <span class="chip info">Cơ năng + Ném ngang</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Một vòng đệm nhỏ $A$ trượt không vận tốc đầu từ đỉnh ngọn đồi nhẵn ở độ cao $H$ tới một bờ dốc thẳng đứng (mép rời bờ dốc nằm ngang) ở độ cao $h$, rồi chuyển động tiếp trong không gian và rơi xuống bãi đất nằm ngang. Hỏi độ cao $h$ của bờ dốc thẳng đứng phải bằng bao nhiêu để vòng đệm bay xa đạt khoảng cách ngang cực đại $S_{\max}$, và tính khoảng cách đó.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-4">Gợi ý dẫn dắt (a → e)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-4">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-4" aria-expanded="false">▶ Xem video thầy chữa (7:15)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=435s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 7:15">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-4-4" data-vid="v06" data-sec="435" data-label="Bài 4.4 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-4-4">
+            <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
+            <ul>
+              <li><strong>a.</strong> Tính cơ năng tại đỉnh $A$ và mép bờ dốc $B$. Từ đó tính vận tốc $v_B$ tại $B$.</li>
+              <li><strong>b.</strong> Sau khi rời bờ dốc nằm ngang tại $B$, vật chuyển động theo dạng nào đã học ở Chương 2?</li>
+              <li><strong>c.</strong> Viết phương trình quỹ đạo của vật sau khi rời bờ dốc.</li>
+              <li><strong>d.</strong> Thế $v_B$ từ ý a vào phương trình quỹ đạo khi vật chạm đất ($y = h$).</li>
+              <li><strong>e.</strong> Dùng bất đẳng thức Cô-si (hoặc đỉnh parabol) tìm $h$ để tầm xa $S$ đạt $S_{\max}$.</li>
+            </ul>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-4">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Áp dụng Định luật bảo toàn cơ năng tìm vận tốc $v$ tại mép bờ dốc:</strong> Chọn mốc thế năng trọng trường tại bãi đất nằm ngang bên dưới. Do mặt đồi nhẵn không ma sát và phản lực vuông góc phương chuyển động nên cơ năng bảo toàn:
+                <ul>
+                  <li>Năng lượng ban đầu tại đỉnh đồi ($v_0 = 0$, độ cao $H$): $E_0 = U_0 = mgH$.</li>
+                  <li>Năng lượng tại mép bờ dốc (độ cao $h$, vận tốc $v$ theo phương ngang): $E = K + U = \dfrac{1}{2}mv^2 + mgh$.</li>
+                </ul>
+                Từ $E_0 = E$:
+                $$mgH = \frac{1}{2}mv^2 + mgh \implies v^2 = 2g(H - h) \implies v = \sqrt{2g(H - h)}$$
+              </li>
+              <li>
+                <strong>Xét chuyển động ném ngang sau khi rời mép bờ dốc:</strong> Chọn gốc tọa độ tại mép bờ dốc, trục $Ox$ nằm ngang theo chiều bay, trục $Oy$ thẳng đứng hướng xuống dưới:
+                $$\begin{cases} x = vt \implies t = \dfrac{x}{v} \\ y = \dfrac{1}{2}g t^2 = \dfrac{g x^2}{2v^2} \end{cases}$$
+                Khi vòng đệm chạm bãi đất ($y = h$, $x = S$):
+                $$h = \frac{g S^2}{2v^2} \implies S = \sqrt{\frac{2h v^2}{g}} = \sqrt{\frac{2h}{g}\cdot 2g(H - h)} = 2\sqrt{h(H - h)}$$
+              </li>
+              <li>
+                <strong>Tìm giá trị cực đại $S_{\max}$ bằng Bất đẳng thức Cauchy (AM–GM):</strong> Với hai số dương $h$ và $(H - h)$, áp dụng bất đẳng thức Cauchy $a + b \ge 2\sqrt{ab}$:
+                $$h + (H - h) \ge 2\sqrt{h(H - h)} \iff H \ge S$$
+                Dấu bằng xảy ra khi và chỉ khi:
+                $$h = H - h \iff h = \frac{H}{2} \implies S_{\max} = H$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> Độ cao bờ dốc $h = \dfrac{H}{2}$; tầm bay xa cực đại $S_{\max} = H$.</div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.5* ==================== -->
+        <article class="problem-card is-star" id="prob-4-5">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.5* — Hệ hai vật vắt qua ròng rọc khi một vật chạm đất</h3>
+            <div>
+              <span class="chip star">Trọng tâm (*)</span>
+              <span class="chip warn">Tách giai đoạn dây chùng</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Hai vật nặng $m_1$ và $m_2 = n m_1$ ($n &gt; 1$) được nối với hai đầu dây và vắt qua ròng rọc. Giả thiết dây không co dãn và khối lượng ròng rọc được bỏ qua. Vật $m_2$ được nâng lên độ cao $h_2 = 30\text{ cm}$ sao cho quả $m_1$ vừa chạm đất, sau đó thả nhẹ cho $m_2$ rơi xuống. Hỏi độ cao cực đại $h_1$ mà $m_1$ sẽ đạt được sau khi $m_2$ chạm đất.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-5">Gợi ý dẫn dắt (a → d)</button>
+            <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-5" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-5">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-5" aria-expanded="false">▶ Xem video thầy chữa (22:15)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=1335s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 22:15">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-4-5" data-vid="v06" data-sec="1335" data-label="Bài 4.5 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel draw-panel" id="draw-4-5">
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ 2 trạng thái Bài 4.5* (Hệ ròng rọc khi vật m₂ chạm đất)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 06 · 22:15)</span></div>
+            <div class="draw-grid">
+              <div class="draw-svg-box">
+                <svg viewBox="0 0 390 215" role="img" aria-label="Sơ đồ 2 giai đoạn Bài 4.5" style="font-family:var(--font-sans);font-size:12px;">
+<defs>
+  <marker id="arr-acc-45" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
+  <marker id="arr-blu-45" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
+  <marker id="arr-ok-45" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--ok)"/></marker>
+  <marker id="arr-wrn-45" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--warn)"/></marker>
+  <marker id="arr-txt-45" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--text-dim)"/></marker>
+</defs>
+
+  <!-- Left: Stage 1 (m2 drops h) -->
+  <text x="95" y="18" text-anchor="middle" fill="var(--blueprint)" font-weight="700">GĐ 1: m₂ rơi h → chạm đất</text>
+  <circle cx="95" cy="42" r="14" fill="var(--surface-elevated)" stroke="var(--text)" stroke-width="1.8"/>
+  <line x1="81" y1="42" x2="81" y2="165" stroke="var(--text)" stroke-width="1.5"/>
+  <line x1="109" y1="42" x2="109" y2="115" stroke="var(--text)" stroke-width="1.5"/>
+  <line x1="35" y1="185" x2="165" y2="185" stroke="var(--text)" stroke-width="2"/>
+  <!-- m1 at bottom -->
+  <rect x="69" y="165" width="24" height="20" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.6"/>
+  <text x="81" y="179" text-anchor="middle" fill="var(--text)" font-size="10" font-weight="700">m₁</text>
+  <!-- m2 at height h -->
+  <rect x="97" y="115" width="24" height="24" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="1.6"/>
+  <text x="109" y="131" text-anchor="middle" fill="var(--text)" font-size="10" font-weight="700">m₂</text>
+  <line x1="132" y1="139" x2="132" y2="185" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="140" y="166" fill="var(--accent)" font-weight="700">h</text>
+
+  <line x1="195" y1="10" x2="195" y2="205" stroke="var(--border-bright)" stroke-dasharray="4,3"/>
+
+  <!-- Right: Stage 2 (m1 continues up Δh) -->
+  <text x="295" y="18" text-anchor="middle" fill="var(--ok)" font-weight="700">GĐ 2: Dây chùng, m₁ vọt thêm Δh</text>
+  <line x1="225" y1="185" x2="365" y2="185" stroke="var(--text)" stroke-width="2"/>
+  <!-- m2 on ground -->
+  <rect x="305" y="161" width="24" height="24" fill="var(--accent-dim)" stroke="var(--accent)" stroke-width="1.6"/>
+  <text x="317" y="177" text-anchor="middle" fill="var(--text)" font-size="10" font-weight="700">m₂</text>
+  <text x="317" y="200" text-anchor="middle" fill="var(--text-dim)" font-size="10">dừng tại đất</text>
+  <!-- m1 at h (with v) -->
+  <rect x="255" y="115" width="24" height="20" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="267" y1="115" x2="267" y2="85" stroke="var(--ok)" stroke-width="2.2" marker-end="url(#arr-ok-45)"/>
+  <text x="275" y="96" fill="var(--ok)" font-weight="700">v</text>
+  <!-- m1 at max height h + Δh -->
+  <rect x="255" y="60" width="24" height="20" fill="var(--ok-dim)" stroke="var(--ok)" stroke-width="1.8"/>
+  <text x="267" y="74" text-anchor="middle" fill="var(--text)" font-size="10" font-weight="700">m₁</text>
+  <text x="225" y="74" fill="var(--ok)" font-weight="700" font-size="11">v=0</text>
+  <line x1="238" y1="80" x2="238" y2="115" stroke="var(--ok)" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="218" y="102" fill="var(--ok)" font-weight="700" font-size="11">Δh</text>
+
+</svg>
+                <p class="draw-svg-caption">Giai đoạn 1: m₂ rơi h kéo m₁ lên h cùng vận tốc v. Giai đoạn 2: dây chùng, m₁ bay tự do lên thêm Δh!</p>
+              </div>
+              <div class="draw-steps-box">
+                <h4>Các bước vẽ chuẩn trên giấy thi:</h4>
+                <ol class="sol-steps">
+              <li><strong>Vẽ 2 hình ròng rọc cạnh nhau (đúng bảng Thầy An):</strong> Hình 1 (lúc đầu: $m_1$ sát mặt đất, $m_2$ ở độ cao $h_2$) và Hình 2 (lúc $m_2$ vừa chạm đất, $m_1$ lên đúng độ cao $h_2$).</li>
+              <li><strong>Kẻ đường gióng ngang nét đứt nối giữa 2 hình ở độ cao $h_2$:</strong> Giúp thấy trực quan $m_2$ giảm thế năng $m_2 g h_2$, $m_1$ tăng thế năng $m_1 g h_2$ và cả 2 đạt vận tốc $v$.</li>
+              <li><strong>Giai đoạn 2 (sau khi $m_2$ chạm đất):</strong> Dây chùng, $m_1$ đang có vận tốc $v$ hướng lên nên bay tự do lên thêm đoạn $\Delta h = v^2/(2g)$ rồi mới dừng.</li>
+              <li><strong>Cộng tổng độ cao cực đại:</strong> $h_1 = h_2 + \dfrac{v^2}{2g} = h_2 \dfrac{2n}{n+1}$.</li>
+                </ol>
+                <div class="draw-tip"><strong>Bẫy hay quên:</strong> Nhiều bạn tưởng $m_2$ chạm đất là $m_1$ dừng luôn ở độ cao $h$! Vẽ Hình 2 sẽ nhắc ngay rằng $m_1$ đang có động năng $\frac{1}{2}m_1 v^2$ nên vẫn bay lên thêm $\Delta h$!</div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-panel" id="hint-4-5">
+            <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
+            <ul>
+              <li><strong>a.</strong> Cơ năng của hệ hai vật $(m_1 + m_2)$ trước khi thả $m_2$ là bao nhiêu?</li>
+              <li><strong>b.</strong> Cơ năng của hệ ngay trước khoảnh khắc $m_2$ chạm đất là bao nhiêu?</li>
+              <li><strong>c.</strong> Từ bảo toàn cơ năng giai đoạn dây căng, suy ra vận tốc $v$ của vật $m_1$ khi nó lên đến độ cao $h_2$.</li>
+              <li><strong>d.</strong> Khi $m_2$ đập đất nằm yên, dây chùng ($T = 0$), riêng $m_1$ tiếp tục bay lên thêm một đoạn nữa theo quán tính tới độ cao cực đại $h_1$. Tính $h_1$.</li>
+            </ul>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-5">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Ý a — Cơ năng ban đầu của hệ (mốc thế năng tại mặt đất):</strong>
+                Lúc chưa thả ($v_0 = 0$), $m_1$ ở mặt đất ($z_1 = 0$) còn $m_2$ ở độ cao $h_2$:
+                $$W_{\text{đầu}} = m_2 g h_2$$
+              </li>
+              <li>
+                <strong>Ý b — Cơ năng của hệ ngay trước khi $m_2$ chạm đất:</strong>
+                Vì dây không dãn, khi $m_2$ hạ xuống sát mặt đất ($z'_2 = 0$) thì $m_1$ được kéo lên đúng độ cao $z'_1 = h_2$, và hai vật có cùng độ lớn vận tốc $v$:
+                $$W_{\text{trước chạm}} = m_1 g h_2 + \frac{1}{2}(m_1 + m_2)v^2$$
+              </li>
+              <li>
+                <strong>Ý c — Vận tốc của $m_1$ khi lên tới độ cao $h_2$:</strong>
+                Trong giai đoạn 1 (dây căng), tổng công của nội lực căng dây bằng $T h_2 - T h_2 = 0$, bỏ qua ma sát nên cơ năng hệ bảo toàn:
+                $$m_2 g h_2 = m_1 g h_2 + \frac{1}{2}(m_1 + m_2)v^2 \implies v^2 = \frac{2(m_2 - m_1)}{m_1 + m_2}gh_2$$
+                Thay $m_2 = n m_1$:
+                $$v^2 = \frac{2(n - 1)}{n + 1}gh_2 \implies v = \sqrt{\frac{2(n - 1)}{n + 1}gh_2}$$
+              </li>
+              <li>
+                <strong>Ý d — Độ cao cực đại $h_1$ của $m_1$ sau khi $m_2$ chạm đất:</strong>
+                Ngay khi $m_2$ chạm đất và dừng lại, sợi dây chùng xuống ($T = 0$). Kể từ đây, riêng vật $m_1$ bay thẳng đứng lên như vật ném đứng từ độ cao $h_2$ với vận tốc đầu $v$. Áp dụng bảo toàn cơ năng riêng cho $m_1$:
+                $$m_1 g h_2 + \frac{1}{2}m_1 v^2 = m_1 g h_1 \implies h_1 = h_2 + \frac{v^2}{2g}$$
+                Thay $\dfrac{v^2}{2g} = \dfrac{n - 1}{n + 1}h_2$:
+                $$h_1 = h_2\left(1 + \frac{n - 1}{n + 1}\right) = \frac{2n h_2}{n + 1}$$
+                <em>(Với $h_2 = 30\text{ cm}$, công thức số là $h_1 = \dfrac{60n}{n + 1}\text{ cm}$).</em>
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số:</strong> $h_1 = \dfrac{2n h_2}{n + 1}$ (với $h_2 = 30\text{ cm}$).
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.6* ==================== -->
+        <article class="problem-card is-star" id="prob-4-6">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.6* — Quả cầu trượt lòng máng vòng tròn đứng</h3>
+            <div>
+              <span class="chip star">Trọng tâm (*)</span>
+              <span class="chip info">Đã có mô phỏng ở Mục 5</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Một quả cầu nhỏ trượt không ma sát theo một máng nghiêng mà phần cuối uốn thành một vòng tròn thẳng đứng bán kính $R$. Hỏi:<br>
+            a) Phải thả quả cầu trượt không vận tốc ban đầu ở độ cao $H$ nào để nó không rời khỏi máng tại điểm cao nhất của quỹ đạo?<br>
+            b) Trong trường hợp vật thả ở độ cao $H'$ không thỏa mãn điều kiện a) (nhưng $H' &gt; R$), hãy tính độ cao $h'$ mà vật bắt đầu rời khỏi rãnh.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-6">Gợi ý dẫn dắt (a → e)</button>
+            <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-6" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-6">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-6" aria-expanded="false">▶ Xem video thầy chữa (38:45)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=2325s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 38:45">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-4-6" data-vid="v06" data-sec="2325" data-label="Bài 4.6 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div class="ts-chip-list" style="margin-bottom:0.6rem;"><button type="button" class="ts-chip is-active" data-panel-seek="2325" data-label="Bài 4.6 (Câu a: ĐK qua đỉnh vòng tròn H ≥ 2,5R) — Buổi 06"><span class="ts-time">▶ 38:45</span><span>Câu a: ĐK qua đỉnh vòng tròn H ≥ 2,5R</span></button><button type="button" class="ts-chip " data-panel-seek="3005" data-label="Bài 4.6 (Câu b: Độ cao rời máng khi H' < 2,5R) — Buổi 06"><span class="ts-time">▶ 50:05</span><span>Câu b: Độ cao rời máng khi H' < 2,5R</span></button></div><div data-video-mount></div></div>
+          <div class="problem-panel draw-panel" id="draw-4-6">
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực tại đỉnh vòng tròn Bài 4.6* (Quả cầu trượt lòng máng vòng tròn đứng)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 06 · 38:45)</span></div>
+            <div class="draw-grid">
+              <div class="draw-svg-box">
+                <svg viewBox="0 0 390 210" role="img" aria-label="Sơ đồ máng vòng tròn đứng Bài 4.6" style="font-family:var(--font-sans);font-size:12px;">
+<defs>
+  <marker id="arr-acc-46" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
+  <marker id="arr-blu-46" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
+  <marker id="arr-ok-46" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--ok)"/></marker>
+  <marker id="arr-wrn-46" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--warn)"/></marker>
+  <marker id="arr-txt-46" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--text-dim)"/></marker>
+</defs>
+
+  <!-- Ramp + vertical loop -->
+  <line x1="30" y1="185" x2="355" y2="185" stroke="var(--text)" stroke-width="1.8"/>
+  <path d="M50,45 Q130,185 255,185" fill="none" stroke="var(--text)" stroke-width="2.2"/>
+  <circle cx="255" cy="125" r="60" fill="none" stroke="var(--blueprint)" stroke-width="2.2"/>
+  <circle cx="255" cy="125" r="2.5" fill="var(--text-dim)"/>
+  <text x="262" y="128" fill="var(--text-dim)" font-size="11">O</text>
+  <!-- Start ball at height h -->
+  <circle cx="58" cy="57" r="6" fill="var(--ok)"/>
+  <line x1="58" y1="57" x2="58" y2="185" stroke="var(--ok)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="40" y="125" fill="var(--ok)" font-weight="700">h</text>
+  <!-- Ball at top of loop (255,65) -->
+  <circle cx="255" cy="65" r="6" fill="var(--accent)"/>
+  <!-- P and N both DOWN -->
+  <line x1="251" y1="65" x2="251" y2="112" stroke="var(--accent)" stroke-width="2.2" marker-end="url(#arr-acc-46)"/>
+  <text x="234" y="104" fill="var(--accent)" font-weight="700">P</text>
+  <line x1="259" y1="65" x2="259" y2="100" stroke="var(--warn)" stroke-width="2.2" marker-end="url(#arr-wrn-46)"/>
+  <text x="266" y="96" fill="var(--warn)" font-weight="700">N ≥ 0</text>
+  <!-- v horizontal left at top -->
+  <line x1="255" y1="65" x2="210" y2="65" stroke="var(--ok)" stroke-width="2" marker-end="url(#arr-ok-46)"/>
+  <text x="200" y="58" fill="var(--ok)" font-weight="700">v</text>
+  <!-- 2R dimension -->
+  <line x1="330" y1="65" x2="330" y2="185" stroke="var(--blueprint)" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="336" y="128" fill="var(--blueprint)" font-weight="700">2R</text>
+
+</svg>
+                <p class="draw-svg-caption">Tại đỉnh cao nhất (2R): cả P và phản lực N đều hướng THẲNG ĐỨNG XUỐNG vào tâm vòng tròn!</p>
+              </div>
+              <div class="draw-steps-box">
+                <h4>Các bước vẽ chuẩn trên giấy thi:</h4>
+                <ol class="sol-steps">
+              <li><strong>Vẽ máng nghiêng nối mượt vào vòng tròn bán kính $R$</strong> (đáy vòng tròn chạm mặt ngang làm mốc thế năng $0$, đỉnh vòng tròn cao $2R$).</li>
+              <li><strong>Đánh dấu quả cầu tại 2 vị trí:</strong> đỉnh thả độ cao $h$ ($v=0$) và đỉnh vòng tròn độ cao $2R$ (vận tốc $v$).</li>
+              <li><strong>Vẽ lực tại đỉnh vòng tròn:</strong> Cả trọng lực $\vec{P}$ lẫn phản lực lòng máng $\vec{N}$ đều hướng <strong>xuống dưới</strong> (vào tâm $O$)! Viết ngay $P + N = \dfrac{mv^2}{R}$.</li>
+              <li><strong>Điều kiện không rời máng:</strong> $N \ge 0 \Rightarrow v^2 \ge gR$. Kết hợp bảo toàn cơ năng $mgh = mg(2R) + \frac{1}{2}mv^2 \Rightarrow h_{\min} = 2{,}5R$.</li>
+                </ol>
+                <div class="draw-tip"><strong>Đừng bao giờ nghĩ $h_{\min} = 2R$!</strong> Nếu $h = 2R$ thì lên đến đỉnh $v = 0$, quả cầu đã rơi tự do từ trước khi tới đỉnh rồi — cần dư thêm $0{,}5R$ để tạo vận tốc hướng tâm $v = \sqrt{gR}$.</div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-panel" id="hint-4-6">
+            <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong> (1) Bảo toàn cơ năng tìm $v^2 = 2g(H - h)$ tại độ cao bất kỳ $h$. (2) Xét điểm ở nửa trên vòng tròn nơi bán kính hợp với phương thẳng đứng hướng lên góc $\theta$ ($\cos\theta = \dfrac{h - R}{R}$), chiếu ĐL II Newton lên phương hướng tâm: $N + mg\cos\theta = m\dfrac{v^2}{R}$. (3) Điều kiện không rời máng là $N \ge 0$; vật bắt đầu rời rãnh đúng khoảnh khắc $N = 0$.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-6">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Bảo toàn cơ năng tìm vận tốc theo độ cao $h$:</strong>
+                Chọn mốc thế năng tại điểm thấp nhất của vòng tròn. Bỏ qua ma sát và vì phản lực $\vec{N} \perp \vec{v}$ ($A_N = 0$), cơ năng tại vị trí thả (độ cao $H$, $v_0 = 0$) bằng cơ năng tại vị trí bất kỳ có độ cao $h$ trên vòng tròn:
+                $$mgH = mgh + \frac{1}{2}mv^2 \implies v^2 = 2g(H - h)$$
+              </li>
+              <li>
+                <strong>Phương trình động lực học hướng tâm và biểu thức phản lực $N$:</strong>
+                Xét quả cầu ở nửa trên vòng tròn ($h &gt; R$), gọi $\theta$ là góc hợp bởi bán kính nối vật và phương thẳng đứng hướng lên. Từ hình học vòng tròn tâm $O$ (cao $R$), ta có $h = R + R\cos\theta \implies \cos\theta = \dfrac{h - R}{R}$.
+                Chiếu phương trình $\vec{P} + \vec{N} = m\vec{a}$ lên phương hướng vào tâm $O$ (cả $\vec{N}$ và hình chiếu trọng lực $mg\cos\theta$ đều hướng vào tâm):
+                $$N + mg\cos\theta = m\frac{v^2}{R} \implies N = m\frac{2g(H - h)}{R} - mg\frac{h - R}{R} = \frac{mg}{R}(2H + R - 3h)$$
+              </li>
+              <li>
+                <strong>Câu a — Điều kiện $H$ để không rời máng tại đỉnh cao nhất ($h = 2R$):</strong>
+                Máng lòng trong chỉ đẩy được quả cầu vào tâm chứ không kéo giữ được quả cầu, nên điều kiện quả cầu còn bám rãnh là $N \ge 0$. Vì $N$ giảm dần khi $h$ tăng, nếu tại đỉnh cao nhất ($h = 2R$) vẫn có $N_{\text{đỉnh}} \ge 0$ thì vật đi trọn vòng:
+                $$N_{\text{đỉnh}} = \frac{mg}{R}\left(2H + R - 3\cdot 2R\right) = \frac{mg}{R}(2H - 5R) \ge 0 \implies 2H \ge 5R \iff H \ge 2,5R$$
+              </li>
+              <li>
+                <strong>Câu b — Độ cao rời rãnh $h'$ khi thả ở $R &lt; H' &lt; 2,5R$:</strong>
+                Thay độ cao thả $H'$ vào biểu thức phản lực $N$, quả cầu bắt đầu tách khỏi rãnh ở nửa trên vòng tròn ngay tại vị trí $h'$ làm cho $N = 0$:
+                $$2H' + R - 3h' = 0 \implies h' = \frac{2H' + R}{3}$$
+                <em>(Kiểm tra trực giác: nếu $H' = 1,9R \implies h' = \dfrac{3,8R + R}{3} = 1,6R$, khớp chính xác với quỹ đạo mô phỏng ở Mục 5!).</em>
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số:</strong> a) $H \ge 2,5R$; $\quad$ b) $h' = \dfrac{2H' + R}{3}$.
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.7 ==================== -->
+        <article class="problem-card" id="prob-4-7">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.7 — Tán xạ đàn hồi vuông góc của hạt Neutron lên hạt nhân Carbon</h3>
+            <div>
+              <span class="chip ok">Mẹo tam giác động lượng</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Một hạt neutron khối lượng $m$ va chạm đàn hồi với hạt nhân nguyên tử carbon $\text{C}$ khối lượng $M$ (đang đứng yên), sau va chạm nó chuyển động theo phương vuông góc với phương ban đầu. Biết rằng $M = 12m$. Hỏi năng lượng của hạt neutron giảm đi bao nhiêu lần sau va chạm?
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-7">Gợi ý giải không cần góc lượng giác</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-7">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-4-7">
+            <p><strong>Mẹo cực gọn:</strong> Đừng chiếu $\sin, \cos$ làm gì cho dài! Dùng liên hệ giữa động năng và động lượng $W_đ = \dfrac{p^2}{2m}$. Vì $\vec{p}_0 = \vec{p} + \vec{P}$ và $\vec{p} \perp \vec{p}_0$, vẽ tam giác vectơ ra bạn sẽ thấy $\vec{P}$ là cạnh huyền: $P^2 = p_0^2 + p^2$! Thế thẳng vào phương trình bảo toàn động năng là xong trong 2 dòng.</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-7">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Áp dụng Định luật bảo toàn động lượng:</strong> Gọi $\vec{v}$ là vận tốc neutron trước va chạm, $\vec{v}'$ là vận tốc neutron sau va chạm và $\vec{u}$ là vận tốc giật lùi của hạt nhân Carbon (ban đầu đứng yên). Vì hệ cô lập trong lúc va chạm:
+                $$m\vec{v} = m\vec{v}' + M\vec{u} \iff M\vec{u} = m(\vec{v} - \vec{v}')$$
+                Do sau va chạm neutron bay theo phương vuông góc với phương ban đầu ($\vec{v} \perp \vec{v}'$), bình phương hai vế của phương trình vectơ trên (theo định lý Pythagore):
+                $$M^2 u^2 = m^2\left(v^2 + {v'}^2\right) \implies u^2 = \frac{m^2}{M^2}\left(v^2 + {v'}^2\right) \qquad (1)$$
+              </li>
+              <li>
+                <strong>Áp dụng Định luật bảo toàn động năng (va chạm đàn hồi):</strong>
+                $$\frac{1}{2}m v^2 = \frac{1}{2}m {v'}^2 + \frac{1}{2}M u^2 \iff m v^2 = m {v'}^2 + M u^2 \qquad (2)$$
+              </li>
+              <li>
+                <strong>Khử $u^2$ và tìm tỉ số năng lượng giảm đi:</strong> Thế $(1)$ vào $(2)$:
+                $$m v^2 = m {v'}^2 + \frac{m^2}{M}\left(v^2 + {v'}^2\right)$$
+                Chia hai vế cho $m$ và nhân với $M$:
+                $$M v^2 = M {v'}^2 + m v^2 + m {v'}^2 \iff (M - m)v^2 = (M + m){v'}^2$$
+                Suy ra tỉ số động năng trước và sau va chạm của neutron ($E = \frac{1}{2}m v^2 \propto v^2$), thay $M = 12m$:
+                $$\frac{E_{\text{đầu}}}{E_{\text{sau}}} = \frac{v^2}{{v'}^2} = \frac{M + m}{M - m} = \frac{12m + m}{12m - m} = \frac{13}{11} \approx 1{,}18\text{ lần}$$
+              </li>
+            </ol>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> Năng lượng neutron giảm đi $\dfrac{M+m}{M-m} = \dfrac{13}{11} \approx 1{,}18$ lần.</div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.8* ==================== -->
+        <article class="problem-card is-star" id="prob-4-8">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.8* — Con lắc thử đạn (Bài toán kinh điển nhất Chương 4)</h3>
+            <div>
+              <span class="chip star">Trọng tâm (*)</span>
+              <span class="chip risk">Coi chừng bẫy va chạm mềm</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Một viên đạn khối lượng $m$ bay theo phương nằm ngang và đâm vào một vật khối lượng $M$ được treo bởi một sợi dây có độ dài $\ell$ và dừng lại trong đó. Người ta thấy sợi dây bị lệch đi một góc cực đại $\alpha$ so với phương thẳng đứng. Hãy xác định vận tốc $v$ của viên đạn trước khi đâm vào vật $M$ và tỉ phần (số phần trăm) động năng ban đầu của viên đạn đã biến thành nhiệt năng.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-8">Gợi ý dẫn dắt (a → d)</button>
+            <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-8" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-8">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-8" aria-expanded="false">▶ Xem video thầy chữa (1:04:15)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=3855s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:04:15">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-4-8" data-vid="v06" data-sec="3855" data-label="Bài 4.8 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel draw-panel" id="draw-4-8">
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ 2 giai đoạn Bài 4.8* (Con lắc thử đạn)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 06 · 1:04:15)</span></div>
+            <div class="draw-grid">
+              <div class="draw-svg-box">
+                <svg viewBox="0 0 380 210" role="img" aria-label="Sơ đồ Con lắc thử đạn Bài 4.8" style="font-family:var(--font-sans);font-size:12px;">
+<defs>
+  <marker id="arr-acc-48" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
+  <marker id="arr-blu-48" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
+  <marker id="arr-ok-48" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--ok)"/></marker>
+  <marker id="arr-wrn-48" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--warn)"/></marker>
+  <marker id="arr-txt-48" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--text-dim)"/></marker>
+</defs>
+
+  <line x1="120" y1="20" x2="260" y2="20" stroke="var(--text)" stroke-width="2.2"/>
+  <circle cx="190" cy="20" r="3" fill="var(--text)"/>
+  <!-- Vertical position (stage 1) -->
+  <line x1="190" y1="20" x2="190" y2="155" stroke="var(--text-dim)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="172" y="155" width="36" height="28" rx="2" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.8"/>
+  <text x="190" y="173" text-anchor="middle" fill="var(--text)" font-weight="700">M</text>
+  <!-- Bullet m -->
+  <circle cx="95" cy="169" r="5" fill="var(--accent)"/>
+  <line x1="102" y1="169" x2="160" y2="169" stroke="var(--accent)" stroke-width="2.4" marker-end="url(#arr-acc-48)"/>
+  <text x="125" y="160" text-anchor="middle" fill="var(--accent)" font-weight="700">m, v₀</text>
+  <!-- Swung position (stage 2) -->
+  <line x1="190" y1="20" x2="285" y2="128" stroke="var(--ok)" stroke-width="1.8"/>
+  <g transform="translate(285,128) rotate(-41)">
+    <rect x="-18" y="0" width="36" height="28" rx="2" fill="var(--ok-dim)" stroke="var(--ok)" stroke-width="1.8"/>
+  </g>
+  <text x="332" y="138" fill="var(--ok)" font-weight="700" font-size="11">m+M (v=0)</text>
+  <!-- Angle alpha & height h -->
+  <path d="M190,65 A45,45 0 0,0 220,54" fill="none" stroke="var(--warn)" stroke-width="1.5"/>
+  <text x="200" y="78" fill="var(--warn)" font-weight="700">α</text>
+  <line x1="190" y1="169" x2="295" y2="169" stroke="var(--border-bright)" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="295" y1="138" x2="295" y2="169" stroke="var(--accent)" stroke-width="1.8"/>
+  <text x="302" y="158" fill="var(--accent)" font-weight="700" font-size="11">h = ℓ(1-cosα)</text>
+
+</svg>
+                <p class="draw-svg-caption">GĐ 1 (va chạm mềm): CHỈ bảo toàn động lượng. GĐ 2 (đung đưa lên góc α): bảo toàn cơ năng!</p>
+              </div>
+              <div class="draw-steps-box">
+                <h4>Các bước vẽ chuẩn trên giấy thi:</h4>
+                <ol class="sol-steps">
+              <li><strong>Vẽ điểm treo $O$ và con lắc $M$</strong> ở vị trí thẳng đứng thấp nhất (chọn làm mốc thế năng $0$).</li>
+              <li><strong>Vẽ viên đạn $m$ bay ngang vận tốc $v_0$</strong> đâm vào $M$ (GĐ 1: va chạm mềm $\Rightarrow mv_0 = (m+M)V$).</li>
+              <li><strong>Vẽ vị trí dây lệch góc cực đại $\alpha$</strong> (khối $m+M$ dừng tức thời).</li>
+              <li><strong>Hạ đường ngang từ khối $m+M$ vào trục thẳng đứng</strong> để biểu diễn rõ độ cao nâng lên $h = \ell(1 - \cos\alpha)$ cho GĐ 2 (bảo toàn cơ năng).</li>
+                </ol>
+                <div class="draw-tip"><strong>Lỗi chết người:</strong> Không được viết $\frac{1}{2}mv_0^2 = (m+M)gh$! Va chạm mềm bị mất nhiệt lượng nên BẮT BUỘC phải tách 2 giai đoạn như trên hình.</div>
+              </div>
+            </div>
+          </div>
+          <div class="problem-panel" id="hint-4-8">
+            <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
+            <ul>
+              <li><strong>a.</strong> Tính cơ năng $W_1$ của hệ $(m + M)$ ngay trước va chạm (mốc thế năng tại vị trí cân bằng của $M$).</li>
+              <li><strong>b.</strong> Áp dụng bảo toàn động lượng cho va chạm mềm tìm vận tốc chung $V$, từ đó tính cơ năng $W_2$ ngay sau va chạm.</li>
+              <li><strong>c.</strong> Tính cơ năng $W_3$ của hệ khi lên đến góc lệch cực đại $\alpha$ (dùng $1 - \cos\alpha = 2\sin^2(\alpha/2)$).</li>
+              <li><strong>d.</strong> Cho $W_2 = W_3$ để giải ra $v$, và lấy $\eta = \dfrac{W_1 - W_2}{W_1}$ tìm phần trăm động năng biến thành nhiệt.</li>
+            </ul>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-8">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Ý a — Cơ năng của hệ trước va chạm:</strong>
+                Chọn mốc thế năng tại vị trí thấp nhất (vị trí cân bằng ban đầu) của khối gỗ $M$. Trước khi đạn chạm gỗ:
+                $$W_1 = \frac{1}{2}mv^2$$
+              </li>
+              <li>
+                <strong>Ý b — Giai đoạn 1 (Va chạm mềm): Bảo toàn động lượng tìm cơ năng ngay sau va chạm:</strong>
+                Quá trình đạn xuyên và dừng lại trong gỗ diễn ra rất nhanh nên dây chưa kịp lệch, tổng ngoại lực theo phương ngang bằng $0$. Bảo toàn động lượng theo phương ngang:
+                $$mv = (m + M)V \implies V = \frac{m}{m + M}v$$
+                Cơ năng của hệ ngay sau khi đạn nằm yên trong gỗ là:
+                $$W_2 = \frac{1}{2}(m + M)V^2 = \frac{1}{2}(m + M)\left(\frac{m}{m + M}v\right)^2 = \frac{m}{m + M}\left(\frac{1}{2}mv^2\right) = \frac{m}{m + M}W_1$$
+              </li>
+              <li>
+                <strong>Ý c — Giai đoạn 2 (Đung đưa lên cao): Cơ năng ở góc lệch cực đại $\alpha$:</strong>
+                Khi dây lệch góc $\alpha$, khối $(m+M)$ dừng lại tức thời ($v_3 = 0$) ở độ cao:
+                $$h_{\max} = \ell - \ell\cos\alpha = \ell(1 - \cos\alpha) = 2\ell\sin^2\left(\frac{\alpha}{2}\right)$$
+                Cơ năng tại điểm cao nhất là:
+                $$W_3 = (m + M)gh_{\max} = 2(m + M)g\ell\sin^2\left(\frac{\alpha}{2}\right)$$
+              </li>
+              <li>
+                <strong>Ý d — Tìm vận tốc đầu $v$ của đạn và tỉ phần động năng biến thành nhiệt:</strong>
+                Trong giai đoạn 2, lực căng dây $\vec{T} \perp \vec{v}$ không sinh công, cơ năng được bảo toàn ($W_2 = W_3$):
+                $$\frac{1}{2}(m + M)V^2 = 2(m + M)g\ell\sin^2\left(\frac{\alpha}{2}\right) \implies V = 2\sqrt{g\ell}\sin\left(\frac{\alpha}{2}\right)$$
+                Thay $V = \dfrac{m}{m + M}v$ vào suy ra vận tốc viên đạn:
+                $$v = \frac{m + M}{m} \cdot 2\sqrt{g\ell}\sin\left(\frac{\alpha}{2}\right)$$
+                Tỉ phần động năng ban đầu của đạn đã biến thành nhiệt năng lúc va chạm mềm là:
+                $$n = \frac{\Delta Q}{W_1} = \frac{W_1 - W_2}{W_1} = 1 - \frac{m}{m + M} = \frac{M}{M + m} \quad \left(\text{hay }\frac{M}{M + m}\times 100\%\right)$$
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số:</strong> $v = \dfrac{m + M}{m}2\sqrt{g\ell}\sin\left(\dfrac{\alpha}{2}\right)$; $\quad n = \dfrac{M}{M + m}$.
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.9* ==================== -->
+        <article class="problem-card is-star" id="prob-4-9">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.9* — Người trượt băng ném đá bị giật lùi</h3>
+            <div>
+              <span class="chip star">Trọng tâm (*)</span>
+              <span class="chip info">Động lượng + Định lý động năng</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Một người khối lượng $M = 70\text{ kg}$ đang đứng yên trên mặt băng. Người đó ném theo phương ngang một hòn đá khối lượng $m = 3\text{ kg}$ với vận tốc ban đầu $v = 8\text{ m/s}$. Tìm khoảng giật lùi $S$ của người trượt băng. Cho biết hệ số ma sát $\mu = 0,02$.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-9">Gợi ý dẫn dắt (a → c)</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-9">Xem lời giải chi tiết</button>
+          
+            <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-9" aria-expanded="false">▶ Xem video thầy chữa (1:18:15)</button>
+            <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=4695s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:18:15">YouTube ↗</a>
+          </div>
+          <div class="problem-panel video-panel" id="vid-4-9" data-vid="v06" data-sec="4695" data-label="Bài 4.9 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel" id="hint-4-9">
+            <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
+            <ul>
+              <li><strong>a.</strong> Động lượng của hệ (người + viên đá) ngay trước khi ném bằng bao nhiêu?</li>
+              <li><strong>b.</strong> Viết biểu thức động lượng ngay sau khi ném để suy ra vận tốc giật lùi $V$ của người.</li>
+              <li><strong>c.</strong> Áp dụng Định lý động năng với công ma sát $A_{ms} = -\mu Mg S$ để tìm quãng đường trượt giật lùi $S$.</li>
+            </ul>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-9">
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Ý a &amp; b — Bảo toàn động lượng lúc ném đá:</strong>
+                Trước khi ném, cả người và đá đứng yên nên tổng động lượng $\vec{P}_1 = \vec{0}$. Động tác ném diễn ra rất nhanh, lực đẩy nội bộ lớn hơn rất nhiều so với ma sát trượt nhỏ của mặt băng ($\mu = 0,02$), nên động lượng theo phương ngang được bảo toàn ngay lúc ném. Chọn chiều dương là chiều bay của hòn đá:
+                $$0 = mv + MV_x \implies V_x = -\frac{mv}{M}$$
+                Dấu trừ chứng tỏ người giật lùi ngược chiều ném đá với độ lớn vận tốc đầu $V = \dfrac{mv}{M}$.
+              </li>
+              <li>
+                <strong>Ý c — Định lý động năng tìm khoảng giật lùi $S$:</strong>
+                Sau khi hòn đá rời tay, người trượt lùi trên mặt băng ngang dưới tác dụng của lực cản ma sát $F_{ms} = \mu N = \mu Mg$ cho tới khi dừng hẳn ($V_{\text{cuối}} = 0$):
+                $$W_{đ,\text{cuối}} - W_{đ,\text{đầu}} = A_{ms} \iff 0 - \frac{1}{2}MV^2 = -\mu Mg S$$
+                Rút $S$ và thế $V = \dfrac{mv}{M}$:
+                $$S = \frac{V^2}{2\mu g} = \frac{(mv / M)^2}{2\mu g}$$
+                Thay số ($M = 70\text{ kg}, m = 3\text{ kg}, v = 8\text{ m/s}, \mu = 0,02, g = 9,8\text{ m/s}^2$):
+                $$S = \frac{(3 \times 8 / 70)^2}{2 \times 0,02 \times 9,8} \approx 0,30\text{ m} = 30\text{ cm}$$
+              </li>
+            </ol>
+            <div class="answer-box">
+              <strong>Đáp số:</strong> $S = \dfrac{(mv / M)^2}{2\mu g} \approx 0,30\text{ m}$.
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================== BÀI 4.10 ==================== -->
+        <article class="problem-card" id="prob-4-10">
+          <div class="problem-head">
+            <h3 class="problem-title">Bài 4.10 — Đại bác bắn đạn xiên trên toa xe đường sắt đang chạy</h3>
+            <div>
+              <span class="chip warn">Coi chừng vận tốc tương đối!</span>
+            </div>
+          </div>
+          <div class="problem-statement">
+            Một khẩu súng được đặt trên một chiếc xe đang chuyển động theo quán tính trên đường sắt với vận tốc $V$. Nòng súng hướng theo chiều chuyển động của xe và tạo với sàn xe góc $\alpha$. Khi khẩu súng bắn ra một viên đạn khối lượng $m$, vận tốc của xe chở súng giảm đi $3$ lần. Tìm vận tốc $v$ của viên đạn (so với khẩu súng) khi ra khỏi nòng. Tổng khối lượng xe và súng là $M$.
+          </div>
+          <div class="problem-actions">
+            <button type="button" class="btn-toggle" data-toggle-target="hint-4-10">Gợi ý tránh bẫy hệ quy chiếu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-10">Xem lời giải chi tiết</button>
+          </div>
+          <div class="problem-panel" id="hint-4-10">
+            <p><strong>Hai điểm then chốt:</strong> (1) Chỉ được áp dụng Bảo toàn động lượng theo <strong>phương nằm ngang</strong> (vì theo phương thẳng đứng đường ray tác dụng phản lực xung lượng rất lớn giữ xe không lún xuống đất!). (2) Mọi vận tốc trong phương trình động lượng phải quy về <strong>cùng hệ quy chiếu mặt đất</strong>: lúc đạn rời nòng, xe đang có vận tốc $V' = V/3$, còn đạn bay với vận tốc $\vec{v}$ so với súng nên vận tốc ngang của đạn so với đất là $\dfrac{V}{3} + v\cos\alpha$!</p>
+          </div>
+          <div class="problem-panel sol-panel" id="sol-4-10">
+            <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
+            <ol class="sol-steps">
+              <li>
+                <strong>Chọn trục chiếu và thiết lập bảo toàn động lượng theo phương ngang:</strong> Chọn trục $Ox$ nằm ngang trùng chiều chuyển động của xe trên đường ray. Trong thời gian bắn rất ngắn, ngoại lực theo phương $Ox$ (ma sát lăn) bằng không, nên tổng động lượng của hệ (xe + súng + đạn) theo phương $Ox$ được bảo toàn.
+              </li>
+              <li>
+                <strong>Tính vận tốc tuyệt đối của viên đạn theo phương ngang:</strong> Gọi $M$ là khối lượng xe và súng (không gồm đạn). Trước khi bắn, cả hệ có vận tốc $V$ nên tổng động lượng ngang là $(M + m)V$. Ngay sau khi bắn, vận tốc xe giảm 3 lần còn $V/3$. Vì vận tốc $v$ của viên đạn được đo <em>so với khẩu súng</em> (tức so với xe đang chạy với vận tốc $V/3$ ở góc bắn $\alpha$), theo công thức cộng vận tốc, thành phần ngang vận tốc tuyệt đối của viên đạn so với mặt đất là:
+                $$v_{\text{đạn},x} = \frac{V}{3} + v\cos\alpha$$
+              </li>
+              <li>
+                <strong>Giải phương trình bảo toàn động lượng:</strong>
+                $$(M + m)V = M\frac{V}{3} + m\left(\frac{V}{3} + v\cos\alpha\right)$$
+                Chuyển các số hạng chứa $V$ sang vế trái:
+                $$(M + m)V - (M + m)\frac{V}{3} = m v\cos\alpha \iff \frac{2}{3}(M + m)V = m v\cos\alpha$$
+                $$\implies v = \frac{2(M + m)V}{3m\cos\alpha}$$
+              </li>
+            </ol>
+            <div class="sol-note"><strong>Lưu ý hiệu đính quy ước $M$:</strong> Một số bản đáp số cũ ghi $v = \dfrac{2MV}{3m\cos\alpha}$ — biểu thức đó chỉ đúng khi hiểu $M$ là <em>tổng khối lượng xe + súng + đạn trước lúc bắn</em> (tức động lượng đầu là $MV$, sau bắn xe còn khối lượng $M - m$). Khi đi thi, cần ghi rõ định nghĩa $M$ ngay dòng đầu bài làm.</div>
+            <div class="answer-box"><strong>Đáp số chuẩn:</strong> $v = \dfrac{2(M + m)V}{3m\cos\alpha}$ (với $M$ là khối lượng xe + súng, chưa gồm đạn).</div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ================================================================
+           SECTION 7: TRẮC NGHIỆM CỦNG CỐ (RETRIEVAL PRACTICE)
+           ================================================================ -->
+      <section id="sec-trac-nghiem">
+        <p class="sec-label">07 · Tự kiểm tra trí nhớ dài hạn</p>
+        <h2>Trắc nghiệm phản xạ nhanh Chương 4 (4 câu chốt bẫy thi)</h2>
+
+        <div class="quiz-box">
+          <!-- Q1: correct = 2 -->
+          <div class="quiz-q" data-correct="2" data-explain="Khi trượt trong máng cong nhẵn, phản lực $\vec{N}$ luôn vuông góc với vectơ dịch chuyển tức thời $d\vec{r}$ ($\theta = 90^\circ \implies \cos 90^\circ = 0$), nên công của phản lực luôn bằng $0$ ở mọi điểm.">
+            <div class="quiz-prompt">Câu 1. Một vật nhỏ trượt không ma sát dọc theo lòng máng cong cố định bất kỳ. Khẳng định nào đúng về công của phản lực vuông góc $\vec{N}$?</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">Luôn mang giá trị dương vì giúp đỡ vật không rơi xuống đất.</button>
+              <button type="button" class="quiz-opt">Luôn mang giá trị âm vì cản trở chuyển động cong của vật.</button>
+              <button type="button" class="quiz-opt">Luôn bằng không vì phản lực vuông góc với vận tốc tức thời.</button>
+              <button type="button" class="quiz-opt">Phụ thuộc vào độ cao ban đầu và bán kính cong của máng.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <!-- Q2: correct = 0 -->
+          <div class="quiz-q" data-correct="0" data-explain="Ngay lúc viên đạn xuyên và dừng lại trong khối gỗ là va chạm mềm hoàn toàn: một phần lớn động năng biến thành nhiệt năng $\Delta Q = \frac{M}{M+m}W_{đ1}$, nên chỉ có động lượng theo phương ngang được bảo toàn.">
+            <div class="quiz-prompt">Câu 2. Trong thí nghiệm con lắc thử đạn (Bài 4.8*), ngay trong giai đoạn viên đạn đang xuyên vào và dừng lại bên trong khối gỗ treo dây:</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">Động lượng ngang bảo toàn nhưng cơ năng bị hao hụt thành nhiệt.</button>
+              <button type="button" class="quiz-opt">Cơ năng hệ bảo toàn còn động lượng ngang bị giảm đi nhanh.</button>
+              <button type="button" class="quiz-opt">Cả động lượng ngang lẫn cơ năng của hệ đều được bảo toàn.</button>
+              <button type="button" class="quiz-opt">Không đại lượng nào bảo toàn vì nội lực ma sát quá lớn.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <!-- Q3: correct = 3 -->
+          <div class="quiz-q" data-correct="3" data-explain="Áp dụng công thức rời rãnh $h' = \frac{2H' + R}{3}$ ở Bài 4.6*: thay $H' = 2,2R$ ta được $h' = \frac{4,4R + R}{3} = \frac{5,4R}{3} = 1,8R$ (nằm ở nửa trên vòng tròn, chưa tới đỉnh $2R$).">
+            <div class="quiz-prompt">Câu 3. Thả nhẹ một viên bi từ độ cao $H' = 2,2R$ trượt không ma sát vào vòng tròn thẳng đứng bán kính $R$. Viên bi sẽ:</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">Đi trọn qua đỉnh cao nhất $2R$ với phản lực lớn hơn không.</button>
+              <button type="button" class="quiz-opt">Lên tới đúng đỉnh cao nhất $2R$ rồi mới rơi thẳng đứng xuống.</button>
+              <button type="button" class="quiz-opt">Dừng lại ở độ cao $1,5R$ rồi trượt ngược trở lại máng nghiêng.</button>
+              <button type="button" class="quiz-opt">Tách khỏi rãnh tròn ở độ cao $1,8R$ rồi bay theo đường parabol.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <!-- Q4: correct = 1 -->
+          <div class="quiz-q" data-correct="1" data-explain="Trên dốc phẳng nghiêng góc $\alpha$ dài $L$, công ma sát là $A_{ms} = -(\mu mg\cos\alpha)L = -\mu mg (L\cos\alpha) = -\mu mg \ell$, chỉ phụ thuộc vào hình chiếu ngang $\ell$ của con dốc!">
+            <div class="quiz-prompt">Câu 4. Một vật trượt hết con dốc phẳng có độ cao $h$, hình chiếu đáy ngang dài $\ell$, hệ số ma sát $\mu$. Công của lực ma sát bằng:</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt">Bằng trừ $\mu m g h$ và không phụ thuộc vào đáy ngang.</button>
+              <button type="button" class="quiz-opt">Bằng trừ $\mu m g \ell$ đúng như đi trên đoạn ngang $\ell$.</button>
+              <button type="button" class="quiz-opt">Bằng không vì mặt dốc cố định không dịch chuyển theo vật trượt.</button>
+              <button type="button" class="quiz-opt">Bằng cộng $\mu m g \ell$ vì lực ma sát hướng dọc theo dốc.</button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           FOOTER: AI TEACHER REMINDER & SOURCES
+           ================================================================ -->
+      <!-- ================================================================
+           SECTION: MẸO GHI NHỚ PHẢN XẠ, FLASHCARD LÝ THUYẾT & BLOGS ĐỌC THÊM
+           ================================================================ -->
+      <section id="sec-study-guide">
+        <p class="sec-label">Chiến Thuật Ôn Thi &amp; Đào Sâu Trực Giác</p>
+        <h2>Mẹo Nhớ Phản Xạ 3 Giây, Câu Tủ Lý Thuyết &amp; Blogs Đọc Thêm</h2>
+
+        <div class="callout key-insight">
+          <div class="callout-head"><span class="chip ok">Khẩu Quyết Giải Nhanh &amp; Tự Bắt Lỗi Chương Này</span></div>
+          <p><strong>Phản xạ 3 giây &amp; Bẫy số 1 môn Cơ:</strong> (1) Thấy vật trượt dốc phẳng rồi trượt ngang dừng lại $\to$ dùng ngay <strong>mẹo hình chiếu ngang</strong> $A_{ms} = -\mu mg \cdot x_{\text{ngang}}$; (2) Thấy <strong>"rời khỏi rãnh tròn"</strong> $\to$ đặt $N = 0$ (mốc qua đỉnh $H \ge 2{,}5R$, mốc rơi lưng chừng $h' = (2H'+R)/3$); (3) Thấy <strong>đạn găm gỗ / người ném đá</strong> $\to$ <strong>TUYỆT ĐỐI TÁCH 2 HIỆP</strong>: lúc va chạm chỉ bảo toàn Động lượng, sau va chạm mới dùng Cơ năng!</p>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-top:1.5rem;">
+          <h3 style="margin:0;">Thẻ Lật Flashcard Câu Hỏi Lý Thuyết Tự Luận Tủ (Khung Đ – B – C – Hệ)</h3>
+          <button type="button" class="btn-toggle" data-flip-all="1">Mở toàn bộ dàn ý Flashcard</button>
+        </div>
+        <p style="margin-top:0.4rem;color:var(--text-dim);font-size:0.9rem;">Tự nhẩm công thức gốc và cách đọc thành lời trước khi bấm vào thẻ để đối chiếu dàn ý chấm thi (xem trọn bộ 12 câu tủ toàn khóa tại <a href="../reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo Nhớ &amp; Lý Thuyết</a>):</p>
+
+        <div class="flashcard-grid">
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ Lý Thuyết · Chương 4</span>
+              <h4>Chứng minh Định lý động năng, Định lý thế năng và Định luật biến thiên – bảo toàn cơ năng?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Định lý động năng:</strong> $A_{12} = \int_{(1)}^{(2)}\vec{F}\cdot d\vec{r} = \int m\dfrac{d\vec{v}}{dt}\cdot d\vec{r} = \int_{v_1}^{v_2} m\vec{v}\cdot d\vec{v} = \frac{1}{2}mv_2^2 - \frac{1}{2}mv_1^2 = W_{đ2} - W_{đ1}$.</li>
+                <li><strong>Trường lực thế &amp; Thế năng:</strong> Trường lực mà công không phụ thuộc dạng đường đi, chỉ phụ thuộc vị trí đầu và cuối: $A_t = W_{t1} - W_{t2}$ (Trọng lực: $W_t = mgh + C$; Đàn hồi: $W_t = \frac{1}{2}kx^2 + C$).</li>
+                <li><strong>Biến thiên cơ năng:</strong> Tách $W_{đ2} - W_{đ1} = A_t + A_{kt} = (W_{t1} - W_{t2}) + A_{kt} \implies (W_{đ2}+W_{t2}) - (W_{đ1}+W_{t1}) = W_2 - W_1 = A_{kt}$ (bằng công của lực không thế như ma sát).</li>
+                <li><strong>Bảo toàn cơ năng:</strong> Khi $A_{kt} = 0$, cơ năng $W = W_đ + W_t = \text{const}$.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="flashcard">
+            <div class="fc-front">
+              <span class="chip star">Câu Tủ Lý Thuyết · Chương 4</span>
+              <h4>So sánh va chạm đàn hồi và va chạm mềm; chứng minh công thức vận tốc và phần động năng biến thành nhiệt?</h4>
+              <span class="fc-hint">Bấm để lật dàn ý 4 bước ăn trọn điểm →</span>
+            </div>
+            <div class="fc-back">
+              <ol>
+                <li><strong>Điểm chung:</strong> Thời gian va chạm rất ngắn, nội lực rất lớn so với ngoại lực nên hệ coi như kín $\implies$ <strong>Động lượng luôn bảo toàn</strong>.</li>
+                <li><strong>Va chạm đàn hồi:</strong> Bảo toàn cả động lượng ($m_1\vec{v}_1 + m_2\vec{v}_2 = m_1\vec{v}_1' + m_2\vec{v}_2'$) lẫn động năng $\implies$ giải hệ 1 chiều ra $v_1' = \dfrac{(m_1-m_2)v_1 + 2m_2 v_2}{m_1+m_2}$ và $v_2' = \dfrac{2m_1 v_1 + (m_2-m_1)v_2}{m_1+m_2}$.</li>
+                <li><strong>Va chạm mềm:</strong> Sau va chạm hai vật dính nhau cùng vận tốc $\vec{v} = \dfrac{m_1\vec{v}_1 + m_2\vec{v}_2}{m_1+m_2}$. Động năng hao hụt biến thành nhiệt: $\Delta W = \dfrac{m_1 m_2}{2(m_1+m_2)}(\vec{v}_1 - \vec{v}_2)^2$ (khi $v_2 = 0$: $\dfrac{\Delta W}{W_{đ1}} = \dfrac{m_2}{m_1+m_2}$).</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <h3>Blogs Tương Tác, Mô Phỏng PhET &amp; Tài Liệu Khuyên Xem Riêng Cho Chương Này</h3>
+        <div class="ext-resource-grid">
+
+          <a class="ext-resource-card" href="https://www.feynmanlectures.caltech.edu/I_04.html" target="_blank" rel="noopener">
+            <span class="ext-tag">Feynman Lectures · Chương hay nhất về Năng lượng</span>
+            <strong>The Feynman Lectures Vol. I — Ch. 4: Conservation of Energy</strong>
+            <span class="ext-desc">Ẩn dụ những khối gỗ của cậu bé Dennis the Menace giúp hiểu vĩnh viễn định luật bảo toàn năng lượng.</span>
+          </a>
+
+          <a class="ext-resource-card" href="https://phet.colorado.edu/vi/simulations/energy-skate-park" target="_blank" rel="noopener">
+            <span class="ext-tag">PhET Colorado · Thí nghiệm ảo Tiếng Việt</span>
+            <strong>Công viên Ván trượt Năng lượng & Phòng TN Va chạm</strong>
+            <span class="ext-desc">Thả ván trượt trên vòng tròn đứng và bật thanh ma sát để thấy cột Nhiệt năng dâng lên ăn mòn Cơ năng.</span>
+          </a>
+
+          <a class="ext-resource-card" href="https://betterexplained.com/articles/vector-calculus-understanding-the-dot-product/" target="_blank" rel="noopener">
+            <span class="ext-tag">BetterExplained · Vá gốc Tích vô hướng</span>
+            <strong>Vector Calculus: Understanding the Dot Product</strong>
+            <span class="ext-desc">Hiểu ngay tại sao Công lại là tích vô hướng F·dr và vì sao lực vuông góc đường đi không sinh công.</span>
+          </a>
+        </div>
+      </section>
+
+
+      <div class="teacher-box">
+        <strong>Hỏi Giảng viên AI của bạn:</strong> Chưa hiểu vì sao ở <code>Bài 4.3</code> vận tốc ngang $v_x$ không đổi khi quả cầu nảy khỏi sàn, hoặc muốn thử tự giải thêm một biến thể có lò xo gắn ở chân dốc? Hãy nhắn ngay câu hỏi của bạn vào khung trò chuyện — mình sẽ vẽ sơ đồ giải thích từng dòng cho tới khi bạn nắm chắc mới sang Chương 5!
+      </div>
+
+      <footer class="sources-box">
+        <strong>Tài liệu tham khảo chuẩn HUS cho chương này:</strong>
+        <ul>
+          <li>Slide bài giảng chính thức: <em>Chương 4: Công và Năng lượng</em> — TS. Nguyễn Thu Hường (Khoa Vật lý, Trường ĐH Khoa học Tự nhiên – ĐHQGHN), thư mục <code>docs/slides/Ch--ng 4-C-ng v- N-ng l--ng.pdf</code>.</li>
+          <li>Bộ bài tập bắt buộc &amp; Gợi ý phân rã câu hỏi: <code>docs/problems/Bai tap Co - Nhiet (Bat buoc).pdf</code> (trang 4–6) và <code>docs/slides/B-i t-p m-n C- Nhi-t.docx.pdf</code> (trang 4–7).</li>
+          <li>Đọc mở rộng để hiểu sâu trực giác năng lượng: David Halliday, Robert Resnick, Jearl Walker — <em>Cơ sở Vật lý, Tập 1</em> (Chương 7 &amp; Chương 8: Động năng, Công và Bảo toàn Năng lượng).</li>
+          <li>Đối chiếu nhanh công thức toàn khóa tại <a href="../reference/bang-cong-thuc-toan-khoa.html">Sổ tay Công thức Cơ – Nhiệt HUS</a> hoặc ôn lại cách phân tích phản lực ở <a href="./0003-chuong-03-dong-luc-hoc-chat-diem.html">Chương 03 — Động lực học chất điểm</a>.</li>
+        </ul>
+      </footer>
+
+      <div class="chapter-pager" id="chapter-pager"></div>
+    </main>
+  </div>
+
+  <!-- ====================================================================
+       CHAPTER 4 LIVE SIMULATOR JS: LOOP-THE-LOOP (PROBLEM 4.6*)
+       ==================================================================== -->
+  <script>
+    (function () {
+      const canvas = document.getElementById('sim4-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const sliderH = document.getElementById('sim4-h-slider');
+      const presetSel = document.getElementById('sim4-preset');
+      const valH = document.getElementById('sim4-h-val');
+      const chipVerdict = document.getElementById('sim4-verdict-chip');
+      const btnPlay = document.getElementById('sim4-btn-play');
+      const btnReset = document.getElementById('sim4-btn-reset');
+
+      const roH = document.getElementById('sim4-ro-h');
+      const roWd = document.getElementById('sim4-ro-wd');
+      const roWt = document.getElementById('sim4-ro-wt');
+      const roN = document.getElementById('sim4-ro-n');
+      const roPred = document.getElementById('sim4-ro-pred');
+
+      // Geometry in units of R:
+      // Bottom of circular loop is at (x = 0, y = 0).
+      // Center of loop O is at (x = 0, y = 1) [since R = 1].
+      // Ramp is tangent to loop at phi0 = -2.25 rad (measured from downward vertical:
+      // phi = 0 is bottom (0,0); phi > 0 goes up-right-top-left counterclockwise;
+      // Wait: let's have ramp on the LEFT descending down-right into the bottom of the loop!
+      // If ball enters bottom going RIGHT (+x):
+      // Loop parameterized by phi from bottom going counter-clockwise:
+      // x(phi) = sin(phi), y(phi) = 1 - cos(phi) (in units of R).
+      // At phi = 0: (0, 0), tangent is (+1, 0) [going right!].
+      // At phi = pi/2: (1, 1) [rightmost point, h = 1R].
+      // At phi = pi: (0, 2) [top peak, h = 2R].
+      // At phi = 3*pi/2: (-1, 1) [leftmost, h = 1R].
+      // Ramp on the left joins smoothly at phi_join = -0.95 rad (~ -54.4 deg):
+      // At phi_join < 0: x_j = sin(phi_join) < 0, y_j = 1 - cos(phi_join) (~ 0.42R).
+      // Tangent direction going toward phi = 0 is (cos(phi_join), sin(phi_join)) -> dx > 0, dy < 0!
+      const PHI_JOIN = -0.92; // y_join = 1 - cos(-0.92) = 0.394 R
+      const X_JOIN = Math.sin(PHI_JOIN); // -0.796 R
+      const Y_JOIN = 1 - Math.cos(PHI_JOIN); // 0.394 R
+      const TAN_X = Math.cos(PHI_JOIN); // +0.606
+      const TAN_Y = Math.sin(PHI_JOIN); // -0.796 (going down-right)
+      // Along ramp going UP-LEFT from join: P(u) = (X_JOIN - u*TAN_X, Y_JOIN - u*TAN_Y) where -TAN_Y > 0!
+
+      let H_ratio = 2.70;
+      let animId = null;
+      let state = null;
+      let trail = [];
+
+      function getColors() {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        return {
+          text: dark ? '#ECEAE4' : '#1B1D21',
+          dim: dark ? '#A6AEBA' : '#5A606A',
+          track: dark ? '#737C8A' : '#5A606A',
+          accent: dark ? '#E86A50' : '#C84B31',
+          teal: dark ? '#4BB3C7' : '#1A6B7C',
+          ok: dark ? '#46B879' : '#237A4B',
+          risk: dark ? '#E85D52' : '#B83227',
+          warn: dark ? '#E59B38' : '#A8620A',
+          panel: dark ? 'rgba(30,35,43,0.9)' : 'rgba(255,255,255,0.92)',
+          border: dark ? '#434D5E' : '#BFB7A8'
+        };
+      }
+
+      function fmt(n) {
+        return n.toFixed(2).replace('.', ',');
+      }
+
+      function initBallState() {
+        if (animId) {
+          cancelAnimationFrame(animId);
+          animId = null;
+        }
+        trail = [];
+        // Start position at height H_ratio on the ramp (or on left arc if H_ratio < Y_JOIN, here H_ratio >= 1.0 > 0.394)
+        const uStart = (H_ratio - Y_JOIN) / (-TAN_Y);
+        state = {
+          phase: 'idle', // 'idle' | 'ramp' | 'loop' | 'freefall' | 'oscillate' | 'done'
+          u: uStart,     // distance up the ramp from join point
+          uMax: uStart,
+          v: 0,
+          phi: PHI_JOIN,
+          x: X_JOIN - uStart * TAN_X,
+          y: H_ratio,
+          vx: 0,
+          vy: 0,
+          N_mg: Math.cos(PHI_JOIN), // on ramp N = mg cos(slope) = mg * TAN_X
+          detachPoint: null
+        };
+        updateHeaderAndReadout();
+        draw();
+      }
+
+      function updateHeaderAndReadout() {
+        valH.textContent = fmt(H_ratio) + ' R';
+        if (H_ratio >= 2.5 - 1e-6) {
+          const nTop = 2 * H_ratio - 5;
+          chipVerdict.className = 'chip ok';
+          chipVerdict.textContent = 'H = ' + fmt(H_ratio) + 'R ≥ 2,5R · Qua đỉnh trọn vòng';
+          roPred.textContent = 'Qua đỉnh (N_đỉnh = ' + fmt(Math.max(0, nTop)) + ' mg)';
+        } else if (H_ratio > 1.001) {
+          const hDetach = (2 * H_ratio + 1) / 3;
+          chipVerdict.className = 'chip risk';
+          chipVerdict.textContent = 'H = ' + fmt(H_ratio) + 'R < 2,5R · Rời rãnh tại h\' = ' + fmt(hDetach) + 'R';
+          roPred.textContent = 'Rời rãnh tại h\' = ' + fmt(hDetach) + ' R (N = 0)';
+        } else {
+          chipVerdict.className = 'chip warn';
+          chipVerdict.textContent = 'H = 1,00R · Chỉ lên ngang tâm O rồi tụt lại';
+          roPred.textContent = 'Trượt lên tới h = 1,00 R rồi quay đầu';
+        }
+
+        const curY = Math.max(0, state ? state.y : H_ratio);
+        const curWt = curY;
+        const curWd = Math.max(0, H_ratio - curY);
+        roH.textContent = fmt(curY) + ' R';
+        roWt.textContent = fmt(curWt);
+        roWd.textContent = fmt(curWd);
+        if (!state || state.phase === 'idle') {
+          roN.textContent = fmt(TAN_X) + ' mg (trên dốc)';
+        } else if (state.phase === 'freefall' || state.phase === 'done_fall') {
+          roN.textContent = '0,00 mg (đã rời rãnh!)';
+        } else {
+          roN.textContent = fmt(Math.max(0, state.N_mg)) + ' mg';
+        }
+      }
+
+      // Coordinate transform: world (in R) -> canvas px
+      const SCALE = 86; // 1R = 86px
+      const ORIGIN_X = 530; // bottom of loop x in px
+      const ORIGIN_Y = 348; // bottom of loop y in px (ground y = 0)
+      function toPxX(xr) { return ORIGIN_X + xr * SCALE; }
+      function toPxY(yr) { return ORIGIN_Y - yr * SCALE; }
+
+      function stepPhysics() {
+        // Dimensionless gravity g_sim so speed feels natural at 60fps
+        const g = 2.6;
+        const dt = 1 / 60;
+        const subSteps = 4;
+        const hdt = dt / subSteps;
+
+        for (let s = 0; s < subSteps; s++) {
+          if (state.phase === 'ramp') {
+            // Acceleration down ramp: a = g * sin(slope) = g * (-TAN_Y)
+            const aRamp = g * (-TAN_Y);
+            state.v += aRamp * hdt;
+            state.u -= state.v * hdt;
+            state.N_mg = TAN_X;
+            if (state.u <= 0) {
+              state.phi = PHI_JOIN + (-state.u); // R = 1
+              state.u = 0;
+              state.phase = 'loop';
+            } else {
+              state.x = X_JOIN - state.u * TAN_X;
+              state.y = Y_JOIN - state.u * TAN_Y;
+            }
+          } else if (state.phase === 'loop') {
+            state.x = Math.sin(state.phi);
+            state.y = 1 - Math.cos(state.phi);
+            const diffH = H_ratio - state.y;
+
+            // Case H <= 1.0R: stops at y = H_ratio in lower half and slides back
+            if (diffH <= 1e-4 && state.phi > 0 && state.y <= 1.02) {
+              state.phase = 'done';
+              state.v = 0;
+              state.N_mg = Math.cos(state.phi);
+              break;
+            }
+
+            const vMag = Math.sqrt(Math.max(0, 2 * g * Math.max(0, diffH)));
+            // Normal force / mg: at angle phi from bottom:
+            // N - mg*cos(phi) = m*v^2/R  => N/mg = 2*(H - y) + cos(phi)
+            // Note: cos(phi) = 1 - y, so N/mg = 2H - 2y + 1 - y = 2H + 1 - 3y! Exact!
+            const nRatio = 2 * H_ratio + 1 - 3 * state.y;
+            state.N_mg = nRatio;
+
+            // Check detachment in upper half (phi > pi/2 and phi < 3*pi/2)
+            if (state.phi > Math.PI / 2 && state.phi < 1.5 * Math.PI && nRatio <= 0) {
+              // Snap to exact theoretical detachment point!
+              const hDet = (2 * H_ratio + 1) / 3;
+              const cosThetaUp = hDet - 1; // since h = 1 + cos(theta_up), where phi = pi - theta_up
+              const thetaUp = Math.acos(Math.max(-1, Math.min(1, cosThetaUp)));
+              const phiDet = Math.PI - thetaUp;
+              state.phi = phiDet;
+              state.x = Math.sin(phiDet);
+              state.y = hDet;
+              const vDet = Math.sqrt(Math.max(0, 2 * g * (H_ratio - hDet)));
+              // Tangent unit vector for increasing phi: (cos(phi), sin(phi))
+              state.vx = vDet * Math.cos(phiDet);
+              state.vy = vDet * Math.sin(phiDet);
+              state.N_mg = 0;
+              state.detachPoint = { x: state.x, y: state.y };
+              state.phase = 'freefall';
+              break;
+            }
+
+            state.phi += vMag * hdt; // since R = 1, dphi/dt = v / R = v
+            // Finish loop after passing bottom again (phi >= 2*pi + 0.55)
+            if (state.phi >= Math.PI * 2 + 0.52) {
+              state.phi = Math.PI * 2 + 0.52;
+              state.x = Math.sin(state.phi);
+              state.y = 1 - Math.cos(state.phi);
+              state.N_mg = 2 * H_ratio + 1 - 3 * state.y;
+              state.phase = 'done';
+              break;
+            }
+          } else if (state.phase === 'freefall') {
+            state.x += state.vx * hdt;
+            state.y += state.vy * hdt;
+            state.vy -= g * hdt;
+            state.N_mg = 0;
+            // Stop when hitting floor y <= 0 or hitting lower circle interior
+            const dxC = state.x;
+            const dyC = state.y - 1;
+            const distC = Math.sqrt(dxC * dxC + dyC * dyC);
+            if (state.y <= 0.08 || (state.vy < 0 && distC >= 0.96 && state.y < state.detachPoint.y - 0.15)) {
+              state.phase = 'done_fall';
+              break;
+            }
+          }
+        }
+
+        trail.push({ x: state.x, y: state.y, free: state.phase === 'freefall' || state.phase === 'done_fall' });
+        if (trail.length > 260) trail.shift();
+      }
+
+      function draw() {
+        const c = getColors();
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // 1. Ground baseline y = 0
+        ctx.save();
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(28, ORIGIN_Y);
+        ctx.lineTo(832, ORIGIN_Y);
+        ctx.stroke();
+
+        // Ground hatching
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 1;
+        for (let gx = 36; gx <= 824; gx += 18) {
+          ctx.beginPath();
+          ctx.moveTo(gx, ORIGIN_Y);
+          ctx.lineTo(gx - 8, ORIGIN_Y + 10);
+          ctx.stroke();
+        }
+
+        // 2. Reference height lines: R, 2R, 2.5R, and H_ratio
+        const drawRefLine = (hVal, label, color, dashed) => {
+          const py = toPxY(hVal);
+          ctx.save();
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 1.2;
+          if (dashed) ctx.setLineDash([5, 4]);
+          ctx.beginPath();
+          ctx.moveTo(50, py);
+          ctx.lineTo(665, py);
+          ctx.stroke();
+          ctx.fillStyle = color;
+          ctx.font = '600 11.5px "JetBrains Mono", monospace';
+          ctx.fillText(label, 672, py + 4);
+          ctx.restore();
+        };
+
+        drawRefLine(1.0, 'h = 1,0R (Tâm O)', c.dim, true);
+        drawRefLine(2.0, 'h = 2,0R (Đỉnh vòng)', c.teal, true);
+        drawRefLine(2.5, 'H_min = 2,5R (Ngưỡng)', c.ok, true);
+
+        // Detachment predicted line if 1 < H < 2.5
+        if (H_ratio > 1.001 && H_ratio < 2.5 - 1e-6) {
+          const hDet = (2 * H_ratio + 1) / 3;
+          drawRefLine(hDet, 'h\' = ' + fmt(hDet) + 'R (N = 0)', c.risk, true);
+        }
+
+        // 3. Draw Ramp + Circular Track
+        const uTop = (3.55 - Y_JOIN) / (-TAN_Y);
+        const rampTopX = toPxX(X_JOIN - uTop * TAN_X);
+        const rampTopY = toPxY(3.55);
+        const joinPxX = toPxX(X_JOIN);
+        const joinPxY = toPxY(Y_JOIN);
+
+        ctx.strokeStyle = c.track;
+        ctx.lineWidth = 5;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.moveTo(rampTopX, rampTopY);
+        ctx.lineTo(joinPxX, joinPxY);
+        ctx.stroke();
+
+        // Circular loop centered at (0, 1) radius R = 1
+        // Canvas arc angles: 0 is +x, pi/2 is down (+y in canvas).
+        // Our phi=0 is bottom (canvas pi/2); increasing phi goes counter-clockwise (decreasing canvas angle)
+        ctx.beginPath();
+        ctx.arc(toPxX(0), toPxY(1), SCALE, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // Center O marker and radius R label
+        ctx.fillStyle = c.dim;
+        ctx.beginPath();
+        ctx.arc(toPxX(0), toPxY(1), 3.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.font = '600 12px "JetBrains Mono", monospace';
+        ctx.fillText('O', toPxX(0) - 16, toPxY(1) + 4);
+
+        // 4. Release height dimension line on left
+        const uRel = (H_ratio - Y_JOIN) / (-TAN_Y);
+        const relX = toPxX(X_JOIN - uRel * TAN_X);
+        const relY = toPxY(H_ratio);
+        ctx.strokeStyle = c.accent;
+        ctx.lineWidth = 1.5;
+        ctx.setLineDash([3, 3]);
+        ctx.beginPath();
+        ctx.moveTo(relX, relY);
+        ctx.lineTo(relX, ORIGIN_Y);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillStyle = c.accent;
+        ctx.font = '700 12px "JetBrains Mono", monospace';
+        ctx.fillText('H = ' + fmt(H_ratio) + 'R', Math.max(32, relX - 38), relY - 12);
+
+        // 5. Draw Trajectory Trail
+        if (trail.length > 1) {
+          for (let i = 1; i < trail.length; i++) {
+            ctx.beginPath();
+            ctx.strokeStyle = trail[i].free ? c.risk : c.teal;
+            ctx.lineWidth = trail[i].free ? 2.6 : 2;
+            if (trail[i].free) ctx.setLineDash([5, 3]);
+            else ctx.setLineDash([]);
+            ctx.moveTo(toPxX(trail[i - 1].x), toPxY(trail[i - 1].y));
+            ctx.lineTo(toPxX(trail[i].x), toPxY(trail[i].y));
+            ctx.stroke();
+          }
+          ctx.setLineDash([]);
+        }
+
+        // Detachment marker X if occurred
+        if (state && state.detachPoint) {
+          const dx = toPxX(state.detachPoint.x);
+          const dy = toPxY(state.detachPoint.y);
+          ctx.strokeStyle = c.risk;
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.moveTo(dx - 6, dy - 6);
+          ctx.lineTo(dx + 6, dy + 6);
+          ctx.moveTo(dx + 6, dy - 6);
+          ctx.lineTo(dx - 6, dy + 6);
+          ctx.stroke();
+          ctx.fillStyle = c.risk;
+          ctx.font = '700 11.5px "Be Vietnam Pro", sans-serif';
+          ctx.fillText('Rời rãnh (N = 0)!', dx - 95, dy - 10);
+        }
+
+        // 6. Draw Ball
+        if (state) {
+          const bx = toPxX(state.x);
+          const by = toPxY(state.y);
+
+          // Normal force vector arrow toward center O when inside loop
+          if (state.phase === 'loop' && state.N_mg > 0.03) {
+            const dirX = -Math.sin(state.phi);
+            const dirY = Math.cos(state.phi); // in world coords toward (0,1)
+            const lenPx = Math.min(62, 14 + state.N_mg * 12);
+            const ex = bx + dirX * lenPx;
+            const ey = by - dirY * lenPx;
+            ctx.strokeStyle = c.ok;
+            ctx.lineWidth = 2.4;
+            ctx.beginPath();
+            ctx.moveTo(bx, by);
+            ctx.lineTo(ex, ey);
+            ctx.stroke();
+            ctx.fillStyle = c.ok;
+            ctx.font = '700 11px "JetBrains Mono", monospace';
+            ctx.fillText('N', ex + 5, ey + 4);
+          }
+
+          ctx.fillStyle = (state.phase === 'freefall' || state.phase === 'done_fall') ? c.risk : c.accent;
+          ctx.beginPath();
+          ctx.arc(bx, by, 9, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = '#FFFFFF';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        }
+
+        // 7. Live Energy & Normal Force Mini-Bars (Top-Right HUD)
+        const hudX = 688, hudY = 22, hudW = 154, hudH = 166;
+        ctx.fillStyle = c.panel;
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 1;
+        ctx.fillRect(hudX, hudY, hudW, hudH);
+        ctx.strokeRect(hudX, hudY, hudW, hudH);
+
+        ctx.fillStyle = c.text;
+        ctx.font = '700 11.5px "Be Vietnam Pro", sans-serif';
+        ctx.fillText('Cân bằng Năng lượng', hudX + 12, hudY + 20);
+
+        const curY = Math.max(0, state ? state.y : H_ratio);
+        const wtNorm = Math.min(1, curY / 3.5);
+        const wdNorm = Math.min(1, Math.max(0, H_ratio - curY) / 3.5);
+        const nVal = (!state || state.phase === 'freefall' || state.phase === 'done_fall') ? 0 : Math.max(0, state.N_mg);
+        const nNorm = Math.min(1, nVal / 8.0);
+
+        const drawBar = (idx, label, frac, valStr, col) => {
+          const by0 = hudY + 38 + idx * 42;
+          ctx.fillStyle = c.dim;
+          ctx.font = '600 10.5px "JetBrains Mono", monospace';
+          ctx.fillText(label + ': ' + valStr, hudX + 12, by0);
+          ctx.fillStyle = 'rgba(132,139,150,0.18)';
+          ctx.fillRect(hudX + 12, by0 + 6, hudW - 24, 11);
+          ctx.fillStyle = col;
+          ctx.fillRect(hudX + 12, by0 + 6, (hudW - 24) * frac, 11);
+        };
+
+        drawBar(0, 'Wt', wtNorm, fmt(curY) + ' mgR', c.teal);
+        drawBar(1, 'Wđ', wdNorm, fmt(Math.max(0, H_ratio - curY)) + ' mgR', c.ok);
+        drawBar(2, 'N ', nNorm, fmt(nVal) + ' mg', nVal > 0.001 ? c.accent : c.risk);
+
+        ctx.restore();
+      }
+
+      function tick() {
+        stepPhysics();
+        updateHeaderAndReadout();
+        draw();
+        if (state.phase === 'ramp' || state.phase === 'loop' || state.phase === 'freefall') {
+          animId = requestAnimationFrame(tick);
+        } else {
+          animId = null;
+        }
+      }
+
+      sliderH.addEventListener('input', function () {
+        H_ratio = parseFloat(sliderH.value);
+        initBallState();
+      });
+
+      presetSel.addEventListener('change', function () {
+        H_ratio = parseFloat(presetSel.value);
+        sliderH.value = H_ratio.toFixed(2);
+        initBallState();
+      });
+
+      btnPlay.addEventListener('click', function () {
+        initBallState();
+        state.phase = 'ramp';
+        animId = requestAnimationFrame(tick);
+      });
+
+      btnReset.addEventListener('click', function () {
+        initBallState();
+      });
+
+      // Redraw on theme toggle
+      const observer = new MutationObserver(() => draw());
+      observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+      initBallState();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sổ Tay Công Thức, Từ Điển Ký Hiệu & Bẫy Thi Cử | Cơ – Nhiệt HUS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/course.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="../assets/course.js"></script>
+  <style>
+    .search-bar-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--s-2);
+      margin-bottom: var(--s-5);
+    }
+    .ref-search {
+      flex: 1;
+      min-width: 240px;
+      padding: 0.62rem 0.95rem;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      border: 1.5px solid var(--border-bright);
+      border-radius: var(--r-1);
+      background: var(--surface-elevated);
+      color: var(--text);
+    }
+    .ref-search:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .ref-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-bright);
+      border-radius: var(--r-2);
+      padding: var(--s-4) var(--s-5);
+      margin-bottom: var(--s-4);
+      break-inside: avoid;
+    }
+    .ref-card h3 {
+      margin-top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--s-2);
+    }
+    .ref-card h3 a {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--blueprint);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body data-chapter="ref">
+  <div class="mobile-topbar" id="mobile-topbar"></div>
+  <div class="course-shell">
+    <aside class="course-sidebar" id="course-sidebar"></aside>
+    <main class="course-main">
+      <header class="lesson-header">
+        <p class="eyebrow">Tài Liệu Tra Cứu Nhanh &amp; In Ấn (`./reference/`)</p>
+        <h1>Sổ Tay Công Thức Toàn Khóa, Từ Điển Ký Hiệu &amp; 4 Bẫy Thi Cử</h1>
+        <p class="lead">
+          Bản cô đọng toàn bộ công thức cốt lõi của 11 chương theo đúng ký hiệu bài giảng TS. Nguyễn Thu Hường, thiết kế tối ưu để tra cứu trong 5 giây hoặc bấm <strong>In ra A4 / PDF</strong> mang theo ôn tập.
+        </p>
+        <div class="search-bar-wrap">
+          <input type="search" id="ref-search" class="ref-search" placeholder="Gõ để lọc nhanh công thức (VD: bán kính cong, Coriolis, Steiner, đoạn nhiệt, Carnot, Entropy...)">
+          <button type="button" class="btn-sim" onclick="window.print()">In Sổ Tay / Xuất PDF (A4)</button>
+        </div>
+      </header>
+
+      <section id="sec-traps" class="ref-section">
+        <p class="sec-label">Kiểm Tra Trước Khi Nộp Bài</p>
+        <h2>4 "Bẫy Chết Người" Khiến Sinh Viên Hay Mất Điểm Nhất</h2>
+        <div class="cases-grid">
+          <div class="case-card ref-item">
+            <span class="chip risk">Bẫy 1 · Va chạm mềm (Ch.4)</span>
+            <h4>Cấm dùng Bảo toàn cơ năng lúc đạn găm vào gỗ</h4>
+            <p>Trong bài Con lắc thử đạn (`4.8*`), quá trình va chạm mềm tỏa nhiệt rất lớn ($\Delta W / W_0 = M/(M+m)$). Bắt buộc dùng <strong>Bảo toàn động lượng</strong> $mv = (m+M)V$ trước, sau đó mới dùng Bảo toàn cơ năng khi cả khối bay lên góc $\alpha$.</p>
+          </div>
+          <div class="case-card ref-item">
+            <span class="chip risk">Bẫy 2 · Ròng rọc có khối lượng (Ch.5)</span>
+            <h4>Hai nhánh dây có lực căng KHÁC NHAU ($T_1 \ne T_2$)</h4>
+            <p>Ở Chương 3 ròng rọc nhẹ nên $T_1 = T_2$. Sang Chương 5 (`5.5*`), ròng rọc có khối lượng $m$ ($I = \frac{1}{2}mR^2$) nên phải có độ chênh $(T_2 - T_1)R = I\beta$ mới làm ròng rọc quay được!</p>
+          </div>
+          <div class="case-card ref-item">
+            <span class="chip risk">Bẫy 3 · Đơn vị Nhiệt độ &amp; Áp suất (Ch.10)</span>
+            <h4>Quên đổi $^\circ\text{C} \to \text{K}$ trong $pV=nRT$ và Entropy</h4>
+            <p>Mọi phương trình có $T$ đứng riêng ($pV=nRT$, $A = nRT\ln(V_2/V_1)$, $\eta = 1 - T_2/T_1$, $\Delta S = mc\ln(T_2/T_1)$) bắt buộc đổi <strong>$T(\text{K}) = t(^\circ\text{C}) + 273$</strong>. Ngoài ra $1\text{ atm} = 1,013\cdot 10^5\text{ Pa}$, $1\text{ lít} = 10^{-3}\text{ m}^3$.</p>
+          </div>
+          <div class="case-card ref-item">
+            <span class="chip risk">Bẫy 4 · Nhiệt nhận $Q_1$ trong Hiệu suất (Ch.11)</span>
+            <h4>Gộp nhầm cả nhánh tỏa nhiệt vào mẫu số $Q_1$</h4>
+            <p>Trong $\eta = A / Q_1$, mẫu số $Q_1$ <strong>chỉ cộng các quá trình mà khí NHẬN nhiệt ($Q_i &gt; 0$)</strong>! Nếu cộng gộp cả dương lẫn âm của cả chu trình thì bạn chỉ thu được công $A = Q_1 - |Q_2|$.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-formulas" class="ref-section">
+        <p class="sec-label">Bảng Công Thức Bỏ Túi 11 Chương</p>
+        <h2>Hệ Thống Công Thức Chuẩn Hóa Theo Chương</h2>
+
+        <div class="ref-card ref-item">
+          <h3><span>Chương 1 &amp; 2 — Thứ nguyên SI &amp; Động học chất điểm</span> <a href="../lessons/0002-chuong-02-dong-hoc-chat-diem.html">Xem bài giảng Ch.2 →</a></h3>
+          <ul>
+            <li><strong>7 đơn vị SI gốc:</strong> $\text{m}$ $[L]$, $\text{kg}$ $[M]$, $\text{s}$ $[T]$, $\text{A}$ $[I]$, $\text{K}$ $[\Theta]$, $\text{mol}$ $[N]$, $\text{cd}$ $[J]$. Thứ nguyên Lực $[F] = MLT^{-2}$, Công/Năng lượng $[A] = ML^2T^{-2}$, Áp suất $[p] = ML^{-1}T^{-2}$.</li>
+            <li><strong>Quãng đường từ đồ thị $v(t)$:</strong> $s = \int_{t_1}^{t_2} v\,dt =$ Diện tích dưới đường $v(t)$ (Nửa elip `2.2*`: $s = \dfrac{\pi v_0 t_0}{4}$).</li>
+            <li><strong>Thẳng biến đổi đều:</strong> $v = v_0 + at$, $\; s = v_0 t + \frac{1}{2}at^2$, $\; v^2 - v_0^2 = 2as$. Đi các đoạn bằng nhau từ $v_0 = 0$ (`2.3`): $\Delta t_n = \tau(\sqrt{n} - \sqrt{n-1})$.</li>
+            <li><strong>Ném xiên góc $\alpha$:</strong> $x = (v_0\cos\alpha)t$, $\; y = (v_0\sin\alpha)t - \frac{1}{2}gt^2$, $\; H_{\max} = \dfrac{v_0^2\sin^2\alpha}{2g}$, $\; L = \dfrac{v_0^2\sin 2\alpha}{g}$.</li>
+            <li><strong>Bán kính cong quỹ đạo (`2.6*`):</strong> $R = \dfrac{v^2}{a_n}$. Tại đỉnh cao nhất: $R_B = \dfrac{v_0^2\cos^2\alpha}{g}$; tại điểm chạm đất: $R_C = \dfrac{v_0^2}{g\cos\alpha}$.</li>
+          </ul>
+        </div>
+
+        <div class="ref-card ref-item">
+          <h3><span>Chương 3 — Động lực học chất điểm &amp; Hệ quy chiếu phi quán tính</span> <a href="../lessons/0003-chuong-03-dong-luc-hoc-chat-diem.html">Xem bài giảng Ch.3 →</a></h3>
+          <ul>
+            <li><strong>Mặt phẳng nghiêng góc $\alpha$:</strong> Thành phần kéo dọc dốc $mg\sin\alpha$, vuông góc dốc $mg\cos\alpha$, ma sát trượt $F_{ms} = \mu N$.</li>
+            <li><strong>Ròng rọc động (`3.6*`):</strong> Dây không dãn $\implies a_1 = 2a_2$, ròng rọc nhẹ $\implies T_{\text{trục}} = 2T_{\text{nhánh}}$.</li>
+            <li><strong>Lực quán tính tịnh tiến (`3.4*`, `3.8*`, `3.9`):</strong> $\vec{F}_{qt} = -m\vec{a}_0$ (luôn ngược hướng gia tốc $\vec{a}_0$ của HQC). Mặt thoáng chất lỏng luôn vuông góc với trọng lực biểu kiến $\vec{P}' = m(\vec{g} - \vec{a}_0)$.</li>
+            <li><strong>HQC quay vận tốc góc $\vec{\omega}$ (`3.12`–`3.14`):</strong> Lực ly tâm $F_{lt} = m\omega^2 r$ (hướng ra xa trục quay, mặt nước cốc quay $y = \dfrac{\omega^2}{2g}x^2$). Lực Coriolis $\vec{F}_c = 2m[\vec{v}'\times\vec{\omega}]$ (Bắc bán cầu làm lệch dòng chảy sang bờ <strong>bên phải</strong>, $F_{c,\text{ngang}} = 2mv\omega\sin\varphi$).</li>
+          </ul>
+        </div>
+
+        <div class="ref-card ref-item">
+          <h3><span>Chương 4 — Công, Năng lượng &amp; Va chạm</span> <a href="../lessons/0004-chuong-04-cong-va-nang-luong.html">Xem bài giảng Ch.4 →</a></h3>
+          <ul>
+            <li><strong>Động năng &amp; Thế năng:</strong> $W_đ = \frac{1}{2}mv^2$, $\; W_{t,\text{trọng trường}} = mgh$, $\; W_{t,\text{lò xo}} = \frac{1}{2}kx^2$.</li>
+            <li><strong>Biến thiên cơ năng:</strong> $W_2 - W_1 = A_{\text{không thế}} = A_{ms}$. Công ma sát trên dốc phẳng có hình chiếu ngang $x$: $A_{ms} = -\mu mg x$ (`4.2*`: $\mu = h/s$).</li>
+            <li><strong>Vòng tròn đứng bán kính $R$ (`4.6*`):</strong> Rời rãnh khi $N = 0$. Đi trọn vòng không rời đỉnh khi $H \ge 2,5R$; nếu $H' &lt; 2,5R$ thì rời rãnh ở độ cao $h' = \dfrac{2H' + R}{3}$.</li>
+            <li><strong>Va chạm:</strong> Luôn bảo toàn động lượng $m_1\vec{v}_1 + m_2\vec{v}_2 = m_1\vec{v}_1' + m_2\vec{v}_2'$. Đàn hồi bảo toàn thêm $W_đ$; Va chạm mềm dính nhau ($v_2 = 0$) mất nhiệt $\Delta W = \dfrac{m_2}{m_1 + m_2}W_{đ1}$.</li>
+          </ul>
+        </div>
+
+        <div class="ref-card ref-item">
+          <h3><span>Chương 5 — Chuyển động của vật rắn</span> <a href="../lessons/0005-chuong-05-chuyen-dong-cua-vat-ran.html">Xem bài giảng Ch.5 →</a></h3>
+          <ul>
+            <li><strong>Khối tâm:</strong> $\vec{r}_C = \dfrac{\sum m_i\vec{r}_i}{\sum m_i}$ (Vật khoét lỗ dùng khối lượng âm $-m_{\text{lỗ}}$; hệ thuyền-người không ma sát ngang: $\sum m_i\Delta x_i = 0$).</li>
+            <li><strong>3 Mômen quán tính chuẩn qua khối tâm (`5.3*`):</strong> Thanh qua tâm $I_0 = \frac{1}{12}mL^2$ · Đĩa/Trụ đặc $I_0 = \frac{1}{2}mR^2$ · Cầu đặc $I_0 = \frac{2}{5}mR^2$.</li>
+            <li><strong>Định lý Steiner–Huygens:</strong> $I = I_0 + md^2$.</li>
+            <li><strong>Phương trình quay &amp; Năng lượng:</strong> $\vec{M} = I\vec{\beta}$ · Mômen động lượng $\vec{L} = I\vec{\omega}$ · Động năng lăn không trượt ($v = \omega R$): $W_đ = \frac{1}{2}mv^2 + \frac{1}{2}I_0\omega^2$.</li>
+            <li><strong>Gia tốc vật tròn lăn không trượt trên dốc (`5.8*`):</strong> $a = \dfrac{g\sin\alpha}{1 + \frac{I_0}{mR^2}}$ (Cầu đặc: $\frac{5}{7}g\sin\alpha$; Trụ đặc: $\frac{2}{3}g\sin\alpha$; Vành rỗng: $\frac{1}{2}g\sin\alpha$).</li>
+          </ul>
+        </div>
+
+        <div class="ref-card ref-item">
+          <h3><span>Chương 6 &amp; 7 — Trường hấp dẫn &amp; Thuyết tương đối hẹp</span> <a href="../lessons/0006-chuong-06-truong-hap-dan.html">Xem bài giảng Ch.6–7 →</a></h3>
+          <ul>
+            <li><strong>Hấp dẫn &amp; Vũ trụ:</strong> $F = G\dfrac{m_1 m_2}{r^2}$, $\; W_t = -G\dfrac{Mm}{r}$, $\; v_I = \sqrt{\dfrac{GM}{R}}$, $\; v_{II} = \sqrt{\dfrac{2GM}{R}}$.</li>
+            <li><strong>Định luật III Kepler cho quỹ đạo Elip (`6.4*`):</strong> Bán trục lớn $a = \dfrac{r_{\min} + r_{\max}}{2} = \dfrac{r + R}{2}$, $\; \dfrac{T^2}{a^3} = \dfrac{4\pi^2}{GM} \implies T = \pi\sqrt{\dfrac{(r+R)^3}{2GM}}$.</li>
+            <li><strong>Thuyết tương đối hẹp ($\gamma = \frac{1}{\sqrt{1 - v^2/c^2}} \ge 1$):</strong> Co độ dài $\ell = \dfrac{\ell_0}{\gamma}$ · Giãn thời gian $\Delta t = \gamma\Delta t_0$ · Năng lượng nghỉ $E_0 = m_0 c^2$ · Năng lượng toàn phần $E = \gamma m_0 c^2 = E_0 + W_đ$ · Liên hệ $E^2 = E_0^2 + p^2 c^2$.</li>
+          </ul>
+        </div>
+
+        <div class="ref-card ref-item">
+          <h3><span>Chương 8 &amp; 9 — Nhiệt độ, Dẫn nhiệt &amp; Nguyên lý I NĐLH</span> <a href="../lessons/0009-chuong-09-nhiet-va-nguyen-ly-1.html">Xem bài giảng Ch.8–9 →</a></h3>
+          <ul>
+            <li><strong>Đổi nhiệt giai &amp; Nở nhiệt:</strong> $T(\text{K}) = t_C + 273$, $\; t_F = \frac{9}{5}t_C + 32$ · Nở dài $\Delta L = \alpha L \Delta T$ · Nở khối $\Delta V = \beta V \Delta T$ ($\beta \approx 3\alpha$).</li>
+            <li><strong>Nhiệt lượng &amp; Dẫn nhiệt dừng:</strong> $Q = mc\Delta T$, nóng chảy $Q = m\lambda$, hóa hơi $Q = mL$. Dòng nhiệt qua tường nhiều lớp (`9.2`): $P = \dfrac{\Delta T}{R_{\text{nhiệt}}}$ với $R_i = \dfrac{L_i}{k_i S}$ mắc nối tiếp.</li>
+            <li><strong>Nguyên lý I NĐLH (quy ước dấu chuẩn HUS):</strong> $\Delta U = Q - A \iff Q = \Delta U + A$ ($Q &gt; 0$ nhận nhiệt; $A = \int p\,dV &gt; 0$ khí dãn sinh công). Chu trình kín: $\Delta U = 0 \implies Q_{\text{ct}} = A_{\text{ct}} = \pm S_{\text{vòng kín}}$ (`+` thuận kim đồng hồ, `-` ngược kim đồng hồ).</li>
+          </ul>
+        </div>
+
+        <div class="ref-card ref-item">
+          <h3><span>Chương 10 — Thuyết động học chất khí &amp; 4 Đẳng quá trình</span> <a href="../lessons/0010-chuong-10-thuyet-dong-hoc-chat-khi.html">Xem bài giảng Ch.10 →</a></h3>
+          <div class="ve-table-wrap">
+            <table class="ve-table">
+              <thead>
+                <tr>
+                  <th>Đại lượng / Quá trình</th>
+                  <th>Công thức cốt lõi ($R = 8,31\text{ J/mol}\cdot\text{K}$)</th>
+                  <th>Ghi chú nhanh</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Phương trình trạng thái &amp; Vi mô</strong></td>
+                  <td>$pV = nRT = \frac{m}{\mu}RT$ ; $v_{rms} = \sqrt{\frac{3RT}{\mu}}$ ; $\bar{E}_{đ,\text{tt}} = \frac{3}{2}kT$</td>
+                  <td>Quãng đường tự do: $\bar{\lambda} = \dfrac{kT}{\sqrt{2}\pi d^2 p} \propto \dfrac{T}{p r^2}$</td>
+                </tr>
+                <tr>
+                  <td><strong>Bậc tự do $i$ &amp; Nhiệt dung mol</strong></td>
+                  <td>$C_V = \frac{i}{2}R$ ; $C_P = \frac{i+2}{2}R = C_V + R$ ; $\gamma = \frac{C_P}{C_V} = \frac{i+2}{i}$</td>
+                  <td>Đơn ng.tử ($\text{He, Ar}$): $i=3$ · Lưỡng ($\text{O}_2, \text{N}_2, \text{H}_2$): $i=5$ · Đa: $i=6$</td>
+                </tr>
+                <tr>
+                  <td><strong>Đẳng tích ($V = \text{const}$)</strong></td>
+                  <td>$A = 0$ ; $Q = \Delta U = n C_V \Delta T$</td>
+                  <td>Đường thẳng đứng trên $p-V$</td>
+                </tr>
+                <tr>
+                  <td><strong>Đẳng áp ($p = \text{const}$)</strong></td>
+                  <td>$A = p\Delta V = nR\Delta T$ ; $Q = n C_P \Delta T$ ; $\Delta U = n C_V \Delta T$</td>
+                  <td>Đường nằm ngang trên $p-V$</td>
+                </tr>
+                <tr>
+                  <td><strong>Đẳng nhiệt ($T = \text{const}$)</strong></td>
+                  <td>$\Delta U = 0$ ; $Q = A = nRT\ln\frac{V_2}{V_1} = nRT\ln\frac{p_1}{p_2}$</td>
+                  <td>Đường hyperbol $pV = \text{const}$</td>
+                </tr>
+                <tr>
+                  <td><strong>Đoạn nhiệt ($Q = 0$)</strong></td>
+                  <td>$pV^\gamma = \text{const}$ ; $TV^{\gamma-1} = \text{const}$ ; $A = -\Delta U = nC_V(T_1 - T_2)$</td>
+                  <td>Dốc hơn đường đẳng nhiệt</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="ref-card ref-item">
+          <h3><span>Chương 11 — Entropi, Máy nhiệt &amp; Giản đồ $T-S$</span> <a href="../lessons/0011-chuong-11-entropi-va-nguyen-ly-2.html">Xem bài giảng Ch.11 →</a></h3>
+          <ul>
+            <li><strong>Động cơ nhiệt:</strong> $\eta = \dfrac{A}{Q_1} = 1 - \dfrac{|Q_2|}{Q_1} \le \eta_{\text{Carnot}} = 1 - \dfrac{T_2}{T_1}$.</li>
+            <li><strong>Máy làm lạnh (Tủ lạnh):</strong> Hệ số làm lạnh $K = \dfrac{|Q_2|}{|A|} = \dfrac{|Q_2|}{|Q_1| - |Q_2|} \le K_{\text{Carnot}} = \dfrac{T_2}{T_1 - T_2}$ ($|Q_2|$ lấy từ ngăn đá, $|Q_1| = |Q_2| + |A|$ tỏa ra phòng).</li>
+            <li><strong>Biến thiên Entropy (quá trình thuận nghịch):</strong> $\Delta S = \int_{(1)}^{(2)} \dfrac{\delta Q}{T}$:
+              <ul>
+                <li>Chuyển pha ở $T = \text{const}$: $\Delta S = \dfrac{mL}{T}$ ; Đun chất rắn/lỏng $T_1 \to T_2$: $\Delta S = mc\ln\dfrac{T_2}{T_1}$.</li>
+                <li>Khí lý tưởng: $\Delta S = nC_V\ln\dfrac{T_2}{T_1} + nR\ln\dfrac{V_2}{V_1} = nC_V\ln\dfrac{P_2}{P_1} + nC_P\ln\dfrac{V_2}{V_1}$.</li>
+              </ul>
+            </li>
+            <li><strong>Giản đồ $T-S$ (`11.7`–`11.9`):</strong> $\delta Q = T\,dS \implies Q_{12} =$ Diện tích dưới đường biểu diễn trên $T-S$ ($S$ tăng $\implies Q &gt; 0$; $S$ giảm $\implies Q &lt; 0$; đoạn thẳng đứng đẳng entropy $\implies Q = 0$). Công cả chu trình $A_{\text{ct}} = Q_{\text{ct}} =$ Diện tích hình khép kín trên $T-S$.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="sec-glossary" class="ref-section">
+        <p class="sec-label">Từ Điển Ký Hiệu Chuẩn (`Glossary`)</p>
+        <h2>Bảng Giải Nghĩa Ký Hiệu Tránh Nhầm Lẫn Giữa Phần Cơ Và Phần Nhiệt</h2>
+        <div class="ve-table-wrap ref-item">
+          <table class="ve-table">
+            <thead>
+              <tr>
+                <th>Ký hiệu</th>
+                <th>Ý nghĩa trong Phần Cơ Học (Ch.1–7)</th>
+                <th>Ý nghĩa trong Phần Nhiệt Học (Ch.8–11)</th>
+                <th>Đơn vị SI</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="num">$\beta$</td>
+                <td>Gia tốc góc ($\beta = d\omega / dt$)</td>
+                <td>Hệ số nở khối ($\beta = \Delta V / (V\Delta T) \approx 3\alpha$)</td>
+                <td>$\text{rad/s}^2$ hoặc $\text{K}^{-1}$</td>
+              </tr>
+              <tr>
+                <td class="num">$\mu$</td>
+                <td>Hệ số ma sát trượt / nghỉ (không thứ nguyên)</td>
+                <td>Khối lượng mol phân tử (VD: $\mu_{\text{H}_2} = 2\cdot 10^{-3}\text{ kg/mol}$)</td>
+                <td>Không đơn vị hoặc $\text{kg/mol}$</td>
+              </tr>
+              <tr>
+                <td class="num">$P$ / $p$</td>
+                <td>Trọng lực $\vec{P}$, Động lượng $\vec{P}$, hoặc Công suất $P$</td>
+                <td>Áp suất chất khí $p$ (hoặc công suất động cơ $P$)</td>
+                <td>$\text{N}$, $\text{kg}\cdot\text{m/s}$, $\text{W}$, hoặc $\text{Pa}$</td>
+              </tr>
+              <tr>
+                <td class="num">$S$ / $s$</td>
+                <td>Quãng đường đi được $s$ (hoặc diện tích $S$)</td>
+                <td><strong>Entropy $S$</strong> (hoặc diện tích tiết diện dẫn nhiệt $S$)</td>
+                <td>$\text{m}$, $\text{m}^2$, hoặc $\text{J/K}$</td>
+              </tr>
+              <tr>
+                <td class="num">$\gamma$</td>
+                <td>Hệ số tương đối tính Lorentz $\gamma = (1 - v^2/c^2)^{-1/2}$</td>
+                <td>Hệ số đoạn nhiệt $\gamma = C_P / C_V = (i+2)/i$</td>
+                <td>Không thứ nguyên</td>
+              </tr>
+              <tr>
+                <td class="num">$\lambda$</td>
+                <td>Mật độ khối lượng dài ($dm / dx$)</td>
+                <td>Nhiệt nóng chảy riêng $\lambda$ (Ch.9) hoặc Quãng đường tự do TB $\bar{\lambda}$ (Ch.10)</td>
+                <td>$\text{kg/m}$, $\text{J/kg}$, hoặc $\text{m}$</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const input = document.getElementById('ref-search');
+      if (!input) return;
+      input.addEventListener('input', function () {
+        const q = input.value.trim().toLowerCase();
+        document.querySelectorAll('.ref-item').forEach((item) => {
+          if (!q) {
+            item.style.display = '';
+            return;
+          }
+          const match = item.textContent.toLowerCase().includes(q);
+          item.style.display = match ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
