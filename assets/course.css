@@ -48,22 +48,75 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
-.brand-eyebrow {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 600;
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.brand-lockup .hamic-emblem {
+  width: 38px;
+  height: 38px;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
 }
 
 .brand-title {
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: 1.06rem;
   font-weight: 700;
   color: var(--text);
   text-decoration: none;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+}
+
+.brand-sub {
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--text-dim);
   line-height: 1.25;
+}
+
+.mobile-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  color: var(--text);
+  min-width: 0;
+}
+
+.mobile-brand .hamic-emblem {
+  width: 30px;
+  height: 30px;
+}
+
+.mobile-brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.mobile-brand-title {
+  font-family: var(--font-serif);
+  font-size: 0.94rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.mobile-brand-sub {
+  font-size: 0.68rem;
+  color: var(--text-dim);
+  line-height: 1.2;
 }
 
 .sidebar-controls {
@@ -1199,6 +1252,76 @@ table.ve-table tr:last-child td {
   font-weight: 600;
 }
 
+/* Standalone Page Site Footer */
+.site-footer--page {
+  margin-top: var(--s-6);
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-2);
+}
+
+.site-footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2) var(--s-4);
+}
+
+.site-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.site-footer-links a {
+  color: var(--text-dim);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.site-footer-links a:hover {
+  color: var(--accent);
+}
+
+.site-disclaimer-toggle {
+  position: relative;
+}
+
+.site-disclaimer-body {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 10px);
+  width: min(460px, calc(100vw - 32px));
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-bright);
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: var(--shadow-lift);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  z-index: 40;
+}
+
+@media (max-width: 640px) {
+  .site-disclaimer-body {
+    position: static;
+    width: auto;
+    margin-top: var(--s-2);
+    box-shadow: none;
+    background: var(--surface);
+  }
+}
+
 /* ==========================================================================
    Dual-Mode Embedded Video Theater & Problem Timestamp Walkthroughs
    ========================================================================== */
@@ -1549,7 +1672,7 @@ table.ve-table tr:last-child td {
 }
 
 @media print {
-  .course-sidebar, .mobile-topbar, .sim-controls, .problem-filter-bar, .btn-utility, .chapter-pager, .video-theater, .video-panel, .video-btn, .btn-yt-inline {
+  .course-sidebar, .mobile-topbar, .sim-controls, .problem-filter-bar, .btn-utility, .chapter-pager, .site-footer--page, .video-theater, .video-panel, .video-btn, .btn-yt-inline {
     display: none !important;
   }
   .course-shell {
@@ -1612,7 +1735,7 @@ table.ve-table tr:last-child td {
 svg { --diagram-red:#c84b31; --accent:var(--diagram-red); --accent-dim:#faeae6; }
 [data-theme="dark"] svg { --diagram-red:#ff917b; --accent-dim:#482d35; }
 .reading-frame body:not(.reader-ready) { visibility:hidden; }
-.embedded .course-sidebar, .embedded .mobile-topbar, .embedded #chapter-pager { display:none; }
+.embedded .course-sidebar, .embedded .mobile-topbar, .embedded #chapter-pager, .embedded .site-footer--page { display:none; }
 .embedded .course-shell { display:block; min-height:0; }
 .embedded .course-main { padding:clamp(12px,3vw,24px); }
 .embedded.studying .course-main { padding:0; }

@@ -484,8 +484,15 @@
     if (sidebarTarget) {
       let navHtml = `
         <div class="brand-block">
-          <span class="brand-eyebrow">HUS · Cơ và Nhiệt</span>
-          <a class="brand-title" href="${prefix}index.html">Vật lý đại cương I</a>
+          <a class="brand-lockup" href="${prefix}index.html" aria-label="Trang chủ Vật lý đại cương I — CLB Toán Tin HAMIC">
+            <span class="hamic-emblem">
+              <img src="${prefix}assets/LogoHAMIC.png" alt="Logo CLB Toán Tin HAMIC" width="38" height="38">
+            </span>
+            <span class="brand-copy">
+              <span class="brand-title">Vật lý đại cương I</span>
+              <span class="brand-sub">CLB Toán Tin HAMIC · PHY1100 &amp; PHY1159</span>
+            </span>
+          </a>
         </div>
         <div class="sidebar-controls">
           <button type="button" class="btn-utility" data-action="toggle-theme">Giao diện: Tối</button>
@@ -550,7 +557,15 @@
     const mobileBar = document.getElementById('mobile-topbar');
     if (mobileBar && sidebarTarget) {
       mobileBar.innerHTML = `
-        <a href="${prefix}index.html" style="font-family:var(--font-serif);font-weight:700;color:var(--text);text-decoration:none;">Vật lý đại cương I</a>
+        <a class="mobile-brand" href="${prefix}index.html">
+          <span class="hamic-emblem">
+            <img src="${prefix}assets/LogoHAMIC.png" alt="Logo CLB Toán Tin HAMIC" width="30" height="30">
+          </span>
+          <span class="mobile-brand-copy">
+            <span class="mobile-brand-title">Vật lý đại cương I</span>
+            <span class="mobile-brand-sub">CLB Toán Tin HAMIC</span>
+          </span>
+        </a>
         <div style="display:flex;gap:0.5rem;">
           <button type="button" class="btn-utility" data-action="toggle-theme">Giao diện</button>
           <button type="button" class="btn-utility" id="btn-open-menu">Chương</button>
@@ -604,6 +619,43 @@
         }
         pagerTarget.innerHTML = pHtml;
       }
+    }
+
+    // Unified HAMIC Site Footer with Collapsible Disclaimer on standalone pages
+    const courseMain = document.querySelector('.course-main');
+    if (courseMain && !courseMain.querySelector('.site-footer--page')) {
+      const footer = document.createElement('footer');
+      footer.className = 'site-footer site-footer--page';
+      footer.innerHTML = `
+        <div class="site-footer-top">
+          <div class="site-footer-brand">
+            <span class="hamic-emblem">
+              <img src="${prefix}assets/LogoHAMIC.png" alt="Logo CLB Toán Tin HAMIC" width="24" height="24">
+            </span>
+            <div class="site-footer-org">
+              <span class="site-footer-name">CLB Toán Tin HAMIC</span>
+              <span class="site-footer-sub">PHY1100 (Cơ – Nhiệt) · PHY1159 (VLĐC 1) · HUS</span>
+            </div>
+          </div>
+          <div class="site-footer-actions">
+            <nav class="site-footer-links" aria-label="Liên kết nhanh">
+              <a href="${prefix}index.html">Trang chủ</a>
+              <a href="${prefix}reference/bang-cong-thuc-toan-khoa.html">Bảng công thức</a>
+              <a href="${prefix}reference/video-bai-giang-va-chua-bai-tap.html">Video</a>
+            </nav>
+            <details class="site-disclaimer-toggle">
+              <summary class="site-disclaimer-trigger">
+                <svg class="site-disclaimer-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+                <span>Miễn trừ trách nhiệm</span>
+              </summary>
+              <div class="site-disclaimer-body" role="note" aria-label="Lưu ý mã môn và miễn trừ trách nhiệm">
+                <p class="site-disclaimer-text"><span class="site-disclaimer-label">Lưu ý &amp; Miễn trừ trách nhiệm:</span> Trang web được CLB Toán Tin HAMIC thiết kế hỗ trợ sinh viên tự học và ôn tập cho mã môn <span class="site-disclaimer-code">PHY1100</span> (Cơ – Nhiệt) và <span class="site-disclaimer-code">PHY1159</span> (Vật lý đại cương 1). Nội dung tổng hợp mang tính tham khảo học thuật, không phải tài liệu chính thức của Khoa Vật lý hay Trường ĐHKHTN – ĐHQGHN (HUS), và có thể tồn tại sai sót nhỏ trong quá trình biên soạn. Sinh viên vui lòng đối chiếu với bài giảng trên lớp, giáo trình và thông báo chính thức của giảng viên phụ trách học phần.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      `;
+      courseMain.appendChild(footer);
     }
 
   }

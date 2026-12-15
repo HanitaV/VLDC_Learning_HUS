@@ -5,25 +5,40 @@
   <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/theme.css">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vật lý đại cương I · HUS</title>
+<title>Vật lý đại cương I · CLB Toán Tin HAMIC · HUS</title>
+<link rel="icon" type="image/png" href="assets/LogoHAMIC.png">
 <link rel="stylesheet" href="assets/home.css">
 <script defer src="assets/catalog.js"></script>
   <script defer src="assets/lectures.js"></script>
 <script defer src="assets/home.js"></script>
 </head>
 <body>
-<header><div class="wrap">
-<strong><svg width="36" height="36" viewBox="-20 -20 40 40" aria-hidden="true"><circle r="4" fill="currentColor"/><g stroke="currentColor" fill="none" stroke-width="1.8"><ellipse rx="18" ry="7"/><ellipse rx="18" ry="7" transform="rotate(60)"/><ellipse rx="18" ry="7" transform="rotate(-60)"/></g></svg>Vật lý đại cương I</strong>
-<nav>
-<a href="reference/bang-cong-thuc-toan-khoa.html">Bảng công thức</a>
-<a href="reference/video-bai-giang-va-chua-bai-tap.html">Video bài giảng</a>
-<details><summary>Tài liệu</summary><div>
-<a class="compact" href="reference/bang-cong-thuc-toan-khoa.html">Bảng công thức</a>
-<a class="compact" href="reference/video-bai-giang-va-chua-bai-tap.html">Video bài giảng</a>
-<a href="reference/giai-cau-hoi-ly-thuyet.html">Câu hỏi lý thuyết</a>
-<a href="reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo ghi nhớ</a>
-<a href="reference/tai-lieu-va-blogs-chon-loc.html">Tài liệu chọn lọc</a>
-</div></details><button data-action="toggle-theme">☾ Tối</button></nav></div></header>
+<header class="site-header"><div class="wrap">
+  <a class="site-brand" href="index.html" aria-label="Trang chủ Vật lý đại cương I — CLB Toán Tin HAMIC">
+    <span class="hamic-emblem">
+      <img src="assets/LogoHAMIC.png" alt="Logo CLB Toán Tin HAMIC" width="40" height="40">
+    </span>
+    <span class="site-brand-text">
+      <span class="site-brand-title">Vật lý đại cương I</span>
+      <span class="site-brand-sub">CLB Toán Tin HAMIC<span class="sub-extra"> · PHY1100 (Cơ – Nhiệt) &amp; PHY1159</span></span>
+    </span>
+  </a>
+  <nav class="site-nav" aria-label="Tài liệu học tập">
+    <a href="reference/bang-cong-thuc-toan-khoa.html">Bảng công thức</a>
+    <a href="reference/video-bai-giang-va-chua-bai-tap.html">Video bài giảng</a>
+    <details>
+      <summary>Tài liệu<svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="nav-dropdown">
+        <a class="compact" href="reference/bang-cong-thuc-toan-khoa.html">Bảng công thức</a>
+        <a class="compact" href="reference/video-bai-giang-va-chua-bai-tap.html">Video bài giảng</a>
+        <a href="reference/giai-cau-hoi-ly-thuyet.html">Câu hỏi lý thuyết</a>
+        <a href="reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo ghi nhớ</a>
+        <a href="reference/tai-lieu-va-blogs-chon-loc.html">Tài liệu chọn lọc</a>
+      </div>
+    </details>
+    <button type="button" class="theme-toggle" data-action="toggle-theme">☾ Tối</button>
+  </nav>
+</div></header>
 <main class="wrap">
   <aside aria-label="Chương">
     <h2>Chương</h2>
@@ -42,4 +57,26 @@
     <button id="full">Đọc toàn chương</button>
   </section>
 </main>
+<footer class="site-footer site-footer--app">
+  <div class="wrap">
+    <div class="site-footer-brand">
+      <span class="hamic-emblem">
+        <img src="assets/LogoHAMIC.png" alt="Logo CLB Toán Tin HAMIC" width="24" height="24">
+      </span>
+      <div class="site-footer-org">
+        <span class="site-footer-name">CLB Toán Tin HAMIC</span>
+        <span class="site-footer-sub">PHY1100 (Cơ – Nhiệt) · PHY1159 (VLĐC 1) · HUS</span>
+      </div>
+    </div>
+    <details class="disclaimer-popover" id="disclaimer-popover">
+      <summary class="site-disclaimer-trigger">
+        <svg class="site-disclaimer-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+        <span>Lưu ý &amp; Miễn trừ trách nhiệm</span>
+      </summary>
+      <div class="disclaimer-card" role="note" aria-label="Lưu ý mã môn và miễn trừ trách nhiệm">
+        <p class="site-disclaimer-text"><span class="site-disclaimer-label">Lưu ý &amp; Miễn trừ trách nhiệm:</span> Học liệu được thiết kế cho mã môn <span class="site-disclaimer-code">PHY1100</span> (Cơ – Nhiệt) và <span class="site-disclaimer-code">PHY1159</span> (Vật lý đại cương 1), do <strong>CLB Toán Tin HAMIC</strong> tổng hợp phục vụ tự học và tham khảo học thuật — không phải tài liệu chính thức của Khoa Vật lý hay Trường ĐHKHTN – ĐHQGHN (HUS) và có thể tồn tại sai sót nhỏ. Vui lòng đối chiếu với bài giảng, giáo trình và thông báo chính thức của giảng viên.</p>
+      </div>
+    </details>
+  </div>
+</footer>
 </body></html>

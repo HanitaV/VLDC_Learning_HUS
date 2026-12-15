@@ -181,6 +181,10 @@ for (const link of document.querySelectorAll('nav a')) {
     display(link.getAttribute('href') + '?reader=1', link.textContent);
   };
 }
+document.addEventListener('click', event => {
+  const pop = el('#disclaimer-popover');
+  if (pop?.open && !pop.contains(event.target)) pop.open = false;
+});
 reset(index, kind);
 if (kind === 'lt' && lectures[index].some((_,n) => initialId === 'lecture-' + (n+1))) choose(initialId);
 else if (initialId === 'full' || groups.flat().some(row => row[0] === initialId)) choose(initialId);

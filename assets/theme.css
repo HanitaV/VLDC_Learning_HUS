@@ -76,3 +76,143 @@
   --shadow-lift: 0 8px 26px rgba(0, 0, 0, 0.35);
 }
 
+/* ==========================================================================
+   Shared HAMIC Brand Emblem & Site Footer (All Pages)
+   ========================================================================== */
+
+.hamic-emblem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid var(--border-bright);
+  padding: 2px;
+  box-shadow: 0 1px 3px rgba(24, 38, 66, 0.08);
+  overflow: hidden;
+}
+
+.hamic-emblem img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+[data-theme="dark"] .hamic-emblem {
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.site-footer {
+  background: var(--surface-elevated);
+  border-top: 1px solid var(--border);
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.site-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.site-footer-brand .hamic-emblem {
+  width: 24px;
+  height: 24px;
+  padding: 1.5px;
+}
+
+.site-footer-org {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  min-width: 0;
+}
+
+.site-footer-name {
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.site-footer-sub {
+  color: var(--text-muted);
+  font-size: 0.74rem;
+  line-height: 1.3;
+}
+
+.site-disclaimer-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-bright);
+  background: var(--surface);
+  color: var(--text-dim);
+  font-size: 0.74rem;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s var(--ease), color 0.15s var(--ease), background 0.15s var(--ease);
+}
+
+.site-disclaimer-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.site-disclaimer-trigger:hover,
+details[open] > .site-disclaimer-trigger {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+
+.site-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  line-height: 1.52;
+}
+
+.site-disclaimer-icon {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  color: var(--accent);
+}
+
+.site-disclaimer-text {
+  margin: 0;
+  max-width: none;
+}
+
+.site-disclaimer-label {
+  color: var(--text);
+  font-weight: 650;
+}
+
+.site-disclaimer-code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 650;
+  color: var(--accent);
+  background: var(--accent-dim);
+  padding: 0.05rem 0.35rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+
