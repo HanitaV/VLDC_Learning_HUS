@@ -75,8 +75,60 @@
       </summary>
       <div class="disclaimer-card" role="note" aria-label="Lưu ý mã môn và miễn trừ trách nhiệm">
         <p class="site-disclaimer-text"><span class="site-disclaimer-label">Lưu ý &amp; Miễn trừ trách nhiệm:</span> Học liệu được thiết kế cho mã môn <span class="site-disclaimer-code">PHY1100</span> (Cơ – Nhiệt) và <span class="site-disclaimer-code">PHY1159</span> (Vật lý đại cương 1), do <strong>CLB Toán Tin HAMIC</strong> tổng hợp phục vụ tự học và tham khảo học thuật — không phải tài liệu chính thức của Khoa Vật lý hay Trường ĐHKHTN – ĐHQGHN (HUS) và có thể tồn tại sai sót nhỏ. Vui lòng đối chiếu với bài giảng, giáo trình và thông báo chính thức của giảng viên.</p>
+        <div class="disclaimer-sources">
+          <button type="button" class="disclaimer-reopen" id="open-welcome-notice">Xem nguồn PDF &amp; lưu ý đề cương</button>
+        </div>
       </div>
     </details>
   </div>
 </footer>
+<dialog class="welcome-dialog" id="welcome-notice" aria-labelledby="welcome-notice-title">
+  <div class="welcome-head">
+    <div class="welcome-brand">
+      <span class="hamic-emblem">
+        <img src="assets/LogoHAMIC.png" alt="Logo CLB Toán Tin HAMIC" width="32" height="32">
+      </span>
+      <div>
+        <h2 id="welcome-notice-title">Lưu ý trước khi ôn tập</h2>
+        <p class="welcome-sub">CLB Toán Tin HAMIC · PHY1100 (Cơ – Nhiệt) &amp; PHY1159</p>
+      </div>
+    </div>
+    <button type="button" class="welcome-close" data-close-notice aria-label="Đóng thông báo">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+    </button>
+  </div>
+  <div class="welcome-body">
+    <p class="welcome-intro">Nội dung chữa bài tập và tổng hợp lý thuyết trên trang web được biên soạn dựa theo hai tài liệu PDF sau:</p>
+    <div class="welcome-docs">
+      <a class="welcome-doc" href="docs/problems/Bai%20tap%20Co%20-%20Nhiet%20(Bat%20buoc).pdf" target="_blank" rel="noopener">
+        <span class="welcome-doc-icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h5.5L15.5 6.5V17a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1z"/><path d="M11.5 2.5V6.5h4"/><path d="M8 10.5h4.5M8 13.5h4.5"/></svg>
+        </span>
+        <span class="welcome-doc-info">
+          <span class="welcome-doc-role">Chữa bài tập</span>
+          <span class="welcome-doc-name">Bai tap Co - Nhiet (Bat buoc).pdf</span>
+        </span>
+        <span class="welcome-doc-ext">Mở PDF ↗</span>
+      </a>
+      <a class="welcome-doc" href="docs/problems/De%20cuong%20Co-Nhiet.pdf" target="_blank" rel="noopener">
+        <span class="welcome-doc-icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h5.5L15.5 6.5V17a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1z"/><path d="M11.5 2.5V6.5h4"/><path d="M8 10.5h4.5M8 13.5h3"/></svg>
+        </span>
+        <span class="welcome-doc-info">
+          <span class="welcome-doc-role">Lý thuyết</span>
+          <span class="welcome-doc-name">De cuong Co-Nhiet.pdf</span>
+        </span>
+        <span class="welcome-doc-ext">Mở PDF ↗</span>
+      </a>
+    </div>
+    <div class="welcome-warn" role="note">
+      <svg class="welcome-warn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.2 14.2 13.2H1.8L8 2.2z"/><path d="M8 6.4v3.4"/><circle cx="8" cy="11.6" r="0.6" fill="currentColor" stroke="none"/></svg>
+      <p><strong>Lưu ý về đề cương:</strong> Đề cương chỉ dừng ở mức <strong>tham khảo</strong>, đề thi thực tế <strong>không hoàn toàn ra trong đề cương</strong> và có thể chỉ <strong>giống dạng bài</strong>. Hãy tập trung nắm vững bản chất và phương pháp giải.</p>
+    </div>
+  </div>
+  <div class="welcome-foot">
+    <span class="welcome-once">Thông báo này chỉ hiển thị một lần.</span>
+    <button type="button" class="welcome-confirm" data-close-notice>Đã hiểu, bắt đầu học</button>
+  </div>
+</dialog>
 </body></html>

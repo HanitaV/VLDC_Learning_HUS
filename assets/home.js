@@ -185,6 +185,28 @@ document.addEventListener('click', event => {
   const pop = el('#disclaimer-popover');
   if (pop?.open && !pop.contains(event.target)) pop.open = false;
 });
+(() => {
+  const NOTICE_KEY = 'vldc_hus_notice_v1';
+  const dialog = el('#welcome-notice');
+  if (!dialog) return;
+  const dismiss = () => {
+    try { localStorage.setItem(NOTICE_KEY, '1'); } catch {}
+    if (dialog.open) dialog.close();
+  };
+  dialog.querySelectorAll('[data-close-notice]').forEach(btn => btn.addEventListener('click', dismiss));
+  dialog.addEventListener('cancel', dismiss);
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dismiss();
+  });
+  el('#open-welcome-notice')?.addEventListener('click', () => {
+    const pop = el('#disclaimer-popover');
+    if (pop) pop.open = false;
+    dialog.showModal();
+  });
+  let seen = false;
+  try { seen = localStorage.getItem(NOTICE_KEY) === '1'; } catch {}
+  if (!seen) dialog.showModal();
+})();
 reset(index, kind);
 if (kind === 'lt' && lectures[index].some((_,n) => initialId === 'lecture-' + (n+1))) choose(initialId);
 else if (initialId === 'full' || groups.flat().some(row => row[0] === initialId)) choose(initialId);
