@@ -40,7 +40,7 @@
     },
     v02: {
       id: 'v02', num: '02', date: '11/10/2021', durationMin: 126, kind: 'problems',
-      teacher: 'ThS. Phạm Thế An', ytId: 'M3gcicLcWGM',
+      teacher: 'TS. Phạm Thế An', ytId: 'M3gcicLcWGM',
       file: `Vật lý đại cương I (Cơ - Nhiệt) - 11${SL}10${SL}2021 [M3gcicLcWGM].mkv`,
       title: 'Buổi 02 (11/10/2021) — Chữa Bài tập Chương 2 & Đầu Chương 3',
       chapters: ['ch02', 'ch03'],
@@ -84,7 +84,7 @@
     },
     v05: {
       id: 'v05', num: '05', date: '01/11/2021', durationMin: 125, kind: 'problems',
-      teacher: 'ThS. Phạm Thế An', ytId: '4prinpmafNs',
+      teacher: 'TS. Phạm Thế An', ytId: '4prinpmafNs',
       file: `Vật lý đại cương I (Cơ - Nhiệt) - 1${SL}11${SL}2021 [4prinpmafNs].mkv`,
       title: 'Buổi 05 (01/11/2021) — Chữa Bài tập Cuối Chương 3 & Đầu Chương 4',
       chapters: ['ch03', 'ch04'],
@@ -99,7 +99,7 @@
     },
     v06: {
       id: 'v06', num: '06', date: '08/11/2021', durationMin: 100, kind: 'problems',
-      teacher: 'ThS. Phạm Thế An', ytId: 'rtz2H2m5uFo',
+      teacher: 'TS. Phạm Thế An', ytId: 'rtz2H2m5uFo',
       file: `Vật lý đại cương - 8${SL}11${SL}2021 [rtz2H2m5uFo].mkv`,
       title: 'Buổi 06 (08/11/2021) — Chữa Trọn bộ Bài tập Chương 4 (Công & Năng lượng)',
       chapters: ['ch04'],
@@ -129,7 +129,7 @@
     },
     v08: {
       id: 'v08', num: '08', date: '22/11/2021', durationMin: 166, kind: 'problems',
-      teacher: 'ThS. Phạm Thế An', ytId: 'k1fpcEcgu_o',
+      teacher: 'TS. Phạm Thế An', ytId: 'k1fpcEcgu_o',
       file: `Vật lý đại cương - 22${SL}11${SL}2021 [k1fpcEcgu_o].mkv`,
       title: 'Buổi 08 (22/11/2021) — Chữa Trọn bộ Bài tập Chương 5 (Chuyển động của Vật rắn)',
       chapters: ['ch05'],
@@ -147,7 +147,7 @@
     },
     v09: {
       id: 'v09', num: '09', date: '29/11/2021', durationMin: 158, kind: 'problems',
-      teacher: 'ThS. Phạm Thế An', ytId: 'Furxdw0r_L4',
+      teacher: 'TS. Phạm Thế An', ytId: 'Furxdw0r_L4',
       file: `Vật lý đại cương - 29${SL}11${SL}2021 [Furxdw0r_L4].mkv`,
       title: 'Buổi 09 (29/11/2021) — Đề Kiểm tra Giữa kỳ + Lý thuyết & Bài tập Chương 6 (Hấp dẫn)',
       chapters: ['ch06'],
@@ -195,7 +195,7 @@
     },
     v12: {
       id: 'v12', num: '12', date: '27/12/2021', durationMin: 130, kind: 'problems',
-      teacher: 'ThS. Phạm Thế An', ytId: '_QQGWvUBhrU',
+      teacher: 'TS. Phạm Thế An', ytId: '_QQGWvUBhrU',
       file: `Vật lý đại cương - 27${SL}12${SL}2021 [_QQGWvUBhrU].mkv`,
       title: 'Buổi 12 (27/12/2021) — Chữa Trọn bộ Bài tập Nhiệt học (Chương 9, 10 & 11)',
       chapters: ['ch09', 'ch10', 'ch11'],
@@ -256,7 +256,7 @@
     '11-4': { vid: 'v12', sec: 6620 }
   };
 
-  const STORAGE_THEME = 'vldc_hus_theme';
+
   const STORAGE_DONE = 'vldc_hus_done_chapters';
   const STORAGE_VID_MODE = 'vldc_hus_video_mode';
 
@@ -467,24 +467,6 @@
     } catch (_) {}
   }
 
-  function applyTheme(theme) {
-    document.documentElement.setAttribute('data-theme', theme);
-    try {
-      localStorage.setItem(STORAGE_THEME, theme);
-    } catch (_) {}
-    document.querySelectorAll('[data-action="toggle-theme"]').forEach((btn) => {
-      btn.textContent = theme === 'dark' ? 'Giao diện: Sáng' : 'Giao diện: Tối';
-    });
-  }
-
-  function initTheme() {
-    let saved = 'light';
-    try {
-      saved = localStorage.getItem(STORAGE_THEME) || 'light';
-    } catch (_) {}
-    applyTheme(saved);
-  }
-
   function getRelativePrefix() {
     const path = window.location.pathname.replace(/\\/g, '/');
     if (path.includes('/lessons/') || path.includes('/reference/')) {
@@ -502,23 +484,21 @@
     if (sidebarTarget) {
       let navHtml = `
         <div class="brand-block">
-          <span class="brand-eyebrow">HUS · Vật Lý Đại Cương I</span>
-          <a class="brand-title" href="${prefix}index.html">Cơ – Nhiệt Từ Gốc</a>
+          <span class="brand-eyebrow">HUS · Cơ và Nhiệt</span>
+          <a class="brand-title" href="${prefix}index.html">Vật lý đại cương I</a>
         </div>
         <div class="sidebar-controls">
           <button type="button" class="btn-utility" data-action="toggle-theme">Giao diện: Tối</button>
-          <a class="btn-utility" style="text-align:center;text-decoration:none;" href="${prefix}reference/bang-cong-thuc-toan-khoa.html">Sổ tay CT</a>
+          <a class="btn-utility" href="${prefix}index.html">Trang chủ</a>
         </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">
-          <a class="btn-utility" style="text-align:center;text-decoration:none;border-color:var(--accent);background:var(--accent-dim);font-weight:600;" href="${prefix}reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo &amp; Lý thuyết</a>
-          <a class="btn-utility" style="text-align:center;text-decoration:none;border-color:var(--blueprint);background:var(--blueprint-dim);font-weight:600;" href="${prefix}reference/tai-lieu-va-blogs-chon-loc.html">Blogs &amp; Sách</a>
-        </div>
-        <div>
-          <a class="btn-utility" style="display:block;width:100%;text-align:center;text-decoration:none;border-color:var(--ok);background:var(--ok-dim);font-weight:700;" href="${prefix}reference/video-bai-giang-va-chua-bai-tap.html">▶ 12 Video Bài Giảng &amp; Chữa BT</a>
-        </div>
-        <div>
-          <a class="btn-utility" style="display:block;width:100%;text-align:center;text-decoration:none;border-color:var(--accent);background:var(--accent-dim);font-weight:700;" href="${prefix}reference/giai-cau-hoi-ly-thuyet.html">Giải 34 Câu Hỏi Lý Thuyết (51 mục)</a>
-        </div>
+        <details class="resources">
+          <summary>Tài liệu học tập</summary>
+          <a href="${prefix}reference/bang-cong-thuc-toan-khoa.html">Bảng công thức</a>
+          <a href="${prefix}reference/video-bai-giang-va-chua-bai-tap.html">Video bài giảng</a>
+          <a href="${prefix}reference/giai-cau-hoi-ly-thuyet.html">Câu hỏi lý thuyết</a>
+          <a href="${prefix}reference/meo-ghi-nho-ly-thuyet-va-bai-tap.html">Mẹo ghi nhớ</a>
+          <a href="${prefix}reference/tai-lieu-va-blogs-chon-loc.html">Tài liệu chọn lọc</a>
+        </details>
       `;
 
       let lastPart = '';
@@ -570,10 +550,10 @@
     const mobileBar = document.getElementById('mobile-topbar');
     if (mobileBar && sidebarTarget) {
       mobileBar.innerHTML = `
-        <a href="${prefix}index.html" style="font-family:var(--font-serif);font-weight:700;color:var(--text);text-decoration:none;">Cơ – Nhiệt HUS</a>
+        <a href="${prefix}index.html" style="font-family:var(--font-serif);font-weight:700;color:var(--text);text-decoration:none;">Vật lý đại cương I</a>
         <div style="display:flex;gap:0.5rem;">
           <button type="button" class="btn-utility" data-action="toggle-theme">Giao diện</button>
-          <button type="button" class="btn-utility" id="btn-open-menu">Danh mục 11 chương</button>
+          <button type="button" class="btn-utility" id="btn-open-menu">Chương</button>
         </div>
       `;
       const menuBtn = document.getElementById('btn-open-menu');
@@ -626,14 +606,6 @@
       }
     }
 
-    // Bind theme buttons
-    document.querySelectorAll('[data-action="toggle-theme"]').forEach((btn) => {
-      btn.addEventListener('click', function () {
-        const cur = document.documentElement.getAttribute('data-theme') || 'light';
-        applyTheme(cur === 'dark' ? 'light' : 'dark');
-      });
-    });
-    initTheme();
   }
 
   function initLinkedRefs() {
@@ -653,6 +625,215 @@
     });
   }
 
+  function focusCard(card) {
+    const main = document.querySelector('.course-main');
+    const type = card.id.split('-')[0];
+    const actions = card.querySelector('.problem-actions');
+    if (actions && !actions.dataset.compact) {
+      actions.dataset.compact = 'true';
+      for (const button of actions.querySelectorAll('[data-toggle-target]')) {
+        button.title = button.textContent;
+        button.textContent = button.matches('.video-btn') ? 'Video' :
+          button.matches('.draw-btn') ? 'Cách vẽ' :
+          button.matches('.primary') ? 'Lời giải' : type === 'lt' ? 'Dàn ý' : 'Gợi ý';
+      }
+      const youtube = actions.querySelector('.btn-yt-inline');
+      const video = card.querySelector('.video-panel');
+      if (youtube && video) video.append(youtube);
+    }
+    document.body.classList.add('studying');
+    for (let node = card; node !== main; node = node.parentElement) {
+      node.classList.add('study-path');
+    }
+  }
+
+  function notebook(pages) {
+    const details = document.createElement('details');
+    details.className = 'notebook';
+    details.innerHTML = '<summary>Vở ghi · ' + Object.keys(pages).length + ' trang</summary>' +
+      '<select aria-label="Trang vở"></select><button type="button" aria-pressed="false">Phóng to</button>' +
+      '<div tabindex="0"><img decoding="async" alt=""></div>';
+    const select = details.querySelector('select');
+    const image = details.querySelector('img');
+    const zoom = details.querySelector('button');
+    const viewport = image.parentElement;
+    for (const [page, labels] of Object.entries(pages)) {
+      select.add(new Option('Trang ' + page + ' · ' + labels.join(', '), page));
+    }
+    function show() {
+      image.alt = select.selectedOptions[0].text;
+      image.src = '../assets/notebook/' + select.value + '.jpg';
+      viewport.scrollTo(0, 0);
+    }
+    details.ontoggle = () => { if (details.open && !image.hasAttribute('src')) show(); };
+    select.onchange = show;
+    zoom.onclick = () => {
+      const enlarged = image.classList.toggle('zoom');
+      zoom.setAttribute('aria-pressed', enlarged);
+      zoom.textContent = enlarged ? 'Thu nhỏ' : 'Phóng to';
+    };
+    return details;
+  }
+
+  function showLecture(units, n) {
+    const unit = units[n];
+    const main = document.querySelector('.course-main');
+    const intro = document.createElement('div');
+    intro.className = 'lecture-intro';
+    const numbers = Object.keys(unit.topics).join(', ');
+    intro.innerHTML = `<small>Bài giảng · ${n + 1} / ${units.length}</small>
+      <h1>${unit.title}</h1><p>${unit.lead}</p>
+      <details><summary>Đề cương · ${numbers}</summary></details>`;
+    const syllabus = intro.querySelector('details');
+    for (const [number, text] of Object.entries(unit.topics)) {
+      const p = document.createElement('p');
+      p.textContent = number + '. ' + text;
+      syllabus.append(p);
+    }
+    if (Object.keys(unit.pages).length) intro.append(notebook(unit.pages));
+    let diagram = 0;
+    for (const id of unit.sections) {
+      const section = document.getElementById(id);
+      section.classList.add('lecture-part');
+      for (const target of section.querySelectorAll('.diagram-frame, .sim-box')) {
+        const jump = document.createElement('button');
+        jump.className = 'lecture-jump';
+        const stage = target.querySelector('.sim-canvas-wrap');
+        jump.textContent = stage ? 'Mô phỏng ↓' : 'Sơ đồ ' + (++diagram) + ' ↓';
+        if (stage && !target.querySelector('.sim-zoom')) {
+          const zoom = document.createElement('button');
+          zoom.className = 'btn-sim secondary sim-zoom';
+          zoom.textContent = 'Phóng to hình';
+          zoom.setAttribute('aria-pressed', 'false');
+          zoom.onclick = () => {
+            const large = stage.classList.toggle('enlarged');
+            zoom.textContent = large ? 'Thu nhỏ hình' : 'Phóng to hình';
+            zoom.setAttribute('aria-pressed', large);
+          };
+          target.querySelector('.sim-header').append(zoom);
+        }
+        jump.onclick = () => target.scrollIntoView({block:'start',behavior:'instant'});
+        intro.append(jump);
+      }
+    }
+    for (const id of unit.answers) {
+      const text = document.createElement('div');
+      text.className = 'lecture-text';
+      const panel = document.getElementById(id);
+      for (const part of panel.querySelectorAll(':scope > .exam-note, :scope > .exam-more')) {
+        const copy = part.cloneNode(true);
+        if (copy.matches('details')) copy.open = false;
+        text.append(copy);
+      }
+      intro.append(text);
+    }
+    main.prepend(intro);
+    if (units[n + 1]) {
+      const next = document.createElement('button');
+      next.className = 'lecture-next';
+      next.textContent = 'Tiếp theo · ' + units[n + 1].title + ' →';
+      next.onclick = () => parent.postMessage('next-unit', '*');
+      main.append(next);
+    }
+    document.body.classList.add('lecturing');
+  }
+
+  function initReader() {
+    document.body.classList.add('embedded');
+    const units = typeof lectures === 'undefined' ? [] : lectures[Number(document.body.dataset.chapter.slice(2)) - 1];
+    let current;
+    window.addEventListener('message', event => {
+      if (event.source !== parent || event.data?.type !== 'study') return;
+      const { id, theme } = event.data;
+      document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+      if (current === id) return;
+      const card = document.getElementById(id);
+      const unit = units.findIndex((_, n) => id === 'lecture-' + (n + 1));
+      if (unit < 0 && id && id !== 'full' && !card?.matches('article.problem-card')) return;
+      if (current === 'full') {
+        document.querySelectorAll('video').forEach(video => video.pause());
+        document.querySelectorAll('iframe[src*="youtube"]').forEach(player => {
+          player.src = player.src.replace('autoplay=1','autoplay=0');
+        });
+      }
+      document.querySelectorAll('.problem-card .problem-actions [aria-expanded="true"]').forEach(b => b.click());
+      document.querySelectorAll('.study-path').forEach(el => el.classList.remove('study-path'));
+      document.body.classList.remove('studying', 'lecturing');
+      document.querySelectorAll('.lecture-intro, .lecture-next').forEach(el => el.remove());
+      document.querySelectorAll('.lecture-part').forEach(el => el.classList.remove('lecture-part'));
+      if (!id) {
+        document.body.classList.remove('reader-ready');
+        current = '';
+        return;
+      }
+      if (unit >= 0) {
+        showLecture(units, unit);
+      } else if (id !== 'full') {
+        card.style.display = '';
+        focusCard(card);
+      }
+      current = id;
+      renderMath();
+      window.scrollTo({top:0,behavior:'instant'});
+      document.body.classList.add('reader-ready');
+    });
+    parent.postMessage('study-ready', '*');
+  }
+
+  function initFocus() {
+    const params = new URLSearchParams(location.search);
+    const id = params.get('focus');
+    const card = document.getElementById(id);
+    if (typeof catalog === 'undefined' || !document.body.dataset.chapter?.startsWith('ch')) return;
+    if (!card?.matches('article.problem-card')) {
+      for (const article of document.querySelectorAll('article.problem-card[id]')) {
+        const link = document.createElement('a');
+        link.href = '?focus=' + article.id;
+        link.className = 'focus-link';
+        link.textContent = 'Tập trung';
+        article.querySelector('.problem-head')?.append(link);
+      }
+      return;
+    }
+    const [type, chapter] = id.split('-');
+    const items = catalog[chapter - 1].rows.filter(row => row[0].startsWith(type));
+    const current = items.find(row => row[0] === id);
+    if (!current) return;
+    const groups = [...new Set(items.map(row => row[1]))];
+    const group = params.get('group') === '0' ? 0 : groups.indexOf(current[1]) + 1;
+    const rows = group ? items.filter(row => row[1] === current[1]) : items;
+    const index = rows.indexOf(current);
+    const link = row => '?focus=' + row[0] + '&group=' + group;
+    const main = document.querySelector('.course-main');
+    const bar = document.createElement('nav');
+    bar.className = 'study-nav';
+    bar.setAttribute('aria-label', 'Điều hướng câu hỏi');
+    bar.innerHTML = `
+      <a href="../index.html#${chapter}/${type}/${group}">← Danh sách</a>
+      <a href="${location.pathname}#${id}">Toàn chương</a>
+      <button data-action="toggle-theme" class="btn-utility">Giao diện</button>`;
+    const pager = document.createElement('nav');
+    pager.className = 'study-nav';
+    pager.setAttribute('aria-label', 'Chuyển câu');
+    pager.innerHTML = `
+      ${index ? '<a href="' + link(rows[index - 1]) + '">← Câu trước</a>' : '<span></span>'}
+      <span>${index + 1} / ${rows.length}</span>
+      ${index + 1 < rows.length ? '<a href="' + link(rows[index + 1]) + '">Câu sau →</a>' : '<span></span>'}`;
+    const context = document.createElement('p');
+    context.className = 'study-context';
+    context.textContent = 'Chương ' + chapter + ' · ' + (type === 'lt' ? 'Lý thuyết' : 'Bài tập') + ' · ' + current[1];
+    focusCard(card);
+    main.prepend(bar, context);
+    main.append(pager);
+    // Cross-references outside this question need the full chapter.
+    function followReference() {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target && !card.contains(target)) location.replace(location.pathname + location.hash);
+    }
+    window.addEventListener('hashchange', followReference);
+    followReference();
+  }
+
   function initProblems() {
     // Toggle Hint / Full Solution panels
     document.querySelectorAll('[data-toggle-target]').forEach((btn) => {
@@ -660,6 +841,9 @@
         const targetId = btn.getAttribute('data-toggle-target');
         const panel = document.getElementById(targetId);
         if (!panel) return;
+        if (btn.closest('.study-path.problem-card') && !panel.classList.contains('is-open')) {
+          btn.closest('.problem-actions')?.querySelector('[aria-expanded="true"]')?.click();
+        }
         const open = panel.classList.toggle('is-open');
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
 
@@ -717,7 +901,7 @@
           container.querySelectorAll('.problem-panel.sol-panel').forEach((p) => {
             p.classList.toggle('is-open', anyClosed);
           });
-          btn.textContent = anyClosed ? 'Thu gọn tất cả lời giải' : 'Mở toàn bộ lời giải chi tiết';
+          btn.textContent = anyClosed ? 'Thu gọn tất cả lời giải' : 'Mở toàn bộ lời giải';
         }
       });
     });
@@ -833,7 +1017,7 @@
 
   function renderMath() {
     if (window.renderMathInElement) {
-      window.renderMathInElement(document.body, {
+      window.renderMathInElement(document.querySelector('.problem-card.study-path') || document.body, {
         delimiters: [
           { left: '$$', right: '$$', display: true },
           { left: '$', right: '$', display: false }
@@ -845,15 +1029,20 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     document.documentElement.classList.toggle('is-web-access', HIDE_LOCAL_VIDEO);
-    initTheme();
-    injectNavigation();
+
+    const embedded = document.documentElement.classList.contains('reading-frame');
+    if (!embedded) injectNavigation();
     initLinkedRefs();
     initProblems();
+    if (embedded) initReader();
+    else initFocus();
     initVideoTheaters();
     initQuizzes();
     initFlashcards();
-    renderMath();
-    window.addEventListener('load', renderMath);
+    if (!embedded) {
+      renderMath();
+      window.addEventListener('load', renderMath);
+    }
   });
 
   window.VLDC = {

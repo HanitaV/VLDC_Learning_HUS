@@ -1,86 +1,3 @@
-/* ==========================================================================
-   VLDC Learning HUS — Shared Tufte Paper + Blueprint Design System
-   Built following `teach` & `visual-explainer` specifications
-   ========================================================================== */
-
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap');
-
-:root {
-  /* Warm Paper Ground (90% neutral) */
-  --bg: #FAF8F4;
-  --surface: #F2EFE9;
-  --surface-elevated: #FFFFFF;
-  --text: #1B1D21;
-  --text-dim: #5A606A;
-  --text-muted: #848B96;
-  --border: #E2DDD3;
-  --border-bright: #BFB7A8;
-
-  /* 10% Signal & Domain Motifs (Mechanics Vermilion & Thermodynamics Teal) */
-  --accent: #C84B31;
-  --accent-dim: #FAEAE6;
-  --blueprint: #1A6B7C;
-  --blueprint-dim: #E5F2F5;
-
-  /* Semantic Status */
-  --ok: #237A4B;
-  --ok-dim: #E6F4EC;
-  --warn: #A8620A;
-  --warn-dim: #FDF2E1;
-  --risk: #B83227;
-  --risk-dim: #FCEAE8;
-
-  /* Grid & Blueprint Stage */
-  --grid-line: rgba(27, 29, 33, 0.055);
-  --shadow-lift: 0 6px 20px rgba(27, 29, 33, 0.07);
-
-  /* Typography */
-  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Be Vietnam Pro', 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', Consolas, monospace;
-
-  /* Spacing & Radius Scale */
-  --s-1: 0.25rem;
-  --s-2: 0.5rem;
-  --s-3: 0.75rem;
-  --s-4: 1rem;
-  --s-5: 1.5rem;
-  --s-6: 2rem;
-  --s-7: 3rem;
-  --s-8: 4.25rem;
-  --r-1: 4px;
-  --r-2: 8px;
-
-  --sidebar-w: 280px;
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-[data-theme="dark"] {
-  --bg: #111418;
-  --surface: #181C22;
-  --surface-elevated: #1E232B;
-  --text: #ECEAE4;
-  --text-dim: #A6AEBA;
-  --text-muted: #737C8A;
-  --border: #282F3A;
-  --border-bright: #434D5E;
-
-  --accent: #E86A50;
-  --accent-dim: rgba(232, 106, 80, 0.16);
-  --blueprint: #4BB3C7;
-  --blueprint-dim: rgba(75, 179, 199, 0.15);
-
-  --ok: #46B879;
-  --ok-dim: rgba(70, 184, 121, 0.15);
-  --warn: #E59B38;
-  --warn-dim: rgba(229, 155, 56, 0.15);
-  --risk: #E85D52;
-  --risk-dim: rgba(232, 93, 82, 0.15);
-
-  --grid-line: rgba(236, 234, 228, 0.05);
-  --shadow-lift: 0 8px 26px rgba(0, 0, 0, 0.35);
-}
-
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -255,6 +172,7 @@ body {
    ========================================================================== */
 
 .course-main {
+  min-width: 0;
   max-width: 1040px;
   width: 100%;
   margin: 0 auto;
@@ -421,6 +339,7 @@ code {
 
 .callout-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: var(--s-2);
   margin-bottom: var(--s-2);
@@ -467,9 +386,19 @@ figure {
   overflow-x: auto;
 }
 
+svg tspan.vector {
+  font: italic bold 1.15em "Times New Roman", serif;
+}
+
+svg tspan.sub {
+  baseline-shift: sub;
+  font-size: 80%;
+}
+
 .diagram-frame svg {
   display: block;
   width: 100%;
+  min-width: 720px;
   height: auto;
   max-height: 440px;
   margin: 0 auto;
@@ -730,7 +659,7 @@ table.ve-table tr:last-child td {
 }
 
 .btn-sim {
-  background: var(--accent);
+  background: var(--solid);
   color: #FFFFFF;
   border: none;
   border-radius: var(--r-1);
@@ -783,7 +712,7 @@ table.ve-table tr:last-child td {
 }
 
 .filter-btn.is-active {
-  background: var(--accent);
+  background: var(--solid);
   color: #FFFFFF;
   border-color: var(--accent);
 }
@@ -864,6 +793,46 @@ table.ve-table tr:last-child td {
 
 .problem-panel.is-open {
   display: block;
+}
+
+.exam-note {
+  border-left: 2px solid var(--blueprint);
+  padding: .25rem 0 .25rem clamp(.75rem, 2vw, 1.35rem);
+  max-width: 74ch;
+}
+.exam-note p {
+  margin: 0;
+  line-height: 1.85;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.exam-note p + p {
+  padding-top: .55rem;
+  margin-top: .55rem;
+  border-top: 1px solid var(--border);
+}
+.course-main .katex-display {
+  overflow-x: auto;
+  padding-block: .25em;
+}
+
+.exam-note .katex {
+  display: inline-block;
+  vertical-align: middle;
+  overflow-x: auto;
+  max-width: 100%;
+  padding: .18em 0;
+  font-size: 1.08em;
+}
+.exam-result b {
+  color: var(--accent);
+  margin-right: .35em;
+}
+.exam-more > summary {
+  color: var(--blueprint);
+  font-weight: 600;
+  cursor: pointer;
+  padding: .85rem 0;
 }
 
 .sol-steps {
@@ -1583,4 +1552,92 @@ table.ve-table tr:last-child td {
     background: #FFFFFF;
     color: #000000;
   }
+}
+
+.resources summary { cursor:pointer; font-weight:600; }
+.resources a { display:block; padding:6px 12px; color:var(--accent); font-size:.9rem; }
+.sidebar-controls a { text-align:center; text-decoration:none; }
+.studying .mobile-topbar, .studying .course-sidebar,
+.studying .course-main > :not(.study-path,.study-nav,.study-context),
+.studying .study-path:not(article) > :not(.study-path) { display:none; }
+.studying .course-shell { display:block; }
+.studying .course-main { max-width:840px; padding-top:18px; }
+.studying section.study-path { margin:0; padding:0; border:0; }
+.study-nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  font-size:.9rem;
+  font-weight:600;
+}
+.study-nav a { color:var(--accent); text-decoration:none; padding:10px 0; }
+.study-nav a:hover { text-decoration:underline; }
+.study-context { color:var(--text-dim); margin:32px 0 12px; font-size:.95rem; }
+.studying .problem-card { border-color:var(--border); padding:clamp(14px,3vw,30px); }
+.studying .problem-head > .chip { display:none; }
+.studying .problem-title { display:block; line-height:1.45; }
+.studying .problem-title .chip { margin-right:8px; }
+.studying .problem-statement { background:none; padding:0; font-size:1rem; }
+.studying .problem-actions { border-top:1px solid var(--border); padding-top:16px; }
+.problem-card svg:not(.katex svg) { max-width:100%; height:auto; }
+@media(max-width:480px) {
+  .study-nav { font-size:.82rem; }
+  .studying .problem-title { font-size:1.06rem; }
+  .mobile-topbar { gap:6px; font-size:.85rem; }
+  .mobile-topbar button { white-space:nowrap; }
+}
+.study-nav .btn-utility { flex:none; min-width:74px; }
+.focus-link { color:var(--accent); font-size:.85rem; text-decoration:none; margin-left:auto; }
+.focus-link:hover { text-decoration:underline; }
+.studying .btn-toggle { min-height:40px; border-radius:8px; }
+.studying .btn-toggle[aria-expanded=true] { background:var(--solid); border-color:var(--solid); color:white; }
+.studying .problem-panel { overflow-wrap:anywhere; }
+.studying .problem-panel .btn-yt-inline { margin-top:12px; }
+.studying .problem-statement > svg { width:100%; }
+svg { --diagram-red:#c84b31; --accent:var(--diagram-red); --accent-dim:#faeae6; }
+[data-theme="dark"] svg { --diagram-red:#ff917b; --accent-dim:#482d35; }
+.reading-frame body:not(.reader-ready) { visibility:hidden; }
+.embedded .course-sidebar, .embedded .mobile-topbar, .embedded #chapter-pager { display:none; }
+.embedded .course-shell { display:block; min-height:0; }
+.embedded .course-main { padding:clamp(12px,3vw,24px); }
+.embedded.studying .course-main { padding:0; }
+.embedded.studying .problem-card { margin:0; padding:clamp(16px,4vw,28px); }
+.embedded.studying .problem-title { font-size:1.16rem; }
+.embedded .problem-panel { overflow-x:auto; }
+.lecturing .course-main { padding:0 0 24px; }
+.lecturing .course-main > :not(.lecture-intro,.lecture-part,.lecture-next) { display:none; }
+.lecture-intro,.lecture-part {
+  background:var(--surface-elevated);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:clamp(14px,4vw,28px);
+  margin:0 0 14px;
+  overflow-wrap:anywhere;
+}
+.lecture-intro small { color:var(--accent);font-weight:650; }
+.lecture-intro h1,.lecture-part h2 { font-size:clamp(1.2rem,4vw,1.6rem);margin:8px 0 12px; }
+.lecture-intro > p { color:var(--text-dim);margin-bottom:16px; }
+.lecture-intro > details { border-top:1px solid var(--border);padding:9px 0; }
+.lecture-intro summary { color:var(--blueprint);font-weight:600;cursor:pointer; }
+.lecture-intro > details > p { font-size:.92rem;margin:6px 0; }
+.lecture-text { margin-top:14px;overflow-x:auto; }
+.lecture-part .sec-label { display:none; }
+.lecture-jump,.notebook button,.lecture-next,.notebook select {
+  font:inherit;font-size:.9rem;color:var(--accent);cursor:pointer;
+  border:1px solid var(--border-bright);padding:8px 12px;
+  background:var(--surface);border-radius:8px;margin:8px 6px 0 0;max-width:100%;
+}
+.notebook select { color:var(--text); }
+.notebook > div { margin-top:10px;overflow:auto;max-height:74vh; }
+.notebook img { display:block;width:100%; }
+.notebook .zoom { width:1400px;max-width:none; }
+.lecture-next { width:100%;margin-right:0;background:var(--solid);color:white;padding:14px; }
+.lecture-part .sim-controls { grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr)); }
+.lecture-part .sim-title { display:block; }
+.sim-zoom { display:none; }
+@media (max-width:900px) {
+  .lecture-part .sim-zoom { display:inline-block; }
+  .lecture-part .sim-canvas-wrap.enlarged { display:block;overflow:auto; }
+  .lecture-part .sim-canvas-wrap.enlarged > :is(canvas,svg) { min-width:780px; }
 }

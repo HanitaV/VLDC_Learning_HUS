@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 08 — Nhiệt độ &amp; Sự nở vì nhiệt | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -22,7 +26,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 8. Nhiệt độ</strong> · 1 tiết lý thuyết / 0 tiết bài tập · gồm các mục: <a href="#lt-8-1">8.1</a>, <a href="#lt-8-1">8.2</a>, <a href="#lt-8-2">8.3</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card" id="lt-8-1">
           <div class="problem-head">
@@ -33,21 +37,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Phát biểu nguyên lý thứ Không của nhiệt động lực học và ý nghĩa đối với phép đo nhiệt độ. Trình bày các thang nhiệt độ Celsius, Kelvin, Fahrenheit và công thức quy đổi.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-8-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-8-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-8-1" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-8-1" aria-expanded="false">▶ Xem thầy giảng (4:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=9Yb-VNU3UCk&amp;t=270s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-8-1">
             <ol class="sol-steps"><li>Cân bằng nhiệt: tiếp xúc lâu, không còn trao đổi nhiệt, cùng nhiệt độ.</li><li>A cân bằng C, B cân bằng C → A cân bằng B (C = nhiệt kế).</li><li>$T(\text{K}) = t(^\circ\text{C}) + 273{,}15$; 0 K là không độ tuyệt đối.</li><li>$t_F = \frac{9}{5}t_C + 32$; $-40^\circ\text{C} = -40^\circ\text{F}$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-8-1">
+          <div class="problem-panel sol-panel" id="lta-8-1"><div class="exam-note"><p>Hai vật cân bằng nhiệt khi tiếp xúc mà không trao đổi nhiệt ròng. Theo nguyên lý 0, nếu từng vật cân bằng nhiệt với vật thứ ba thì chúng cân bằng nhiệt với nhau. Đây là cơ sở của phép đo nhiệt độ.</p><p>Chọn đại lượng biến thiên đơn điệu theo nhiệt độ, hiệu chuẩn bằng các mốc chuẩn. Quan hệ giữa các thang là $T=t_C+273{,}15$ và $t_F=9t_C/5+32$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Cân bằng nhiệt:</strong> cho hai hệ tiếp xúc nhiệt đủ lâu, chúng trao đổi nhiệt cho đến khi các thông số vĩ mô ngừng thay đổi – trạng thái cân bằng nhiệt. Đại lượng chung của hai hệ ở trạng thái đó gọi là <strong>nhiệt độ</strong>.</li>
 <li><strong>Nguyên lý thứ Không:</strong> <em>Nếu hai vật A và B cùng ở trạng thái cân bằng nhiệt với vật thứ ba C thì A và B cũng ở trạng thái cân bằng nhiệt với nhau.</em> (Cách phát biểu khác: các hệ cân bằng nhiệt với nhau thì có cùng nhiệt độ.)</li>
 <li><strong>Ý nghĩa:</strong> cho phép dùng vật C làm <strong>nhiệt kế</strong>: không cần cho A, B tiếp xúc trực tiếp, chỉ cần đo từng vật bằng C rồi so sánh số chỉ. Nhiệt kế dựa trên một tính chất phụ thuộc nhiệt độ (độ nở của thủy ngân, áp suất khí ở thể tích không đổi, điện trở…).</li>
 <li><strong>Các thang đo:</strong> <em>Celsius:</em> nước đá tan $0^\circ$C, nước sôi $100^\circ$C (ở 1 atm). <em>Kelvin (tuyệt đối, SI):</em> xây dựng từ nhiệt kế khí đẳng tích, ngoại suy $p \to 0$ cho ra không độ tuyệt đối $0\text{ K} = -273{,}15^\circ$C; điểm ba của nước 273,16 K. $T(\text{K}) = t(^\circ\text{C}) + 273{,}15, \qquad \Delta T(\text{K}) = \Delta t(^\circ\text{C}).$ <em>Fahrenheit:</em> nước đá tan $32^\circ$F, nước sôi $212^\circ$F: $t_F = \frac{9}{5}t_C + 32.$</li>
 <li><strong>Ví dụ & bẫy:</strong> thân nhiệt $37^\circ$C = 310,15 K = $98{,}6^\circ$F; hai thang C và F trùng nhau tại $-40^\circ$ (Bài 8.1). Trong mọi công thức khí ($pV = nRT$, hiệu suất, entropy) bắt buộc dùng nhiệt độ Kelvin.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-8-1" data-vid="v10" data-sec="270" data-label="Câu LT 8.1 — Buổi 10 (13/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card" id="lt-8-2">
@@ -59,21 +63,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Trình bày sự nở vì nhiệt của chất rắn và chất lỏng. Định nghĩa hệ số nở dài, nở khối; chứng minh $\beta \approx 3\alpha$ và sự biến đổi khối lượng riêng theo nhiệt độ.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-8-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-8-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-8-2" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-8-2" aria-expanded="false">▶ Xem thầy giảng (24:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=9Yb-VNU3UCk&amp;t=1470s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-8-2">
             <ol class="sol-steps"><li>Nguyên nhân: tăng $T$ → dao động phân tử mạnh → khoảng cách TB tăng (thế năng bất đối xứng).</li><li>$\Delta L = \alpha L_0\Delta T$; $\Delta V = \beta V_0\Delta T$.</li><li>$V = L_0^3(1 + \alpha\Delta T)^3 \approx V_0(1 + 3\alpha\Delta T)$ → $\beta = 3\alpha$.</li><li>$\rho = \rho_0/(1 + \beta\Delta T)$; nước dị thường $0 – 4^\circ\text{C}$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-8-2">
+          <div class="problem-panel sol-panel" id="lta-8-2"><div class="exam-note"><p>Do thế tương tác không đối xứng, khi nhiệt độ tăng khoảng cách trung bình giữa các hạt thường tăng. Với khoảng nhiệt độ nhỏ, $\Delta L=\alpha L_0\Delta T$.</p><p>Vật đẳng hướng có $V=V_0(1+\alpha\Delta T)^3$. Bỏ các số hạng bậc cao được $\Delta V=3\alpha V_0\Delta T$, tức $\beta=3\alpha$. Tương tự $\Delta S=2\alpha S_0\Delta T$.</p><p>Chất lỏng có hệ số nở khối $\beta=\Delta V/(V_0\Delta T)$. Trong bình cũng nở, độ nở biểu kiến bằng $V_0(\beta_\text{lỏng}-\beta_\text{bình})\Delta T$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Bản chất:</strong> khi nhiệt độ tăng, các nguyên tử dao động quanh vị trí cân bằng với biên độ lớn hơn; do đường thế năng tương tác không đối xứng nên khoảng cách trung bình giữa các nguyên tử tăng → vật nở ra.</li>
 <li><strong>Nở dài:</strong> thanh dài $L_0$, tăng nhiệt độ $\Delta T$ thì độ dãn $\Delta L = \alpha L_0\Delta T$, $L = L_0(1 + \alpha\Delta T)$. Hệ số nở dài $\alpha = \dfrac{1}{L_0}\dfrac{\Delta L}{\Delta T}$ (K⁻¹): độ tăng tỉ đối chiều dài khi nhiệt độ tăng 1 K (thép $\approx 11\cdot 10^{-6}$ K⁻¹).</li>
 <li><strong>Nở khối:</strong> $\Delta V = \beta V_0\Delta T$, $\beta = \dfrac{1}{V_0}\dfrac{\Delta V}{\Delta T}$. Chất lỏng chỉ có nở khối.</li>
 <li><strong>Chứng minh $\beta \approx 3\alpha$</strong> (vật rắn đẳng hướng, khối lập phương cạnh $L_0$): $V = L^3 = L_0^3(1 + \alpha\Delta T)^3 = V_0\left[1 + 3\alpha\Delta T + 3(\alpha\Delta T)^2 + (\alpha\Delta T)^3\right].$ Vì $\alpha\Delta T \sim 10^{-3} \ll 1$, bỏ các vô cùng bé bậc cao: $V \approx V_0(1 + 3\alpha\Delta T) \Rightarrow \beta = 3\alpha$. Tương tự diện tích: hệ số nở mặt $\approx 2\alpha$.</li>
 <li><strong>Khối lượng riêng:</strong> khối lượng không đổi nên $\rho = \dfrac{m}{V} = \dfrac{\rho_0}{1 + \beta\Delta T} \approx \rho_0(1 - \beta\Delta T)$ (Bài 8.4). <strong>Ứng dụng:</strong> khe hở đường ray $\Delta L = \alpha L_0\Delta T$ (Bài 8.3*), băng kép, nhiệt kế. Nước nở dị thường: từ 0 đến $4^\circ$C thể tích giảm, khối lượng riêng lớn nhất ở $4^\circ$C → hồ đóng băng từ mặt, cá sống được ở đáy.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-8-2" data-vid="v10" data-sec="1470" data-label="Câu LT 8.2 — Buổi 10 (13/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
       </section>
@@ -155,14 +159,14 @@
               <g data-ref="zeroth-ab">
                 <rect x="46" y="108" width="160" height="96" rx="8" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2.2"/>
                 <text x="98" y="150" font-family="var(--font-serif)" font-size="18" font-weight="700" fill="var(--text)">Vật A</text>
-                <text x="74" y="176" font-family="var(--font-mono)" font-size="12" fill="var(--blueprint)">Nhiệt độ T_A</text>
+                <text x="74" y="176" font-family="var(--font-mono)" font-size="12" fill="var(--blueprint)">Nhiệt độ T<tspan class="sub">A</tspan></text>
               </g>
 
               <!-- System B -->
               <g data-ref="zeroth-ab">
                 <rect x="614" y="108" width="160" height="96" rx="8" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2.2"/>
                 <text x="666" y="150" font-family="var(--font-serif)" font-size="18" font-weight="700" fill="var(--text)">Vật B</text>
-                <text x="642" y="176" font-family="var(--font-mono)" font-size="12" fill="var(--blueprint)">Nhiệt độ T_B</text>
+                <text x="642" y="176" font-family="var(--font-mono)" font-size="12" fill="var(--blueprint)">Nhiệt độ T<tspan class="sub">B</tspan></text>
               </g>
 
               <!-- Third Body T (Thermometer) -->
@@ -185,7 +189,7 @@
               <!-- Implied Equilibrium A <-> B -->
               <line x1="216" y1="156" x2="604" y2="156" stroke="var(--ok)" stroke-width="2.6" stroke-dasharray="7 4" marker-start="url(#ch8-arr-ok)" marker-end="url(#ch8-arr-ok)"/>
               <rect x="278" y="138" width="264" height="36" rx="5" fill="var(--ok-dim)" stroke="var(--ok)"/>
-              <text x="292" y="161" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--ok)">⇒ A cân bằng nhiệt với B (T_A = T_B)</text>
+              <text x="292" y="161" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--ok)">⇒ A cân bằng nhiệt với B (T<tspan class="sub">A</tspan> = T<tspan class="sub">B</tspan>)</text>
 
               <text x="235" y="226" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">Nếu cho A tiếp xúc B: không có dòng nhiệt truyền qua lại giữa hai vật.</text>
             </svg>
@@ -316,9 +320,9 @@
                 <circle cx="545" cy="147" r="5.5" fill="var(--blueprint)"/>
                 <circle cx="545" cy="227" r="5.5" fill="var(--ok)"/>
                 <text x="514" y="38" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--accent)">Điểm đo (x, y)</text>
-                <text x="536" y="88" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">T_C</text>
+                <text x="536" y="88" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">T<tspan class="sub">C</tspan></text>
                 <text x="540" y="168" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">T</text>
-                <text x="536" y="248" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--ok)">T_F</text>
+                <text x="536" y="248" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--ok)">T<tspan class="sub">F</tspan></text>
 
                 <!-- Milestone 4: Steam Point x2 = 735 -->
                 <line x1="735" y1="45" x2="735" y2="250" stroke="var(--text)" stroke-width="1.5"/>
@@ -424,7 +428,7 @@
                 <text x="32" y="42" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--blueprint)">ỨNG DỤNG 1: KHE HỞ ĐƯỜNG RAY &amp; GỐI CẦU THÉP</text>
 
                 <!-- Cold state -->
-                <text x="32" y="76" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">Mùa đông (T₀): chừa khe hở ΔL ≥ α·L·ΔT_max</text>
+                <text x="32" y="76" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">Mùa đông (T₀): chừa khe hở ΔL ≥ α·L·ΔT<tspan class="sub">max</tspan></text>
                 <rect x="32" y="88" width="154" height="24" rx="2" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.8"/>
                 <rect x="206" y="88" width="154" height="24" rx="2" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.8"/>
                 <text x="188" y="104" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--accent)">ΔL</text>
@@ -561,7 +565,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (4)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài sao (*) hay bẫy thi (2)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- BÀI 8.1 -->
@@ -576,14 +580,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-8-1">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-8-1">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-8-1">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-8-1">
             <p>
               Áp dụng $T = T_C + 273$ và $T_F = \frac{9}{5}T_C + 32$. Ở câu b, đặt con số chung mà cả hai nhiệt kế cùng chỉ là $x$, giải phương trình bậc nhất $x = \frac{9}{5}x + 32$.
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-8-1">
+          <div class="problem-panel sol-panel" id="sol-8-1"><div class="exam-note"><p>Dùng $T=t_C+273{,}15$ và $t_F=1{,}8t_C+32$. Hai thang Celsius và Fahrenheit cùng số chỉ khi $t_C=1{,}8t_C+32$.</p><p class="exam-result"><b>Vậy</b> a) $310\text{ K}$ và $98,6^\circ\text{F}$; b) $-40^\circ\text{C} = -40^\circ\text{F}$ (tương ứng $233\text{ K}$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Đổi thân nhiệt $T_C = 37,0^\circ\text{C}$ sang thang Kelvin và Fahrenheit (câu a):</strong>
@@ -604,7 +609,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> a) $310\text{ K}$ và $98,6^\circ\text{F}$; b) $-40^\circ\text{C} = -40^\circ\text{F}$ (tương ứng $233\text{ K}$).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 8.2* -->
@@ -620,14 +625,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-8-2">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-8-2">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-8-2">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-8-2">
             <p>
               Đây chính là đất diễn của công thức chung trên slide trang 4: $\dfrac{y_2 - y_1}{x_2 - x_1} = \dfrac{y - y_1}{x - x_1}$! Coi thang nhiệt kế sai là trục $y$ (với $y_1 = -2$, $y_2 = 106$) và thang Celsius chuẩn là trục $x$ (với $x_1 = 0$, $x_2 = 100$).
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-8-2">
+          <div class="problem-panel sol-panel" id="sol-8-2"><div class="exam-note"><p>Ống có tiết diện đều nên số chỉ $x$ biến thiên tuyến tính. Từ hai mốc chuẩn, $(x+2)/108=t_C/100$. Thay $x=52$ được $t_C=50$.</p><p class="exam-result"><b>Vậy</b> a) Nhiệt độ thực là $50,0^\circ\text{C}$; b) Tại đúng nhiệt độ phòng $25,0^\circ\text{C}$, chiếc nhiệt kế in sai vạch chỉ đúng con số $25,0^\circ$!</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Thiết lập phương trình tỷ lệ giữa nhiệt kế sai ($y$) và thang Celsius chuẩn ($x = T_C$):</strong> Vì ống thủy tinh đều đặn nên chiều cao cột thủy ngân vẫn biến thiên tuyến tính theo nhiệt độ. Áp dụng công thức tổng quát với $(x_1, y_1) = (0, -2)$ và $(x_2, y_2) = (100, 106)$:
@@ -645,7 +651,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> a) Nhiệt độ thực là $50,0^\circ\text{C}$; b) Tại đúng nhiệt độ phòng $25,0^\circ\text{C}$, chiếc nhiệt kế in sai vạch chỉ đúng con số $25,0^\circ$!
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 8.3* -->
@@ -659,14 +665,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-8-3">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-8-3">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-8-3">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-8-3">
             <p>
               Hai lưu ý quan trọng: (1) Độ tăng nhiệt độ $\Delta T = 55 - 10 = 45^\circ\text{C} = 45\text{ K}$ (không cộng $273$!). (2) Mỗi thanh ray nở về hai đầu mỗi bên một nửa ($\Delta L / 2$), nhưng tại một khe hở có <strong>hai đầu của hai thanh kề nhau</strong> cùng dồn vào, nên tổng độ hẹp của mỗi khe là $\frac{\Delta L}{2} + \frac{\Delta L}{2} = \Delta L$!
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-8-3">
+          <div class="problem-panel sol-panel" id="sol-8-3"><div class="exam-note"><p>Khe hở tối thiểu bằng độ nở dài của một thanh. Với $\Delta T=45\,\mathrm K$, $\Delta L=\alpha L\Delta T=11\cdot10^{-6}\cdot12{,}5\cdot45$ m.</p><p class="exam-result"><b>Vậy</b> Phải chừa khe hở tối thiểu $d_{\min} \approx 6,19\text{ mm}$ giữa hai đầu thanh ray liên tiếp.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Phân tích hình học tại một mối nối ray:</strong> Mỗi thanh ray khi tự do sẽ dãn ra hai đầu, mỗi đầu thò thêm $\frac{\Delta L}{2}$. Một khe nối nằm giữa đầu phải của thanh thứ nhất và đầu trái của thanh thứ hai nên phải hứng tổng độ nở $\frac{\Delta L}{2} + \frac{\Delta L}{2} = \Delta L$ (đúng bằng độ nở dài toàn phần của một thanh ray).
@@ -683,7 +690,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> Phải chừa khe hở tối thiểu $d_{\min} \approx 6,19\text{ mm}$ giữa hai đầu thanh ray liên tiếp.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 8.4 -->
@@ -699,14 +706,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-8-4">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-8-4">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-8-4">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-8-4">
             <p>
               Với vật rắn đẳng hướng, $\beta = 3\alpha_{Pb}$. Khi nung nóng, khối lượng $m$ của thỏi chì giữ nguyên không đổi ($m = \rho_0 V_0 = \rho V$), trong khi thể tích tăng thành $V = V_0(1 + \beta\Delta T)$, suy ra $\rho = \dfrac{\rho_0}{1 + \beta\Delta T}$.
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-8-4">
+          <div class="problem-panel sol-panel" id="sol-8-4"><div class="exam-note"><p>Khối lượng không đổi, $V_2=V_1(1+3\alpha\Delta T)$. Từ $\rho_1V_1=\rho_2V_2$ suy ra $\rho_2=\rho_1/(1+3\alpha\Delta T)$.</p><p class="exam-result"><b>Vậy</b> a) $\beta = 87 \cdot 10^{-6}\text{ K}^{-1}$, thể tích tăng thêm $1,74\%$; b) Khối lượng riêng giảm xuống còn $\rho \approx 11\,146\text{ kg/m}^3$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Tính hệ số nở khối và độ tăng thể tích tỷ đối (câu a):</strong>
@@ -726,7 +734,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> a) $\beta = 87 \cdot 10^{-6}\text{ K}^{-1}$, thể tích tăng thêm $1,74\%$; b) Khối lượng riêng giảm xuống còn $\rho \approx 11\,146\text{ kg/m}^3$.
             </div>
-          </div>
+          </details></div>
         </article>
       </section>
 

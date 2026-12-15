@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 07 — Cơ sở của Thuyết tương đối hẹp | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -22,7 +26,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 7. Cơ sở của thuyết tương đối hẹp</strong> · 3 tiết lý thuyết / 1 tiết bài tập · gồm các mục: <a href="#lt-7-1">7.1</a>, <a href="#lt-7-1">7.2</a>, <a href="#lt-7-1">7.3</a>, <a href="#lt-7-2">7.4</a>, <a href="#lt-7-3">7.5</a>, <a href="#lt-7-3">7.6</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card is-star" id="lt-7-1">
           <div class="problem-head">
@@ -33,19 +37,19 @@
           <div class="problem-statement"><strong>Đề:</strong> Trình bày phép biến đổi Galileo và hạn chế. Phát biểu hai tiên đề Einstein, viết phép biến đổi Lorentz và công thức cộng vận tốc tương đối tính.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-7-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-7-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-7-1" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="lto-7-1">
             <ol class="sol-steps"><li>Galileo: $x' = x - vt$, $t' = t$, $u' = u - v$ → mâu thuẫn $c$ không đổi.</li><li>Tiên đề 1: định luật vật lý như nhau mọi HQC quán tính. Tiên đề 2: $c$ như nhau mọi HQC.</li><li>Lorentz: $x' = \gamma(x - vt)$, $t' = \gamma(t - vx/c^2)$, $\gamma = 1/\sqrt{1 - v^2/c^2}$.</li><li>$u = \frac{u' + v}{1 + u'v/c^2}$; $v \ll c$ về Galileo; $u' = c \Rightarrow u = c$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-7-1">
+          <div class="problem-panel sol-panel" id="lta-7-1"><div class="exam-note"><p>Hệ $K'$ chuyển động với tốc độ $v$ dọc $Ox$. Galileo cho $x'=x-vt$, $t'=t$, $u'_x=u_x-v$.</p><p>Theo Einstein, các định luật vật lý có cùng dạng trong mọi hệ quán tính và tốc độ ánh sáng trong chân không là $c$ trong mọi hệ đó.</p><p>Đặt $\gamma=(1-v^2/c^2)^{-1/2}$. Lorentz cho $x'=\gamma(x-vt)$, $t'=\gamma(t-vx/c^2)$, $y'=y$, $z'=z$. Chia $dx'$ cho $dt'$ được $u'_x=(u_x-v)/(1-u_xv/c^2)$.</p><p>Theo nguyên lý Galileo, các định luật cơ học có cùng dạng trong mọi hệ quán tính vì $\vec a'=\vec a$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Phép biến đổi Galileo:</strong> HQC K' chuyển động thẳng đều với vận tốc $v$ dọc Ox của K. Cơ học cổ điển coi thời gian tuyệt đối: $x' = x - vt,\ y' = y,\ z' = z,\ t' = t \;\Rightarrow\; u' = u - v.$ <strong>Hạn chế:</strong> theo công thức này vận tốc ánh sáng đo trong K' là $c - v \ne c$, mâu thuẫn với thí nghiệm Michelson – Morley (ánh sáng có cùng vận tốc theo mọi hướng). Vậy biến đổi Galileo chỉ đúng khi $v \ll c$.</li>
 <li><strong>Hai tiên đề Einstein:</strong> (1) <em>Nguyên lý tương đối:</em> mọi định luật vật lý (cơ, điện từ…) đều có cùng dạng trong mọi HQC quán tính. (2) <em>Nguyên lý bất biến vận tốc ánh sáng:</em> vận tốc ánh sáng trong chân không bằng $c$ trong mọi HQC quán tính, không phụ thuộc chuyển động của nguồn và máy thu; $c$ là vận tốc giới hạn.</li>
 <li><strong>Phép biến đổi Lorentz</strong> (thỏa mãn hai tiên đề, đặt $\gamma = \dfrac{1}{\sqrt{1 - v^2/c^2}}$): $x' = \gamma(x - vt),\quad y' = y,\quad z' = z,\quad t' = \gamma\left(t - \frac{v}{c^2}x\right).$ Phép biến đổi ngược đổi dấu $v$. Thời gian không còn tuyệt đối: $t'$ phụ thuộc cả $x$.</li>
 <li><strong>Cộng vận tốc:</strong> lấy vi phân: $dx = \gamma(dx' + v\,dt')$, $dt = \gamma(dt' + v\,dx'/c^2)$. Chia hai biểu thức: $u = \frac{dx}{dt} = \frac{u' + v}{1 + \dfrac{u'v}{c^2}}.$</li>
 <li><strong>Kiểm chứng:</strong> khi $v, u' \ll c$: mẫu số ≈ 1 → $u = u' + v$ (Galileo) ⇒ cơ học Newton là trường hợp giới hạn. Khi $u' = c$: $u = \dfrac{c + v}{1 + v/c} = c$ ⇒ đúng tiên đề 2; tổng hai vận tốc nhỏ hơn $c$ không bao giờ vượt $c$ (Bài 7.3*).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-7-2">
           <div class="problem-head">
@@ -56,19 +60,19 @@
           <div class="problem-statement"><strong>Đề:</strong> Từ phép biến đổi Lorentz, chứng minh tính tương đối của sự đồng thời, sự co độ dài và sự giãn thời gian.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-7-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-7-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-7-2" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="lto-7-2">
             <ol class="sol-steps"><li>Đồng thời ở K ($t_1 = t_2$, $x_1 \ne x_2$) → $\Delta t' = -\gamma v\Delta x/c^2 \ne 0$.</li><li>Độ dài riêng $\ell_0$ đo trong HQC thước đứng yên; đo hai đầu cùng lúc ở K: $\ell = \ell_0/\gamma$.</li><li>Thời gian riêng $\Delta t_0$: hai biến cố cùng một chỗ trong HQC gắn đồng hồ.</li><li>$\Delta t = \gamma\Delta t_0 \gt \Delta t_0$ (hạt muon – Bài 7.1*).</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-7-2">
+          <div class="problem-panel sol-panel" id="lta-7-2"><div class="exam-note"><p>Từ Lorentz, nếu $\Delta t=0$ thì $\Delta t'=-\gamma v\Delta x/c^2$. Hai biến cố ở hai vị trí khác nhau dọc trục chuyển động có thể không đồng thời trong hệ khác.</p><p>Đồng hồ đứng yên trong $K'$ có $\Delta x'=0$ nên $\Delta t=\gamma\Delta t_0$. Đo đồng thời hai đầu thanh trong K cho $L_0=\gamma L$, tức $L=L_0/\gamma$ theo phương chuyển động.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Tính tương đối của sự đồng thời:</strong> hai biến cố xảy ra đồng thời trong K ($t_1 = t_2$) tại hai điểm khác nhau ($x_1 \ne x_2$). Trong K': $t_2' - t_1' = \gamma\left[(t_2 - t_1) - \frac{v}{c^2}(x_2 - x_1)\right] = -\gamma\frac{v}{c^2}(x_2 - x_1) \ne 0.$ Vậy hai biến cố đồng thời trong K không đồng thời trong K'. Sự đồng thời chỉ tuyệt đối khi hai biến cố xảy ra cùng một điểm.</li>
 <li><strong>Sự co độ dài:</strong> thước nằm yên dọc Ox' trong K', độ dài riêng $\ell_0 = x_2' - x_1'$. Người ở K đo độ dài bằng cách ghi tọa độ hai đầu <strong>cùng lúc</strong> ($t_1 = t_2 = t$): $x_2' - x_1' = \gamma[(x_2 - x_1) - v(t - t)] \;\Rightarrow\; \ell_0 = \gamma\ell \;\Rightarrow\; \ell = \ell_0\sqrt{1 - \frac{v^2}{c^2}} \lt \ell_0.$ Kích thước của vật bị co lại theo phương chuyển động; phương vuông góc không đổi.</li>
 <li><strong>Sự giãn thời gian:</strong> đồng hồ đứng yên tại $x'$ trong K' ghi hai biến cố cùng một chỗ, khoảng thời gian riêng $\Delta t_0 = t_2' - t_1'$. Trong K: $t_2 - t_1 = \gamma\left[(t_2' - t_1') + \frac{v}{c^2}(x' - x')\right] \;\Rightarrow\; \Delta t = \frac{\Delta t_0}{\sqrt{1 - v^2/c^2}} \gt \Delta t_0.$ <em>Đồng hồ chuyển động chạy chậm hơn đồng hồ đứng yên.</em></li>
 <li><strong>Phân biệt:</strong> độ dài riêng $\ell_0$ đo trong HQC mà vật đứng yên (luôn lớn nhất); thời gian riêng $\Delta t_0$ đo bằng một đồng hồ đứng yên tại nơi xảy ra hai biến cố (luôn nhỏ nhất). Bẫy thi: xác định đúng ai là “HQC riêng” trước khi thay số.</li>
 <li><strong>Kiểm chứng thực nghiệm:</strong> hạt muon có thời gian sống riêng $2{,}2\ \mu$s, bay với $v \approx 0{,}99c$ vẫn tới được mặt đất vì trong HQC Trái Đất thời gian sống giãn ra khoảng 7 lần (Bài 7.1*). Khi $v \ll c$, $\gamma \approx 1$: trở về không gian – thời gian tuyệt đối của Newton.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-7-3">
           <div class="problem-head">
@@ -79,19 +83,19 @@
           <div class="problem-statement"><strong>Đề:</strong> Viết động lượng, phương trình cơ bản động lực học tương đối tính. Thiết lập hệ thức năng lượng – khối lượng, năng lượng nghỉ, động năng và hệ thức giữa năng lượng và động lượng.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-7-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-7-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-7-3" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="lto-7-3">
             <ol class="sol-steps"><li>$m = \gamma m_0$, $\vec{p} = \gamma m_0\vec{v}$, $\vec{F} = d\vec{p}/dt$.</li><li>$dW_đ = \vec{F}\cdot d\vec{s} = v\,dp$ → $W_đ = (\gamma - 1)m_0c^2$.</li><li>$E = mc^2 = \gamma m_0c^2 = E_0 + W_đ$, $E_0 = m_0c^2$.</li><li>$E^2 = p^2c^2 + m_0^2c^4$; $v \ll c$ → $W_đ \approx \frac{1}{2}m_0v^2$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-7-3">
+          <div class="problem-panel sol-panel" id="lta-7-3"><div class="exam-note"><p>Với khối lượng nghỉ $m_0$, động lượng $\vec p=\gamma m_0\vec v$, năng lượng $E=\gamma m_0c^2$. Năng lượng nghỉ $E_0=m_0c^2$ nên $K=(\gamma-1)m_0c^2$.</p><p>Khử $\gamma$ được $E^2=p^2c^2+m_0^2c^4$. Khi $v\ll c$, $\gamma\simeq1+v^2/(2c^2)$ nên $K\simeq m_0v^2/2$.</p><p>Định luật động lực học tương đối tính là $\vec F=d(\gamma m_0\vec v)/dt$. Khi khối lượng nghỉ của hệ thay đổi, $\Delta E_0=c^2\Delta m_0$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Khối lượng và động lượng:</strong> để định luật bảo toàn động lượng bất biến với phép biến đổi Lorentz, khối lượng phải phụ thuộc vận tốc: $m = \gamma m_0 = \dfrac{m_0}{\sqrt{1 - v^2/c^2}}$ ($m_0$: khối lượng nghỉ). Động lượng $\vec{p} = m\vec{v} = \gamma m_0\vec{v}$.</li>
 <li><strong>Phương trình cơ bản:</strong> $\vec{F} = \dfrac{d\vec{p}}{dt} = \dfrac{d}{dt}\left(\dfrac{m_0\vec{v}}{\sqrt{1 - v^2/c^2}}\right)$. Khi $v \to c$, $m \to \infty$ nên không vật có khối lượng nghỉ nào đạt được $c$.</li>
 <li><strong>Thiết lập $E = mc^2$:</strong> độ tăng động năng bằng công: $dW_{\text{đ}} = \vec{F}\cdot d\vec{s} = \dfrac{d(m\vec{v})}{dt}\cdot\vec{v}\,dt = v\,d(mv) = v^2dm + mv\,dv$. Mặt khác từ $m^2(c^2 - v^2) = m_0^2c^2$, lấy vi phân: $2mc^2dm - 2mv^2dm - 2m^2v\,dv = 0 \Rightarrow c^2dm = v^2dm + mv\,dv$. Vậy $dW_{\text{đ}} = c^2dm$. Tích phân từ lúc nghỉ ($m_0$) đến $m$: $W_{\text{đ}} = (m - m_0)c^2 = (\gamma - 1)m_0c^2.$</li>
 <li><strong>Năng lượng toàn phần:</strong> $E = mc^2 = \gamma m_0c^2 = E_0 + W_{\text{đ}}$, với năng lượng nghỉ $E_0 = m_0c^2$. Ý nghĩa: khối lượng và năng lượng tương đương; độ hụt khối $\Delta m$ ứng với năng lượng tỏa ra $\Delta E = \Delta m c^2$ (phản ứng hạt nhân).</li>
 <li><strong>Hệ thức năng lượng – động lượng:</strong> $E^2 = \gamma^2m_0^2c^4$, $p^2c^2 = \gamma^2m_0^2v^2c^2$. Trừ: $E^2 - p^2c^2 = \gamma^2m_0^2c^2(c^2 - v^2) = m_0^2c^4$, tức $E^2 = p^2c^2 + m_0^2c^4$ (photon: $m_0 = 0 \Rightarrow E = pc$). <strong>Giới hạn cổ điển</strong> $v \ll c$: $\gamma \approx 1 + \frac{v^2}{2c^2} \Rightarrow W_{\text{đ}} \approx \frac{1}{2}m_0v^2$ (Bài 7.4*).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
         </article>
       </section>
       <!-- LY-THUYET-END -->
@@ -559,7 +563,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (4)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Các dạng trọng tâm thi (*)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- BÀI 7.1* -->
@@ -573,14 +577,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-7-1">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-7-1">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-7-1">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-7-1">
             <p>
               Hai biến cố "muon sinh ra" và "muon phân rã" xảy ra tại <strong>cùng một vị trí</strong> đối với hệ quy chiếu gắn trên lưng hạt muon, nên $2,2\,\mu\text{s}$ chính là thời gian riêng $\Delta t_0$. Thời gian sống dưới mặt đất là $\Delta t = \gamma \Delta t_0$, quãng đường đi được là $S = v\Delta t$.
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-7-1">
+          <div class="problem-panel sol-panel" id="sol-7-1"><div class="exam-note"><p>Thời gian sống riêng là $\tau_0$. Trong hệ mặt đất, $t=\gamma\tau_0$, $s=vt$ với $\gamma=(1-v^2/c^2)^{-1/2}$.</p><p class="exam-result"><b>Vậy</b> $\Delta t \approx 15,6\,\mu\text{s}$ và $S \approx 4,63\text{ km}$ (gấp $7,09$ lần dự đoán cổ điển — bằng chứng thực nghiệm hùng hồn của Thuyết tương đối hẹp).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Nếu tính theo cơ học cổ điển (bỏ qua giãn thời gian):</strong> Quãng đường tối đa hạt muon bay được chỉ là $S_{\text{cổ điển}} = v \Delta t_0 = 0,99 \times 3\cdot 10^8 \times 2,2\cdot 10^{-6} \approx 653\text{ m}$ — hạt sẽ phân rã hết trên tầng mây cao nhiều km, không thể chạm tới mặt đất.
@@ -601,7 +606,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $\Delta t \approx 15,6\,\mu\text{s}$ và $S \approx 4,63\text{ km}$ (gấp $7,09$ lần dự đoán cổ điển — bằng chứng thực nghiệm hùng hồn của Thuyết tương đối hẹp).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 7.2* -->
@@ -617,14 +622,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-7-2">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-7-2">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-7-2">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-7-2">
             <p>
               Cẩn thận câu b! Hai biến cố (1: Mũi tàu qua $P$, 2: Đuôi tàu qua $P$) xảy ra <strong>tại cùng một điểm $P$</strong> trên trạm không gian! Vì chỉ cần 1 chiếc đồng hồ gắn ngay tại cột đèn $P$ để đo cả hai biến cố, nên thời gian đo trên trạm mới là <em>thời gian riêng</em> của cặp biến cố này!
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-7-2">
+          <div class="problem-panel sol-panel" id="sol-7-2"><div class="exam-note"><p>Trong hệ mặt đất, tàu dài $L=L_0/\gamma$ nên $\Delta t=L/v$. Hai biến cố cùng vị trí trên mặt đất, do đó $\Delta t'=\gamma\Delta t$.</p><p class="exam-result"><b>Vậy</b> a) $\ell = 72\text{ m}$; b) Đồng hồ tại cột đèn trạm chỉ $\Delta t_{\text{trạm}} = 0,30\,\mu\text{s}$ (thời gian riêng tại điểm $P$), đồng hồ hệ tàu chỉ $\Delta t_{\text{tàu}} = 0,50\,\mu\text{s}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Tính hệ số Lorentz và chiều dài co rút trên trạm (câu a):</strong> Với $v = 0,8c$, ta có $\sqrt{1 - 0,8^2} = 0,6 \implies \gamma = \frac{1}{0,6} = \frac{5}{3}$. Người trên trạm thấy tàu bay với tốc độ $0,8c$ nên đo được chiều dài tàu bị co ngắn còn:
@@ -642,7 +648,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> a) $\ell = 72\text{ m}$; b) Đồng hồ tại cột đèn trạm chỉ $\Delta t_{\text{trạm}} = 0,30\,\mu\text{s}$ (thời gian riêng tại điểm $P$), đồng hồ hệ tàu chỉ $\Delta t_{\text{tàu}} = 0,50\,\mu\text{s}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 7.3* -->
@@ -656,14 +662,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-7-3">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-7-3">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-7-3">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-7-3">
             <p>
               Chọn chiều dương trục $Ox$ theo chiều bay của hạt $A$ trong phòng thí nghiệm (hệ $K$): khi đó $u_x = +0,8c$. Gắn hệ quy chiếu $K'$ vào hạt $B$ đang bay ngược chiều dương nên vận tốc kéo theo của hệ $K'$ là $v = -0,8c$. Thay đúng dấu vào $u'_x = \dfrac{u_x - v}{1 - u_x v / c^2}$.
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-7-3">
+          <div class="problem-panel sol-panel" id="sol-7-3"><div class="exam-note"><p>Chọn chiều dương theo A. Biến đổi vận tốc sang hệ gắn với A cho $u'_B=(u_B-u_A)/(1-u_Au_B/c^2)$. Hai hạt ngược chiều nên $u_B\lt0$. Tốc độ tương đối là $\vert u^\prime_B\vert $.</p><p class="exam-result"><b>Vậy</b> $u' = \dfrac{40}{41}c \approx 0,976c &lt; c$</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Gắn hệ quy chiếu và quy ước dấu trục $Ox$:</strong> Chọn hệ $K$ gắn với phòng thí nghiệm, trục $Ox$ hướng theo chiều chuyển động của hạt $A$. Khi đó vận tốc hạt $A$ trong $K$ là $u_x = +0,8c$. Hệ $K'$ gắn với hạt $B$ chuyển động ngược chiều trục $Ox$ nên có vận tốc đối với $K$ là $v = -0,8c$.
@@ -680,7 +687,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $u' = \dfrac{40}{41}c \approx 0,976c &lt; c$ (nếu cộng kiểu Galileo sẽ ra $1,6c &gt; c$ và bị gạch bài ngay lập tức!).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 7.4* -->
@@ -696,14 +703,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-7-4">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-7-4">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-7-4">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-7-4">
             <p>
               Dùng ngay bộ đôi Pythagore vàng: $\gamma_1(0,6c) = \frac{5}{4} = 1,25$ và $\gamma_2(0,8c) = \frac{5}{3}$. Công ngoại lực bằng độ biến thiên động năng $A = W_{\text{đ}2} - W_{\text{đ}1} = (\gamma_2 - \gamma_1)E_0$. Ở câu b, dùng tam giác vuông $pc = \sqrt{E_2^2 - E_0^2}$ sẽ ra kết quả siêu gọn!
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-7-4">
+          <div class="problem-panel sol-panel" id="sol-7-4"><div class="exam-note"><p>Với $\gamma_1=5/4$, $\gamma_2=5/3$, động năng $K_i=(\gamma_i-1)E_0$, công $A=K_2-K_1$. Năng lượng toàn phần $E_i=\gamma_iE_0$, động lượng $p_i=E_iv_i/c^2$.</p><p class="exam-result"><b>Vậy</b> a) $W_{\text{đ}1} \approx 0,128\text{ MeV}$, $W_{\text{đ}2} \approx 0,341\text{ MeV}$, công $A = \dfrac{5}{12}E_0 \approx 0,213\text{ MeV}$; b) $E_2 \approx 0,852\text{ MeV}$, $p_2 \approx 0,681\text{ MeV}/c$ (nếu đổi ra SI với $1\text{ MeV} = 1,602\cdot 10^{-13}\text{ J}$: $A \approx 3,41\cdot 10^{-14}\text{ J}$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Tính hệ số Lorentz và động năng tại hai trạng thái (câu a):</strong>
@@ -727,7 +735,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> a) $W_{\text{đ}1} \approx 0,128\text{ MeV}$, $W_{\text{đ}2} \approx 0,341\text{ MeV}$, công $A = \dfrac{5}{12}E_0 \approx 0,213\text{ MeV}$; b) $E_2 \approx 0,852\text{ MeV}$, $p_2 \approx 0,681\text{ MeV}/c$ (nếu đổi ra SI với $1\text{ MeV} = 1,602\cdot 10^{-13}\text{ J}$: $A \approx 3,41\cdot 10^{-14}\text{ J}$).
             </div>
-          </div>
+          </details></div>
         </article>
       </section>
 

@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 04 — Công và Năng lượng | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -49,7 +53,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 4. Công và năng lượng</strong> · 2 tiết lý thuyết / 2 tiết bài tập · gồm các mục: <a href="#lt-4-1">4.1</a>, <a href="#lt-4-1">4.2</a>, <a href="#lt-4-2">4.3</a>, <a href="#lt-4-2">4.4</a>, <a href="#lt-4-3">4.5</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card is-star" id="lt-4-1">
           <div class="problem-head">
@@ -60,22 +64,22 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa công, công suất. Phát biểu và chứng minh định lý động năng.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-4-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-1" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-4-1" aria-expanded="false">▶ Xem thầy giảng (4:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=FsC21fykHrM&amp;t=270s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-4-1">
             <ol class="sol-steps"><li>$dA = \vec{F}\cdot d\vec{s} = F\,ds\cos\theta$; $A = \int\vec{F}\cdot d\vec{s}$.</li><li>$P = dA/dt = \vec{F}\cdot\vec{v}$.</li><li>$\vec{F} = m\,d\vec{v}/dt$ → $dA = m\vec{v}\cdot d\vec{v} = d(\frac{1}{2}mv^2)$.</li><li>$A_{12} = W_{đ2} - W_{đ1}$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-4-1">
+          <div class="problem-panel sol-panel" id="lta-4-1"><div class="exam-note"><p>Công nguyên tố $dA=\vec F\cdot d\vec r$. Công suất $P=dA/dt=\vec F\cdot\vec v$.</p><p>Với khối lượng không đổi, công của hợp lực $dA=m\,d\vec v\cdot\vec v=d(mv^2/2)$. Tích phân cho $A_{12}=W_{2}-W_{1}$ với $W_{\text{đ}}=mv^2/2$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Năng lượng:</strong> là số đo mức độ vận động của vật chất; mỗi dạng vận động ứng với một dạng năng lượng (cơ năng, nội năng, điện năng…). Năng lượng không tự sinh ra hay mất đi mà chỉ chuyển từ dạng này sang dạng khác. Công là số đo phần năng lượng được truyền bằng tác dụng lực (có dịch chuyển).</li>
 <li><strong>Công:</strong> công vi phân của lực $\vec{F}$ trên dịch chuyển nhỏ $d\vec{s}$: $dA = \vec{F}\cdot d\vec{s} = F\,ds\cos\theta$. Công trên đường cong (1)→(2): $A_{12} = \int_{(1)}^{(2)}\vec{F}\cdot d\vec{s}$ (J). Lực không đổi, đường thẳng: $A = Fs\cos\theta$. $\theta \lt 90^\circ$: công phát động ($A \gt 0$); $\theta \gt 90^\circ$: công cản; $\theta = 90^\circ$: lực không sinh công (vd lực hướng tâm, phản lực $N$).</li>
 <li><strong>Công suất:</strong> công thực hiện trong một đơn vị thời gian: $P = \dfrac{dA}{dt} = \vec{F}\cdot\dfrac{d\vec{s}}{dt} = \vec{F}\cdot\vec{v}$ (W). Cùng công suất, muốn lực kéo lớn phải giảm vận tốc (ô tô lên dốc về số thấp).</li>
 <li><strong>Chứng minh định lý động năng:</strong> theo ĐL II, $\vec{F} = m\dfrac{d\vec{v}}{dt}$, nên $dA = m\frac{d\vec{v}}{dt}\cdot d\vec{s} = m\,d\vec{v}\cdot\frac{d\vec{s}}{dt} = m\vec{v}\cdot d\vec{v} = d\left(\frac{mv^2}{2}\right)$ (vì $\vec{v}\cdot d\vec{v} = \frac{1}{2}d(v^2)$). Tích phân: $A_{12} = \int_{v_1}^{v_2}d\left(\frac{mv^2}{2}\right) = \frac{mv_2^2}{2} - \frac{mv_1^2}{2} = W_{\text{đ}2} - W_{\text{đ}1}.$</li>
 <li><strong>Phát biểu:</strong> <em>Độ biến thiên động năng của chất điểm trên một đoạn đường bằng tổng công của các lực tác dụng lên chất điểm trên đoạn đường đó.</em></li>
 <li><strong>Hệ quả:</strong> $A \gt 0$ → động năng tăng; $A \lt 0$ → động năng giảm. Động năng $W_{\text{đ}} = \frac{1}{2}mv^2$ là phần năng lượng ứng với chuyển động. Định lý đúng với mọi loại lực (thế và không thế).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-4-1" data-vid="v04" data-sec="270" data-label="Câu LT 4.1 — Buổi 04 (25/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-4-2">
@@ -87,21 +91,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa trường lực thế. Chứng minh trọng lực là lực thế, thiết lập định lý thế năng và định luật biến thiên, bảo toàn cơ năng.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-4-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-2" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-4-2" aria-expanded="false">▶ Xem thầy giảng (16:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=FsC21fykHrM&amp;t=990s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-4-2">
             <ol class="sol-steps"><li>Lực thế: công không phụ thuộc dạng đường đi ⇔ công trên đường kín bằng 0.</li><li>Trọng lực: $A_{12} = mg(z_1 - z_2)$ chỉ phụ thuộc độ cao đầu–cuối.</li><li>$A_{12} = W_{t1} - W_{t2}$; trọng trường $W_t = mgz$, đàn hồi $\frac{1}{2}kx^2$.</li><li>Ghép với ĐL động năng: $W_2 - W_1 = A_{\text{không thế}}$; $=0$ → bảo toàn.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-4-2">
+          <div class="problem-panel sol-panel" id="lta-4-2"><div class="exam-note"><p>Công của lực thế chỉ phụ thuộc hai đầu đường đi, $A_{12}=U_1-U_2$. Do $dA=-dU$, suy ra $\vec F=-\nabla U$. Ví dụ $U=mgh$ gần mặt đất và $U=kx^2/2$ với lò xo.</p><p>Theo định lý động năng, $\Delta W_{\text{đ}}=-\Delta U+A_\text{khác}$. Vậy $\Delta(W_{\text{đ}}+U)=A_\text{khác}$. Nếu công các lực khác bằng 0, cơ năng bảo toàn.</p><p>Thật vậy, $A_P=\int_{z_1}^{z_2}-mg\,dz=mg(z_1-z_2)$ chỉ phụ thuộc độ cao hai đầu nên trọng lực là lực thế.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Định nghĩa:</strong> Trường lực thế là trường lực mà công của lực khi dịch chuyển chất điểm giữa hai điểm <strong>không phụ thuộc dạng đường đi</strong>, chỉ phụ thuộc vị trí đầu và cuối. Tương đương: công trên đường cong kín bằng 0: $\oint\vec{F}\cdot d\vec{s} = 0$.</li>
 <li><strong>Trọng lực là lực thế:</strong> chọn Oz thẳng đứng lên, $\vec{P} = -mg\vec{k}$, $d\vec{s} = dx\vec{i} + dy\vec{j} + dz\vec{k}$. $A_{12} = \int_{(1)}^{(2)}(-mg)\,dz = mgz_1 - mgz_2,$ không phụ thuộc đường đi → trọng lực là lực thế. Tương tự lực đàn hồi $F = -kx$: $A_{12} = \int_{x_1}^{x_2}(-kx)dx = \frac{1}{2}kx_1^2 - \frac{1}{2}kx_2^2$.</li>
 <li><strong>Thế năng và định lý thế năng:</strong> vì công chỉ phụ thuộc vị trí nên tồn tại hàm vị trí $W_t$ sao cho $A_{12} = W_{t1} - W_{t2}.$ <em>Công của lực thế bằng độ giảm thế năng.</em> Thế năng xác định sai khác một hằng số (chọn mốc): trọng trường $W_t = mgz$, đàn hồi $W_t = \frac{1}{2}kx^2$.</li>
 <li><strong>Định luật biến thiên cơ năng:</strong> tách lực thành lực thế và không thế. Định lý động năng: $W_{\text{đ}2} - W_{\text{đ}1} = A_{\text{thế}} + A_{\text{kt}} = (W_{t1} - W_{t2}) + A_{\text{kt}}$. Chuyển vế: $(W_{\text{đ}2} + W_{t2}) - (W_{\text{đ}1} + W_{t1}) = W_2 - W_1 = A_{\text{không thế}}.$</li>
 <li><strong>Bảo toàn:</strong> nếu chất điểm chỉ chịu lực thế (hoặc lực không thế không sinh công) thì cơ năng $W = W_{\text{đ}} + W_t = $ const. Khi có ma sát: $A_{ms} \lt 0$ → cơ năng giảm, chuyển thành nhiệt (Bài 4.1*, 4.2*).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-4-2" data-vid="v04" data-sec="990" data-label="Câu LT 4.2 — Buổi 04 (25/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-4-3">
@@ -113,22 +117,22 @@
           <div class="problem-statement"><strong>Đề:</strong> Thiết lập công thức vận tốc sau va chạm xuyên tâm của hai quả cầu trong trường hợp va chạm hoàn toàn đàn hồi và va chạm mềm. Tính phần động năng bị mất.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-4-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-4-3" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-4-3" aria-expanded="false">▶ Xem thầy giảng (1:04:15)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=3855s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-4-3">
             <ol class="sol-steps"><li>Đàn hồi: bảo toàn cả động lượng và động năng.</li><li>$v_1' = \frac{(m_1-m_2)v_1 + 2m_2v_2}{m_1+m_2}$, $v_2'$ đổi chỉ số.</li><li>Mềm: chỉ bảo toàn động lượng, $V = \frac{m_1v_1 + m_2v_2}{m_1+m_2}$.</li><li>$\Delta W_đ = \frac{m_1m_2(v_1 - v_2)^2}{2(m_1+m_2)}$ → nhiệt.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-4-3">
+          <div class="problem-panel sol-panel" id="lta-4-3"><div class="exam-note"><p>Trong va chạm xuyên tâm của hệ kín, $m_1u_1+m_2u_2=m_1v_1+m_2v_2$.</p><p>Va chạm đàn hồi bảo toàn động năng. Chia phương trình hiệu động năng cho phương trình trao đổi động lượng được $v_2-v_1=u_1-u_2$. Suy ra $v_1=[(m_1-m_2)u_1+2m_2u_2]/(m_1+m_2)$, đổi chỉ số để tìm $v_2$.</p><p>Va chạm mềm có $v_1=v_2=(m_1u_1+m_2u_2)/(m_1+m_2)$. Động năng hao hụt bằng $m_1m_2(u_1-u_2)^2/[2(m_1+m_2)]$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Mô hình:</strong> hai quả cầu $m_1, m_2$ chuyển động trên cùng đường thẳng nối tâm với vận tốc $v_1, v_2$ (giá trị đại số). Thời gian va chạm rất ngắn, nội lực rất lớn → hệ coi như cô lập, <strong>động lượng luôn bảo toàn</strong>.</li>
 <li><strong>Va chạm hoàn toàn đàn hồi</strong> (bảo toàn cả động năng): $m_1v_1 + m_2v_2 = m_1v_1' + m_2v_2' \;\Rightarrow\; m_1(v_1 - v_1') = m_2(v_2' - v_2) \quad (1)$ $\tfrac{1}{2}m_1v_1^2 + \tfrac{1}{2}m_2v_2^2 = \tfrac{1}{2}m_1v_1'^2 + \tfrac{1}{2}m_2v_2'^2 \;\Rightarrow\; m_1(v_1^2 - v_1'^2) = m_2(v_2'^2 - v_2^2) \quad (2)$ Chia (2) cho (1): $v_1 + v_1' = v_2 + v_2'$. Giải hệ: $v_1' = \frac{(m_1 - m_2)v_1 + 2m_2v_2}{m_1 + m_2}, \qquad v_2' = \frac{(m_2 - m_1)v_2 + 2m_1v_1}{m_1 + m_2}.$</li>
 <li><strong>Trường hợp riêng:</strong> $m_1 = m_2$ → hai quả cầu trao đổi vận tốc. $m_2 \gg m_1$, $v_2 = 0$ → $v_1' \approx -v_1$ (bật ngược lại như đập tường).</li>
 <li><strong>Va chạm mềm</strong> (sau va chạm dính vào nhau, cùng vận tốc $V$): chỉ bảo toàn động lượng: $V = \frac{m_1v_1 + m_2v_2}{m_1 + m_2}.$ Động năng bị mất: $\Delta W_{\text{đ}} = \tfrac{1}{2}m_1v_1^2 + \tfrac{1}{2}m_2v_2^2 - \tfrac{1}{2}(m_1+m_2)V^2 = \frac{m_1m_2(v_1 - v_2)^2}{2(m_1+m_2)} \gt 0,$ chuyển thành nhiệt và công biến dạng.</li>
 <li><strong>Bẫy khi thi:</strong> trong va chạm mềm <strong>cấm</strong> dùng bảo toàn cơ năng tại lúc va chạm; phải tách 2 giai đoạn: va chạm (động lượng) → sau va chạm (cơ năng). Ví dụ con lắc thử đạn: $V = \frac{m}{m+M}v$, rồi $\frac{1}{2}(m+M)V^2 = (m+M)gh$ (Bài 4.8*).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
-          <div class="problem-panel video-panel" id="ltv-4-3" data-vid="v06" data-sec="3855" data-label="Câu LT 4.3 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          </details></div>
+          <div class="problem-panel video-panel" id="ltv-4-3" data-vid="v06" data-sec="3855" data-label="Câu LT 4.3 — Buổi 06 (08/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
         </article>
       </section>
       <!-- LY-THUYET-END -->
@@ -141,7 +145,7 @@
       <section id="sec-video">
         <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
         <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
-        <p>Chương 4 được phủ kín bởi <strong>2 buổi giảng Lý thuyết</strong> của TS. Trần Hải Đức (nửa sau Buổi 03 &amp; nửa đầu Buổi 04) và <strong>2 buổi chữa 7 bài tập cốt lõi</strong> của ThS. Phạm Thế An (cuối Buổi 05 &amp; trọn vẹn Buổi 06):</p>
+        <p>Chương 4 được phủ kín bởi <strong>2 buổi giảng Lý thuyết</strong> của TS. Trần Hải Đức (nửa sau Buổi 03 &amp; nửa đầu Buổi 04) và <strong>2 buổi chữa 7 bài tập cốt lõi</strong> của TS. Phạm Thế An (cuối Buổi 05 &amp; trọn vẹn Buổi 06):</p>
 
         <div class="video-theater" data-default-vid="v06" data-default-sec="2325" data-default-label="Buổi 06 (08/11/2021) — Chữa Bài 4.6*: Vòng xiếc tròn đứng">
           <div data-theater-mount></div>
@@ -161,7 +165,7 @@
             </div>
 
             <div class="video-session-box">
-              <h4>Video Chữa Bài Tập Chương 4 (ThS. Phạm Thế An)</h4>
+              <h4>Video Chữa Bài Tập Chương 4 (TS. Phạm Thế An)</h4>
               <div class="video-session-meta">Buổi 05 (01/11) & Buổi 06 (08/11) · 4prinpmafNs / rtz2H2m5uFo</div>
               <div class="ts-chip-list">
                 <button type="button" class="ts-chip" data-seek-vid="v05" data-seek-sec="5390" data-seek-label="Bài 4.1* — Ném lên dốc ma sát (2 cách)"><span class="ts-time">▶ 1:29:50</span><span>Bài 4.1* — Ném lên dốc ma sát (2 cách)</span></button>
@@ -195,103 +199,103 @@
             <svg viewBox="0 0 920 390" role="img" aria-label="Sơ đồ bình thông nhau năng lượng và hai giai đoạn con lắc thử đạn">
               <defs>
                 <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A6B7C"/>
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--blueprint)"/>
                 </marker>
                 <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#B83227"/>
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--risk)"/>
                 </marker>
                 <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#237A4B"/>
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ok)"/>
                 </marker>
               </defs>
 
               <!-- LEFT PANEL: BÌNH THÔNG NHAU NĂNG LƯỢNG -->
-              <rect x="14" y="14" width="420" height="362" rx="8" fill="none" stroke="#BFB7A8" stroke-dasharray="5 4"/>
-              <text x="30" y="40" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#1A6B7C">A. BÌNH THÔNG NHAU CƠ NĂNG (W = Wđ + Wt)</text>
+              <rect x="14" y="14" width="420" height="362" rx="8" fill="none" stroke="var(--border-bright)" stroke-dasharray="5 4"/>
+              <text x="30" y="40" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--blueprint)">A. BÌNH THÔNG NHAU CƠ NĂNG (W = Wđ + Wt)</text>
 
               <!-- Tank Wt -->
               <g data-ref="tank-wt">
-                <rect x="48" y="76" width="116" height="190" rx="4" fill="#FAF8F4" stroke="#1A6B7C" stroke-width="2"/>
-                <rect x="50" y="126" width="112" height="138" fill="#E5F2F5"/>
-                <line x1="48" y1="126" x2="164" y2="126" stroke="#1A6B7C" stroke-width="2"/>
-                <text x="106" y="102" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="#1A6B7C">Thế năng Wt</text>
-                <text x="106" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#1B1D21">mgh</text>
-                <text x="106" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#1B1D21">+ ½kx²</text>
-                <text x="106" y="246" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5A606A">(Kho dự trữ vị trí)</text>
+                <rect x="48" y="76" width="116" height="190" rx="4" fill="var(--bg)" stroke="var(--blueprint)" stroke-width="2"/>
+                <rect x="50" y="126" width="112" height="138" fill="var(--blueprint-dim)"/>
+                <line x1="48" y1="126" x2="164" y2="126" stroke="var(--blueprint)" stroke-width="2"/>
+                <text x="106" y="102" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="var(--blueprint)">Thế năng Wt</text>
+                <text x="106" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="var(--text)">mgh</text>
+                <text x="106" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="var(--text)">+ ½kx²</text>
+                <text x="106" y="246" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="var(--text-dim)">(Kho dự trữ vị trí)</text>
               </g>
 
               <!-- Connecting Pipe (Conservative Force) -->
-              <rect x="164" y="218" width="102" height="28" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="2"/>
-              <line x1="176" y1="232" x2="254" y2="232" stroke="#1A6B7C" stroke-width="2" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
-              <text x="215" y="205" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="#1A6B7C">Lực thế sinh công</text>
-              <text x="215" y="189" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#5A606A">At = Wt1 − Wt2</text>
+              <rect x="164" y="218" width="102" height="28" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+              <line x1="176" y1="232" x2="254" y2="232" stroke="var(--blueprint)" stroke-width="2" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+              <text x="215" y="205" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="var(--blueprint)">Lực thế sinh công</text>
+              <text x="215" y="189" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-dim)">At = Wt1 − Wt2</text>
 
               <!-- Tank Wd -->
               <g data-ref="tank-wd">
-                <rect x="266" y="76" width="116" height="190" rx="4" fill="#FAF8F4" stroke="#237A4B" stroke-width="2"/>
-                <rect x="268" y="150" width="112" height="114" fill="#E6F4EC"/>
-                <line x1="266" y1="150" x2="382" y2="150" stroke="#237A4B" stroke-width="2"/>
-                <text x="324" y="102" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="#237A4B">Động năng Wđ</text>
-                <text x="324" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#1B1D21">½mv² ≥ 0</text>
-                <text x="324" y="246" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5A606A">(Đang chuyển động)</text>
+                <rect x="266" y="76" width="116" height="190" rx="4" fill="var(--bg)" stroke="var(--ok)" stroke-width="2"/>
+                <rect x="268" y="150" width="112" height="114" fill="var(--ok-dim)"/>
+                <line x1="266" y1="150" x2="382" y2="150" stroke="var(--ok)" stroke-width="2"/>
+                <text x="324" y="102" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="700" fill="var(--ok)">Động năng Wđ</text>
+                <text x="324" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="var(--text)">½mv² ≥ 0</text>
+                <text x="324" y="246" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="var(--text-dim)">(Đang chuyển động)</text>
               </g>
 
               <!-- Drain Valve (Friction) -->
               <g data-ref="valve-ms">
-                <path d="M 215 246 L 215 304" stroke="#B83227" stroke-width="3.5" marker-end="url(#arr-red)"/>
-                <circle cx="215" cy="272" r="9" fill="#FCEAE8" stroke="#B83227" stroke-width="2"/>
-                <line x1="209" y1="266" x2="221" y2="278" stroke="#B83227" stroke-width="2"/>
-                <line x1="221" y1="266" x2="209" y2="278" stroke="#B83227" stroke-width="2"/>
-                <rect x="64" y="312" width="302" height="48" rx="5" fill="#FCEAE8" stroke="#B83227" stroke-width="1.5"/>
-                <text x="215" y="332" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="#B83227">Van thất thoát nhiệt do Ma sát (Lực không thế)</text>
-                <text x="215" y="350" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1B1D21">W₂ − W₁ = Ams = −Fms·s &lt; 0</text>
+                <path d="M 215 246 L 215 304" stroke="var(--risk)" stroke-width="3.5" marker-end="url(#arr-red)"/>
+                <circle cx="215" cy="272" r="9" fill="var(--risk-dim)" stroke="var(--risk)" stroke-width="2"/>
+                <line x1="209" y1="266" x2="221" y2="278" stroke="var(--risk)" stroke-width="2"/>
+                <line x1="221" y1="266" x2="209" y2="278" stroke="var(--risk)" stroke-width="2"/>
+                <rect x="64" y="312" width="302" height="48" rx="5" fill="var(--risk-dim)" stroke="var(--risk)" stroke-width="1.5"/>
+                <text x="215" y="332" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="var(--risk)">Van thất thoát nhiệt do Ma sát (Lực không thế)</text>
+                <text x="215" y="350" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="var(--text)">W₂ − W₁ = Ams = −Fms·s &lt; 0</text>
               </g>
 
               <!-- RIGHT PANEL: 2 GIAI ĐOẠN CON LẮC THỬ ĐẠN (BÀI 4.8*) -->
-              <rect x="450" y="14" width="456" height="362" rx="8" fill="none" stroke="#BFB7A8" stroke-dasharray="5 4"/>
-              <text x="466" y="40" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#C84B31">B. TÁCH BẠCH 2 GIAI ĐOẠN CON LẮC THỬ ĐẠN (BÀI 4.8*)</text>
+              <rect x="450" y="14" width="456" height="362" rx="8" fill="none" stroke="var(--border-bright)" stroke-dasharray="5 4"/>
+              <text x="466" y="40" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--diagram-red)">B. TÁCH BẠCH 2 GIAI ĐOẠN CON LẮC THỬ ĐẠN (BÀI 4.8*)</text>
 
               <!-- Stage 1 Box -->
               <g data-ref="stage-1">
-                <rect x="466" y="58" width="424" height="142" rx="6" fill="#FCEAE8" stroke="#B83227" stroke-width="1.6"/>
-                <text x="480" y="80" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="#B83227">Giai đoạn 1: Đạn m găm vào gỗ M (Δt → 0, Va chạm mềm)</text>
+                <rect x="466" y="58" width="424" height="142" rx="6" fill="var(--risk-dim)" stroke="var(--risk)" stroke-width="1.6"/>
+                <text x="480" y="80" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="var(--risk)">Giai đoạn 1: Đạn m găm vào gỗ M (Δt → 0, Va chạm mềm)</text>
                 <!-- Bullet + Block drawing -->
-                <line x1="548" y1="90" x2="548" y2="132" stroke="#1B1D21" stroke-width="2"/>
-                <rect x="526" y="132" width="44" height="34" rx="4" fill="#F2EFE9" stroke="#1B1D21" stroke-width="2"/>
-                <text x="548" y="153" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1B1D21">M</text>
-                <rect x="478" y="145" width="16" height="7" rx="3" fill="#C84B31"/>
-                <line x1="496" y1="148.5" x2="520" y2="148.5" stroke="#C84B31" stroke-width="2.2" marker-end="url(#arr-red)"/>
-                <text x="496" y="139" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#C84B31">m, v</text>
+                <line x1="548" y1="90" x2="548" y2="132" stroke="var(--text)" stroke-width="2"/>
+                <rect x="526" y="132" width="44" height="34" rx="4" fill="var(--surface)" stroke="var(--text)" stroke-width="2"/>
+                <text x="548" y="153" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--text)">M</text>
+                <rect x="478" y="145" width="16" height="7" rx="3" fill="var(--diagram-red)"/>
+                <line x1="496" y1="148.5" x2="520" y2="148.5" stroke="var(--diagram-red)" stroke-width="2.2" marker-end="url(#arr-red)"/>
+                <text x="496" y="139" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--diagram-red)">m, v</text>
 
                 <!-- Text rules stage 1 -->
-                <text x="588" y="108" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#237A4B">✓ ĐƯỢC DÙNG: Bảo toàn Động lượng</text>
-                <text x="600" y="127" font-family="JetBrains Mono, monospace" font-size="12" fill="#1B1D21">m·v = (m + M)·V</text>
-                <text x="588" y="152" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="#B83227">✗ CẤM DÙNG: Bảo toàn Cơ năng!</text>
-                <text x="600" y="172" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#1B1D21">Mất đúng tỉ phần M/(M+m) Wđ thành nhiệt!</text>
+                <text x="588" y="108" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="var(--ok)">✓ ĐƯỢC DÙNG: Bảo toàn Động lượng</text>
+                <text x="600" y="127" font-family="JetBrains Mono, monospace" font-size="12" fill="var(--text)">m·v = (m + M)·V</text>
+                <text x="588" y="152" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="700" fill="var(--risk)">✗ CẤM DÙNG: Bảo toàn Cơ năng!</text>
+                <text x="600" y="172" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="var(--text)">Mất đúng tỉ phần M/(M+m) Wđ thành nhiệt!</text>
               </g>
 
               <!-- Arrow Stage 1 -> Stage 2 -->
-              <line x1="678" y1="200" x2="678" y2="220" stroke="#1B1D21" stroke-width="2" marker-end="url(#arr-green)"/>
+              <line x1="678" y1="200" x2="678" y2="220" stroke="var(--text)" stroke-width="2" marker-end="url(#arr-green)"/>
 
               <!-- Stage 2 Box -->
               <g data-ref="stage-2">
-                <rect x="466" y="222" width="424" height="138" rx="6" fill="#E6F4EC" stroke="#237A4B" stroke-width="1.6"/>
-                <text x="480" y="244" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="#237A4B">Giai đoạn 2: Khối (m + M) cùng văng lên góc lệch α</text>
+                <rect x="466" y="222" width="424" height="138" rx="6" fill="var(--ok-dim)" stroke="var(--ok)" stroke-width="1.6"/>
+                <text x="480" y="244" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="var(--ok)">Giai đoạn 2: Khối (m + M) cùng văng lên góc lệch α</text>
 
                 <!-- Pendulum swing drawing -->
-                <line x1="510" y1="254" x2="510" y2="334" stroke="#848B96" stroke-width="1.5" stroke-dasharray="4 3"/>
-                <line x1="510" y1="254" x2="562" y2="314" stroke="#1B1D21" stroke-width="2"/>
-                <path d="M 510 280 A 26 26 0 0 0 527 274" fill="none" stroke="#C84B31" stroke-width="1.5"/>
-                <text x="522" y="292" font-family="JetBrains Mono, monospace" font-size="11" fill="#C84B31">α</text>
-                <circle cx="510" cy="336" r="11" fill="none" stroke="#848B96" stroke-dasharray="3 2"/>
-                <circle cx="564" cy="316" r="13" fill="#237A4B"/>
-                <text x="564" y="320" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#FFFFFF">m+M</text>
+                <line x1="510" y1="254" x2="510" y2="334" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <line x1="510" y1="254" x2="562" y2="314" stroke="var(--text)" stroke-width="2"/>
+                <path d="M 510 280 A 26 26 0 0 0 527 274" fill="none" stroke="var(--diagram-red)" stroke-width="1.5"/>
+                <text x="522" y="292" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--diagram-red)">α</text>
+                <circle cx="510" cy="336" r="11" fill="none" stroke="var(--text-muted)" stroke-dasharray="3 2"/>
+                <circle cx="564" cy="316" r="13" fill="var(--ok)"/>
+                <text x="564" y="320" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--surface-elevated)">m+M</text>
 
                 <!-- Text rules stage 2 -->
-                <text x="592" y="272" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#237A4B">✓ ĐƯỢC DÙNG: Bảo toàn Cơ năng</text>
-                <text x="602" y="293" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1B1D21">½(m+M)V² = (m+M)gℓ(1 − cosα)</text>
-                <text x="592" y="318" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#5A606A">(Vì dây căng T ⊥ v nên công AT = 0,</text>
-                <text x="592" y="336" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#5A606A">chỉ còn trọng lực là lực thế sinh công)</text>
+                <text x="592" y="272" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="var(--ok)">✓ ĐƯỢC DÙNG: Bảo toàn Cơ năng</text>
+                <text x="602" y="293" font-family="JetBrains Mono, monospace" font-size="11.5" fill="var(--text)">½(m+M)V² = (m+M)gℓ(1 − cosα)</text>
+                <text x="592" y="318" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="var(--text-dim)">(Vì dây căng T ⊥ v nên công AT = 0,</text>
+                <text x="592" y="336" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="var(--text-dim)">chỉ còn trọng lực là lực thế sinh công)</text>
               </g>
             </svg>
           </div>
@@ -550,7 +554,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (10)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài dấu sao trọng tâm (*)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- ==================== BÀI 4.1* ==================== -->
@@ -568,14 +572,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-1">Gợi ý hướng giải</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-1" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-1">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-1">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-1" aria-expanded="false">▶ Xem video thầy chữa (1:29:50)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=4prinpmafNs&amp;t=5390s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:29:50">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-4-1" data-vid="v05" data-sec="5390" data-label="Bài 4.1 — Buổi 05 (01/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-4-1" data-vid="v05" data-sec="5390" data-label="Bài 4.1 — Buổi 05 (01/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-4-1">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực & 2 vị trí năng lượng Bài 4.1* (Ném vật lên dốc có ma sát)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 05 · 1:29:50)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực & 2 vị trí năng lượng Bài 4.1* (Ném vật lên dốc có ma sát)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 05 · 1:29:50)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 380 200" role="img" aria-label="Sơ đồ năng lượng Bài 4.1" style="font-family:var(--font-sans);font-size:12px;">
@@ -608,7 +612,7 @@
   <!-- Distance s -->
   <line x1="88" y1="130" x2="245" y2="70" stroke="var(--blueprint)" stroke-width="1.4" stroke-dasharray="3,2"/>
   <text x="155" y="92" fill="var(--blueprint)" font-weight="700">s</text>
-  <text x="50" y="192" fill="var(--text-dim)" font-size="11">Mốc thế năng E_t = 0</text>
+  <text x="50" y="192" fill="var(--text-dim)" font-size="11">Mốc thế năng E<tspan class="sub">t</tspan> = 0</text>
 
 </svg>
                 <p class="draw-svg-caption">Gắn mốc thế năng tại chân dốc (h₁ = 0); tại vị trí dừng h₂ = s·sinα và lực ma sát cản suốt quãng đường s.</p>
@@ -628,8 +632,9 @@
           <div class="problem-panel" id="hint-4-1">
             <p><strong>Chia nhỏ 3 bước:</strong> (1) Chiếu phương vuông góc mặt dốc tìm phản lực $N = mg\cos\alpha \implies F_{ms} = \mu mg\cos\alpha$. (2) Chọn mốc thế năng tại điểm ném, viết $W_2 - W_1 = A_{ms}$ để rút ngay quãng đường $S$ mà không cần tính gia tốc. (3) Thay $S$ vào $A_{ms} = -F_{ms}\cdot S$ rồi chia cả tử và mẫu cho $\cos\alpha$.</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-1">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-4-1"><div class="exam-note"><p>Chiếu vuông góc mặt dốc, $N=mg\cos\alpha$. Theo định lý động năng, $0-mv_0^2/2=-mgS\sin\alpha-\mu NS$.</p><p class="exam-result"><b>Vậy</b> $S = \dfrac{v_0^2}{2g(\sin\alpha + \mu\cos\alpha)}$; $A_{ms} = -\mu mg S\cos\alpha = -\dfrac{\mu m v_0^2}{2(\tan\alpha + \mu)}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Cách 1 — Phương pháp Động lực học (Định luật II Newton):</strong>
@@ -660,7 +665,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $S = \dfrac{v_0^2}{2g(\sin\alpha + \mu\cos\alpha)}$; $A_{ms} = -\mu mg S\cos\alpha = -\dfrac{\mu m v_0^2}{2(\tan\alpha + \mu)}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.2* ==================== -->
@@ -678,14 +683,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-2">Gợi ý dẫn dắt (a → d)</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-2" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-2">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-2">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-2" aria-expanded="false">▶ Xem video thầy chữa (1:47:40)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=4prinpmafNs&amp;t=6460s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:47:40">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-4-2" data-vid="v05" data-sec="6460" data-label="Bài 4.2 — Buổi 05 (01/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-4-2" data-vid="v05" data-sec="6460" data-label="Bài 4.2 — Buổi 05 (01/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-4-2">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ hình học Bài 4.2* (Trượt hết dốc DC rồi dừng trên đoạn ngang CB)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 05 · 1:47:40)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ hình học Bài 4.2* (Trượt hết dốc DC rồi dừng trên đoạn ngang CB)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 05 · 1:47:40)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 390 195" role="img" aria-label="Sơ đồ Bài 4.2" style="font-family:var(--font-sans);font-size:12px;">
@@ -743,8 +748,9 @@
               <li><strong>d.</strong> Viết phương trình định luật II Newton trên đoạn $DC$ và $CB$ để suy ra gia tốc $a_{DC}, a_{CB}$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-2">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-4-2"><div class="exam-note"><p>Công ma sát toàn đường bằng $-\mu mg[\ell+(s-\ell)]$. Hai đầu đều đứng yên nên $mgh=\mu mgs$.</p><p>Chiếu theo chiều chuyển động, $a_{DC}=g(\sin\alpha-\mu\cos\alpha)$, $a_{CB}=-\mu g$.</p><p class="exam-result"><b>Vậy</b> $\mu = \dfrac{h}{s}$; $\quad a_{DC} = \dfrac{gh}{\sqrt{\ell^2 + h^2}}\left(1 - \dfrac{\ell}{s}\right)$; $\quad a_{CB} = -\dfrac{h}{s}g$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ý a — Cơ năng tại $D, C, B$ (chọn mốc thế năng tại mặt ngang $AB$):</strong>
@@ -789,7 +795,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $\mu = \dfrac{h}{s}$; $\quad a_{DC} = \dfrac{gh}{\sqrt{\ell^2 + h^2}}\left(1 - \dfrac{\ell}{s}\right)$; $\quad a_{CB} = -\dfrac{h}{s}g$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.3 ==================== -->
@@ -805,12 +811,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-3">Gợi ý tránh 2 bẫy</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-3">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-3">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-4-3">
             <p><strong>Hai chi tiết quyết định bài toán:</strong> (1) Máng chỉ dài $\ell = H/3$ nghiêng $30^\circ$, nên hết máng vật mới tụt xuống $\Delta h = \ell\sin 30^\circ = H/6$, tức mép máng đang lơ lửng ở độ cao $5H/6$ so với sàn! (2) Khi nảy lên theo quỹ đạo xiên (parabol), tại điểm cao nhất $h_{\max}$ vật <strong>vẫn còn thành phần vận tốc ngang $v_x \ne 0$</strong> nên không thể nảy lại tới độ cao $H$ ban đầu!</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-3">
+          <div class="problem-panel sol-panel" id="sol-4-3"><div class="exam-note"><p>Hết máng, $v^2=2g\ell\sin30^\circ=gH/3$. Va chạm đàn hồi giữ nguyên $v_x=v\cos30^\circ$. Ở đỉnh sau va chạm, $mgH=mgh_{\max}+mv_x^2/2$.</p><p class="exam-result"><b>Vậy</b> $h_{\max} = \dfrac{7}{8}H$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -831,7 +838,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $h_{\max} = \dfrac{7}{8}H$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.4* ==================== -->
@@ -848,12 +855,12 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-4">Gợi ý dẫn dắt (a → e)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-4">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-4">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-4" aria-expanded="false">▶ Xem video thầy chữa (7:15)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=435s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 7:15">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-4-4" data-vid="v06" data-sec="435" data-label="Bài 4.4 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-4-4" data-vid="v06" data-sec="435" data-label="Bài 4.4 — Buổi 06 (08/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-4-4">
             <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
             <ul>
@@ -864,8 +871,9 @@
               <li><strong>e.</strong> Dùng bất đẳng thức Cô-si (hoặc đỉnh parabol) tìm $h$ để tầm xa $S$ đạt $S_{\max}$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-4">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-4-4"><div class="exam-note"><p>Bảo toàn cơ năng, $v^2=2g(H-h)$. Thời gian rơi $t=\sqrt{2h/g}$ nên $S^2=4h(H-h)=H^2-(2h-H)^2$. Cực đại khi $2h=H$.</p><p class="exam-result"><b>Vậy</b> Độ cao bờ dốc $h = \dfrac{H}{2}$; tầm bay xa cực đại $S_{\max} = H$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Áp dụng Định luật bảo toàn cơ năng tìm vận tốc $v$ tại mép bờ dốc:</strong> Chọn mốc thế năng trọng trường tại bãi đất nằm ngang bên dưới. Do mặt đồi nhẵn không ma sát và phản lực vuông góc phương chuyển động nên cơ năng bảo toàn:
@@ -890,7 +898,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> Độ cao bờ dốc $h = \dfrac{H}{2}$; tầm bay xa cực đại $S_{\max} = H$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.5* ==================== -->
@@ -908,14 +916,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-5">Gợi ý dẫn dắt (a → d)</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-5" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-5">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-5">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-5" aria-expanded="false">▶ Xem video thầy chữa (22:15)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=1335s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 22:15">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-4-5" data-vid="v06" data-sec="1335" data-label="Bài 4.5 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-4-5" data-vid="v06" data-sec="1335" data-label="Bài 4.5 — Buổi 06 (08/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-4-5">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ 2 trạng thái Bài 4.5* (Hệ ròng rọc khi vật m₂ chạm đất)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 06 · 22:15)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ 2 trạng thái Bài 4.5* (Hệ ròng rọc khi vật m₂ chạm đất)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 06 · 22:15)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 390 215" role="img" aria-label="Sơ đồ 2 giai đoạn Bài 4.5" style="font-family:var(--font-sans);font-size:12px;">
@@ -986,8 +994,9 @@
               <li><strong>d.</strong> Khi $m_2$ đập đất nằm yên, dây chùng ($T = 0$), riêng $m_1$ tiếp tục bay lên thêm một đoạn nữa theo quán tính tới độ cao cực đại $h_1$. Tính $h_1$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-5">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-4-5"><div class="exam-note"><p>Khi $m_2$ chạm đất, $(m_2-m_1)gh_2=(m_1+m_2)v^2/2$. Dây chùng, $m_1$ đi lên thêm $v^2/(2g)$ nên $h_1=h_2+v^2/(2g)$.</p><p class="exam-result"><b>Vậy</b> $h_1 = \dfrac{2n h_2}{n + 1}$ (với $h_2 = 30\text{ cm}$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ý a — Cơ năng ban đầu của hệ (mốc thế năng tại mặt đất):</strong>
@@ -1018,7 +1027,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $h_1 = \dfrac{2n h_2}{n + 1}$ (với $h_2 = 30\text{ cm}$).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.6* ==================== -->
@@ -1038,14 +1047,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-6">Gợi ý dẫn dắt (a → e)</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-6" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-6">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-6">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-6" aria-expanded="false">▶ Xem video thầy chữa (38:45)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=2325s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 38:45">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-4-6" data-vid="v06" data-sec="2325" data-label="Bài 4.6 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div class="ts-chip-list" style="margin-bottom:0.6rem;"><button type="button" class="ts-chip is-active" data-panel-seek="2325" data-label="Bài 4.6 (Câu a: ĐK qua đỉnh vòng tròn H ≥ 2,5R) — Buổi 06"><span class="ts-time">▶ 38:45</span><span>Câu a: ĐK qua đỉnh vòng tròn H ≥ 2,5R</span></button><button type="button" class="ts-chip " data-panel-seek="3005" data-label="Bài 4.6 (Câu b: Độ cao rời máng khi H' < 2,5R) — Buổi 06"><span class="ts-time">▶ 50:05</span><span>Câu b: Độ cao rời máng khi H' < 2,5R</span></button></div><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-4-6" data-vid="v06" data-sec="2325" data-label="Bài 4.6 — Buổi 06 (08/11/2021) · TS. Phạm Thế An"><div class="ts-chip-list" style="margin-bottom:0.6rem;"><button type="button" class="ts-chip is-active" data-panel-seek="2325" data-label="Bài 4.6 (Câu a: ĐK qua đỉnh vòng tròn H ≥ 2,5R) — Buổi 06"><span class="ts-time">▶ 38:45</span><span>Câu a: ĐK qua đỉnh vòng tròn H ≥ 2,5R</span></button><button type="button" class="ts-chip " data-panel-seek="3005" data-label="Bài 4.6 (Câu b: Độ cao rời máng khi H' < 2,5R) — Buổi 06"><span class="ts-time">▶ 50:05</span><span>Câu b: Độ cao rời máng khi H' < 2,5R</span></button></div><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-4-6">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực tại đỉnh vòng tròn Bài 4.6* (Quả cầu trượt lòng máng vòng tròn đứng)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 06 · 38:45)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực tại đỉnh vòng tròn Bài 4.6* (Quả cầu trượt lòng máng vòng tròn đứng)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 06 · 38:45)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 390 210" role="img" aria-label="Sơ đồ máng vòng tròn đứng Bài 4.6" style="font-family:var(--font-sans);font-size:12px;">
@@ -1099,8 +1108,9 @@
           <div class="problem-panel" id="hint-4-6">
             <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong> (1) Bảo toàn cơ năng tìm $v^2 = 2g(H - h)$ tại độ cao bất kỳ $h$. (2) Xét điểm ở nửa trên vòng tròn nơi bán kính hợp với phương thẳng đứng hướng lên góc $\theta$ ($\cos\theta = \dfrac{h - R}{R}$), chiếu ĐL II Newton lên phương hướng tâm: $N + mg\cos\theta = m\dfrac{v^2}{R}$. (3) Điều kiện không rời máng là $N \ge 0$; vật bắt đầu rời rãnh đúng khoảnh khắc $N = 0$.</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-6">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-4-6"><div class="exam-note"><p>Tại độ cao $h$, $v^2=2g(H-h)$ và $N+mg(h-R)/R=mv^2/R$.</p><p>Ở đỉnh, $N\ge0$ nên $2(H-2R)\ge R$. Khi rời vòng, thay $H$ bằng $H'$ và đặt $N=0$.</p><p class="exam-result"><b>Vậy</b> a) $H \ge 2,5R$; $\quad$ b) $h' = \dfrac{2H' + R}{3}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Bảo toàn cơ năng tìm vận tốc theo độ cao $h$:</strong>
@@ -1128,7 +1138,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> a) $H \ge 2,5R$; $\quad$ b) $h' = \dfrac{2H' + R}{3}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.7 ==================== -->
@@ -1144,12 +1154,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-7">Gợi ý giải không cần góc lượng giác</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-7">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-7">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-4-7">
             <p><strong>Mẹo cực gọn:</strong> Đừng chiếu $\sin, \cos$ làm gì cho dài! Dùng liên hệ giữa động năng và động lượng $W_đ = \dfrac{p^2}{2m}$. Vì $\vec{p}_0 = \vec{p} + \vec{P}$ và $\vec{p} \perp \vec{p}_0$, vẽ tam giác vectơ ra bạn sẽ thấy $\vec{P}$ là cạnh huyền: $P^2 = p_0^2 + p^2$! Thế thẳng vào phương trình bảo toàn động năng là xong trong 2 dòng.</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-7">
+          <div class="problem-panel sol-panel" id="sol-4-7"><div class="exam-note"><p>Hai động lượng trước và sau của neutron vuông góc nên $P^2=p^2+p'^2$. Bảo toàn động năng cho $(p^2-p'^2)/m=(p^2+p'^2)/M$. Suy ra $E/E'=p^2/p'^2$.</p><p class="exam-result"><b>Vậy</b> Năng lượng neutron giảm đi $\dfrac{M+m}{M-m} = \dfrac{13}{11} \approx 1{,}18$ lần.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1172,7 +1183,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> Năng lượng neutron giảm đi $\dfrac{M+m}{M-m} = \dfrac{13}{11} \approx 1{,}18$ lần.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.8* ==================== -->
@@ -1190,14 +1201,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-8">Gợi ý dẫn dắt (a → d)</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-4-8" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-8">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-8">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-8" aria-expanded="false">▶ Xem video thầy chữa (1:04:15)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=3855s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:04:15">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-4-8" data-vid="v06" data-sec="3855" data-label="Bài 4.8 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-4-8" data-vid="v06" data-sec="3855" data-label="Bài 4.8 — Buổi 06 (08/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-4-8">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ 2 giai đoạn Bài 4.8* (Con lắc thử đạn)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 06 · 1:04:15)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ 2 giai đoạn Bài 4.8* (Con lắc thử đạn)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 06 · 1:04:15)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 380 210" role="img" aria-label="Sơ đồ Con lắc thử đạn Bài 4.8" style="font-family:var(--font-sans);font-size:12px;">
@@ -1256,8 +1267,9 @@
               <li><strong>d.</strong> Cho $W_2 = W_3$ để giải ra $v$, và lấy $\eta = \dfrac{W_1 - W_2}{W_1}$ tìm phần trăm động năng biến thành nhiệt.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-8">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-4-8"><div class="exam-note"><p>Va chạm mềm cho $mv=(m+M)u$. Sau va chạm, $u^2=2g\ell(1-\cos\alpha)$. Tỉ số động năng sau và trước là $(m+M)u^2/(mv^2)=m/(m+M)$.</p><p class="exam-result"><b>Vậy</b> $v = \dfrac{m + M}{m}2\sqrt{g\ell}\sin\left(\dfrac{\alpha}{2}\right)$; $\quad n = \dfrac{M}{M + m}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ý a — Cơ năng của hệ trước va chạm:</strong>
@@ -1291,7 +1303,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $v = \dfrac{m + M}{m}2\sqrt{g\ell}\sin\left(\dfrac{\alpha}{2}\right)$; $\quad n = \dfrac{M}{M + m}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.9* ==================== -->
@@ -1308,12 +1320,12 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-4-9">Gợi ý dẫn dắt (a → c)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-9">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-4-9">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-4-9" aria-expanded="false">▶ Xem video thầy chữa (1:18:15)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=rtz2H2m5uFo&amp;t=4695s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:18:15">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-4-9" data-vid="v06" data-sec="4695" data-label="Bài 4.9 — Buổi 06 (08/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-4-9" data-vid="v06" data-sec="4695" data-label="Bài 4.9 — Buổi 06 (08/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-4-9">
             <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
             <ul>
@@ -1322,8 +1334,9 @@
               <li><strong>c.</strong> Áp dụng Định lý động năng với công ma sát $A_{ms} = -\mu Mg S$ để tìm quãng đường trượt giật lùi $S$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-4-9">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-4-9"><div class="exam-note"><p>Bảo toàn động lượng ngang cho $MV=mv$ về độ lớn. Công ma sát làm vật dừng lại nên $\mu MgS=MV^2/2$.</p><p class="exam-result"><b>Vậy</b> $S = \dfrac{(mv / M)^2}{2\mu g} \approx 0,30\text{ m}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ý a &amp; b — Bảo toàn động lượng lúc ném đá:</strong>
@@ -1344,7 +1357,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $S = \dfrac{(mv / M)^2}{2\mu g} \approx 0,30\text{ m}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 4.10 ==================== -->

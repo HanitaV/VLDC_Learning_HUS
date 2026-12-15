@@ -1,0 +1,24 @@
+# Large local video recordings
+*.mkv
+*.mp4
+*.webm
+*.avi
+*.mov
+*.m4v
+*.flv
+*.wmv
+docs/videos/
+
+# Internal / tooling files not needed on the deployed site
+.agents/
+.github/
+.git/
+skills-lock.json
+
+# Local working files and source notebooks
+tmp/
+docs/notebooks/
+docs/raw_notebook_images/
+docs/AGENT_GUIDE.md
+docs/PROMPT_CHIIIU.md
+learning-records/

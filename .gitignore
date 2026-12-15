@@ -8,3 +8,6 @@
 *.flv
 *.wmv
 docs/videos/
+
+# Vercel local link metadata
+.vercel

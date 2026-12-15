@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 03 — Động lực học chất điểm | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -47,7 +51,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 3. Động lực học chất điểm</strong> · 3 tiết lý thuyết / 2 tiết bài tập · gồm các mục: <a href="#lt-3-1">3.1</a>, <a href="#lt-3-2">3.2</a>, <a href="#lt-3-3">3.3</a>, <a href="#lt-3-4">3.4</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card is-star" id="lt-3-1">
           <div class="problem-head">
@@ -58,21 +62,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Phát biểu, viết biểu thức ba định luật Newton, nêu phạm vi áp dụng và đặc điểm các lực cơ học thường gặp.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-3-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-3-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-3-1" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-3-1" aria-expanded="false">▶ Xem thầy giảng (16:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=By6sfT7JEt0&amp;t=990s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-3-1">
             <ol class="sol-steps"><li>ĐL I: không có lực (hoặc $\sum\vec{F} = \vec{0}$) → giữ nguyên vận tốc; định nghĩa HQC quán tính.</li><li>ĐL II: $\vec{a} = \vec{F}/m$ hay $\vec{F} = d\vec{p}/dt$.</li><li>ĐL III: $\vec{F}_{12} = -\vec{F}_{21}$, đặt vào 2 vật khác nhau → không triệt tiêu.</li><li>Lực: $P = mg$; Hooke $F = -kx$; ma sát nghỉ $\le \mu_n N$, trượt $= \mu N$; căng dây $T$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-3-1">
+          <div class="problem-panel sol-panel" id="lta-3-1"><div class="exam-note"><p>Trong hệ quán tính, chất điểm có hợp lực bằng 0 giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều.</p><p>Định luật II Newton cho $\sum\vec F=d\vec p/dt=m\vec a$ khi khối lượng không đổi. Chiếu lên từng trục được $\sum F_i=ma_i$.</p><p>Hai vật tương tác tác dụng lên nhau các lực cùng giá, ngược chiều, cùng độ lớn, $\vec F_{12}=-\vec F_{21}$. Hai lực đặt lên hai vật khác nhau.</p><p>Trong cơ học cổ điển, trọng lực $\vec P=m\vec g$ hướng xuống, lực đàn hồi $F_x=-kx$ hướng về vị trí cân bằng, ma sát trượt $f=\mu N$ ngược chiều trượt tương đối.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Định luật I (quán tính):</strong> Một chất điểm cô lập (không chịu lực hoặc tổng lực bằng 0) sẽ giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều. HQC trong đó ĐL I nghiệm đúng gọi là <em>HQC quán tính</em>. Tính chất bảo toàn trạng thái chuyển động gọi là quán tính; khối lượng $m$ là số đo quán tính.</li>
 <li><strong>Định luật II:</strong> Gia tốc của chất điểm tỉ lệ thuận với tổng lực tác dụng và tỉ lệ nghịch với khối lượng: $\vec{a} = \frac{\vec{F}}{m} \;\Leftrightarrow\; \vec{F} = m\vec{a}.$ Dạng tổng quát (đúng cả khi $m$ thay đổi): $\vec{F} = \dfrac{d\vec{p}}{dt}$ với $\vec{p} = m\vec{v}$. Đây là phương trình cơ bản của động lực học chất điểm.</li>
 <li><strong>Định luật III:</strong> Khi vật A tác dụng lên vật B lực $\vec{F}_{AB}$ thì B tác dụng lại A lực $\vec{F}_{BA} = -\vec{F}_{AB}$ (cùng giá, ngược chiều, cùng độ lớn). Hai lực đặt lên <strong>hai vật khác nhau</strong> nên không triệt tiêu nhau.</li>
 <li><strong>Phạm vi áp dụng:</strong> chất điểm (hoặc vật coi như chất điểm), trong HQC quán tính, vận tốc $v \ll c$ (cơ học cổ điển).</li>
 <li><strong>Các lực thường gặp:</strong> Trọng lực $\vec{P} = m\vec{g}$. Lực đàn hồi Hooke $F = -kx$ (ngược chiều biến dạng). Phản lực pháp tuyến $\vec{N}$ vuông góc mặt tiếp xúc. Ma sát nghỉ: $F_{msn} \le \mu_n N$ (độ lớn tự điều chỉnh bằng lực kéo, ngăn vật trượt); ma sát trượt: $F_{mst} = \mu N$, ngược chiều vận tốc tương đối. Lực căng dây $T$ dọc theo dây; dây nhẹ không dãn, ròng rọc không khối lượng → lực căng như nhau ở hai nhánh.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-3-1" data-vid="v01" data-sec="990" data-label="Câu LT 3.1 — Buổi 01 (04/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-3-2">
@@ -84,21 +88,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa động lượng, xung lượng của lực. Chứng minh định lý biến thiên động lượng và định luật bảo toàn động lượng của hệ chất điểm cô lập.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-3-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-3-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-3-2" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-3-2" aria-expanded="false">▶ Xem thầy giảng (1:24:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=By6sfT7JEt0&amp;t=5070s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-3-2">
             <ol class="sol-steps"><li>$\vec{p} = m\vec{v}$; xung lượng $\int\vec{F}dt$.</li><li>Từ $\vec{F} = d\vec{p}/dt$ → $\Delta\vec{p} = \int_{t_1}^{t_2}\vec{F}dt$.</li><li>Hệ: nội lực triệt tiêu từng cặp (ĐL III) → $d\vec{P}/dt = \vec{F}_{ng}$.</li><li>$\vec{F}_{ng} = \vec{0}$ → $\vec{P} = $ const; nếu chỉ $F_{ng,x} = 0$ thì $P_x$ bảo toàn.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-3-2">
+          <div class="problem-panel sol-panel" id="lta-3-2"><div class="exam-note"><p>Động lượng của chất điểm là $\vec p=m\vec v$. Tích phân định luật II cho $\Delta\vec p=\int_{t_1}^{t_2}\vec F\,dt$, bằng xung lượng của hợp lực.</p><p>Cộng trên toàn hệ, các nội lực triệt tiêu từng đôi nên $d\vec P/dt=\sum\vec F_\text{ngoài}$. Nếu tổng ngoại lực bằng 0 thì $\vec P$ bảo toàn. Theo phương có tổng ngoại lực bằng 0, thành phần động lượng tương ứng bảo toàn.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Định nghĩa:</strong> động lượng $\vec{p} = m\vec{v}$ (kg·m/s), đặc trưng cho khả năng truyền chuyển động. Xung lượng của lực trong $[t_1, t_2]$: $\int_{t_1}^{t_2}\vec{F}\,dt$ (N·s).</li>
 <li><strong>Định lý biến thiên động lượng:</strong> từ ĐL II tổng quát $\vec{F} = \dfrac{d\vec{p}}{dt} \Rightarrow d\vec{p} = \vec{F}\,dt$. Tích phân hai vế: $\vec{p}_2 - \vec{p}_1 = \int_{t_1}^{t_2}\vec{F}\,dt.$ Phát biểu: <em>Độ biến thiên động lượng của chất điểm trong một khoảng thời gian bằng xung lượng của lực tác dụng trong khoảng thời gian đó.</em> Nếu $\vec{F}$ không đổi: $\Delta\vec{p} = \vec{F}\Delta t$.</li>
 <li><strong>Hệ chất điểm:</strong> với chất điểm thứ $i$: $\dfrac{d\vec{p}_i}{dt} = \vec{F}_i + \sum_{k\ne i}\vec{f}_{ki}$ (ngoại lực + nội lực). Cộng tất cả: $\frac{d}{dt}\sum\vec{p}_i = \sum\vec{F}_i + \sum_i\sum_{k\ne i}\vec{f}_{ki}.$ Theo ĐL III, $\vec{f}_{ki} = -\vec{f}_{ik}$ nên tổng nội lực bằng $\vec{0}$. Vậy $\dfrac{d\vec{P}}{dt} = \vec{F}_{\text{ngoại}}$.</li>
 <li><strong>Bảo toàn:</strong> hệ cô lập ($\vec{F}_{\text{ngoại}} = \vec{0}$) $\Rightarrow \vec{P} = \sum m_i\vec{v}_i = $ const. Nếu ngoại lực khác 0 nhưng hình chiếu lên phương Ox bằng 0 thì $P_x = $ const (vd người ném đá trên băng – Bài 4.9*, súng trên toa xe – Bài 4.10).</li>
 <li><strong>Ứng dụng:</strong> va chạm, đạn bắn, súng giật lùi, chuyển động phản lực. Trong va chạm rất ngắn, nội lực rất lớn so với ngoại lực nên coi hệ gần đúng cô lập.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-3-2" data-vid="v01" data-sec="5070" data-label="Câu LT 3.2 — Buổi 01 (04/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-3-3">
@@ -110,21 +114,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Thiết lập phương trình chuyển động của vật có khối lượng thay đổi (tên lửa) và chứng minh công thức Tsiolkovsky.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-3-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-3-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-3-3" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-3-3" aria-expanded="false">▶ Xem thầy giảng (12:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=-0ANEGvY7dQ&amp;t=750s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-3-3">
             <ol class="sol-steps"><li>Thời điểm $t$: $(M, \vec{v})$; sau $dt$: $(M - dM_k, \vec{v} + d\vec{v})$ + khí $dM_k$ vận tốc $\vec{v} + \vec{u}$.</li><li>Bảo toàn động lượng (bỏ ngoại lực), bỏ VCB bậc 2: $M\,d\vec{v} = -\vec{u}\,dM_k$.</li><li>$dM = -dM_k$ → $dv = -u\,dM/M$.</li><li>Tích phân: $v = v_0 + u\ln(M_0/M)$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-3-3">
+          <div class="problem-panel sol-panel" id="lta-3-3"><div class="exam-note"><p>Bỏ qua ngoại lực. Trong $dt$, vật có khối lượng $M$ phụt khối lượng $-dM$ về sau với tốc độ tương đối $u$.</p><p>Bảo toàn động lượng theo chiều tiến, $Mv=(M+dM)(v+dv)-dM(v-u)$. Bỏ tích vi phân bậc hai được $M\,dv=-u\,dM$.</p><p>Với $u$ không đổi, tích phân từ $M_0$ đến $M$ cho $v-v_0=u\ln(M_0/M)$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Mô hình:</strong> tên lửa khối lượng $M$, vận tốc $\vec{v}$ (đối với đất), phụt khí với vận tốc $\vec{u}$ không đổi <em>đối với tên lửa</em>. Bỏ qua trọng lực, sức cản → hệ (tên lửa + khí) cô lập.</li>
 <li><strong>Bảo toàn động lượng:</strong> thời điểm $t$: $\vec{P}_1 = M\vec{v}$. Sau $dt$, tên lửa phụt ra lượng khí $dM_k$ có vận tốc đối với đất $\vec{v} + \vec{u}$, phần còn lại khối lượng $M - dM_k$, vận tốc $\vec{v} + d\vec{v}$: $\vec{P}_2 = (M - dM_k)(\vec{v} + d\vec{v}) + dM_k(\vec{v} + \vec{u}).$ Cho $\vec{P}_1 = \vec{P}_2$, khai triển và bỏ vô cùng bé bậc hai $dM_k\,d\vec{v}$: $M\,d\vec{v} + \vec{u}\,dM_k = \vec{0}.$</li>
 <li><strong>Phương trình vi phân:</strong> khối lượng tên lửa giảm: $dM = -dM_k$. Chiếu lên chiều chuyển động ($\vec{u}$ ngược chiều $\vec{v}$): $M\,dv = -u\,dM \Rightarrow dv = -u\dfrac{dM}{M}$. Nếu có ngoại lực: $M\dfrac{d\vec{v}}{dt} = \vec{F} + \vec{u}\dfrac{dM}{dt}$ (phương trình Meshchersky; số hạng cuối là lực đẩy phản lực).</li>
 <li><strong>Tích phân</strong> từ $(M_0, v_0)$ đến $(M, v)$: $\int_{v_0}^{v}dv = -u\int_{M_0}^{M}\frac{dM}{M} \;\Rightarrow\; v = v_0 + u\ln\frac{M_0}{M}.$</li>
 <li><strong>Ý nghĩa:</strong> vận tốc cuối chỉ phụ thuộc vận tốc phụt khí $u$ và tỉ số khối lượng $M_0/M$. Muốn tên lửa nhanh: tăng $u$ (nhiên liệu tốt) và dùng tên lửa nhiều tầng (vứt bỏ vỏ rỗng) để tăng $M_0/M$.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-3-3" data-vid="v03" data-sec="750" data-label="Câu LT 3.3 — Buổi 03 (18/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-3-4">
@@ -136,21 +140,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Thiết lập phương trình động lực học trong HQC chuyển động tịnh tiến có gia tốc và HQC quay đều. Giải thích hiện tượng bờ sông bị xói ở Bắc bán cầu.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-3-4" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-3-4" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-3-4" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-3-4" aria-expanded="false">▶ Xem thầy giảng (24:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=-0ANEGvY7dQ&amp;t=1470s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-3-4">
             <ol class="sol-steps"><li>$\vec{a} = \vec{a}' + \vec{a}_0$ → $m\vec{a}' = \vec{F} - m\vec{a}_0$.</li><li>$\vec{F}_{qt} = -m\vec{a}_0$ (lực ảo, không có phản lực).</li><li>HQC quay: $\vec{F}_{lt} = m\omega^2\vec{R}$, $\vec{F}_c = 2m[\vec{v}'\times\vec{\omega}]$.</li><li>Bắc bán cầu: Coriolis đẩy dòng nước lệch sang phải → bờ phải xói lở.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-3-4">
+          <div class="problem-panel sol-panel" id="lta-3-4"><div class="exam-note"><p>Hệ phi quán tính có gia tốc so với hệ quán tính. Với hệ tịnh tiến, $\vec a=\vec a'+\vec a_0$ nên $m\vec a'=\sum\vec F-m\vec a_0$. Lực quán tính ngược hướng gia tốc hệ.</p><p>Trong hệ quay đều quanh gốc cố định, cộng thêm lực ly tâm $-m\vec\omega\times(\vec\omega\times\vec r)$ và lực Coriolis $-2m\vec\omega\times\vec v'$. Lực Coriolis vuông góc vận tốc tương đối nên không sinh công.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Định nghĩa:</strong> HQC chuyển động có gia tốc so với HQC quán tính gọi là HQC phi quán tính; trong đó ĐL I, II Newton không còn đúng nếu chỉ xét các lực thực.</li>
 <li><strong>HQC tịnh tiến gia tốc $\vec{a}_0$:</strong> theo cộng gia tốc, gia tốc vật đối với HQC quán tính $\vec{a} = \vec{a}' + \vec{a}_0$. Trong HQC quán tính: $m\vec{a} = \vec{F}$ $\Rightarrow m\vec{a}' = \vec{F} - m\vec{a}_0$. Đặt $\vec{F}_{qt} = -m\vec{a}_0$: $m\vec{a}' = \vec{F} + \vec{F}_{qt}.$ Lực quán tính ngược chiều gia tốc HQC. Ví dụ thang máy đi lên nhanh dần: người “nặng hơn”, $N = m(g + a)$ (Bài 3.4*).</li>
 <li><strong>HQC quay đều $\vec{\omega}$:</strong> vật đứng yên trong HQC quay chịu lực quán tính ly tâm $\vec{F}_{lt} = m\omega^2\vec{R}$ (hướng ra xa trục, $\vec{R}$ là véc-tơ từ trục tới vật). Nếu vật chuyển động với vận tốc $\vec{v}'$ đối với HQC quay thì còn chịu thêm lực Coriolis $\vec{F}_c = 2m[\vec{v}'\times\vec{\omega}], \quad F_c = 2mv'\omega\sin\varphi.$ Phương trình: $m\vec{a}' = \vec{F} + \vec{F}_{lt} + \vec{F}_c$.</li>
 <li><strong>Bản chất:</strong> lực quán tính là lực ảo, không do vật nào gây ra nên <strong>không có phản lực</strong> (không tuân theo ĐL III); chỉ xuất hiện khi quan sát trong HQC phi quán tính.</li>
 <li><strong>Xói lở bờ sông:</strong> Trái Đất quay từ Tây sang Đông là HQC quay. Ở Bắc bán cầu, xét dòng sông chảy theo hướng bất kỳ, $\vec{F}_c = 2m[\vec{v}'\times\vec{\omega}]$ luôn có thành phần nằm ngang hướng về <strong>bên phải</strong> dòng chảy. Nước bị ép vào bờ phải nên bờ phải bị xói lở, bờ trái được bồi (Nam bán cầu ngược lại). Cũng giải thích đường ray bên phải mòn nhanh hơn (Bài 3.12, 3.13).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-3-4" data-vid="v03" data-sec="1470" data-label="Câu LT 3.4 — Buổi 03 (18/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
       </section>
@@ -164,7 +168,7 @@
       <section id="sec-video">
         <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
         <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
-        <p>Chương 3 có đầy đủ cả <strong>2 buổi giảng Lý thuyết</strong> của TS. Trần Hải Đức (Buổi 01 &amp; đầu Buổi 03) lẫn <strong>2 buổi chữa trực tiếp 6 bài tập trọng tâm</strong> của ThS. Phạm Thế An (cuối Buổi 02 &amp; nửa đầu Buổi 05, bao gồm cả bài khó nhất <code>3.8*</code> nêm chuyển động):</p>
+        <p>Chương 3 có đầy đủ cả <strong>2 buổi giảng Lý thuyết</strong> của TS. Trần Hải Đức (Buổi 01 &amp; đầu Buổi 03) lẫn <strong>2 buổi chữa trực tiếp 6 bài tập trọng tâm</strong> của TS. Phạm Thế An (cuối Buổi 02 &amp; nửa đầu Buổi 05, bao gồm cả bài khó nhất <code>3.8*</code> nêm chuyển động):</p>
 
         <div class="video-theater" data-default-vid="v02" data-default-sec="4360" data-default-label="Buổi 02 (11/10/2021) — Chữa Bài tập Chương 3: Bài 3.1*">
           <div data-theater-mount></div>
@@ -187,7 +191,7 @@
             </div>
 
             <div class="video-session-box">
-              <h4>Video Chữa Bài Tập Chương 3 (ThS. Phạm Thế An)</h4>
+              <h4>Video Chữa Bài Tập Chương 3 (TS. Phạm Thế An)</h4>
               <div class="video-session-meta">Buổi 02 (11/10) & Buổi 05 (01/11) · M3gcicLcWGM / 4prinpmafNs</div>
               <div class="ts-chip-list">
                 <button type="button" class="ts-chip" data-seek-vid="v02" data-seek-sec="4360" data-seek-label="Bài 3.1* — Ròng rọc mặt nghiêng & F = 2T·sinα"><span class="ts-time">▶ 1:12:40</span><span>Bài 3.1* — Ròng rọc mặt nghiêng & F = 2T·sinα</span></button>
@@ -299,18 +303,18 @@
 
                 <!-- Ox and Oy dashed axes through C(200,147) -->
                 <line x1="120" y1="100.8" x2="365" y2="242.3" stroke="var(--text-muted)" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#m3-dim)"/>
-                <text x="372" y="247" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--text-dim)">Ox (dọc dốc)</text>
+                <text x="372" y="247" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--text-dim)">Ox</text>
 
                 <line x1="145" y1="242.3" x2="248" y2="63.9" stroke="var(--text-muted)" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#m3-dim)"/>
                 <text x="253" y="62" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--text-dim)">Oy (pháp tuyến)</text>
 
                 <!-- Normal force N (length 82 along Oy: +41, -71) -->
                 <line x1="200" y1="147" x2="241" y2="76" stroke="var(--ok)" stroke-width="2.6" marker-end="url(#m3-ok)"/>
-                <text x="202" y="76" font-family="var(--font-mono)" font-size="13" font-weight="700" fill="var(--ok)">N&#8407;</text>
+                <text x="202" y="76" font-family="var(--font-mono)" font-size="13" font-weight="700" fill="var(--ok)"><tspan class="vector">N</tspan></text>
 
                 <!-- Friction F_ms (up slope: -52, -30) -->
                 <line x1="200" y1="147" x2="144" y2="114.7" stroke="var(--ok)" stroke-width="2.4" marker-end="url(#m3-ok)"/>
-                <text x="98" y="109" font-family="var(--font-mono)" font-size="12.5" font-weight="700" fill="var(--ok)">F&#8407;_ms</text>
+                <text x="105" y="90" font-family="var(--font-mono)" font-size="12.5" font-weight="700" fill="var(--ok)"><tspan class="vector">F</tspan><tspan class="sub">ms</tspan></text>
 
                 <!-- Gravity P straight down: length 116 -> (200, 263) -->
                 <!-- P_y along -Oy (angle 30 deg from vertical): length 116*cos30 = 100.46 -> (200 - 50.2, 147 + 87) = (149.8, 234) -->
@@ -320,15 +324,15 @@
 
                 <!-- P_y arrow -->
                 <line x1="200" y1="147" x2="151" y2="232" stroke="var(--blueprint)" stroke-width="2.4" marker-end="url(#m3-bp)"/>
-                <text x="64" y="232" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">P_y = mg·cos&alpha;</text>
+                <text x="79" y="209" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">P<tspan class="sub">y</tspan> = mg·cos&alpha;</text>
 
                 <!-- P_x arrow -->
                 <line x1="200" y1="147" x2="249" y2="175.3" stroke="var(--blueprint)" stroke-width="2.4" marker-end="url(#m3-bp)"/>
-                <text x="258" y="182" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">P_x = mg·sin&alpha;</text>
+                <text x="258" y="182" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">P<tspan class="sub">x</tspan> = mg·sin&alpha;</text>
 
                 <!-- Full P arrow -->
                 <line x1="200" y1="147" x2="200" y2="261" stroke="var(--accent)" stroke-width="3" marker-end="url(#m3-acc)"/>
-                <text x="208" y="268" font-family="var(--font-mono)" font-size="13.5" font-weight="700" fill="var(--accent)">P&#8407; = mg&#8407;</text>
+                <text x="208" y="268" font-family="var(--font-mono)" font-size="13.5" font-weight="700" fill="var(--accent)"><tspan class="vector">P</tspan> = m<tspan class="vector">g</tspan></text>
 
                 <!-- Angle alpha arc between P (vertical down) and -Oy -->
                 <path d="M 178 185 A 44 44 0 0 0 200 191" fill="none" stroke="var(--accent)" stroke-width="2"/>
@@ -341,16 +345,16 @@
                 <text x="472" y="52" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--blueprint)">QUY TẮC 3 GIÂY KHÔNG BAO GIỜ NHẦM</text>
 
                 <text x="472" y="84" font-family="var(--font-sans)" font-size="12.5" font-weight="700" fill="var(--text)">1. Định lý góc có cạnh tương ứng vuông góc:</text>
-                <text x="472" y="105" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">&bull; P&#8407; vuông góc với mặt đất nằm ngang.</text>
+                <text x="472" y="105" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">&bull; <tspan class="vector">P</tspan> vuông góc với mặt đất nằm ngang.</text>
                 <text x="472" y="124" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">&bull; Pháp tuyến Oy vuông góc với mặt dốc.</text>
-                <text x="472" y="144" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--accent)">&rArr; Góc kẹp giữa P&#8407; và pháp tuyến LUÔN BẰNG &alpha;!</text>
+                <text x="472" y="144" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--accent)">&rArr; Góc kẹp giữa <tspan class="vector">P</tspan> và pháp tuyến LUÔN BẰNG &alpha;!</text>
 
                 <text x="472" y="176" font-family="var(--font-sans)" font-size="12.5" font-weight="700" fill="var(--text)">2. Kề dùng COS, đối dùng SIN:</text>
-                <text x="472" y="197" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">&bull; Ép vuông góc vào dốc (kề góc &alpha;): P_y = mg·cos&alpha;</text>
-                <text x="472" y="217" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">&bull; Kéo trượt dọc dốc (đối góc &alpha;): P_x = mg·sin&alpha;</text>
+                <text x="472" y="197" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">&bull; Ép vuông góc vào dốc (kề góc &alpha;): P<tspan class="sub">y</tspan> = mg·cos&alpha;</text>
+                <text x="472" y="217" font-family="var(--font-sans)" font-size="12" fill="var(--text-dim)">&bull; Kéo trượt dọc dốc (đối góc &alpha;): P<tspan class="sub">x</tspan> = mg·sin&alpha;</text>
 
                 <text x="472" y="249" font-family="var(--font-sans)" font-size="12.5" font-weight="700" fill="var(--ok)">3. Phép thử hạ phẳng dốc (&alpha; &rarr; 0&deg;):</text>
-                <text x="472" y="270" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Khi &alpha; = 0&deg; (sàn ngang), vật không tự trượt &rArr; lực trượt phải chứa sin0&deg; = 0 (tức mg·sin&alpha;)!</text>
+                <text x="472" y="270" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Khi &alpha; = 0&deg;, thành phần dọc dốc P<tspan class="sub">x</tspan> = mg·sin 0&deg; = 0.</text>
               </svg>
             </div>
           </figure>
@@ -389,7 +393,7 @@
               <!-- Panel A: Translating Non-inertial Frame -->
               <g data-ref="hqc-tinh-tien">
                 <rect x="16" y="16" width="402" height="288" rx="8" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.2"/>
-                <text x="34" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--blueprint)">A. HQC TỊNH TIẾN CÓ GIA TỐC a&#8407;₀ (XE, THANG MÁY, NÊM)</text>
+                <text x="34" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--blueprint)">A. HQC TỊNH TIẾN CÓ GIA TỐC <tspan class="vector">a</tspan>₀ (XE, THANG MÁY, NÊM)</text>
 
                 <!-- Train carriage moving right with a_0 -->
                 <rect x="76" y="76" width="280" height="150" rx="8" fill="var(--surface-elevated)" stroke="var(--text)" stroke-width="1.8"/>
@@ -399,7 +403,7 @@
 
                 <!-- Carriage acceleration a_0 to the right -->
                 <line x1="270" y1="62" x2="354" y2="62" stroke="var(--blueprint)" stroke-width="2.6" marker-end="url(#pqt-bp)"/>
-                <text x="262" y="66" text-anchor="end" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">Gia tốc toa xe a&#8407;₀</text>
+                <text x="262" y="66" text-anchor="end" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">Gia tốc toa xe <tspan class="vector">a</tspan>₀</text>
 
                 <!-- Pendulum inside deflected backward (left) -->
                 <line x1="220" y1="76" x2="178" y2="162" stroke="var(--text)" stroke-width="1.8"/>
@@ -408,21 +412,21 @@
 
                 <!-- Forces on ball in carriage frame: P down, T up-right, F_qt = -m a_0 left! -->
                 <line x1="178" y1="162" x2="108" y2="162" stroke="var(--accent)" stroke-width="2.8" marker-end="url(#pqt-acc)"/>
-                <text x="92" y="148" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--accent)">F&#8407;_qt = &minus;m·a&#8407;₀</text>
+                <text x="92" y="148" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--accent)"><tspan class="vector">F</tspan><tspan class="sub">qt</tspan> = &minus;m·<tspan class="vector">a</tspan>₀</text>
 
                 <line x1="178" y1="162" x2="178" y2="216" stroke="var(--text-dim)" stroke-width="2" marker-end="url(#pqt-bp)"/>
-                <text x="186" y="216" font-family="var(--font-mono)" font-size="11.5" fill="var(--text)">P&#8407;</text>
+                <text x="186" y="216" font-family="var(--font-mono)" font-size="11.5" fill="var(--text)"><tspan class="vector">P</tspan></text>
 
                 <line x1="178" y1="162" x2="206" y2="105" stroke="var(--ok)" stroke-width="2" marker-end="url(#pqt-ok)"/>
-                <text x="212" y="116" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--ok)">T&#8407;</text>
+                <text x="212" y="116" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--ok)"><tspan class="vector">T</tspan></text>
 
-                <text x="34" y="286" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Xe phóng tới trước &rArr; người bị F&#8407;_qt giật ngược về phía sau!</text>
+                <text x="34" y="286" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Xe phóng tới trước &rArr; người bị <tspan class="vector">F</tspan><tspan class="sub">qt</tspan> giật ngược về phía sau!</text>
               </g>
 
               <!-- Panel B: Rotating Non-inertial Frame -->
               <g data-ref="hqc-quay">
                 <rect x="438" y="16" width="406" height="288" rx="8" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.2"/>
-                <text x="456" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--accent)">B. HQC QUAY ĐỀU VẬN TỐC GÓC &omega;&#8407; (ĐĨA QUAY, TRÁI ĐẤT)</text>
+                <text x="456" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--accent)">B. HQC QUAY ĐỀU VẬN TỐC GÓC <tspan class="vector">&omega;</tspan> (ĐĨA QUAY, TRÁI ĐẤT)</text>
 
                 <!-- Rotating disk (ellipse perspective / top-down circle) -->
                 <circle cx="628" cy="166" r="92" fill="var(--surface-elevated)" stroke="var(--text)" stroke-width="1.6"/>
@@ -431,7 +435,7 @@
 
                 <!-- Rotation direction arrow (counter-clockwise, omega out of page / North pole view) -->
                 <path d="M 604 128 A 45 45 0 0 1 656 131" fill="none" stroke="var(--blueprint)" stroke-width="2" marker-end="url(#pqt-bp)"/>
-                <text x="628" y="118" text-anchor="middle" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--blueprint)">Quay &omega;&#8407; (Bắc cực)</text>
+                <text x="628" y="118" text-anchor="middle" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--blueprint)">Quay <tspan class="vector">&omega;</tspan> (Bắc cực)</text>
 
                 <!-- Particle at right edge (702, 166), radius R = 74 -->
                 <line x1="628" y1="166" x2="702" y2="166" stroke="var(--text-muted)" stroke-width="1.2" stroke-dasharray="3 3"/>
@@ -440,21 +444,22 @@
 
                 <!-- Relative velocity v' upward (tangent) -->
                 <line x1="702" y1="166" x2="702" y2="102" stroke="var(--ok)" stroke-width="2.4" marker-end="url(#pqt-ok)"/>
-                <text x="694" y="96" text-anchor="end" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--ok)">v&#8407;' (so với đĩa)</text>
+                <text x="671" y="102" text-anchor="end" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--ok)"><tspan class="vector">v</tspan>' (so với đĩa)</text>
 
                 <!-- Centrifugal force F_lt outward -->
                 <line x1="702" y1="166" x2="782" y2="166" stroke="var(--accent)" stroke-width="2.6" marker-end="url(#pqt-acc)"/>
-                <text x="734" y="185" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--accent)">F&#8407;_lt = m&omega;²R</text>
+                <text x="734" y="185" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--accent)"><tspan class="vector">F</tspan><tspan class="sub">lt</tspan> = m&omega;²R</text>
 
                 <!-- Coriolis force F_c = 2m(v' x omega): v' is +y, omega is +z -> v' x omega is +x (right/outward)! -->
                 <line x1="702" y1="166" x2="766" y2="132" stroke="var(--blueprint)" stroke-width="2.4" marker-end="url(#pqt-bp)"/>
-                <text x="728" y="122" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--blueprint)">F&#8407;_c = 2m(v&#8407;'&times;&omega;&#8407;)</text>
+                <text x="717" y="112" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--blueprint)"><tspan class="vector">F</tspan><tspan class="sub">c</tspan> = 2m(<tspan class="vector">v</tspan>'&times;<tspan class="vector">&omega;</tspan>)</text>
 
-                <text x="456" y="286" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Bắc bán cầu: F&#8407;_c luôn bẻ vật chuyển động ngang lệch sang PHẢI!</text>
+                <text x="456" y="286" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Bắc bán cầu: <tspan class="vector">F</tspan><tspan class="sub">c</tspan> làm vật chuyển động ngang lệch phải.</text>
               </g>
             </svg>
           </div>
           <figcaption>
+              <strong>Chữ đậm nghiêng biểu thị vectơ.</strong>
             <span class="fig-num">Hình 3.1</span>
             Ba lực quán tính (lực ảo, không có phản lực ĐL III Newton): Trong <span class="ve-ref" data-ref="hqc-tinh-tien">HQC tịnh tiến gia tốc $\vec{a}_0$</span> xuất hiện $\vec{F}_{qt} = -m\vec{a}_0$ ngược hướng $\vec{a}_0$ (giải nhanh Bài 3.4*, 3.8*, 3.9, 3.10). Trong <span class="ve-ref" data-ref="hqc-quay">HQC quay đều $\vec{\omega}$</span> xuất hiện lực ly tâm $F_{lt} = m\omega^2 R$ văng vuông góc khỏi trục quay (Bài 3.13, 3.14) và lực Coriolis $\vec{F}_c = 2m(\vec{v}' \times \vec{\omega})$ khi vật chuyển động tương đối $v' \neq 0$ (Bài 3.12, 3.13).
           </figcaption>
@@ -513,7 +518,7 @@
            ================================================================ -->
       <section id="sec-bai-tap">
         <p class="sec-label">Phần 5 · Chữa chi tiết 100% bài tập bắt buộc</p>
-        <h2>Bộ lời giải từng bước 14 bài tập Động lực học (`3.1*` &rarr; `3.14`)</h2>
+        <h2>Bài giải tự luận 14 bài tập Động lực học (`3.1*` &rarr; `3.14`)</h2>
         <p>
           Đầy đủ cả 14 bài tập bắt buộc của Chương 3 (trong đó có 7 bài dấu sao đỏ trọng tâm thi cử). Từng bước chiếu vectơ, chọn hệ quy chiếu và đính chính lỗi in ấn trong đề cương cũ đều được giải thích không nhảy cóc.
         </p>
@@ -521,7 +526,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (14)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài dấu sao trọng tâm (7 bài *)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- ==================== BÀI 3.1* ==================== -->
@@ -536,17 +541,17 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-1" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-1" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-1" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-1" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-3-1" aria-expanded="false">▶ Xem video thầy chữa (1:12:40)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=4360s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:12:40">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-3-1" data-vid="v02" data-sec="4360" data-label="Bài 3.1 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-3-1" data-vid="v02" data-sec="4360" data-label="Bài 3.1 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-3-1">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.1* (Mặt phẳng nghiêng + Ròng rọc + Áp lực trục)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 02 · 1:12:40)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.1* (Mặt phẳng nghiêng + Ròng rọc + Áp lực trục)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 02 · 1:12:40)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
-                <svg viewBox="0 0 410 255" role="img" aria-label="Biểu đồ lực Bài 3.1 chuẩn Video ThS. Phạm Thế An" style="font-family:var(--font-sans);font-size:12px;">
+                <svg viewBox="0 0 410 255" role="img" aria-label="Biểu đồ lực Bài 3.1 chuẩn Video TS. Phạm Thế An" style="font-family:var(--font-sans);font-size:12px;">
 <defs>
   <marker id="arr-acc-31" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
   <marker id="arr-blu-31" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
@@ -630,8 +635,9 @@
           <div class="problem-panel" id="hint-3-1">
             So sánh lực kéo hai bên trước khi đặt chiều ma sát: Bên B kéo xuống $m_2 g = 2g$; bên A kéo xuống dốc $m_1 g\sin 30^\circ = 1{,}5g$. Vì $2g &gt; 1{,}5g + \mu m_1 g\cos 30^\circ$, vật B đi xuống kéo vật A trượt <strong>lên dốc</strong>! Hai nhánh dây vắt qua ròng rọc hợp với nhau góc $(90^\circ - \alpha)$.
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-1">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-3-1"><div class="exam-note"><p>Chọn chiều dương theo chuyển động của mỗi vật, $m_2$ đi xuống. Dây không dãn nên hai gia tốc cùng độ lớn.</p><p>$m_2g-T=m_2a$, $T-m_1g(\sin\alpha+\mu\cos\alpha)=m_1a$. Cộng hai phương trình rồi thay $T=m_2(g-a)$. Hai lực căng hợp góc $90^\circ-\alpha$ nên hợp lực nằm trên phân giác.</p><p class="exam-result"><b>Vậy</b> $a = \dfrac{g(m_2 - m_1\sin\alpha - \mu m_1\cos\alpha)}{m_1 + m_2}$; $\quad T = \dfrac{m_1 m_2 g(1 + \sin\alpha + \mu\cos\alpha)}{m_1 + m_2}$; $\quad F = 2T\cos\left(\dfrac{90^\circ - \alpha}{2}\right)$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Kiểm tra chiều chuyển động để định chiều ma sát:</strong>
@@ -665,7 +671,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $a = \dfrac{g(m_2 - m_1\sin\alpha - \mu m_1\cos\alpha)}{m_1 + m_2}$; $\quad T = \dfrac{m_1 m_2 g(1 + \sin\alpha + \mu\cos\alpha)}{m_1 + m_2}$; $\quad F = 2T\cos\left(\dfrac{90^\circ - \alpha}{2}\right)$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.2* ==================== -->
@@ -680,14 +686,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-2" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-2" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-2" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-2" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-3-2" aria-expanded="false">▶ Xem video thầy chữa (1:41:20)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=6080s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:41:20">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-3-2" data-vid="v02" data-sec="6080" data-label="Bài 3.2 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-3-2" data-vid="v02" data-sec="6080" data-label="Bài 3.2 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-3-2">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.2* (2 giai đoạn: Đi lên dốc vs Trượt xuống dốc)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 02 · 1:41:20)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.2* (2 giai đoạn: Đi lên dốc vs Trượt xuống dốc)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 02 · 1:41:20)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 400 210" role="img" aria-label="Biểu đồ lực Bài 3.2 hai giai đoạn" style="font-family:var(--font-sans);font-size:12px;">
@@ -758,8 +764,9 @@
           <div class="problem-panel" id="hint-3-2">
             Lúc đi lên ma sát hướng xuống (cùng chiều $P\sin\alpha$ nên hãm cực mạnh: $a_{\text{lên}} = g(\sin\alpha + \mu\cos\alpha)$). Lúc trượt xuống ma sát đảo chiều hướng lên ($a_{\text{xuống}} = g(\sin\alpha - \mu\cos\alpha)$). Cả hai lượt đi cùng quãng đường $S = \frac{1}{2}a t^2$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-2">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-3-2"><div class="exam-note"><p>Độ lớn gia tốc lên và xuống lần lượt là $a_\pm=g(\sin\alpha\pm\mu\cos\alpha)$. Cùng quãng đường nên $a_+t_\text{lên}^2=a_-t_\text{xuống}^2$, tức $a_+/a_-=n^2$.</p><p class="exam-result"><b>Vậy</b> $\mu = \dfrac{n^2 - 1}{n^2 + 1}\tan\alpha \approx 0{,}161$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Tính độ lớn gia tốc hai lượt đi – về:</strong> Phản lực pháp tuyến luôn là $N = mg\cos\alpha \implies F_{ms} = \mu mg\cos\alpha$.
@@ -785,7 +792,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $\mu = \dfrac{n^2 - 1}{n^2 + 1}\tan\alpha \approx 0{,}161$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.3* ==================== -->
@@ -800,7 +807,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-3" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-3" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-3" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-3" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-3-3">
             <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.3* (Con lắc nón quay tròn đều)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -868,7 +875,8 @@
           <div class="problem-panel" id="hint-3-3">
             Bẫy số 1: Tâm quỹ đạo tròn nằm ngang là hình chiếu $O'$ của điểm treo $O$ xuống mặt phẳng quay, nên bán kính đường tròn là $R = \ell\sin\alpha$ (KHÔNG phải $\ell$!). Đổi $\ell = 30\text{ cm} = 0{,}3\text{ m}$.
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-3">
+          <div class="problem-panel sol-panel" id="sol-3-3"><div class="exam-note"><p>Chiếu theo phương đứng và hướng tâm, $T\cos\alpha=mg$, $T\sin\alpha=m\omega^2\ell\sin\alpha$. Với quỹ đạo tròn khác không, $T=m\omega^2\ell$.</p><p class="exam-result"><b>Vậy</b> $T = \dfrac{mg}{\cos\alpha} \approx 19{,}6\text{ N}$ ($\approx 20\text{ N}$ nếu lấy $g=10$); $v = \sqrt{g\ell\dfrac{\sin^2\alpha}{\cos\alpha}} = 2{,}1\text{ m/s}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -892,7 +900,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $T = \dfrac{mg}{\cos\alpha} \approx 19{,}6\text{ N}$ ($\approx 20\text{ N}$ nếu lấy $g=10$); $v = \sqrt{g\ell\dfrac{\sin^2\alpha}{\cos\alpha}} = 2{,}1\text{ m/s}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.4* ==================== -->
@@ -908,14 +916,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-4" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-4" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-4" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-4" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-3-4" aria-expanded="false">▶ Xem video thầy chữa (0:00)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=4prinpmafNs" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 0:00">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-3-4" data-vid="v05" data-sec="0" data-label="Bài 3.4 — Buổi 05 (01/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-3-4" data-vid="v05" data-sec="0" data-label="Bài 3.4 — Buổi 05 (01/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-3-4">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.4* (Thang máy nhanh dần lên vs chậm dần lên)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 05 · 0:00)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.4* (Thang máy nhanh dần lên vs chậm dần lên)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 05 · 0:00)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 400 210" role="img" aria-label="Biểu đồ lực Thang máy Bài 3.4" style="font-family:var(--font-sans);font-size:12px;">
@@ -982,8 +990,9 @@
             &bull; Câu a (nhanh dần): $\vec{a}$ cùng chiều $\vec{v}$ (hướng lên) &rArr; $\vec{F}_{qt}$ ấn xuống &rArr; nặng thêm $(g + a)$.<br>
             &bull; Câu b (chậm dần): $\vec{a}$ ngược chiều $\vec{v}$ (hướng xuống!) &rArr; $\vec{F}_{qt}$ nâng lên &rArr; nhẹ bớt $(g - a)$. Lấy $g = 9{,}8\text{ m/s}^2$.
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-4">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-3-4"><div class="exam-note"><p>Chọn chiều dương lên trên. Gọi $M$ là tổng khối lượng và $m$ là khối lượng người. Ta có $T-Mg=Ma_y$, $N-mg=ma_y$. Thay $a_y=a$ khi đi lên nhanh dần và $a_y=-a$ khi đi lên chậm dần.</p><p class="exam-result"><b>Vậy</b> (a) $T = 3816\text{ N}$, $F_n = 636\text{ N}$; (b) $T = 3240\text{ N}$, $F_n = 540\text{ N}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Chọn chiều dương và hệ khảo sát:</strong> Chọn trục $Oy$ thẳng đứng hướng lên trên, lấy $g = 9{,}8\text{ m/s}^2$. Cho $m_1 = 60\text{ kg}$ (người), $m_2 = 300\text{ kg}$ (thang máy), độ lớn gia tốc $a = 0{,}8\text{ m/s}^2$.
@@ -1015,7 +1024,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> (a) $T = 3816\text{ N}$, $F_n = 636\text{ N}$; (b) $T = 3240\text{ N}$, $F_n = 540\text{ N}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.5* ==================== -->
@@ -1032,14 +1041,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-5" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-5" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-5" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-5" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-3-5" aria-expanded="false">▶ Xem video thầy chữa (17:40)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=4prinpmafNs&amp;t=1060s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 17:40">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-3-5" data-vid="v05" data-sec="1060" data-label="Bài 3.5 — Buổi 05 (01/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-3-5" data-vid="v05" data-sec="1060" data-label="Bài 3.5 — Buổi 05 (01/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-3-5">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.5* (Người ngồi trên sàn treo tự kéo dây)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 05 · 17:40)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.5* (Người ngồi trên sàn treo tự kéo dây)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 05 · 17:40)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 400 225" role="img" aria-label="Biểu đồ lực Người ngồi sàn treo Bài 3.5" style="font-family:var(--font-sans);font-size:12px;">
@@ -1105,8 +1114,9 @@
           <div class="problem-panel" id="hint-3-5">
             Khoanh một vòng kín bao trọn cả <strong>(Người + Sàn)</strong>: có <strong>2 nhánh dây</strong> chui ra khỏi vòng khoanh hướng lên trần (1 nhánh buộc sàn, 1 nhánh tay người nắm), mỗi nhánh đều căng một lực $T = F$! Sau khi tìm xong $F$, tách riêng người ra để tìm phản lực sàn $N$ (nhớ cộng lực dây kéo tay người hướng lên!).
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-5">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-3-5"><div class="exam-note"><p>Chọn chiều dương lên trên, $a=2S/t^2=1{,}5\,\mathrm{m/s^2}$. Xét cả hệ, $2T=(m_1+m_2)(g+a)$. Riêng người, $N+T=m_1(g+a)$. Suy ra $F=T$, $F_n=N$.</p><p class="exam-result"><b>Vậy</b> Lực kéo dây $F \approx 475\text{ N}$; áp lực người lên sàn $F_n \approx 339\text{ N}$ ($\approx 340\text{ N}$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Tìm gia tốc đi lên của hệ (người + sàn):</strong> Hệ xuất phát từ trạng thái đứng yên ($v_0 = 0$), đi lên nhanh dần đều quãng đường $S = 3\text{ m}$ trong $t = 2\text{ s}$:
@@ -1132,7 +1142,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> Lực kéo dây $F \approx 475\text{ N}$; áp lực người lên sàn $F_n \approx 339\text{ N}$ ($\approx 340\text{ N}$).</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.6* ==================== -->
@@ -1173,14 +1183,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-6" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-6" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-6" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-6" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-3-6" aria-expanded="false">▶ Xem video thầy chữa (40:20)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=4prinpmafNs&amp;t=2420s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 40:20">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-3-6" data-vid="v05" data-sec="2420" data-label="Bài 3.6 — Buổi 05 (01/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-3-6" data-vid="v05" data-sec="2420" data-label="Bài 3.6 — Buổi 05 (01/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-3-6">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.6* (Ròng rọc cố định + Ròng rọc động)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 05 · 40:20)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.6* (Ròng rọc cố định + Ròng rọc động)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 05 · 40:20)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 400 210" role="img" aria-label="Biểu đồ lực Hệ ròng rọc động Bài 3.6" style="font-family:var(--font-sans);font-size:12px;">
@@ -1244,8 +1254,9 @@
             1) Liên hệ lực căng: Ròng rọc động được 2 nhánh dây $T_1$ đỡ lên và 1 dây $T_2$ kéo xuống, vì $m_{\text{rr}} = 0$ nên $T_2 = 2T_1$.<br>
             2) Liên hệ gia tốc: Để ròng rọc động ($m_2$) nhích lên $1\text{ cm}$, cả hai nhánh dây hai bên nó đều ngắn đi $1\text{ cm}$, nhả ra $2\text{ cm}$ dây cho $m_1$ đi xuống &rArr; $a_1 = 2a_2$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-6">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-3-6"><div class="exam-note"><p>Chọn $m_1$ đi xuống, $m_2$ đi lên. Dây không dãn và ròng rọc nhẹ nên $a_1=2a_2$, $T_2=2T_1$.</p><p>$m_1g-T_1=m_1a_1$, $2T_1-m_2g=m_2a_2$. Khử $T_1$ rồi thế ngược. Nếu $2m_1\lt m_2$, chiều gia tốc đảo lại.</p><p class="exam-result"><b>Vậy</b> $a_1 = 2a_2 = \dfrac{2g(2m_1 - m_2)}{4m_1 + m_2}$; $\quad T_1 = \dfrac{3 m_1 m_2 g}{4m_1 + m_2}$ (và $T_2 = 2T_1$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ràng buộc hình học chiều dài dây ($a_1 = 2a_2$):</strong> Chọn trục tọa độ hướng thẳng đứng xuống dưới, gốc tại trần nhà. Gọi $y_1$ là tọa độ của $m_1$ và $y_2$ là tọa độ trục ròng rọc động (cũng quyết định vị trí $m_2$). Chiều dài sợi dây dài vắt qua hai ròng rọc không đổi:
@@ -1272,7 +1283,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $a_1 = 2a_2 = \dfrac{2g(2m_1 - m_2)}{4m_1 + m_2}$; $\quad T_1 = \dfrac{3 m_1 m_2 g}{4m_1 + m_2}$ (và $T_2 = 2T_1$).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.7 ==================== -->
@@ -1287,7 +1298,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-7" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-7" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-7" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-7" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-3-7">
             <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.7 (Vòng trượt B tuột dọc dây giữ vật A đứng yên)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -1342,7 +1353,8 @@
           <div class="problem-panel" id="hint-3-7">
             Ban đầu A đứng yên mà sau đó A "chuyển động đều" &rArr; gia tốc của A bằng $0$ ($a_A = 0$)! Suy ra ngay sức căng dây $T = m_1 g$, và vì dây không khối lượng nên sức căng dây bên nhánh phải chính là lực ma sát trượt $F_{ms}$ giữ vòng B!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-7">
+          <div class="problem-panel sol-panel" id="sol-3-7"><div class="exam-note"><p>Vật A chuyển động đều nên $T=m_1g$. Với vòng B, lực ma sát có độ lớn $T$ và hướng lên. Chiếu xuống dưới, $m_2g-T=m_2a$.</p><p class="exam-result"><b>Vậy</b> $F_{ms} = m_1 g$; gia tốc vòng B là $a = g\left(1 - \dfrac{m_1}{m_2}\right)$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1360,7 +1372,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $F_{ms} = m_1 g$; gia tốc vòng B là $a = g\left(1 - \dfrac{m_1}{m_2}\right)$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.8* ==================== -->
@@ -1378,17 +1390,17 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-8" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-8" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-8" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-8" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-3-8" aria-expanded="false">▶ Xem video thầy chữa (57:00)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=4prinpmafNs&amp;t=3420s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 57:00">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-3-8" data-vid="v05" data-sec="3420" data-label="Bài 3.8 — Buổi 05 (01/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-3-8" data-vid="v05" data-sec="3420" data-label="Bài 3.8 — Buổi 05 (01/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-3-8">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.8* (Vật trên nêm chuyển động có gia tốc a₀)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 05 · 57:00)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.8* (Vật trên nêm chuyển động có gia tốc a₀)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 05 · 57:00)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
-                <svg viewBox="0 0 400 235" role="img" aria-label="Biểu đồ lực Vật trên nêm Bài 3.8 chuẩn Video ThS. Phạm Thế An" style="font-family:var(--font-sans);font-size:12px;">
+                <svg viewBox="0 0 400 235" role="img" aria-label="Biểu đồ lực Vật trên nêm Bài 3.8 chuẩn Video TS. Phạm Thế An" style="font-family:var(--font-sans);font-size:12px;">
 <defs>
   <marker id="arr-acc-38" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--accent)"/></marker>
   <marker id="arr-blu-38" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 Z" fill="var(--blueprint)"/></marker>
@@ -1442,8 +1454,9 @@
           <div class="problem-panel" id="hint-3-8">
             Gắn hệ trục vào mặt nêm ($Ox$ hướng dọc xuống dốc sang phải, $Oy$ vuông góc mặt dốc hướng lên). Vì nêm gia tốc sang <strong>trái</strong> nên $\vec{F}_{qt} = -m\vec{a}_0$ hướng ngang sang <strong>phải</strong>: hình chiếu lên $Ox$ là $+ma_0\cos\alpha$ (đẩy xuống dốc) và lên $Oy$ là $+ma_0\sin\alpha$ (làm giảm phản lực $N$)!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-8">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-3-8"><div class="exam-note"><p>Trong hệ gắn với nêm, $N=m(g\cos\alpha-a_0\sin\alpha)$. Chiếu xuống dốc được $a_r=g\sin\alpha+a_0\cos\alpha-\mu N/m$.</p><p>Ở giới hạn trượt, $a_r=0$. Khi vật trượt từ nghỉ, $S=a_rt^2/2$.</p><p class="exam-result"><b>Vậy</b> $a_{\max} = g\dfrac{\mu\cot\alpha - 1}{\mu + \cot\alpha} \approx 0{,}165\text{ m/s}^2$; $\quad t = \left(\dfrac{2S}{g(\sin\alpha - \mu\cos\alpha) + a_0(\cos\alpha + \mu\sin\alpha)}\right)^{1/2} \approx 1{,}43\text{ s}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>a) Phương trình ĐL II Newton trong HQC phi quán tính gắn với nêm:</strong>
@@ -1488,7 +1501,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $a_{\max} = g\dfrac{\mu\cot\alpha - 1}{\mu + \cot\alpha} \approx 0{,}165\text{ m/s}^2$; $\quad t = \left(\dfrac{2S}{g(\sin\alpha - \mu\cos\alpha) + a_0(\cos\alpha + \mu\sin\alpha)}\right)^{1/2} \approx 1{,}43\text{ s}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.9 ==================== -->
@@ -1503,7 +1516,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-9" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-9" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-9" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-9" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-3-9">
             <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.9 (Mặt thoáng nước trong chậu trượt xuống dốc)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -1539,7 +1552,7 @@
   <text x="166" y="182" fill="var(--accent)" font-weight="700">P</text>
   <!-- Resultant P_hd (P + Fqt): Fqt is (56.5, -25.5), P is (0, 75) => sum (56.5, 49.5) -->
   <line x1="185" y1="113" x2="241" y2="162" stroke="var(--blueprint)" stroke-width="2.5" marker-end="url(#arr-blu-39)"/>
-  <text x="246" y="168" fill="var(--blueprint)" font-weight="700">P_hd</text>
+  <text x="246" y="168" fill="var(--blueprint)" font-weight="700">P<tspan class="sub">hd</tspan></text>
   <!-- Parallelogram dashed -->
   <line x1="185" y1="188" x2="241" y2="162" stroke="var(--border-bright)" stroke-width="1" stroke-dasharray="3,2"/>
   <line x1="241" y1="88" x2="241" y2="162" stroke="var(--border-bright)" stroke-width="1" stroke-dasharray="3,2"/>
@@ -1565,7 +1578,8 @@
           <div class="problem-panel" id="hint-3-9">
             Nguyên lý vàng của chất lỏng: Trong HQC gắn với bình chứa, <strong>mặt thoáng chất lỏng luôn vuông góc với vectơ "trọng lực biểu kiến"</strong> $\vec{P}_{\text{bk}} = \vec{P} + \vec{F}_{qt}$. Tìm gia tốc trượt $a_0$ của cả chậu trước rồi cộng $\vec{F}_{qt} = -m\vec{a}_0$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-9">
+          <div class="problem-panel sol-panel" id="sol-3-9"><div class="exam-note"><p>Bình trượt với $a=g(\sin\alpha-\mu\cos\alpha)$. Trong hệ gắn với bình, mặt thoáng vuông góc trọng lực hiệu dụng nên $\tan\beta=(g\sin\alpha-a)/(g\cos\alpha)$.</p><p class="exam-result"><b>Vậy</b> $\tan\beta = \mu \implies \beta = \arctan\mu$ (không phụ thuộc vào góc dốc $\alpha$ khi $\mu \lt \tan\alpha$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1586,7 +1600,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $\tan\beta = \mu \implies \beta = \arctan\mu$ (không phụ thuộc vào góc dốc $\alpha$ khi $\mu \lt \tan\alpha$).</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.10 ==================== -->
@@ -1601,7 +1615,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-10" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-10" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-10" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-10" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-3-10">
             <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.10 (Đứng trên cân bàn trên xe trượt không ma sát xuống dốc)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -1660,7 +1674,8 @@
           <div class="problem-panel" id="hint-3-10">
             Nhìn kỹ hình vẽ của đề: mặt bàn cân nơi người đứng là <strong>mặt phẳng nằm ngang</strong> (không phải mặt nghiêng!), nên số chỉ của cân bàn chính là phản lực pháp tuyến <strong>thẳng đứng</strong> $N$. Xe trượt không ma sát xuống dốc với $a_0 = g\sin\alpha$ nên $\vec{F}_{qt}$ hướng xiên ngược lên dốc, thành phần thẳng đứng của $\vec{F}_{qt}$ là $ma_0\sin\alpha = mg\sin^2\alpha$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-10">
+          <div class="problem-panel sol-panel" id="sol-3-10"><div class="exam-note"><p>Xe trượt với $a=g\sin\alpha$. Chiếu thẳng đứng xuống dưới, $mg-N=ma\sin\alpha$. Do $N=3mg/4$ nên $\sin^2\alpha=1/4$.</p><p class="exam-result"><b>Vậy</b> $\alpha = 30^\circ$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1679,7 +1694,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $\alpha = 30^\circ$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.11 ==================== -->
@@ -1694,7 +1709,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-11" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-11" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-11" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-11" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-3-11">
             <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.11 (Con khỉ 2m leo dây + vật đối trọng m)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -1751,7 +1766,8 @@
           <div class="problem-panel" id="hint-3-11">
             Nếu vật $m$ bên trái đi <strong>lên</strong> với gia tốc $a_1$ (đối với đất) thì nhánh dây bên phải chỗ con khỉ đang tụt <strong>xuống</strong> với gia tốc $a_1$. Con khỉ leo lên dây với gia tốc $a'$, nên gia tốc hướng lên của khỉ đối với đất là $a = a' - a_1$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-11">
+          <div class="problem-panel sol-panel" id="sol-3-11"><div class="exam-note"><p>Chọn chiều dương lên trên. Dây không dãn nên $a_m=a'-a$. Theo định luật II Newton, $T-mg=ma_m$, $T-2mg=2ma$. Khử $T$ được $a'-a=2a+g$.</p><p class="exam-result"><b>Vậy</b> $a = \dfrac{a' - g}{3}$ (theo chiều hướng lên trên).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1771,7 +1787,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $a = \dfrac{a' - g}{3}$ (theo chiều hướng lên trên).</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.12 ==================== -->
@@ -1786,7 +1802,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-12" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-12" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-12" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-12" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-3-12">
             <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực Coriolis Bài 3.12 (Bờ sông ở Bắc bán cầu)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -1832,7 +1848,7 @@
   <text x="330" y="108" fill="var(--accent)" font-weight="700">Fc</text>
   <!-- P_hd -->
   <line x1="300" y1="115" x2="345" y2="165" stroke="var(--blueprint)" stroke-width="2.2" stroke-dasharray="3,2" marker-end="url(#arr-blu-312)"/>
-  <text x="348" y="164" fill="var(--blueprint)" font-size="10" font-weight="700">P_hd</text>
+  <text x="348" y="164" fill="var(--blueprint)" font-size="10" font-weight="700">P<tspan class="sub">hd</tspan></text>
 
 </svg>
                 <p class="draw-svg-caption">Áp dụng quy tắc bàn tay phải cho F_C = 2m[v × ω]: ở Bắc bán cầu, dòng chảy luôn bị đẩy sang bờ PHẢI.</p>
@@ -1852,7 +1868,8 @@
           <div class="problem-panel" id="hint-3-12">
             Ở Bắc bán cầu, lực Coriolis $\vec{F}_c = 2m(\vec{v} \times \vec{\omega})$ luôn đẩy dòng nước dạt sang <strong>bờ bên PHẢI theo chiều chảy</strong>. Nhìn xuôi từ Bắc xuống Nam, bên phải chính là <strong>bờ Tây</strong>! Độ nghiêng mặt nước thỏa $\tan\theta \approx \dfrac{h}{\ell} = \dfrac{F_{c,\text{ngang}}}{mg}$.
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-12">
+          <div class="problem-panel sol-panel" id="sol-3-12"><div class="exam-note"><p>Gia tốc Coriolis ngang $a_C=2\omega v\sin\varphi$ hướng về bờ Tây. Mặt nước nghiêng sao cho $\Delta h/\ell=a_C/g$.</p><p class="exam-result"><b>Vậy</b> Bờ <strong>Tây</strong> có mực nước cao hơn; độ chênh lệch $\Delta h = \dfrac{2\omega v\ell\sin\varphi}{g}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1871,7 +1888,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> Bờ <strong>Tây</strong> có mực nước cao hơn; độ chênh lệch $\Delta h = \dfrac{2\omega v\ell\sin\varphi}{g}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.13 ==================== -->
@@ -1886,7 +1903,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-13" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-13" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-13" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-13" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-3-13">
             <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực Coriolis Bài 3.13 (Đoàn tàu chạy Đông → Tây trên xích đạo)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -1942,7 +1959,8 @@
           <div class="problem-panel" id="hint-3-13">
             Rất nhiều bạn chỉ nhớ 3 số hạng ($mg$, ly tâm $-m\omega^2 R$, Coriolis $+2mv\omega$) mà quên mất số hạng thứ 4 ($-mv^2/R$): bản thân mặt đất ở xích đạo là <strong>đường cong tròn bán kính $R$</strong> nên trong HQC gắn với Trái Đất, tàu vẫn đang chạy tròn bán kính $R$ với gia tốc hướng tâm tương đối $a'_n = v^2/R$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-13">
+          <div class="problem-panel sol-panel" id="sol-3-13"><div class="exam-note"><p>Trong hệ quán tính, tốc độ theo quỹ đạo tròn là $\vert \omega R-v\vert $. Chiếu vào tâm, $mg-N=m(\omega R-v)^2/R$.</p><p class="exam-result"><b>Vậy</b> $N = mg - m\omega^2 R + 2m\omega v - \dfrac{mv^2}{R}$ (hướng thẳng đứng lên trên).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1960,7 +1978,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $N = mg - m\omega^2 R + 2m\omega v - \dfrac{mv^2}{R}$ (hướng thẳng đứng lên trên).</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 3.14 ==================== -->
@@ -1975,7 +1993,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-3-14" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-3-14" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-14" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-3-14" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-3-14">
             <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 3.14 (Mặt nước lõm Parabol trong cốc quay đều)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -2011,10 +2029,10 @@
   <text x="220" y="166" fill="var(--accent)" font-weight="700">dP</text>
   <!-- F_lt right -->
   <line x1="238" y1="113" x2="293" y2="113" stroke="var(--warn)" stroke-width="2.2" marker-end="url(#arr-wrn-314)"/>
-  <text x="284" y="106" fill="var(--warn)" font-weight="700">dF_lt</text>
+  <text x="284" y="106" fill="var(--warn)" font-weight="700">dF<tspan class="sub">lt</tspan></text>
   <!-- P_hd diagonal down-right (perp to tangent!) -->
   <line x1="238" y1="113" x2="290" y2="165" stroke="var(--blueprint)" stroke-width="2.4" marker-end="url(#arr-blu-314)"/>
-  <text x="294" y="172" fill="var(--blueprint)" font-weight="700">dP_hd</text>
+  <text x="294" y="172" fill="var(--blueprint)" font-weight="700">dP<tspan class="sub">hd</tspan></text>
   <!-- Angle theta -->
   <text x="247" y="136" fill="var(--blueprint)" font-size="10" font-weight="700">θ</text>
 
@@ -2036,7 +2054,8 @@
           <div class="problem-panel" id="hint-3-14">
             Chọn gốc $O(0,0)$ tại điểm thấp nhất chính giữa mặt nước, trục $Oy$ trùng trục quay hướng lên, trục $Ox$ nằm ngang hướng ra thành cốc. Tại vị trí cách trục khoảng $x$, độ dốc tiếp tuyến mặt nước $\tan\theta = \dfrac{dy}{dx}$ bằng tỷ số giữa lực ly tâm ngang $m\omega^2 x$ và trọng lực đứng $mg$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-3-14">
+          <div class="problem-panel sol-panel" id="sol-3-14"><div class="exam-note"><p>Trong hệ quay, mặt thoáng vuông góc với gia tốc hiệu dụng. Do đó $dy/dx=\omega^2x/g$. Lấy tích phân theo $x$.</p><p class="exam-result"><b>Vậy</b> $y(x) = \dfrac{\omega^2 x^2}{2g} + C$ (chọn gốc tại đáy mặt nước thì $y = \dfrac{\omega^2 x^2}{2g}$, dạng parabol tròn xoay).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -2058,7 +2077,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $y(x) = \dfrac{\omega^2 x^2}{2g} + C$ (chọn gốc tại đáy mặt nước thì $y = \dfrac{\omega^2 x^2}{2g}$, dạng parabol tròn xoay).</div>
-          </div>
+          </details></div>
         </article>
       </section>
 
@@ -2272,7 +2291,7 @@
       ctx.fill();
 
       if (label) {
-        ctx.font = '600 12px "JetBrains Mono", monospace';
+        ctx.font = 'italic bold 12px Arial, sans-serif';
         ctx.fillText(label, x2 + (off ? off[0] : 6), y2 + (off ? off[1] : -5));
       }
       ctx.restore();
@@ -2387,7 +2406,7 @@
       // Wedge acceleration arrow a_0 to the LEFT
       if (p.a0 > 0.005) {
         const a0Len = Math.min(115, 28 + p.a0 * 18);
-        drawArrow(topX - 18, groundY - wH * 0.5, topX - 18 - a0Len, groundY - wH * 0.5, cBlue, 2.6, 'a⃗₀ = ' + p.a0.toFixed(2) + ' m/s²', [-70, -10]);
+        drawArrow(topX - 18, groundY - wH * 0.5, topX - 18 - a0Len, groundY - wH * 0.5, cBlue, 2.6, 'a₀ = ' + p.a0.toFixed(2) + ' m/s²', [-70, -10]);
       }
 
       // Block position along slope: from sFrac = 0.14 (near top) to 0.90 (bottom)
@@ -2420,22 +2439,22 @@
       const fScale = 8.0;
 
       // 1. Gravity P (straight down)
-      drawArrow(cx, cy, cx, cy + g * fScale, cText, 2.5, 'P⃗ = mg⃗', [7, 4]);
+      drawArrow(cx, cy, cx, cy + g * fScale, cText, 2.5, 'P = mg', [7, 4]);
 
       // 2. Normal force N (along outward normal)
       if (p.N > 0) {
-        drawArrow(cx, cy, cx + nx * p.N * fScale, cy + ny * p.N * fScale, cOk, 2.5, 'N⃗', [6, -4]);
+        drawArrow(cx, cy, cx + nx * p.N * fScale, cy + ny * p.N * fScale, cOk, 2.5, 'N', [6, -4]);
       }
 
       // 3. Friction F_ms (up-slope: -ux, -uy)
       if (p.Fms > 0.05) {
-        const msLabel = p.state === 'rest' ? 'F⃗_msn' : 'F⃗_mst = μN';
+        const msLabel = p.state === 'rest' ? 'Fₘₛₙ' : 'Fₘₛₜ = μN';
         drawArrow(cx, cy, cx - ux * p.Fms * fScale, cy - uy * p.Fms * fScale, cOk, 2.5, msLabel, [-68, -8]);
       }
 
       // 4. Inertial force F_qt = -m a_0 (horizontal to the RIGHT!)
       if (p.a0 > 0.01) {
-        drawArrow(cx, cy, cx + Math.max(20, p.a0 * fScale * 2.2), cy, cAccent, 2.8, 'F⃗_qt = -ma⃗₀', [6, 4]);
+        drawArrow(cx, cy, cx + Math.max(20, p.a0 * fScale * 2.2), cy, cAccent, 2.8, 'F(qt) = -ma₀', [6, 4]);
       }
 
       // Center dot
@@ -2466,7 +2485,7 @@
       ctx.font = '500 11.5px "JetBrains Mono", monospace';
       ctx.fillStyle = cText;
       const aMaxTxt = p.aMax >= 0 ? p.aMax.toFixed(3) + ' m/s²' : 'Không tồn tại (μ < tanα)';
-      ctx.fillText('Ngưỡng a_max : ' + aMaxTxt, boxX + 14, boxY + 50);
+      ctx.fillText('Gia tốc tối đa : ' + aMaxTxt, boxX + 14, boxY + 50);
       ctx.fillText('Lực kéo dốc  : ' + p.Fpull.toFixed(2) + '·m (N)', boxX + 14, boxY + 71);
       ctx.fillText('Ma sát cực đại: ' + Math.max(0, p.mu * p.N).toFixed(2) + '·m (N)', boxX + 14, boxY + 92);
       if (p.state === 'slide') {

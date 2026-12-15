@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 10 — Thuyết động học chất khí | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -22,7 +26,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 10. Thuyết động học chất khí</strong> · 4 tiết lý thuyết / 2 tiết bài tập · gồm các mục: <a href="#lt-10-1">10.1</a>, <a href="#lt-10-1">10.2</a>, <a href="#lt-10-2">10.3</a>, <a href="#lt-10-2">10.4</a>, <a href="#lt-10-3">10.5</a>, <a href="#lt-10-3">10.6</a>, <a href="#lt-10-4">10.7</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card is-star" id="lt-10-1">
           <div class="problem-head">
@@ -33,21 +37,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Nêu mô hình khí lý tưởng. Thiết lập phương trình cơ bản của thuyết động học phân tử. Suy ra động năng tịnh tiến trung bình, vận tốc căn quân phương và ý nghĩa của nhiệt độ.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-10-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-10-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-10-1" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-10-1" aria-expanded="false">▶ Xem thầy giảng (28:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=ZfdMU9nhZXI&amp;t=1710s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-10-1">
             <ol class="sol-steps"><li>Phân tử là chất điểm, chỉ va chạm đàn hồi, chuyển động hỗn loạn đẳng hướng.</li><li>Va chạm thành: $\Delta p = 2mv_x$, chu kỳ $2L/v_x$ → $f = mv_x^2/L$.</li><li>$p = \frac{1}{3}n_0m\overline{v^2} = \frac{2}{3}n_0\bar{E}_đ$.</li><li>So $p = n_0kT$: $\bar{E}_đ = \frac{3}{2}kT$, $v_{rms} = \sqrt{3RT/\mu}$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-10-1">
+          <div class="problem-panel sol-panel" id="lta-10-1"><div class="exam-note"><p>Khí lý tưởng gồm các phân tử chuyển động hỗn loạn, thể tích riêng không đáng kể, chỉ tương tác khi va chạm đàn hồi.</p><p>Trong hộp cạnh $L$, mỗi lần đập thành truyền xung lượng $2m\vert v_x\vert $, thời gian giữa hai lần là $2L/\vert v_x\vert $. Tổng hợp và dùng tính đẳng hướng, $p=Nm\overline{v^2}/(3V)$.</p><p>So với $pV=Nk_BT$ suy ra $\overline{E_{\text{đ}}}=3k_BT/2$ và $v_\text{rms}=\sqrt{3RT/M}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Mô hình khí lý tưởng:</strong> (1) Gồm rất nhiều phân tử, kích thước rất nhỏ so với khoảng cách giữa chúng (coi là chất điểm). (2) Các phân tử không tương tác trừ khi va chạm; va chạm với nhau và với thành bình là hoàn toàn đàn hồi. (3) Chuyển động hỗn loạn, không có phương ưu tiên, tuân theo cơ học Newton.</li>
 <li><strong>Lực một phân tử tác dụng lên thành:</strong> bình lập phương cạnh $L$, phân tử khối lượng $m$, thành phần vận tốc $v_x$. Va chạm đàn hồi với thành vuông góc Ox: $v_x \to -v_x$, động lượng phân tử biến thiên $-2mv_x$, thành nhận $2mv_x$. Thời gian giữa hai lần va chạm liên tiếp với cùng một thành: $\Delta t = \dfrac{2L}{v_x}$. Lực trung bình: $f = \dfrac{2mv_x}{2L/v_x} = \dfrac{mv_x^2}{L}$.</li>
 <li><strong>Cộng cho $N$ phân tử:</strong> $F = \dfrac{m}{L}\sum v_{xi}^2 = \dfrac{Nm}{L}\overline{v_x^2}$. Áp suất $p = \dfrac{F}{L^2} = \dfrac{Nm}{V}\overline{v_x^2}$. Do chuyển động đẳng hướng: $\overline{v_x^2} = \overline{v_y^2} = \overline{v_z^2} = \frac{1}{3}\overline{v^2}$. Đặt mật độ $n_0 = N/V$: $p = \frac{1}{3}n_0m\overline{v^2} = \frac{2}{3}n_0\bar{E}_{\text{đ}}, \qquad \bar{E}_{\text{đ}} = \frac{1}{2}m\overline{v^2}.$</li>
 <li><strong>Hệ quả:</strong> so sánh với phương trình trạng thái $pV = nRT \Leftrightarrow p = n_0kT$ ($k = R/N_A = 1{,}38\cdot 10^{-23}$ J/K): $\bar{E}_{\text{đ}} = \frac{3}{2}kT, \qquad v_{rms} = \sqrt{\overline{v^2}} = \sqrt{\frac{3kT}{m}} = \sqrt{\frac{3RT}{\mu}}.$</li>
 <li><strong>Ý nghĩa thống kê:</strong> áp suất là kết quả trung bình của vô số va chạm của phân tử lên thành bình. Nhiệt độ tuyệt đối $T$ là số đo động năng tịnh tiến trung bình của phân tử: ở cùng $T$ mọi khí có cùng $\bar{E}_{\text{đ}}$, khí nhẹ thì chuyển động nhanh hơn. $T = 0$ K ứng với chuyển động nhiệt ngừng (theo cổ điển). $T$, $p$ chỉ có nghĩa cho tập hợp rất nhiều phân tử.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-10-1" data-vid="v11" data-sec="1710" data-label="Câu LT 10.1 — Buổi 11 (20/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card" id="lt-10-2">
@@ -59,26 +63,22 @@
           <div class="problem-statement"><strong>Đề:</strong> Trình bày quãng đường tự do trung bình, định luật phân bố vận tốc Maxwell (ba vận tốc đặc trưng) và công thức khí áp, định luật phân bố Boltzmann.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-10-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-10-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-10-2" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-10-2" aria-expanded="false">▶ Xem thầy giảng (44:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=ZfdMU9nhZXI&amp;t=2670s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-10-2">
             <ol class="sol-steps"><li>$\bar{\lambda} = \frac{1}{\sqrt{2}\pi d^2n_0} = \frac{kT}{\sqrt{2}\pi d^2p}$.</li><li>Maxwell: $f(v) \propto v^2e^{-mv^2/2kT}$, có cực đại, phụ thuộc $T$.</li><li>$v_{xs} = \sqrt{2RT/\mu} \lt \bar{v} = \sqrt{8RT/\pi\mu} \lt v_{rms} = \sqrt{3RT/\mu}$.</li><li>$p = p_0e^{-\mu gh/RT}$, $n = n_0e^{-W_t/kT}$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-10-2">
+          <div class="problem-panel sol-panel" id="lta-10-2"><div class="exam-note"><p>Với mật độ $n_0=N/V$, khí lý tưởng thỏa $p=n_0k_BT$, tức $pV=nRT$. Quãng đường tự do trung bình là quãng đường trung bình giữa hai va chạm liên tiếp.</p><p>Phân tử đường kính $d$ có tiết diện va chạm $\pi d^2$. Kể đến chuyển động tương đối, $\lambda=1/(\sqrt2\pi d^2n_0)=k_BT/(\sqrt2\pi d^2p)$. Tần số va chạm trung bình $\bar z=\bar v/\lambda$.</p><p>Maxwell cho mật độ xác suất tốc độ $f(v)=4\pi v^2(m/(2\pi k_BT))^{3/2}e^{-mv^2/(2k_BT)}$. Đặt $u=\sqrt{k_BT/m}$, tốc độ có xác suất lớn nhất, trung bình và căn trung bình bình phương lần lượt là $\sqrt2u$, $\sqrt{8/\pi}u$, $\sqrt3u$.</p><p>Theo Boltzmann, $n/n_0=e^{-(U-U_0)/(k_BT)}$. Trong khí quyển đẳng nhiệt, $p(h)=p_0e^{-mgh/(k_BT)}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Phương trình trạng thái & chuyển động nhiệt:</strong> trạng thái cân bằng của khí lý tưởng được mô tả bởi $(p, V, T)$ liên hệ qua phương trình Mendeleev – Clapeyron $pV = nRT = \frac{m}{\mu}RT$, hay $p = n_0kT$. Các phân tử chuyển động hỗn loạn không ngừng (chuyển động nhiệt), cường độ tăng theo nhiệt độ; bằng chứng là chuyển động Brown và hiện tượng khuếch tán.</li>
 <li><strong>Quãng đường tự do trung bình:</strong> là khoảng đường trung bình phân tử đi được giữa hai va chạm liên tiếp. Coi phân tử là quả cầu đường kính $d$; trong 1 s nó quét hình trụ tiết diện $\pi d^2$, va chạm với mọi phân tử có tâm trong hình trụ. Kể đến chuyển động tương đối (thêm hệ số $\sqrt{2}$), số va chạm trong 1 s $z = \sqrt{2}\pi d^2n_0\bar{v}$, nên $\bar{\lambda} = \frac{\bar{v}}{z} = \frac{1}{\sqrt{2}\pi d^2n_0} = \frac{kT}{\sqrt{2}\pi d^2p}.$ Ở cùng $T$, $\bar{\lambda}$ tỉ lệ nghịch với áp suất (Bài 10.7).</li>
 <li><strong>Phân bố Maxwell:</strong> do va chạm hỗn loạn, các phân tử có đủ mọi vận tốc, nhưng số phân tử có vận tốc trong khoảng $v \to v + dv$ tuân theo quy luật thống kê: $\frac{dN}{N} = f(v)dv, \quad f(v) = 4\pi\left(\frac{m}{2\pi kT}\right)^{3/2}v^2e^{-\frac{mv^2}{2kT}}.$ Đường cong $f(v)$ bắt đầu từ 0, có một cực đại rồi giảm tiệm cận 0; diện tích dưới đường cong bằng 1. Khi $T$ tăng, đỉnh dịch sang phải và thấp xuống.</li>
-<li><strong>Ba vận tốc đặc trưng:</strong> vận tốc có xác suất lớn nhất (đỉnh): $v_{xs} = \sqrt{\dfrac{2RT}{\mu}}$; vận tốc trung bình $\bar{v} = \sqrt{\dfrac{8RT}{\pi\mu}}$; vận tốc căn quân phương $v_{rms} = \sqrt{\dfrac{3RT}{\mu}}$. Luôn có $v_{xs} \lt \bar{v} \lt v_{rms}$ (tỉ lệ 
-
-
-      <!-- ================================================================
-           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS : 1{,}13 : 1{,}22$).</li>
+<li><strong>Ba vận tốc đặc trưng:</strong> vận tốc có xác suất lớn nhất (đỉnh): $v_{xs} = \sqrt{\dfrac{2RT}{\mu}}$; vận tốc trung bình $\bar{v} = \sqrt{\dfrac{8RT}{\pi\mu}}$; vận tốc căn quân phương $v_{rms} = \sqrt{\dfrac{3RT}{\mu}}$. Luôn có $v_{xs} \lt \bar{v} \lt v_{rms}$ (tỉ lệ $1 : 1{,}13 : 1{,}22$).</li>
 <li><strong>Công thức khí áp:</strong> xét lớp khí dày $dh$ cân bằng trong trọng trường: $dp = -\rho g\,dh = -\dfrac{p\mu}{RT}g\,dh$. Tích phân (coi $T$ không đổi): $p = p_0e^{-\frac{\mu gh}{RT}}$ – áp suất khí quyển giảm theo hàm mũ khi lên cao.</li>
 <li><strong>Phân bố Boltzmann:</strong> vì $p = n_0kT$ nên $n(h) = n_0e^{-\frac{mgh}{kT}}$; tổng quát cho trường thế bất kỳ: $n = n_0e^{-W_t/kT}$. Ý nghĩa: phân tử tập trung nhiều ở nơi thế năng thấp; nhiệt độ càng cao, phân bố càng đều.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-10-2" data-vid="v11" data-sec="2670" data-label="Câu LT 10.2 — Buổi 11 (20/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-10-3">
@@ -90,21 +90,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa bậc tự do. Phát biểu định luật phân bố đều năng lượng theo bậc tự do, biểu thức nội năng khí lý tưởng. Chứng minh $C_V$, $C_P$, hệ thức Mayer và giải thích vì sao $C_P \gt C_V$.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-10-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-10-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-10-3" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-10-3" aria-expanded="false">▶ Xem thầy giảng (48:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=ZfdMU9nhZXI&amp;t=2910s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-10-3">
             <ol class="sol-steps"><li>Bậc tự do $i$: số tọa độ độc lập; đơn 3, lưỡng 5, đa 6.</li><li>Mỗi bậc tự do: $\frac{1}{2}kT$ → $U = \frac{i}{2}nRT$.</li><li>Đẳng tích: $Q = \Delta U$ → $C_V = \frac{i}{2}R$. Đẳng áp: $Q = \Delta U + nR\Delta T$ → $C_P = C_V + R$.</li><li>$\gamma = \frac{i+2}{i}$; đẳng áp phải tốn thêm nhiệt để sinh công dãn nở.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-10-3">
+          <div class="problem-panel sol-panel" id="lta-10-3"><div class="exam-note"><p>Mỗi bậc tự do có năng lượng dạng toàn phương đóng góp trung bình $k_BT/2$. Bỏ qua dao động, khí đơn nguyên tử có $i=3$, lưỡng nguyên tử có $i=5$.</p><p>Suy ra $U=inRT/2$, $C_V=iR/2$. Đẳng áp, $Q=\Delta U+p\Delta V=\Delta U+nR\Delta T$ nên $C_p=C_V+R$, $\gamma=(i+2)/i$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Bậc tự do $i$:</strong> số tọa độ độc lập cần thiết để xác định vị trí và cấu hình của phân tử trong không gian. Phân tử đơn nguyên tử (He, Ne, Ar): 3 bậc tịnh tiến, $i = 3$. Lưỡng nguyên tử liên kết cứng (O₂, N₂, H₂): 3 tịnh tiến + 2 quay, $i = 5$. Ba nguyên tử trở lên không thẳng hàng (H₂O, CH₄): 3 tịnh tiến + 3 quay, $i = 6$.</li>
 <li><strong>Định luật phân bố đều năng lượng:</strong> động năng tịnh tiến trung bình $\frac{3}{2}kT$ chia đều cho 3 bậc tự do tịnh tiến, mỗi bậc $\frac{1}{2}kT$. Tổng quát hóa (Boltzmann): <em>ở trạng thái cân bằng, năng lượng trung bình ứng với mỗi bậc tự do của phân tử đều bằng $\frac{1}{2}kT$.</em> Một phân tử: $\bar{E} = \frac{i}{2}kT$.</li>
 <li><strong>Nội năng khí lý tưởng:</strong> không có thế năng tương tác nên $U = N\cdot\frac{i}{2}kT = \frac{i}{2}nRT$ (vì $Nk = nR$). Nội năng chỉ phụ thuộc nhiệt độ: $\Delta U = \frac{i}{2}nR\Delta T$.</li>
 <li><strong>Chứng minh nhiệt dung mol:</strong> <em>Đẳng tích</em>: $A = 0 \Rightarrow Q = \Delta U$: $nC_V\Delta T = \frac{i}{2}nR\Delta T \Rightarrow C_V = \frac{i}{2}R$. <em>Đẳng áp</em>: $A = p\Delta V = nR\Delta T$, nên $Q = \Delta U + A$: $nC_P\Delta T = nC_V\Delta T + nR\Delta T \Rightarrow C_P = C_V + R = \frac{i+2}{2}R$ (<strong>hệ thức Mayer</strong> $C_P - C_V = R$). Hệ số Poisson $\gamma = \dfrac{C_P}{C_V} = \dfrac{i+2}{i}$: đơn 5/3, lưỡng 7/5 = 1,4, đa 4/3.</li>
 <li><strong>Vì sao $C_P \gt C_V$:</strong> cùng tăng nhiệt độ $\Delta T$ thì $\Delta U$ như nhau (nội năng chỉ phụ thuộc $T$). Nhưng ở áp suất không đổi khí phải dãn nở và sinh công $A = nR\Delta T$, nên cần cung cấp thêm đúng phần nhiệt đó → $C_P - C_V = R$. <em>Lưu ý: slide Ch.10 trang 23 in nhầm $C_P = \frac{i+2}{i}R$; đúng là $\frac{i+2}{2}R$ (Bài 10.4*: O₂, $C_P = \frac{7}{2}R$).</em></li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-10-3" data-vid="v11" data-sec="2910" data-label="Câu LT 10.3 — Buổi 11 (20/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-10-4">
@@ -116,21 +116,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Chứng minh phương trình đoạn nhiệt $pV^\gamma = $ const của khí lý tưởng. Thiết lập công thức công trong quá trình đẳng nhiệt, đoạn nhiệt và giải thích vì sao đường đoạn nhiệt dốc hơn đường đẳng nhiệt.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-10-4" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-10-4" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-10-4" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-10-4" aria-expanded="false">▶ Xem thầy giảng (1:58:00)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=9Yb-VNU3UCk&amp;t=7080s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-10-4">
             <ol class="sol-steps"><li>$Q = 0$: $nC_VdT = -p\,dV$.</li><li>Vi phân $pV = nRT$: $p\,dV + V\,dp = nR\,dT$ → khử $dT$.</li><li>$\frac{dp}{p} + \gamma\frac{dV}{V} = 0$ → $pV^\gamma = $ const, $TV^{\gamma-1} = $ const.</li><li>Độ dốc: đẳng nhiệt $-p/V$, đoạn nhiệt $-\gamma p/V$; $\gamma \gt 1$ → dốc hơn.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-10-4">
+          <div class="problem-panel sol-panel" id="lta-10-4"><div class="exam-note"><p>Với khí lý tưởng đoạn nhiệt thuận nghịch, $\delta Q=0$ nên $nC_VdT=-p\,dV$. Thay $p=nRT/V$ được $dT/T=-(\gamma-1)dV/V$.</p><p>Nếu $\gamma$ không đổi, tích phân cho $TV^{\gamma-1}=\mathrm{const}$, tức $pV^\gamma=\mathrm{const}$. Công khí sinh ra $A=-\Delta U=(p_1V_1-p_2V_2)/(\gamma-1)$.</p><p>Khi đẳng nhiệt thuận nghịch, $\Delta U=0$ và $A=\int_{V_1}^{V_2}nRT\,dV/V=nRT\ln(V_2/V_1)=Q$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Điều kiện:</strong> quá trình đoạn nhiệt thuận nghịch, hệ không trao đổi nhiệt ($\delta Q = 0$). Nguyên lý I: $dU = -\delta A \Rightarrow nC_V\,dT = -p\,dV$ (1).</li>
 <li><strong>Khử $dT$:</strong> lấy vi phân phương trình trạng thái $pV = nRT$: $p\,dV + V\,dp = nR\,dT$ (2). Từ (1): $n\,dT = -\dfrac{p\,dV}{C_V}$, thay vào (2) với $R = C_P - C_V$: $p\,dV + V\,dp = -\frac{C_P - C_V}{C_V}p\,dV = -(\gamma - 1)p\,dV \;\Rightarrow\; V\,dp + \gamma p\,dV = 0.$</li>
 <li><strong>Tích phân:</strong> chia cho $pV$: $\dfrac{dp}{p} + \gamma\dfrac{dV}{V} = 0 \Rightarrow \ln p + \gamma\ln V = $ const, tức $pV^\gamma = \text{const}.$ Thay $p = nRT/V$: $TV^{\gamma-1} = $ const; thay $V = nRT/p$: $T^\gamma p^{1-\gamma} = $ const.</li>
 <li><strong>Công:</strong> <em>đẳng nhiệt</em>: $A = \int_{V_1}^{V_2}\dfrac{nRT}{V}dV = nRT\ln\dfrac{V_2}{V_1}$. <em>Đoạn nhiệt</em>: với $p = p_1V_1^\gamma/V^\gamma$: $A = \int_{V_1}^{V_2}p_1V_1^\gamma V^{-\gamma}dV = \frac{p_1V_1 - p_2V_2}{\gamma - 1} = \frac{nR(T_1 - T_2)}{\gamma - 1} = -\Delta U.$ Khí dãn đoạn nhiệt ($A \gt 0$) thì lạnh đi (Bài 9.6*, 11.3*).</li>
 <li><strong>So sánh độ dốc trên giản đồ $p-V$:</strong> đẳng nhiệt $pV = $ const $\Rightarrow \dfrac{dp}{dV} = -\dfrac{p}{V}$; đoạn nhiệt $\Rightarrow \dfrac{dp}{dV} = -\gamma\dfrac{p}{V}$. Vì $\gamma \gt 1$ nên tại giao điểm đường đoạn nhiệt dốc hơn. Giải thích vật lý: khi dãn đẳng nhiệt, áp suất giảm chỉ do $V$ tăng; khi dãn đoạn nhiệt, áp suất còn giảm thêm vì $T$ cũng giảm.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-10-4" data-vid="v10" data-sec="7080" data-label="Câu LT 10.4 — Buổi 10 (13/12/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
       </section>
@@ -144,7 +144,7 @@
       <section id="sec-video">
         <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
         <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
-        <p>Chương 10 gồm bài giảng Lý thuyết xây dựng phương trình áp suất vi mô $p = \frac{1}{3}n_0 m\overline{v^2}$, bậc tự do $i$ và nhiệt dung mol $C_V, C_P$ trong Buổi 11 (TS. Trần Hải Đức), cùng phần chữa 3 bài sao bắt buộc <code>10.1*</code>, <code>10.2*</code>, <code>10.4*</code> trong Buổi 12 (ThS. Phạm Thế An):</p>
+        <p>Chương 10 gồm bài giảng Lý thuyết xây dựng phương trình áp suất vi mô $p = \frac{1}{3}n_0 m\overline{v^2}$, bậc tự do $i$ và nhiệt dung mol $C_V, C_P$ trong Buổi 11 (TS. Trần Hải Đức), cùng phần chữa 3 bài sao bắt buộc <code>10.1*</code>, <code>10.2*</code>, <code>10.4*</code> trong Buổi 12 (TS. Phạm Thế An):</p>
 
         <div class="video-theater" data-default-vid="v11" data-default-sec="1710" data-default-label="Buổi 11 (20/12/2021) — Lý thuyết Áp suất & Động năng phân tử khí">
           <div data-theater-mount></div>
@@ -163,7 +163,7 @@
             </div>
 
             <div class="video-session-box">
-              <h4>Video Chữa Bài Tập Chương 10 (ThS. Phạm Thế An)</h4>
+              <h4>Video Chữa Bài Tập Chương 10 (TS. Phạm Thế An)</h4>
               <div class="video-session-meta">Giữa Buổi 12 · 27/12/2021 · YouTube ID: _QQGWvUBhrU</div>
               <div class="ts-chip-list">
                 <button type="button" class="ts-chip" data-seek-vid="v12" data-seek-sec="2960" data-seek-label="Bài 10.1* — PT trạng thái p₁V₁/T₁ = p₂V₂/T₂"><span class="ts-time">▶ 49:20</span><span>Bài 10.1* — PT trạng thái p₁V₁/T₁ = p₂V₂/T₂</span></button>
@@ -226,45 +226,45 @@
             <svg viewBox="0 0 850 280" aria-label="Cơ chế vi mô của áp suất trong hộp lập phương cạnh L và ý nghĩa nhiệt độ T">
               <defs>
                 <marker id="c10-arr-verm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#C84B31"/>
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--diagram-red)"/>
                 </marker>
                 <marker id="c10-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A6B7C"/>
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--blueprint)"/>
                 </marker>
               </defs>
 
               <!-- Left: Cube L^3 collision -->
               <g data-ref="ref-imp">
-                <rect x="44" y="46" width="210" height="176" fill="#FFFFFF" stroke="#1B1D21" stroke-width="1.8"/>
+                <rect x="44" y="46" width="210" height="176" fill="var(--surface-elevated)" stroke="var(--text)" stroke-width="1.8"/>
                 <!-- Shaded right wall -->
-                <rect x="246" y="46" width="12" height="176" fill="#FAEAE6" stroke="#C84B31" stroke-width="1.8"/>
-                <text x="149" y="244" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#5A606A">Hộp cạnh L (V = L³, mặt tường S = L²)</text>
+                <rect x="246" y="46" width="12" height="176" fill="var(--risk-dim)" stroke="var(--diagram-red)" stroke-width="1.8"/>
+                <text x="149" y="244" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="var(--text-dim)">Hộp cạnh L (V = L³, mặt tường S = L²)</text>
 
                 <!-- Incoming & Rebounding particle -->
-                <circle cx="130" cy="112" r="7" fill="#1A6B7C"/>
-                <line x1="138" y1="112" x2="240" y2="132" stroke="#1A6B7C" stroke-width="2.4" marker-end="url(#c10-arr-teal)"/>
-                <text x="176" y="106" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#1A6B7C">+v_ix</text>
+                <circle cx="130" cy="112" r="7" fill="var(--blueprint)"/>
+                <line x1="138" y1="112" x2="240" y2="132" stroke="var(--blueprint)" stroke-width="2.4" marker-end="url(#c10-arr-teal)"/>
+                <text x="176" y="106" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="var(--blueprint)">+v<tspan class="sub">ix</tspan></text>
 
-                <line x1="242" y1="136" x2="140" y2="160" stroke="#C84B31" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#c10-arr-verm)"/>
-                <text x="176" y="175" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#C84B31">−v_ix (Bật ngược)</text>
+                <line x1="242" y1="136" x2="140" y2="160" stroke="var(--diagram-red)" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#c10-arr-verm)"/>
+                <text x="176" y="175" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="var(--diagram-red)">−v<tspan class="sub">ix</tspan> (Bật ngược)</text>
 
                 <!-- Force on wall -->
-                <line x1="258" y1="134" x2="306" y2="134" stroke="#C84B31" stroke-width="3.2" marker-end="url(#c10-arr-verm)"/>
-                <text x="284" y="120" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#C84B31">F_x = m·v_ix²/L</text>
+                <line x1="258" y1="134" x2="306" y2="134" stroke="var(--diagram-red)" stroke-width="3.2" marker-end="url(#c10-arr-verm)"/>
+                <text x="284" y="120" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="var(--diagram-red)">F<tspan class="sub">x</tspan> = m·v<tspan class="sub">ix</tspan>²/L</text>
               </g>
 
               <!-- Right: Synthesis bridge cards -->
               <g data-ref="ref-pbasic">
-                <rect x="348" y="34" width="468" height="102" rx="8" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="1.8"/>
-                <text x="368" y="62" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#1A6B7C">1. PHƯƠNG TRÌNH CƠ BẢN (VI MÔ ↔ VĨ MÔ)</text>
-                <text x="368" y="92" font-family="Newsreader, serif" font-size="19" font-weight="700" fill="#1B1D21">p = (n·μ / 3V) · v_rms²   ⇔   pV = nRT = N·k·T</text>
-                <text x="368" y="118" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" fill="#5A606A">Mật độ hạt n₀ = N/V càng dày và hạt bay càng nhanh → áp suất p càng lớn (`p = n₀kT`).</text>
+                <rect x="348" y="34" width="468" height="102" rx="8" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.8"/>
+                <text x="368" y="62" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--blueprint)">1. PHƯƠNG TRÌNH CƠ BẢN (VI MÔ ↔ VĨ MÔ)</text>
+                <text x="368" y="92" font-family="Newsreader, serif" font-size="19" font-weight="700" fill="var(--text)">p = (n·μ / 3V) · v<tspan class="sub">rms</tspan>²   ⇔   pV = nRT = N·k·T</text>
+                <text x="368" y="118" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" fill="var(--text-dim)">Mật độ hạt n₀ = N/V càng dày và hạt bay càng nhanh → áp suất p càng lớn (`p = n₀kT`).</text>
               </g>
 
-              <rect x="348" y="150" width="468" height="102" rx="8" fill="#E6F4EC" stroke="#237A4B" stroke-width="1.8"/>
-              <text x="368" y="178" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#237A4B">2. BẢN CHẤT VẬT LÝ CỦA NHIỆT ĐỘ TUYỆT ĐỐI T</text>
-              <text x="368" y="208" font-family="Newsreader, serif" font-size="19" font-weight="700" fill="#1B1D21">Ē_đ (tịnh tiến) = ½ m·v_rms² = (3/2) k·T</text>
-              <text x="368" y="234" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" fill="#5A606A">Ở cùng nhiệt độ T, hạt H₂ nhẹ và hạt O₂ nặng có CÙNG động năng tịnh tiến 3/2 kT!</text>
+              <rect x="348" y="150" width="468" height="102" rx="8" fill="var(--ok-dim)" stroke="var(--ok)" stroke-width="1.8"/>
+              <text x="368" y="178" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--ok)">2. BẢN CHẤT VẬT LÝ CỦA NHIỆT ĐỘ TUYỆT ĐỐI T</text>
+              <text x="368" y="208" font-family="Newsreader, serif" font-size="19" font-weight="700" fill="var(--text)">Ē<tspan class="sub">đ</tspan> (tịnh tiến) = ½ m·v<tspan class="sub">rms</tspan>² = (3/2) k·T</text>
+              <text x="368" y="234" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" fill="var(--text-dim)">Ở cùng nhiệt độ T, hạt H₂ nhẹ và hạt O₂ nặng có CÙNG động năng tịnh tiến 3/2 kT!</text>
             </svg>
           </div>
           <figcaption>
@@ -297,33 +297,33 @@
           <div class="diagram-frame">
             <svg viewBox="0 0 820 225" aria-label="Ống trụ va chạm bán kính d = 2r quyết định quãng đường tự do trung bình lambda">
               <!-- Collision cylinder of radius d -->
-              <rect x="90" y="50" width="420" height="124" rx="10" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="1.6" stroke-dasharray="6 4"/>
-              <line x1="90" y1="112" x2="510" y2="112" stroke="#1A6B7C" stroke-width="2" marker-end="url(#c10-arr-teal)"/>
+              <rect x="90" y="50" width="420" height="124" rx="10" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="1.6" stroke-dasharray="6 4"/>
+              <line x1="90" y1="112" x2="510" y2="112" stroke="var(--blueprint)" stroke-width="2" marker-end="url(#c10-arr-teal)"/>
 
               <!-- Moving molecule A of diameter d -->
-              <circle cx="130" cy="112" r="24" fill="#FAEAE6" stroke="#C84B31" stroke-width="2"/>
-              <circle cx="130" cy="112" r="3" fill="#C84B31"/>
-              <text x="130" y="116" dy="-30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#C84B31">Hạt A (đường kính d = 2r)</text>
+              <circle cx="130" cy="112" r="24" fill="var(--risk-dim)" stroke="var(--diagram-red)" stroke-width="2"/>
+              <circle cx="130" cy="112" r="3" fill="var(--diagram-red)"/>
+              <text x="130" y="116" dy="-30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="var(--diagram-red)">Hạt A (đường kính d = 2r)</text>
 
               <!-- Dimension line for cylinder radius d -->
-              <line x1="260" y1="50" x2="260" y2="112" stroke="#1B1D21" stroke-width="1.5"/>
-              <text x="270" y="84" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1B1D21">Bán kính trụ = d = 2r</text>
+              <line x1="260" y1="50" x2="260" y2="112" stroke="var(--text)" stroke-width="1.5"/>
+              <text x="270" y="84" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--text)">Bán kính trụ = d = 2r</text>
 
               <!-- Target molecules inside/outside cylinder -->
-              <circle cx="370" cy="80" r="24" fill="rgba(200,75,49,0.2)" stroke="#C84B31" stroke-width="1.8"/>
-              <circle cx="370" cy="80" r="3" fill="#C84B31"/>
-              <text x="370" y="42" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="#C84B31">Tâm nằm trong trụ → Va chạm!</text>
+              <circle cx="370" cy="80" r="24" fill="rgba(200,75,49,0.2)" stroke="var(--diagram-red)" stroke-width="1.8"/>
+              <circle cx="370" cy="80" r="3" fill="var(--diagram-red)"/>
+              <text x="370" y="42" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="var(--diagram-red)">Tâm nằm trong trụ → Va chạm!</text>
 
-              <circle cx="445" cy="192" r="24" fill="#F2EFE9" stroke="#848B96" stroke-width="1.5"/>
-              <circle cx="445" cy="192" r="3" fill="#848B96"/>
-              <text x="445" y="196" dx="32" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#5A606A">Thoát va chạm</text>
+              <circle cx="445" cy="192" r="24" fill="var(--surface)" stroke="var(--text-muted)" stroke-width="1.5"/>
+              <circle cx="445" cy="192" r="3" fill="var(--text-muted)"/>
+              <text x="445" y="196" dx="32" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="var(--text-dim)">Thoát va chạm</text>
 
               <!-- Formula box on right -->
-              <rect x="545" y="38" width="250" height="148" rx="8" fill="#FFFFFF" stroke="#1B1D21" stroke-width="1.6"/>
-              <text x="670" y="66" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1A6B7C">CÔNG THỨC SỐNG CÒN (BÀI 10.7)</text>
-              <text x="670" y="102" text-anchor="middle" font-family="Newsreader, serif" font-size="18" font-weight="700" fill="#1B1D21">λ̄ = kT / (√2 · π · d² · p)</text>
-              <text x="670" y="132" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#C84B31">λ̄ ∝ T / (p · r²)</text>
-              <text x="670" y="158" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="#5A606A">Áp suất p giảm 5 lần → λ̄ tăng 5 lần</text>
+              <rect x="545" y="38" width="250" height="148" rx="8" fill="var(--surface-elevated)" stroke="var(--text)" stroke-width="1.6"/>
+              <text x="670" y="66" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--blueprint)">CÔNG THỨC SỐNG CÒN (BÀI 10.7)</text>
+              <text x="670" y="102" text-anchor="middle" font-family="Newsreader, serif" font-size="18" font-weight="700" fill="var(--text)">λ̄ = kT / (√2 · π · d² · p)</text>
+              <text x="670" y="132" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="var(--diagram-red)">λ̄ ∝ T / (p · r²)</text>
+              <text x="670" y="158" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" fill="var(--text-dim)">Áp suất p giảm 5 lần → λ̄ tăng 5 lần</text>
             </svg>
           </div>
           <figcaption>
@@ -348,43 +348,43 @@
           <div class="diagram-frame">
             <svg viewBox="0 0 840 245" aria-label="Ba nhóm bậc tự do i = 3 (đơn nguyên tử), i = 5 (lưỡng nguyên tử), i = 6 (đa nguyên tử)">
               <!-- Card 1: i = 3 -->
-              <rect x="24" y="22" width="252" height="200" rx="8" fill="#FFFFFF" stroke="#1A6B7C" stroke-width="1.8"/>
-              <text x="150" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#1A6B7C">ĐƠN NGUYÊN TỬ (i = 3)</text>
-              <text x="150" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#5A606A">He, Ne, Ar, Kr (Khí hiếm)</text>
+              <rect x="24" y="22" width="252" height="200" rx="8" fill="var(--surface-elevated)" stroke="var(--blueprint)" stroke-width="1.8"/>
+              <text x="150" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--blueprint)">ĐƠN NGUYÊN TỬ (i = 3)</text>
+              <text x="150" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="var(--text-dim)">He, Ne, Ar, Kr (Khí hiếm)</text>
               <!-- 3 axes + 1 atom -->
-              <line x1="110" y1="125" x2="195" y2="125" stroke="#1A6B7C" stroke-width="1.8" marker-end="url(#c10-arr-teal)"/>
-              <line x1="150" y1="160" x2="150" y2="85" stroke="#1A6B7C" stroke-width="1.8" marker-end="url(#c10-arr-teal)"/>
-              <line x1="172" y1="108" x2="122" y2="146" stroke="#1A6B7C" stroke-width="1.8" marker-end="url(#c10-arr-teal)"/>
-              <circle cx="150" cy="125" r="14" fill="#1A6B7C"/>
-              <text x="150" y="185" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#1B1D21">3 tịnh tiến + 0 quay = <strong>3</strong></text>
-              <text x="150" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#1A6B7C">C_V = 1,5R · C_P = 2,5R · γ = 5/3</text>
+              <line x1="110" y1="125" x2="195" y2="125" stroke="var(--blueprint)" stroke-width="1.8" marker-end="url(#c10-arr-teal)"/>
+              <line x1="150" y1="160" x2="150" y2="85" stroke="var(--blueprint)" stroke-width="1.8" marker-end="url(#c10-arr-teal)"/>
+              <line x1="172" y1="108" x2="122" y2="146" stroke="var(--blueprint)" stroke-width="1.8" marker-end="url(#c10-arr-teal)"/>
+              <circle cx="150" cy="125" r="14" fill="var(--blueprint)"/>
+              <text x="150" y="185" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="var(--text)">3 tịnh tiến + 0 quay = <strong>3</strong></text>
+              <text x="150" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--blueprint)">C<tspan class="sub">V</tspan> = 1,5R · C<tspan class="sub">P</tspan> = 2,5R · γ = 5/3</text>
 
               <!-- Card 2: i = 5 -->
-              <rect x="294" y="22" width="252" height="200" rx="8" fill="#FFFFFF" stroke="#C84B31" stroke-width="1.8"/>
-              <text x="420" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#C84B31">LƯỠNG NGUYÊN TỬ (i = 5)</text>
-              <text x="420" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#5A606A">H₂, O₂, N₂, CO, không khí</text>
+              <rect x="294" y="22" width="252" height="200" rx="8" fill="var(--surface-elevated)" stroke="var(--diagram-red)" stroke-width="1.8"/>
+              <text x="420" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--diagram-red)">LƯỠNG NGUYÊN TỬ (i = 5)</text>
+              <text x="420" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="var(--text-dim)">H₂, O₂, N₂, CO, không khí</text>
               <!-- Dumbbell 2 atoms + 2 rotation arcs -->
-              <line x1="380" y1="125" x2="460" y2="125" stroke="#1B1D21" stroke-width="4"/>
-              <circle cx="380" cy="125" r="13" fill="#C84B31"/>
-              <circle cx="460" cy="125" r="13" fill="#C84B31"/>
-              <ellipse cx="420" cy="125" rx="14" ry="32" fill="none" stroke="#C84B31" stroke-width="1.4" stroke-dasharray="4 3"/>
-              <ellipse cx="420" cy="125" rx="34" ry="12" fill="none" stroke="#1A6B7C" stroke-width="1.4" stroke-dasharray="4 3"/>
-              <text x="420" y="185" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#1B1D21">3 tịnh tiến + 2 quay = <strong>5</strong></text>
-              <text x="420" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#C84B31">C_V = 2,5R · C_P = 3,5R · γ = 7/5</text>
+              <line x1="380" y1="125" x2="460" y2="125" stroke="var(--text)" stroke-width="4"/>
+              <circle cx="380" cy="125" r="13" fill="var(--diagram-red)"/>
+              <circle cx="460" cy="125" r="13" fill="var(--diagram-red)"/>
+              <ellipse cx="420" cy="125" rx="14" ry="32" fill="none" stroke="var(--diagram-red)" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <ellipse cx="420" cy="125" rx="34" ry="12" fill="none" stroke="var(--blueprint)" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <text x="420" y="185" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="var(--text)">3 tịnh tiến + 2 quay = <strong>5</strong></text>
+              <text x="420" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--diagram-red)">C<tspan class="sub">V</tspan> = 2,5R · C<tspan class="sub">P</tspan> = 3,5R · γ = 7/5</text>
 
               <!-- Card 3: i = 6 -->
-              <rect x="564" y="22" width="252" height="200" rx="8" fill="#FFFFFF" stroke="#237A4B" stroke-width="1.8"/>
-              <text x="690" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#237A4B">ĐA NGUYÊN TỬ (i = 6)</text>
-              <text x="690" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#5A606A">H₂O, CH₄, NH₃ (≥ 3 nguyên tử)</text>
+              <rect x="564" y="22" width="252" height="200" rx="8" fill="var(--surface-elevated)" stroke="var(--ok)" stroke-width="1.8"/>
+              <text x="690" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--ok)">ĐA NGUYÊN TỬ (i = 6)</text>
+              <text x="690" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="var(--text-dim)">H₂O, CH₄, NH₃ (≥ 3 nguyên tử)</text>
               <!-- Bent 3-atom molecule -->
-              <line x1="690" y1="104" x2="656" y2="144" stroke="#1B1D21" stroke-width="3.5"/>
-              <line x1="690" y1="104" x2="724" y2="144" stroke="#1B1D21" stroke-width="3.5"/>
-              <circle cx="690" cy="104" r="13" fill="#237A4B"/>
-              <circle cx="656" cy="144" r="10" fill="#1A6B7C"/>
-              <circle cx="724" cy="144" r="10" fill="#1A6B7C"/>
-              <circle cx="690" cy="126" r="34" fill="none" stroke="#237A4B" stroke-width="1.4" stroke-dasharray="4 3"/>
-              <text x="690" y="185" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#1B1D21">3 tịnh tiến + 3 quay = <strong>6</strong></text>
-              <text x="690" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#237A4B">C_V = 3,0R · C_P = 4,0R · γ = 4/3</text>
+              <line x1="690" y1="104" x2="656" y2="144" stroke="var(--text)" stroke-width="3.5"/>
+              <line x1="690" y1="104" x2="724" y2="144" stroke="var(--text)" stroke-width="3.5"/>
+              <circle cx="690" cy="104" r="13" fill="var(--ok)"/>
+              <circle cx="656" cy="144" r="10" fill="var(--blueprint)"/>
+              <circle cx="724" cy="144" r="10" fill="var(--blueprint)"/>
+              <circle cx="690" cy="126" r="34" fill="none" stroke="var(--ok)" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <text x="690" y="185" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="var(--text)">3 tịnh tiến + 3 quay = <strong>6</strong></text>
+              <text x="690" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--ok)">C<tspan class="sub">V</tspan> = 3,0R · C<tspan class="sub">P</tspan> = 4,0R · γ = 4/3</text>
             </svg>
           </div>
           <figcaption>
@@ -530,7 +530,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả 7 bài (10.1* → 10.7)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Chỉ 3 bài dấu sao (*)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- PROBLEM 10.1* -->
@@ -549,17 +549,18 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-10-1">Gợi ý phương pháp</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-1">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-1">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-10-1" aria-expanded="false">▶ Xem video thầy chữa (49:20)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=2960s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 49:20">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-10-1" data-vid="v12" data-sec="2960" data-label="Bài 10.1 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-10-1" data-vid="v12" data-sec="2960" data-label="Bài 10.1 — Buổi 12 (27/12/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-10-1">
             <p><strong>Gợi ý:</strong> Lượng khí trong xylanh kín không đổi ($n = \text{const}$) nên $\frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2}$. Vì lập tỉ số hai vế nên $V$ giữ nguyên đơn vị lít và $p$ giữ nguyên đơn vị $\text{atm}$ được, nhưng <strong>$T_1, T_2$ bắt buộc phải cộng $273$ đổi sang Kelvin</strong>!</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-10-1">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-10-1"><div class="exam-note"><p>Lượng khí không đổi nên $p_1V_1/T_1=p_2V_2/T_2$. Đổi nhiệt độ sang kelvin rồi thay vào $p_2=p_1(V_1/V_2)(T_2/T_1)$.</p><p class="exam-result"><b>Vậy</b> $p_2 \approx 22{,}26\text{ atm}$ ($\approx 22{,}3\text{ atm}$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Tóm tắt hai trạng thái và đổi nhiệt độ sang thang Kelvin:</strong>
@@ -579,7 +580,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $p_2 \approx 22{,}26\text{ atm}$ ($\approx 22{,}3\text{ atm}$).</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- PROBLEM 10.2* -->
@@ -598,17 +599,18 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-10-2">Gợi ý phương pháp</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-2">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-2">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-10-2" aria-expanded="false">▶ Xem video thầy chữa (54:00)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=3240s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 54:00">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-10-2" data-vid="v12" data-sec="3240" data-label="Bài 10.2 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-10-2" data-vid="v12" data-sec="3240" data-label="Bài 10.2 — Buổi 12 (27/12/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-10-2">
             <p><strong>Gợi ý:</strong> Nhiệt độ giữ không đổi $T = 10 + 273 = 283\text{ K}$ $\implies$ quá trình đẳng nhiệt. Dùng công thức $A = nRT \ln\frac{V_2}{V_1}$ để rút ra $\frac{V_2}{V_1} = e^{A/(nRT)}$, sau đó tìm $p_2 = \frac{nRT}{V_2}$ (nhớ đổi $V_2$ ra $\text{m}^3$ khi tính $p_2$ theo $\text{Pa}$!).</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-10-2">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-10-2"><div class="exam-note"><p>Đẳng nhiệt ở $T=283\,\mathrm K$, $A=nRT\ln(V_2/V_1)$. Suy ra $V_2=V_1e^{14/(0{,}12\cdot8{,}31\cdot283)}$, $p_2=nRT/V_2$.</p><p class="exam-result"><b>Vậy</b> $V_2 = 1{,}366\text{ l}$, $p_2 = 2{,}07 \times 10^5\text{ Pa}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Đổi dữ kiện sang hệ SI:</strong>
@@ -618,19 +620,19 @@
                 <strong>Tính thể tích cuối $V_2$ từ công thức công đẳng nhiệt:</strong>
                 $$A = n R T \ln\frac{V_2}{V_1} \implies \ln\frac{V_2}{V_1} = \frac{A}{n R T} = \frac{14}{0{,}12 \times 8{,}31 \times 283} = \frac{14}{282{,}2076} \approx 0{,}0496$$
                 Lấy hàm mũ cơ số $e$ hai vế:
-                $$\frac{V_2}{V_1} = e^{0{,}0496} \approx 1{,}0508 \implies V_2 = 1{,}3 \times 1{,}0508 \approx 1{,}366\text{ l} \approx 1{,}365\text{ l}$$
+                $$\frac{V_2}{V_1} = e^{0{,}0496} \approx 1{,}0508 \implies V_2 = 1{,}3 \times 1{,}0508 \approx 1{,}366\text{ l}$$
                 <em>(Đáp số tờ đề lấy làm tròn bước trung gian $e^{0{,}049} \approx 1{,}050 \implies V_2 = 1{,}3 \times 1{,}05 = 1{,}365\text{ l}$).</em>
               </li>
               <li>
                 <strong>Tính áp suất cuối $p_2$ từ phương trình Clapeyron – Mendeleev:</strong>
-                Đổi $V_2 = 1{,}365\text{ l} = 1{,}365 \times 10^{-3}\text{ m}^3$:
+                Đổi $V_2 \approx 1{,}366\text{ l} = 1{,}365 \times 10^{-3}\text{ m}^3$:
                 $$p_2 = \frac{n R T}{V_2} = \frac{282{,}2076}{1{,}365 \times 10^{-3}} \approx 2{,}067 \times 10^5\text{ Pa} \approx 2{,}07 \times 10^5\text{ Pa}$$
               </li>
             </ol>
             <div class="answer-box">
-              <strong>Đáp số chuẩn HUS:</strong> $V_2 = 1{,}365\text{ l}$, $p_2 = 2{,}07 \times 10^5\text{ Pa}$.
+              <strong>Đáp số chuẩn HUS:</strong> $V_2 \approx 1{,}366\text{ l}$, $p_2 = 2{,}07 \times 10^5\text{ Pa}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- PROBLEM 10.3 -->
@@ -650,7 +652,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-10-3">Gợi ý phương pháp</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-10-3" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-3">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-3">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-10-3">
             <div class="draw-panel-bar"><span><strong>Cách vẽ giản đồ p–V Bài 10.3 (Dãn đẳng nhiệt 1→2 rồi nén đẳng áp 2→3)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -696,7 +698,7 @@
   <text x="44" y="136" text-anchor="end" fill="var(--text-dim)" font-size="11">p₂</text>
   <text x="110" y="196" text-anchor="middle" fill="var(--text-dim)" font-size="11">V₁ = V₃</text>
   <text x="280" y="196" text-anchor="middle" fill="var(--text-dim)" font-size="11">V₂</text>
-  <text x="155" y="120" fill="var(--ok)" font-size="10" font-weight="700">A_tổng &gt; 0</text>
+  <text x="155" y="120" fill="var(--ok)" font-size="10" font-weight="700">A<tspan class="sub">tổng</tspan> &gt; 0</text>
 
 </svg>
                 <p class="draw-svg-caption">Diện tích dưới đường cong 1→2 là công dương A₁₂ > 0; diện tích dưới đoạn ngang 2→3 là công âm A₂₃ < 0.</p>
@@ -716,7 +718,8 @@
           <div class="problem-panel" id="hint-10-3">
             <p><strong>Gợi ý:</strong> Gọi áp suất khí quyển là $p_2 = p_0 = 1{,}01 \times 10^5\text{ Pa}$. Chặng $1 \to 2$ dãn đẳng nhiệt có $p_1 V_1 = p_2 V_2$ và sinh công $A_{12} = p_1 V_1 \ln\frac{p_1}{p_2} &gt; 0$. Chặng $2 \to 3$ làm lạnh đẳng áp về $V_3 = V_1$ có công nén $A_{23} = p_2(V_1 - V_2) = p_2 V_1 - p_1 V_1 &lt; 0$. Cộng $A = A_{12} + A_{23}$.</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-10-3">
+          <div class="problem-panel sol-panel" id="sol-10-3"><div class="exam-note"><p>Đẳng nhiệt cho $V_2=p_1V_1/p_0$ và $A_{12}=p_1V_1\ln(V_2/V_1)$. Nén đẳng áp trở về thể tích đầu, $A_{23}=p_0(V_1-V_2)$. Đoạn đẳng tích có công bằng 0.</p><p class="exam-result"><b>Vậy</b> $A = p_1 V_1 \ln\dfrac{p_1}{p_0} + (p_0 - p_1)V_1 \approx 325\text{ J}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -739,7 +742,7 @@
             </ol>
             <div class="sol-note"><strong>Lưu ý hiệu đính số liệu:</strong> Với $p_0 = 1{,}013\times 10^5\text{ Pa}$, kết quả nhất quán không làm tròn giữa chừng là $A \approx 325\text{ J}$ (nếu lấy $p_0 = 10^5\text{ Pa}$ thì $A \approx 376\text{ J}$). Đáp số $337\text{ J}$ ở một số bản đề cũ xuất hiện do làm tròn thô $V_2 \approx 0{,}237\text{ m}^3$ ở bước trung gian.</div>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $A = p_1 V_1 \ln\dfrac{p_1}{p_0} + (p_0 - p_1)V_1 \approx 325\text{ J}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- PROBLEM 10.4* -->
@@ -758,17 +761,18 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-10-4">Gợi ý 2 bước</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-4">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-4">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-10-4" aria-expanded="false">▶ Xem video thầy chữa (1:01:05)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=_QQGWvUBhrU&amp;t=3665s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:01:05">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-10-4" data-vid="v12" data-sec="3665" data-label="Bài 10.4 — Buổi 12 (27/12/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-10-4" data-vid="v12" data-sec="3665" data-label="Bài 10.4 — Buổi 12 (27/12/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-10-4">
             <p><strong>Gợi ý:</strong> Ôxy ($\text{O}_2$) là khí <strong>lưỡng nguyên tử</strong> nên $i = 5 \implies C_P = \frac{i+2}{2}R = \frac{7}{2}R$. Đẳng áp mà $V_2 = 2V_1$ thì $T_2 = 2T_1$ (với $T_1 = 273\text{ K}$), suy ra $\Delta T = T_2 - T_1 = T_1 = 273\text{ K}$.</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-10-4">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-10-4"><div class="exam-note"><p>Khí ôxy có $i=5$ nên $C_p=7R/2$. Đẳng áp, thể tích tăng gấp đôi nên $T_2=2T_1$. Do đó $Q=nC_p(T_2-T_1)$.</p><p class="exam-result"><b>Vậy</b> $Q = \dfrac{7}{2}nR T_1 \approx 7{,}95\text{ kJ}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Tìm nhiệt độ cuối của quá trình đốt nóng đẳng áp:</strong> Với $n = 1\text{ mol}$ khí lý tưởng bị đốt nóng ở áp suất không đổi ($p = \text{const}$), theo định luật Gay-Lussac:
@@ -784,7 +788,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $Q = \dfrac{7}{2}nR T_1 \approx 7{,}95\text{ kJ}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- PROBLEM 10.5 -->
@@ -806,12 +810,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-10-5">Gợi ý đổi đơn vị</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-5">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-5">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-10-5">
             <p><strong>Gợi ý:</strong> Đổi $1\text{ atm} = 1{,}013 \times 10^5\text{ Pa}$ và $\Delta V = 50\text{ cm}^3 = 50 \times 10^{-6}\text{ m}^3$. Tính công $A = p \Delta V \implies \Delta U = Q - A$. Sau đó dùng $p \Delta V = n R \Delta T$ tìm $\Delta T$, và $Q = n C_P \Delta T$ tìm $C_P$.</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-10-5">
+          <div class="problem-panel sol-panel" id="sol-10-5"><div class="exam-note"><p>Đẳng áp, $A=p\Delta V=1{,}013\cdot10^5\cdot50\cdot10^{-6}=5{,}065$ J. Theo nguyên lý I, $\Delta U=22-A$. Từ phương trình trạng thái, $\Delta T=A/(nR)$.</p><p class="exam-result"><b>Vậy</b> (a) $\Delta U \approx 16{,}9\text{ J}$; (b) $\Delta T \approx 305\text{ K}$; (c) $C_p \approx 36{,}1\text{ J/(mol}\cdot\text{K)}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -830,7 +835,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> (a) $\Delta U \approx 16{,}9\text{ J}$; (b) $\Delta T \approx 305\text{ K}$; (c) $C_p \approx 36{,}1\text{ J/(mol}\cdot\text{K)}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- PROBLEM 10.6 -->
@@ -852,12 +857,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-10-6">Gợi ý bẫy ΔT</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-6">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-6">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-10-6">
             <p><strong>Gợi ý:</strong> Hêli ($\text{He}$) là khí đơn nguyên tử nên $i = 3 \implies C_V = 1{,}5 R, C_P = 2{,}5 R$. Đặc biệt lưu ý: $\Delta T = 20^\circ\text{C}$ là <strong>độ tăng nhiệt độ</strong> nên $\Delta T = 20\text{ K}$ (tuyệt đối không cộng thêm 273!).</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-10-6">
+          <div class="problem-panel sol-panel" id="sol-10-6"><div class="exam-note"><p>Hêli đơn nguyên tử, $C_V=3R/2$, $C_p=5R/2$. Đẳng áp cho $A=nR\Delta T=5\cdot8{,}31\cdot20$ J. Suy ra $\Delta U=3A/2$, $Q=5A/2$.</p><p class="exam-result"><b>Vậy</b> (a) $Q \approx 2077{,}5\text{ J}$; (b) $\Delta U \approx 1246{,}5\text{ J}$; (c) $A = 831\text{ J}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -878,7 +884,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> (a) $Q \approx 2077{,}5\text{ J}$; (b) $\Delta U \approx 1246{,}5\text{ J}$; (c) $A = 831\text{ J}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- PROBLEM 10.7 -->
@@ -899,12 +905,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-10-7">Gợi ý phương pháp lập tỉ số</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-7">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-10-7">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-10-7">
             <p><strong>Gợi ý:</strong> Đừng tốn công đổi $\text{cmHg}$ ra $\text{Pa}$ hay thay hằng số $k$! Hãy dùng phương pháp <strong>lập tỉ số</strong> từ $\bar{\lambda} = \frac{kT}{\sqrt{2}\pi (2r)^2 p} \propto \frac{T}{p \cdot r^2}$: cùng $T, p$ thì $\frac{r_{\text{N}}}{r_{\text{Ar}}} = \sqrt{\frac{\lambda_{\text{Ar}}}{\lambda_{\text{N}}}}$; cùng loại khí thì $\frac{\lambda'}{\lambda} = \frac{T'}{T} \cdot \frac{p}{p'}$ (nhớ đổi $T$ ra Kelvin!).</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-10-7">
+          <div class="problem-panel sol-panel" id="sol-10-7"><div class="exam-note"><p>Từ $\lambda=k_BT/(4\sqrt2\pi r^2p)$, ở cùng nhiệt độ và áp suất, $r_N/r_{Ar}=\sqrt{9{,}9/27{,}5}$. Với cùng loại khí, $\lambda_2/\lambda_1=T_2p_1/(T_1p_2)$.</p><p class="exam-result"><b>Vậy</b> (a) $\dfrac{r_{\mathrm{N_2}}}{r_{\mathrm{Ar}}} = 0{,}6$; (b) $4{,}95\times 10^{-5}\text{ cm}$ và $10{,}6\times 10^{-6}\text{ cm}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -927,7 +934,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> (a) $\dfrac{r_{\mathrm{N_2}}}{r_{\mathrm{Ar}}} = 0{,}6$; (b) $4{,}95\times 10^{-5}\text{ cm}$ và $10{,}6\times 10^{-6}\text{ cm}$.</div>
-          </div>
+          </details></div>
         </article>
       </section>
 

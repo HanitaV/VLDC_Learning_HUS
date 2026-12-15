@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 06 — Trường hấp dẫn &amp; Định luật Kepler | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -22,7 +26,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 6. Trường hấp dẫn và chuyển động trong trường xuyên tâm</strong> · 2 tiết lý thuyết / 1 tiết bài tập · gồm các mục: <a href="#lt-6-1">6.1</a>, <a href="#lt-6-1">6.2</a>, <a href="#lt-6-2">6.3</a>, <a href="#lt-6-2">6.4</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card is-star" id="lt-6-1">
           <div class="problem-head">
@@ -33,22 +37,22 @@
           <div class="problem-statement"><strong>Đề:</strong> Phát biểu định luật vạn vật hấp dẫn. Định nghĩa cường độ trường hấp dẫn. Chứng minh trường hấp dẫn là trường thế và thiết lập biểu thức thế năng hấp dẫn.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-6-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-6-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-6-1" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-6-1" aria-expanded="false">▶ Xem thầy giảng (1:18:15)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=4695s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-6-1">
             <ol class="sol-steps"><li>$F = G\frac{m_1m_2}{r^2}$, $G = 6,67\cdot 10^{-11}$ N·m²/kg².</li><li>$\vec{g} = \vec{F}/m = -G\frac{M}{r^2}\frac{\vec{r}}{r}$; $g(h) = g_0\frac{R^2}{(R+h)^2}$.</li><li>$A_{12} = \int -G\frac{Mm}{r^2}dr = -G\frac{Mm}{r_1} + G\frac{Mm}{r_2}$: chỉ phụ thuộc $r_1, r_2$.</li><li>$W_t = -G\frac{Mm}{r}$ (mốc ở vô cùng), luôn âm: hệ liên kết.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-6-1">
+          <div class="problem-panel sol-panel" id="lta-6-1"><div class="exam-note"><p>Hai chất điểm hút nhau theo đường nối tâm, $F=GMm/r^2$. Trường do $M$ gây ra có $\vec g=-GM\vec e_r/r^2$. Các trường cộng theo vectơ.</p><p>Chọn thế năng ở vô cực bằng 0. Từ $dU=-F_rdr$ suy ra $U=-GMm/r$, thế hấp dẫn $\varphi=U/m=-GM/r$. Gần mặt đất, $\Delta U\simeq mg\Delta h$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Định luật vạn vật hấp dẫn (Newton):</strong> <em>Hai chất điểm khối lượng $m_1, m_2$ đặt cách nhau $r$ hút nhau bằng lực có phương là đường nối hai chất điểm, độ lớn tỉ lệ thuận với tích khối lượng và tỉ lệ nghịch với bình phương khoảng cách:</em> $F = G\frac{m_1m_2}{r^2}, \qquad G = 6{,}67\cdot 10^{-11}\ \text{N·m}^2/\text{kg}^2.$ Áp dụng được cho quả cầu đồng chất (coi khối lượng tập trung ở tâm).</li>
 <li><strong>Trường hấp dẫn:</strong> mỗi vật tạo ra quanh nó trường hấp dẫn. Cường độ trường: $\vec{g} = \dfrac{\vec{F}}{m} = -G\dfrac{M}{r^2}\dfrac{\vec{r}}{r}$ (hướng vào tâm). Ở độ cao $h$: $g = G\dfrac{M}{(R + h)^2} = g_0\dfrac{R^2}{(R+h)^2}$ với $g_0 = GM/R^2$.</li>
 <li><strong>Chứng minh là trường thế:</strong> dịch chuyển $m$ từ (1) đến (2) theo đường bất kỳ. Chỉ thành phần dịch chuyển theo phương bán kính $dr$ có đóng góp: $dA = -G\dfrac{Mm}{r^2}dr$. $A_{12} = \int_{r_1}^{r_2}-G\frac{Mm}{r^2}dr = \left(-G\frac{Mm}{r_1}\right) - \left(-G\frac{Mm}{r_2}\right).$ Công chỉ phụ thuộc $r_1, r_2$, không phụ thuộc đường đi → trường hấp dẫn là trường thế.</li>
 <li><strong>Thế năng:</strong> so với $A_{12} = W_{t1} - W_{t2}$, suy ra $W_t(r) = -G\dfrac{Mm}{r} + C$. Chọn mốc thế năng bằng 0 ở vô cùng ($r \to \infty$) thì $C = 0$: $W_t = -G\frac{Mm}{r}.$</li>
 <li><strong>Ý nghĩa dấu trừ:</strong> thế năng luôn âm và tăng dần về 0 khi ra xa: muốn đưa vật ra vô cùng phải tốn công. Gần mặt đất ($h \ll R$): $W_t(R+h) - W_t(R) \approx mg_0h$ → trở về công thức $mgh$ quen thuộc.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
-          <div class="problem-panel video-panel" id="ltv-6-1" data-vid="v09" data-sec="4695" data-label="Câu LT 6.1 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          </details></div>
+          <div class="problem-panel video-panel" id="ltv-6-1" data-vid="v09" data-sec="4695" data-label="Câu LT 6.1 — Buổi 09 (29/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-6-2">
           <div class="problem-head">
@@ -59,22 +63,22 @@
           <div class="problem-statement"><strong>Đề:</strong> Phát biểu ba định luật Kepler (chứng minh định luật II và III cho quỹ đạo tròn). Thiết lập vận tốc vũ trụ cấp I và cấp II.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-6-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-6-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-6-2" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-6-2" aria-expanded="false">▶ Xem thầy giảng (1:38:20)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=5900s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-6-2">
             <ol class="sol-steps"><li>I: quỹ đạo elip, Mặt Trời ở tiêu điểm. II: diện tích quét đều. III: $T^2/a^3 = $ const.</li><li>II: lực xuyên tâm → $\vec{L}$ bảo toàn → $dS/dt = L/(2m) = $ const.</li><li>III: $G\frac{Mm}{r^2} = m\frac{4\pi^2}{T^2}r$ → $\frac{T^2}{r^3} = \frac{4\pi^2}{GM}$.</li><li>$v_I = \sqrt{g_0R} \approx 7,9$ km/s; $v_{II} = \sqrt{2g_0R} \approx 11,2$ km/s.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-6-2">
+          <div class="problem-panel sol-panel" id="lta-6-2"><div class="exam-note"><p>Hành tinh đi theo elip với Mặt Trời ở một tiêu điểm. Bán kính quét những diện tích bằng nhau trong các khoảng thời gian bằng nhau vì lực hướng tâm nên $dS/dt=L/(2m)$ không đổi.</p><p>Với cùng thiên thể trung tâm, $T^2/a^3=4\pi^2/(GM)$. Với quỹ đạo tròn, $mv^2/r=GMm/r^2$ cho $v_I=\sqrt{GM/r}$. Để thoát ra vô cực, cơ năng tối thiểu bằng 0 nên $v_{II}=\sqrt2v_I$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Ba định luật Kepler:</strong> (I) Các hành tinh chuyển động trên quỹ đạo elip mà Mặt Trời nằm ở một tiêu điểm. (II) Đoạn thẳng nối Mặt Trời – hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau. (III) Bình phương chu kỳ quay tỉ lệ với lập phương bán trục lớn: $\dfrac{T^2}{a^3} = \dfrac{4\pi^2}{GM} = $ const cho mọi hành tinh.</li>
 <li><strong>Chứng minh ĐL II:</strong> lực hấp dẫn là lực xuyên tâm (luôn hướng về Mặt Trời) nên mômen đối với Mặt Trời bằng 0 → $\vec{L} = m[\vec{r}\times\vec{v}]$ bảo toàn. Diện tích quét trong $dt$: $dS = \frac{1}{2}|[\vec{r}\times d\vec{r}]|$, nên $\frac{dS}{dt} = \frac{1}{2}|[\vec{r}\times\vec{v}]| = \frac{L}{2m} = \text{const}.$ Hệ quả: hành tinh đi nhanh ở cận điểm, chậm ở viễn điểm.</li>
 <li><strong>Chứng minh ĐL III (quỹ đạo tròn bán kính $r$):</strong> lực hấp dẫn đóng vai trò lực hướng tâm: $G\frac{Mm}{r^2} = m\omega^2 r = m\frac{4\pi^2}{T^2}r \;\Rightarrow\; \frac{T^2}{r^3} = \frac{4\pi^2}{GM}.$ Với elip thay $r$ bằng bán trục lớn $a = \frac{r_{\min} + r_{\max}}{2}$ (Bài 6.4*).</li>
 <li><strong>Vận tốc vũ trụ cấp I</strong> (vệ tinh bay tròn sát mặt đất): $G\dfrac{Mm}{R^2} = \dfrac{mv_I^2}{R} \Rightarrow v_I = \sqrt{\dfrac{GM}{R}} = \sqrt{g_0R} \approx \sqrt{9{,}8\cdot 6{,}37\cdot 10^6} \approx 7{,}9$ km/s.</li>
 <li><strong>Vận tốc vũ trụ cấp II</strong> (thoát khỏi Trái Đất, ra vô cùng với vận tốc 0): bảo toàn cơ năng $\frac{1}{2}mv_{II}^2 - G\frac{Mm}{R} = 0 + 0 \Rightarrow v_{II} = \sqrt{\dfrac{2GM}{R}} = \sqrt{2}\,v_I \approx 11{,}2$ km/s. (Cấp III ≈ 16,7 km/s để thoát khỏi hệ Mặt Trời.)</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
-          <div class="problem-panel video-panel" id="ltv-6-2" data-vid="v09" data-sec="5900" data-label="Câu LT 6.2 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          </details></div>
+          <div class="problem-panel video-panel" id="ltv-6-2" data-vid="v09" data-sec="5900" data-label="Câu LT 6.2 — Buổi 09 (29/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
         </article>
       </section>
       <!-- LY-THUYET-END -->
@@ -87,7 +91,7 @@
       <section id="sec-video">
         <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
         <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
-        <p>Trong nửa sau <strong>Buổi 09 (29/11/2021)</strong> (ngay sau phần thi Giữa kỳ Cơ – Nhiệt), ThS. Phạm Thế An vừa tóm tắt trọn vẹn hệ thống công thức Trường hấp dẫn – 3 định luật Kepler – 3 vận tốc vũ trụ, vừa chữa trực tiếp cả 3 bài sao bắt buộc <code>6.1*</code>, <code>6.3*</code>, <code>6.4*</code>:</p>
+        <p>Trong nửa sau <strong>Buổi 09 (29/11/2021)</strong> (ngay sau phần thi Giữa kỳ Cơ – Nhiệt), TS. Phạm Thế An vừa tóm tắt trọn vẹn hệ thống công thức Trường hấp dẫn – 3 định luật Kepler – 3 vận tốc vũ trụ, vừa chữa trực tiếp cả 3 bài sao bắt buộc <code>6.1*</code>, <code>6.3*</code>, <code>6.4*</code>:</p>
 
         <div class="video-theater" data-default-vid="v09" data-default-sec="4695" data-default-label="Buổi 09 (29/11/2021) — Lý thuyết & Bài tập Chương 6: Trường hấp dẫn">
           <div data-theater-mount></div>
@@ -105,7 +109,7 @@
             </div>
 
             <div class="video-session-box">
-              <h4>Video Chữa Bài Tập Chương 6 (ThS. Phạm Thế An)</h4>
+              <h4>Video Chữa Bài Tập Chương 6 (TS. Phạm Thế An)</h4>
               <div class="video-session-meta">Cuối Buổi 09 · 29/11/2021 · YouTube ID: Furxdw0r_L4</div>
               <div class="ts-chip-list">
                 <button type="button" class="ts-chip" data-seek-vid="v09" data-seek-sec="7560" data-seek-label="Bài 6.1* — Tích phân thanh dài hút quả cầu"><span class="ts-time">▶ 2:06:00</span><span>Bài 6.1* — Tích phân thanh dài hút quả cầu</span></button>
@@ -431,7 +435,7 @@
               <g data-ref="kepler-peri">
                 <circle cx="140" cy="165" r="7" fill="var(--accent)"/>
                 <line x1="140" y1="165" x2="140" y2="82" stroke="var(--accent)" stroke-width="2.6" marker-end="url(#arr-acc)"/>
-                <text x="82" y="96" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">v_max</text>
+                <text x="82" y="96" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">v<tspan class="sub">max</tspan></text>
                 <text x="64" y="170" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Cận điểm P</text>
               </g>
 
@@ -439,7 +443,7 @@
               <g data-ref="kepler-aphe">
                 <circle cx="680" cy="165" r="7" fill="var(--blueprint)"/>
                 <line x1="680" y1="165" x2="680" y2="205" stroke="var(--blueprint)" stroke-width="2.4" marker-end="url(#arr-bp)"/>
-                <text x="692" y="204" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">v_min</text>
+                <text x="692" y="204" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--blueprint)">v<tspan class="sub">min</tspan></text>
                 <text x="692" y="168" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--text)">Viễn điểm A</text>
               </g>
 
@@ -570,11 +574,11 @@
 
               <!-- 1. Sub-orbital v < v1 -->
               <path d="M 245 88 Q 305 88, 309 146" fill="none" stroke="var(--text-muted)" stroke-width="1.7" stroke-dasharray="4 3"/>
-              <text x="316" y="148" font-family="var(--font-mono)" font-size="11" fill="var(--text-muted)">v &lt; v_I (rơi xuống đất)</text>
+              <text x="316" y="148" font-family="var(--font-mono)" font-size="11" fill="var(--text-muted)">v &lt; v<tspan class="sub">I</tspan> (rơi xuống đất)</text>
 
               <!-- 2. Circular orbit v = v1 -->
               <circle cx="245" cy="168" r="80" fill="none" stroke="var(--ok)" stroke-width="2.4"/>
-              <text x="86" y="268" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--ok)">v_I = 7,9 km/s (tròn)</text>
+              <text x="86" y="268" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--ok)">v<tspan class="sub">I</tspan> = 7,9 km/s (tròn)</text>
 
               <!-- 3. Elliptical orbit v1 < v < v2 -->
               <ellipse cx="335" cy="168" rx="170" ry="80" fill="none" stroke="var(--blueprint)" stroke-width="2"/>
@@ -582,7 +586,7 @@
 
               <!-- 4. Parabolic escape v = v2 -->
               <path d="M 245 88 Q 470 88, 735 225" fill="none" stroke="var(--accent)" stroke-width="2.6"/>
-              <text x="530" y="218" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">v_II = 11,2 km/s (parabol thoát ly)</text>
+              <text x="530" y="218" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">v<tspan class="sub">II</tspan> = 11,2 km/s (parabol thoát ly)</text>
 
               <!-- 5. Hyperbolic v > v2 -->
               <path d="M 245 88 Q 495 88, 765 142" fill="none" stroke="var(--warn)" stroke-width="2" stroke-dasharray="6 4"/>
@@ -644,7 +648,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (5)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài sao (*) bắt buộc (3)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- BÀI 6.1* -->
@@ -659,14 +663,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-6-1">Gợi ý mở nút thắt</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-6-1" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-1">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-1">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-6-1" aria-expanded="false">▶ Xem video thầy chữa (2:06:00)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=7560s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:06:00">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-6-1" data-vid="v09" data-sec="7560" data-label="Bài 6.1 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-6-1" data-vid="v09" data-sec="7560" data-label="Bài 6.1 — Buổi 09 (29/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-6-1">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ vi phân Bài 6.1* (Lực hấp dẫn của thanh dài lên quả cầu nhỏ)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 09 · 2:06:00)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ vi phân Bài 6.1* (Lực hấp dẫn của thanh dài lên quả cầu nhỏ)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 09 · 2:06:00)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 390 155" role="img" aria-label="Sơ đồ tích phân lực hấp dẫn thanh dài Bài 6.1" style="font-family:var(--font-sans);font-size:12px;">
@@ -721,8 +725,10 @@
               Không được đặt cả khối lượng $m_1$ tại trung điểm thanh! Hãy chọn trục $Ox$ dọc theo thanh, gốc $O$ tại tâm quả cầu nhỏ $m_2$. Cắt một lát thanh dày $dx$ ở tọa độ $x$ (với $a \le x \le a+L$), viết khối lượng lát cắt $dm = \frac{m_1}{L}dx$ rồi lấy tích phân lực $dF$ từ $a$ tới $a+L$.
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-6-1">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-6-1"><div class="exam-note"><p>Phần tử thanh cách vật một đoạn $x$ có $dm=m_1dx/L$. Các lực cùng hướng nên $F=\frac{Gm_1m_2}{L}\int_a^{a+L}dx/x^2$.</p><p class="exam-result"><b>Vậy</b> $F = G\dfrac{m_1 m_2}{a(a + L)}$.
+              <br><em>Kiểm tra nhanh:</em> Khi đặt ở rất xa thanh ($a \gg L$), $a(a+L) \approx a^2 \implies F \approx G\frac{m_1 m_2}{a^2}$ (thanh thu về đúng một chất điểm!).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Chọn trục tọa độ và chia vi phân:</strong> Đặt trục $Ox$ trùng với thanh, gốc tọa độ $O$ ($x = 0$) tại vị trí quả cầu nhỏ $m_2$. Khi đó đầu gần của thanh có tọa độ $x = a$, đầu xa có tọa độ $x = a + L$.
@@ -744,7 +750,7 @@
               <strong>Đáp số chuẩn đề cương:</strong> $F = G\dfrac{m_1 m_2}{a(a + L)}$.
               <br><em>Kiểm tra nhanh:</em> Khi đặt ở rất xa thanh ($a \gg L$), $a(a+L) \approx a^2 \implies F \approx G\frac{m_1 m_2}{a^2}$ (thanh thu về đúng một chất điểm!).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 6.2 -->
@@ -758,14 +764,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-6-2">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-2">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-2">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-6-2">
             <p>
               Dùng phương pháp "Bù rồi trừ": Ta giả sử lấp đầy lỗ rỗng bằng cùng chất liệu để có quả cầu đặc nguyên vẹn khối lượng $M$ tâm $O$. Khi đó: $\vec{F}_{\text{còn lại}} = \vec{F}_{\text{đặc}} - \vec{F}_{\text{lỗ}}$. Nhớ rằng khối lượng hình cầu tỷ lệ với $R^3$ nên $M_{\text{lỗ}} = M/8$, và tâm lỗ $O'$ cách $A$ một đoạn $2R - R/2 = 3R/2$.
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-6-2">
+          <div class="problem-panel sol-panel" id="sol-6-2"><div class="exam-note"><p>Lấp kín lỗ rồi trừ lực hút của phần đã thêm. Theo tỉ lệ thể tích, khối lượng phần thêm là $M/8$. Do đó $F=GMm/(2R)^2-GMm/[8(3R/2)^2]$.</p><p class="exam-result"><b>Vậy</b> $F = \dfrac{7}{36}\dfrac{GMm}{R^2}$ (hướng về tâm $O$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <figure style="margin: 0 0 1rem;">
               <div class="diagram-frame">
@@ -796,8 +803,8 @@
                   <line x1="174" y1="174" x2="318" y2="174" stroke="var(--blueprint)" stroke-width="1.4" marker-start="url(#arr-bp)" marker-end="url(#arr-bp)"/>
                   <text x="218" y="169" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--blueprint)">OA = d = 2R</text>
 
-                  <text x="370" y="88" font-family="var(--font-mono)" font-size="12" fill="var(--text)">F_còn_lại = F_đặc - F_lỗ</text>
-                  <text x="370" y="112" font-family="var(--font-mono)" font-size="12" fill="var(--ok)">M_lỗ = M·(1/2)³ = M/8</text>
+                  <text x="370" y="88" font-family="var(--font-mono)" font-size="12" fill="var(--text)">F_còn<tspan class="sub">lại</tspan> = F<tspan class="sub">đặc</tspan> - F<tspan class="sub">lỗ</tspan></text>
+                  <text x="370" y="112" font-family="var(--font-mono)" font-size="12" fill="var(--ok)">M<tspan class="sub">lỗ</tspan> = M·(1/2)³ = M/8</text>
                 </svg>
               </div>
             </figure>
@@ -819,7 +826,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $F = \dfrac{7}{36}\dfrac{GMm}{R^2}$ (hướng về tâm $O$).</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 6.3* -->
@@ -834,14 +841,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-6-3">Gợi ý mở nút thắt</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-6-3" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-3">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-3">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-6-3" aria-expanded="false">▶ Xem video thầy chữa (2:16:00)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=8160s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:16:00">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-6-3" data-vid="v09" data-sec="8160" data-label="Bài 6.3 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-6-3" data-vid="v09" data-sec="8160" data-label="Bài 6.3 — Buổi 09 (29/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-6-3">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực Bài 6.3* (Điểm cân bằng hấp dẫn giữa Trái Đất & Mặt Trăng)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 09 · 2:16:00)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ lực Bài 6.3* (Điểm cân bằng hấp dẫn giữa Trái Đất & Mặt Trăng)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 09 · 2:16:00)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 380 145" role="img" aria-label="Sơ đồ điểm cân bằng hấp dẫn Bài 6.3" style="font-family:var(--font-sans);font-size:12px;">
@@ -894,8 +901,9 @@
               Hai lực hút muốn triệt tiêu nhau phải cùng phương, ngược chiều và bằng độ lớn — do đó điểm cần tìm bắt buộc nằm <strong>trên đoạn thẳng nối hai tâm</strong> và nằm <strong>ở giữa</strong> Trái Đất và Mặt Trăng ($0 &lt; x &lt; 60R$). Khi giải phương trình $\frac{81}{x^2} = \frac{1}{(60R-x)^2}$, hãy khai căn bậc hai ngay cả hai vế thay vì nhân phá bình phương!
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-6-3">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-6-3"><div class="exam-note"><p>Điểm cần tìm nằm giữa hai thiên thể. Gọi $d$ là khoảng cách hai tâm. Từ $GM_T/x^2=GM_M/(d-x)^2$ suy ra $x=d/(1+\sqrt{M_M/M_T})$.</p><p class="exam-result"><b>Vậy</b> $x = 54R$ (điểm trung hòa lực hấp dẫn nằm cách tâm Trái Đất $54R$ và chỉ cách tâm Mặt Trăng $6R$, do Trái Đất nặng gấp $81$ lần Mặt Trăng).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Xác định vị trí hình học của điểm cân bằng:</strong> Đặt vật thử khối lượng $m$ tại điểm $P$. Để $\vec{F}_{\text{Đ}} + \vec{F}_{\text{T}} = \vec{0}$, hai lực hút hướng về hai tâm phải ngược chiều nhau, nên $P$ phải nằm trên đoạn thẳng nối tâm Trái Đất với tâm Mặt Trăng. Gọi $x$ là khoảng cách từ $P$ đến tâm Trái Đất ($0 &lt; x &lt; 60R$), suy ra khoảng cách từ $P$ đến tâm Mặt Trăng là $60R - x$.
@@ -914,7 +922,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn đề cương:</strong> $x = 54R$ (điểm trung hòa lực hấp dẫn nằm cách tâm Trái Đất $54R$ và chỉ cách tâm Mặt Trăng $6R$, do Trái Đất nặng gấp $81$ lần Mặt Trăng).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 6.4* -->
@@ -928,19 +936,20 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-6-4">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-4">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-4">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-6-4" aria-expanded="false">▶ Xem video thầy chữa (2:29:45)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Furxdw0r_L4&amp;t=8985s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:29:45">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-6-4" data-vid="v09" data-sec="8985" data-label="Bài 6.4 — Buổi 09 (29/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-6-4" data-vid="v09" data-sec="8985" data-label="Bài 6.4 — Buổi 09 (29/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-6-4">
             <p>
               Nhìn lại Hình 6.3: Mặt Trời nằm tại tiêu điểm $S$ trên trục lớn. Nối từ cận điểm qua Mặt Trời tới viễn điểm chính là toàn bộ chiều dài trục lớn $2a = r + R \implies a = \frac{r+R}{2}$. Thay thẳng $a$ vào Định luật III Kepler $\frac{T^2}{a^3} = \frac{4\pi^2}{GM}$ là ra đáp số! (Bên dưới có kèm cả cách chứng minh gốc từ bảo toàn cơ năng và mômen động lượng nếu giám khảo hỏi tự luận sâu).
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-6-4">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-6-4"><div class="exam-note"><p>Bán trục lớn $a=(r+R)/2$. Theo định luật III Kepler, $T^2=4\pi^2a^3/(GM)$.</p><p class="exam-result"><b>Vậy</b> $T = \pi\sqrt{\dfrac{(r + R)^3}{2GM}}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Tìm bán trục lớn $a$ của elip từ hình học tiêu điểm:</strong> Theo Định luật I Kepler, Mặt Trời nằm tại một tiêu điểm $S$ của elip. Cận điểm và viễn điểm là hai đầu mút của trục lớn đối diện nhau qua $S$, nên tổng khoảng cách cực tiểu và cực đại đúng bằng độ dài trục lớn $2a$:
@@ -965,7 +974,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn đề cương:</strong> $T = \pi\sqrt{\dfrac{(r + R)^3}{2GM}}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- BÀI 6.5 (SAMPLE COSMIC VELOCITY) -->
@@ -979,14 +988,15 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-6-5">Gợi ý mở nút thắt</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-5">Lời giải chi tiết từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-6-5">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-6-5">
             <p>
               Không cần tra hằng số $G$ hay khối lượng Trái Đất theo kg! Hãy lập tỷ số $\frac{v_{I,\text{T}}}{v_{I,\text{Đ}}} = \sqrt{\frac{M_{\text{T}}}{M_{\text{Đ}}} \cdot \frac{R_{\text{Đ}}}{R_{\text{T}}}}$, rồi nhân thêm $\sqrt{2}$ để ra $v_{II,\text{T}}$.
             </p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-6-5">
+          <div class="problem-panel sol-panel" id="sol-6-5"><div class="exam-note"><p>Với quỹ đạo tròn sát bề mặt, $mv^2/R=GMm/R^2$. So với Trái Đất, $v/v_{\oplus}=\sqrt{(M/M_{\oplus})(R_{\oplus}/R)}$. Để thoát ra vô cực với vận tốc cuối bằng 0, $mv_{II}^2/2=GMm/R$ nên $v_{II}=\sqrt2v_I$.</p><p class="exam-result"><b>Vậy</b> $v_{I,\text{T}} \approx 1,68\text{ km/s}$ và $v_{II,\text{T}} \approx 2,38\text{ km/s}$ (nhỏ hơn gần 5 lần so với Trái Đất).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Tính vận tốc vũ trụ cấp I của Trái Đất làm mốc chuẩn:</strong>
@@ -1008,7 +1018,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $v_{I,\text{T}} \approx 1,68\text{ km/s}$ và $v_{II,\text{T}} \approx 2,38\text{ km/s}$ (nhỏ hơn gần 5 lần so với Trái Đất).
             </div>
-          </div>
+          </details></div>
         </article>
       </section>
 

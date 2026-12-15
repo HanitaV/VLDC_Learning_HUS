@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 01 — Mở đầu Vật lý học &amp; Thứ nguyên SI | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -46,7 +50,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 1. Mở đầu vật lý học</strong> · 1 tiết lý thuyết / 0 tiết bài tập · gồm các mục: <a href="#lt-1-1">1.1</a>, <a href="#lt-1-1">1.2</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card" id="lt-1-1">
           <div class="problem-head">
@@ -57,32 +61,20 @@
           <div class="problem-statement"><strong>Đề:</strong> Trình bày đối tượng, phương pháp nghiên cứu của Vật lý học. Nêu hệ đơn vị SI, định nghĩa thứ nguyên và ý nghĩa của phép kiểm tra thứ nguyên (cho ví dụ).</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-1-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-1-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-1-1" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="lto-1-1">
             <ol class="sol-steps"><li>Đối tượng: các dạng vận động cơ bản của vật chất (cơ, nhiệt, điện từ, nguyên tử…).</li><li>Phương pháp: quan sát → giả thuyết → thí nghiệm kiểm chứng → định luật/lý thuyết.</li><li>SI có 7 đơn vị cơ bản: m, kg, s, A, K, mol, cd. Thứ nguyên $[X] = L^p M^q T^r$.</li><li>Hai vế một phương trình vật lý phải cùng thứ nguyên → phát hiện công thức sai.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-1-1">
+          <div class="problem-panel sol-panel" id="lta-1-1"><div class="exam-note"><p>Vật lý nghiên cứu các dạng vận động của vật chất và quy luật tương tác. Từ quan sát, ta xây dựng mô hình, suy ra dự đoán rồi kiểm chứng bằng thực nghiệm. Các định luật này là cơ sở của khoa học tự nhiên và kỹ thuật.</p><p>Đo một đại lượng là so sánh nó với đơn vị cùng loại. Bảy đơn vị cơ bản SI là m, kg, s, A, K, mol, cd.</p><p>Thứ nguyên biểu thị sự phụ thuộc vào các đại lượng cơ bản. Ví dụ $[k]=[F]/L=MT^{-2}$ nên $[\sqrt{m/k}]=T$. Hai vế cùng thứ nguyên là điều kiện cần để công thức đúng.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Đối tượng:</strong> Vật lý học nghiên cứu các dạng vận động cơ bản, tổng quát nhất của vật chất (chuyển động cơ, nhiệt, điện từ, ánh sáng, nguyên tử – hạt nhân) cùng các quy luật chi phối chúng. Vì là các quy luật tổng quát nhất nên Vật lý là nền tảng của các ngành khoa học tự nhiên và kỹ thuật.</li>
 <li><strong>Phương pháp:</strong> Vật lý là khoa học thực nghiệm: <em>quan sát hiện tượng → đề ra giả thuyết/mô hình (chất điểm, khí lý tưởng…) → làm thí nghiệm định lượng kiểm chứng → phát biểu định luật bằng ngôn ngữ toán học → dùng lý thuyết tiên đoán hiện tượng mới</em>. Lý thuyết chỉ được chấp nhận khi phù hợp thực nghiệm.</li>
 <li><strong>Quan hệ với các ngành khoa học, kỹ thuật khác:</strong> Vật lý cung cấp cơ sở cho Hóa học (cấu tạo nguyên tử, liên kết), Sinh học (lý sinh, tia X, cộng hưởng từ), Địa chất – Thiên văn (trọng trường, quang phổ sao). Mọi ngành kỹ thuật đều là ứng dụng của Vật lý: cơ khí (cơ học), động cơ – nhiệt điện (nhiệt học), điện tử – viễn thông (điện từ), năng lượng hạt nhân. Ngược lại, kỹ thuật cung cấp thiết bị đo hiện đại giúp Vật lý phát triển; Toán học là ngôn ngữ của Vật lý.</li>
-<li><strong>Hệ SI:</strong> gồm 7 đơn vị cơ bản: mét (m – độ dài), kilôgam (kg – khối lượng), giây (s – thời gian), ampe (A – cường độ dòng điện), kelvin (K – nhiệt độ), mol (lượng chất), candela (cd – cường độ sáng). Mọi đơn vị khác là đơn vị dẫn xuất, ví dụ 
-
-
-      <!-- ================================================================
-           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS\text{ N} = 1\text{ kg·m/s}^2$, 
-
-
-      <!-- ================================================================
-           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS\text{ J} = 1\text{ N·m}$, 
-
-
-      <!-- ================================================================
-           VIDEO BÀI GIẢNG & CHỮA BÀI TẬP HUS\text{ Pa} = 1\text{ N/m}^2$.</li>
+<li><strong>Hệ SI:</strong> gồm 7 đơn vị cơ bản: mét (m – độ dài), kilôgam (kg – khối lượng), giây (s – thời gian), ampe (A – cường độ dòng điện), kelvin (K – nhiệt độ), mol (lượng chất), candela (cd – cường độ sáng). Mọi đơn vị khác là đơn vị dẫn xuất, ví dụ $1\text{ N} = 1\text{ kg·m/s}^2$, $1\text{ J} = 1\text{ N·m}$, $1\text{ Pa} = 1\text{ N/m}^2$.</li>
 <li><strong>Thứ nguyên:</strong> là biểu thức cho biết đại lượng được xây dựng từ các đại lượng cơ bản thế nào: $[X] = L^p M^q T^r$. Ví dụ: $[v] = LT^{-1}$, $[a] = LT^{-2}$, $[F] = [m][a] = MLT^{-2}$, $[A] = [F][s] = ML^2T^{-2}$, $[p] = [F]/[S] = ML^{-1}T^{-2}$.</li>
 <li><strong>Ý nghĩa kiểm tra thứ nguyên:</strong> hai vế của một phương trình vật lý (và các số hạng cộng với nhau) bắt buộc cùng thứ nguyên. Ví dụ kiểm tra chu kỳ con lắc lò xo $T = 2\pi\sqrt{m/k}$: $[k] = [F]/[\Delta\ell] = MT^{-2}$ nên $[\sqrt{m/k}] = \sqrt{M/(MT^{-2})} = T$ ✔. Nếu viết nhầm $T = 2\pi\sqrt{k/m}$ thì thứ nguyên ra $T^{-1}$ → sai ngay. Phép thứ nguyên còn giúp “đoán” dạng công thức (vd $R \sim v^2/a_n$), nhưng không xác định được hằng số không thứ nguyên như $2\pi$.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
         </article>
         <article class="problem-card theory-card" id="lt-1-2">
           <div class="problem-head">
@@ -93,19 +85,19 @@
           <div class="problem-statement"><strong>Đề:</strong> Trình bày sai số phép đo (hệ thống, ngẫu nhiên), cách viết kết quả đo, quy tắc chữ số có nghĩa và phép ước lượng bậc độ lớn.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-1-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-1-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-1-2" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="lto-1-2">
             <ol class="sol-steps"><li>Sai số hệ thống (dụng cụ, phương pháp) vs ngẫu nhiên (thăng giáng).</li><li>Kết quả: $x = \bar{x} \pm \Delta x$, sai số tỉ đối $\delta = \Delta x/\bar{x}$.</li><li>Phép nhân/chia: cộng sai số tỉ đối; kết quả giữ số chữ số có nghĩa ít nhất.</li><li>Bậc độ lớn: làm tròn về lũy thừa 10 gần nhất để kiểm tra kết quả hợp lý.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-1-2">
+          <div class="problem-panel sol-panel" id="lta-1-2"><div class="exam-note"><p>Sai số hệ thống làm kết quả lệch theo quy luật, cần hiệu chuẩn dụng cụ. Sai số ngẫu nhiên thay đổi giữa các lần đo, có thể giảm bằng cách lấy trung bình.</p><p>Với $n$ lần đo, $\bar x=\sum x_i/n$, $\overline{\Delta x}=\sum\vert x_i-\bar x\vert /n$. Theo cách ước lượng sai số tuyệt đối, $\Delta x=\overline{\Delta x}+\Delta x_\text{dc}$.</p><p>Ghi $x=\bar x\pm\Delta x$ kèm đơn vị. Sai số tương đối $\delta=100\%\cdot\Delta x/\vert \bar x\vert $ khi $\bar x\ne0$.</p><p>Làm tròn sai số đến một hoặc hai chữ số có nghĩa, giá trị đo đến cùng hàng thập phân. Với $z=xy$, ước lượng sai số cực đại bậc nhất $\delta_z\simeq\delta_x+\delta_y$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Phân loại sai số:</strong> <em>Sai số hệ thống</em> do dụng cụ lệch (chưa chỉnh về 0) hoặc phương pháp chưa hoàn hảo, luôn lệch về một phía, khắc phục bằng hiệu chỉnh. <em>Sai số ngẫu nhiên</em> do thăng giáng không kiểm soát được, lúc lớn lúc nhỏ, giảm bằng cách đo nhiều lần lấy trung bình.</li>
 <li><strong>Cách viết kết quả:</strong> đo $n$ lần: $\bar{x} = \frac{1}{n}\sum x_i$, sai số tuyệt đối trung bình $\Delta x = \frac{1}{n}\sum|x_i - \bar{x}|$ (cộng thêm sai số dụng cụ). Viết $x = \bar{x} \pm \Delta x$ và sai số tỉ đối $\delta x = \dfrac{\Delta x}{\bar{x}} \cdot 100\%$.</li>
 <li><strong>Truyền sai số:</strong> với $y = x_1 \pm x_2$: $\Delta y = \Delta x_1 + \Delta x_2$. Với $y = x_1^a x_2^b$: $\dfrac{\Delta y}{y} = |a|\dfrac{\Delta x_1}{x_1} + |b|\dfrac{\Delta x_2}{x_2}$.</li>
 <li><strong>Chữ số có nghĩa:</strong> là các chữ số đáng tin cậy cộng 1 chữ số ước lượng cuối (số 0 đứng đầu không tính). Kết quả nhân/chia giữ số chữ số có nghĩa bằng thừa số kém chính xác nhất; cộng/trừ giữ số chữ số thập phân ít nhất.</li>
 <li><strong>Ước lượng bậc độ lớn:</strong> làm tròn các đại lượng về lũy thừa 10 gần nhất rồi tính nhẩm (vd khối lượng không khí trong phòng $\sim 1\text{ kg/m}^3 \times 10^2\text{ m}^3 = 10^2\text{ kg}$). Dùng để kiểm tra nhanh đáp số có hợp lý không trước khi nộp bài.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
         </article>
       </section>
       <!-- LY-THUYET-END -->
@@ -380,7 +372,7 @@
               $$\frac{L}{T^2} = L \cdot T^{-2}, \qquad \sqrt{\frac{L}{L \cdot T^{-2}}} = \sqrt{T^2} = T^1$$
             </li>
             <li>
-              <strong>Quy tắc Hàm siêu việt &amp; Hằng số thuần túy:</strong> Các con số ($2, \pi, \frac{1}{2}$) và các hàm toán học như $\sin(\dots), \cos(\dots), \tan(\dots), \ln(\dots), e^{(\dots)}$ đều <strong>không có thứ nguyên</strong> (thứ nguyên bằng $1$), đồng thời <strong>biểu thức bên trong ruột</strong> của chúng cũng phải không có thứ nguyên! Ví dụ thấy $\ln(m_0/m)$ là hợp lệ vì $\text{kg}/\text{kg}$ triệt tiêu hết; còn thấy $\ln(m)$ là biết chắc chắn viết sai!
+              <strong>Quy tắc Hàm siêu việt &amp; Hằng số thuần túy:</strong> Các con số ($2, \pi, \frac{1}{2}$) và các hàm toán học như $\sin(\dots)$, $\cos(\dots)$, $\tan(\dots)$, $\ln(\dots)$, $e^{(\dots)}$ đều <strong>không có thứ nguyên</strong> (thứ nguyên bằng $1$), đồng thời <strong>biểu thức bên trong ruột</strong> của chúng cũng phải không có thứ nguyên! Ví dụ thấy $\ln(m_0/m)$ là hợp lệ vì $\text{kg}/\text{kg}$ triệt tiêu hết; còn thấy $\ln(m)$ là biết chắc chắn viết sai!
             </li>
           </ol>
         </div>
@@ -490,7 +482,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài mẫu (4)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài trọng tâm (*)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- Bài 1.1 -->
@@ -504,12 +496,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-1-1" aria-expanded="false">Gợi ý 10 giây</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-1" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-1" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-1-1">
             Hiệu hai vận tốc $\Delta v = v_2 - v_1$ vẫn mang thứ nguyên của vận tốc $[v]$. Thay $[v] = L/T$ vào tử số của $[a]$ rồi chia tiếp cho $T$.
           </div>
-          <div class="problem-panel sol-panel" id="sol-1-1">
+          <div class="problem-panel sol-panel" id="sol-1-1"><div class="exam-note"><p>Từ $v=ds/dt$ và $a_t=dv/dt$, suy ra $[v]=[s]/[t]$, $[a]=[v]/[t]$.</p><p class="exam-result"><b>Vậy</b> $[v] = L T^{-1}$ ($\text{m}\cdot\text{s}^{-1}$); $\quad [a] = L T^{-2}$ ($\text{m}\cdot\text{s}^{-2}$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Thứ nguyên của vận tốc $v$:</strong> Quãng đường $s$ là độ dài nên $[s] = L$; thời gian $t$ có thứ nguyên $[t] = T$. Do đó:
@@ -527,7 +520,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $[v] = L T^{-1}$ ($\text{m}\cdot\text{s}^{-1}$); $\quad [a] = L T^{-2}$ ($\text{m}\cdot\text{s}^{-2}$).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- Bài 1.2* -->
@@ -541,12 +534,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-1-2" aria-expanded="false">Gợi ý 10 giây</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-2" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-2" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-1-2">
             Hàm $\cos\alpha$ không có thứ nguyên ($[\cos\alpha] = 1$). Diện tích mặt bị ép $S$ là tích hai chiều dài nên $[S] = L^2$, còn thể tích khí $[V] = L^3$.
           </div>
-          <div class="problem-panel sol-panel" id="sol-1-2">
+          <div class="problem-panel sol-panel" id="sol-1-2"><div class="exam-note"><p>Theo định luật II Newton, $[F]=[m][a]$. Do $A=Fs\cos\alpha$ và $p=F_\perp/S$ nên $[A]=[F]L$, $[p]=[F]/L^2$.</p><p class="exam-result"><b>Vậy</b> $[F] = M L T^{-2}$; $\quad [A] = M L^2 T^{-2}$; $\quad [p] = M L^{-1} T^{-2}$; $\quad [pV] = [A] = M L^2 T^{-2}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Thứ nguyên của Lực $F$ (đơn vị Newton, $\text{N}$):</strong> Từ $F = m \cdot a$, với $[m] = M$ và $[a] = L T^{-2}$:
@@ -570,7 +564,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $[F] = M L T^{-2}$; $\quad [A] = M L^2 T^{-2}$; $\quad [p] = M L^{-1} T^{-2}$; $\quad [pV] = [A] = M L^2 T^{-2}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- Bài 1.3* -->
@@ -584,12 +578,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-1-3" aria-expanded="false">Gợi ý 10 giây</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-3" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-3" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-1-3">
             Rút $k = F_{\text{đh}} / |\Delta \ell|$. Bạn sẽ thấy chiều dài $L$ ở tử và mẫu triệt tiêu nhau hoàn toàn!
           </div>
-          <div class="problem-panel sol-panel" id="sol-1-3">
+          <div class="problem-panel sol-panel" id="sol-1-3"><div class="exam-note"><p>Theo Hooke, $k=F/\vert \Delta\ell\vert $ nên $[k]=MLT^{-2}/L=MT^{-2}$. Do đó $[\sqrt{m/k}]=T$, còn $[\sqrt{k/m}]=T^{-1}$.</p><p class="exam-result"><b>Vậy</b> $[k] = M T^{-2}$; công thức đúng là $T = 2\pi\sqrt{m/k}$</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Tìm thứ nguyên độ cứng $k$:</strong> Từ $k = \dfrac{F_{\text{đh}}}{|\Delta \ell|}$, thay $[F] = M L T^{-2}$ và $[|\Delta \ell|] = L$:
@@ -608,7 +603,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $[k] = M T^{-2}$; công thức đúng là $T = 2\pi\sqrt{m/k}$ (mẹo nhớ: "tình hình là <strong>m</strong>ình trên <strong>k</strong>ẻ dưới").
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- Bài 1.4* -->
@@ -622,12 +617,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-1-4" aria-expanded="false">Gợi ý 10 giây</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-4" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-1-4" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-1-4">
             Vế trái là bán kính nên $[R] = L^1 \cdot T^0$. Thay $[v] = L T^{-1}$ và $[a_n] = L T^{-2}$ vào vế phải rồi cho số mũ của $L$ và $T$ ở hai vế bằng nhau.
           </div>
-          <div class="problem-panel sol-panel" id="sol-1-4">
+          <div class="problem-panel sol-panel" id="sol-1-4"><div class="exam-note"><p>Đặt $R=Cv^\alpha a_n^\beta$. So sánh số mũ trong $L=L^{\alpha+\beta}T^{-\alpha-2\beta}$ được $\alpha+\beta=1$, $\alpha+2\beta=0$. Hệ số $C=1$ theo công thức gia tốc pháp tuyến.</p><p class="exam-result"><b>Vậy</b> $\alpha = 2,\; \beta = -1 \implies R = \dfrac{v^2}{a_n}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps">
               <li>
                 <strong>Viết thứ nguyên của hai vế:</strong>
@@ -650,7 +646,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $\alpha = 2,\; \beta = -1 \implies R = \dfrac{v^2}{a_n}$.
             </div>
-          </div>
+          </details></div>
         </article>
       </section>
 

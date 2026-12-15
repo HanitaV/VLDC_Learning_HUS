@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 05 — Chuyển động của vật rắn | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -49,7 +53,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 5. Chuyển động của vật rắn</strong> · 3 tiết lý thuyết / 1 tiết bài tập · gồm các mục: <a href="#lt-5-1">5.1</a>, <a href="#lt-5-2">5.2</a>, <a href="#lt-5-3">5.3</a>, <a href="#lt-5-3">5.4</a>, <a href="#lt-5-4">5.5</a>, <a href="#lt-5-5">5.6</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card" id="lt-5-1">
           <div class="problem-head">
@@ -60,20 +64,20 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa khối tâm của hệ chất điểm. Thiết lập vận tốc, gia tốc khối tâm và chứng minh phương trình chuyển động của khối tâm.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-5-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-1" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-5-1" aria-expanded="false">▶ Xem thầy giảng (56:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=FsC21fykHrM&amp;t=3390s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-5-1">
             <ol class="sol-steps"><li>$\vec{r}_C = \frac{\sum m_i\vec{r}_i}{\sum m_i}$ (vật liên tục: $\frac{1}{M}\int\vec{r}\,dm$).</li><li>$\vec{v}_C = \frac{\sum m_i\vec{v}_i}{M} = \frac{\vec{P}}{M}$.</li><li>$M\vec{a}_C = d\vec{P}/dt = \vec{F}_{ng}$.</li><li>$\vec{F}_{ng} = \vec{0}$, ban đầu đứng yên → khối tâm đứng yên (Bài 5.2*).</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-5-1">
+          <div class="problem-panel sol-panel" id="lta-5-1"><div class="exam-note"><p>Với $M=\sum m_i$, khối tâm C xác định bởi $M\vec r_C=\sum m_i\vec r_i$. Với vật liên tục, thay tổng bằng $\int\vec r\,dm$.</p><p>Lấy đạo hàm hai lần, $M\vec v_C=\vec P$, $M\vec a_C=\sum\vec F_\text{ngoài}$ vì nội lực triệt tiêu từng đôi. Hệ cô lập có khối tâm đứng yên hoặc chuyển động thẳng đều.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Định nghĩa:</strong> khối tâm C của hệ chất điểm $m_1, m_2, \dots, m_n$ là điểm có véc-tơ vị trí $\vec{r}_C = \frac{\sum m_i\vec{r}_i}{\sum m_i} \;\Rightarrow\; x_C = \frac{\sum m_ix_i}{M}, \dots$ Với vật liên tục: $\vec{r}_C = \dfrac{1}{M}\int\vec{r}\,dm$. Vật đồng chất có tâm đối xứng → khối tâm trùng tâm đối xứng.</li>
 <li><strong>Vận tốc khối tâm:</strong> đạo hàm theo $t$: $\vec{v}_C = \frac{d\vec{r}_C}{dt} = \frac{\sum m_i\vec{v}_i}{M} = \frac{\vec{P}}{M} \;\Rightarrow\; \vec{P} = M\vec{v}_C.$ Động lượng của hệ bằng động lượng của một chất điểm đặt tại khối tâm mang toàn bộ khối lượng.</li>
 <li><strong>Phương trình chuyển động khối tâm:</strong> đạo hàm tiếp: $M\vec{a}_C = \dfrac{d\vec{P}}{dt}$. Theo định lý biến thiên động lượng của hệ (nội lực triệt tiêu từng cặp): $M\vec{a}_C = \vec{F}_{\text{ngoại}}.$ <em>Khối tâm chuyển động như một chất điểm có khối lượng bằng khối lượng cả hệ, chịu tác dụng của tổng ngoại lực.</em></li>
 <li><strong>Hệ quả:</strong> nếu $\vec{F}_{\text{ngoại}} = \vec{0}$ thì $\vec{v}_C = $ const; ban đầu hệ đứng yên thì khối tâm đứng yên mãi. Ví dụ quả lựu đạn nổ trên không: khối tâm các mảnh vẫn theo parabol cũ; hai người đổi chỗ trên thuyền: thuyền dịch chuyển để giữ $x_C$ không đổi (Bài 5.2*).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-5-1" data-vid="v04" data-sec="3390" data-label="Câu LT 5.1 — Buổi 04 (25/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card" id="lt-5-2">
@@ -85,21 +89,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa vật rắn. Thế nào là chuyển động tịnh tiến của vật rắn? Chứng minh phương trình động lực học của vật rắn tịnh tiến.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-5-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-2" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-5-2" aria-expanded="false">▶ Xem thầy giảng (56:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=FsC21fykHrM&amp;t=3390s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-5-2">
             <ol class="sol-steps"><li>Vật rắn: khoảng cách giữa hai điểm bất kỳ không đổi.</li><li>Tịnh tiến: đoạn nối hai điểm bất kỳ luôn song song chính nó → mọi điểm cùng $\vec{v}$, $\vec{a}$.</li><li>Áp dụng phương trình khối tâm: $m\vec{a} = \vec{F}_{ng}$.</li><li>Chỉ cần xét chuyển động của khối tâm; chuyển động tổng quát = tịnh tiến + quay.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-5-2">
+          <div class="problem-panel sol-panel" id="lta-5-2"><div class="exam-note"><p>Vật rắn có khoảng cách giữa hai điểm bất kỳ không đổi. Khi tịnh tiến, mọi điểm có cùng vận tốc và gia tốc tại mỗi thời điểm.</p><p>Khi quay quanh trục cố định, các điểm có cùng $\omega=d\varphi/dt$, $\beta=d\omega/dt$. Điểm cách trục $r$ có $v=\omega r$, $a_t=\beta r$, $a_n=\omega^2r$. Chuyển động phẳng gồm tịnh tiến cùng khối tâm và quay quanh khối tâm.</p><p>Khi tịnh tiến, $\vec a_i=\vec a_C$. Cộng các phương trình Newton và khử nội lực được $\sum\vec F_\text{ngoài}=M\vec a_C$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Vật rắn:</strong> là hệ chất điểm mà khoảng cách giữa hai chất điểm bất kỳ luôn không đổi (vật không biến dạng). Đây là mô hình lý tưởng hóa của vật thật khi biến dạng không đáng kể.</li>
 <li><strong>Chuyển động tịnh tiến:</strong> chuyển động trong đó đoạn thẳng nối hai điểm bất kỳ của vật luôn song song với chính nó (vd ngăn kéo, cabin đu quay). Quỹ đạo các điểm có thể cong nhưng giống hệt nhau, chỉ dời chỗ cho nhau.</li>
 <li><strong>Tính chất:</strong> với hai điểm A, B: $\vec{r}_B = \vec{r}_A + \overrightarrow{AB}$, mà $\overrightarrow{AB}$ không đổi cả độ lớn lẫn hướng nên đạo hàm: $\vec{v}_B = \vec{v}_A$, $\vec{a}_B = \vec{a}_A$. Mọi điểm có cùng vận tốc và gia tốc, bằng của khối tâm.</li>
 <li><strong>Phương trình động lực học:</strong> từ phương trình chuyển động khối tâm $M\vec{a}_C = \vec{F}_{\text{ngoại}}$ và $\vec{a}_C = \vec{a}$: $m\vec{a} = \sum\vec{F}_{\text{ngoại}}.$ Vật rắn tịnh tiến được coi như một chất điểm đặt tại khối tâm mang toàn bộ khối lượng. Điều kiện để vật tịnh tiến (không quay): tổng mômen ngoại lực đối với khối tâm bằng 0.</li>
 <li><strong>Hệ quả:</strong> chuyển động bất kỳ của vật rắn luôn phân tích được thành tịnh tiến của khối tâm cộng với quay quanh trục qua khối tâm (vd bánh xe lăn); động năng tịnh tiến $\frac{1}{2}mv_C^2$.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-5-2" data-vid="v04" data-sec="3390" data-label="Câu LT 5.2 — Buổi 04 (25/10/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-5-3">
@@ -111,21 +115,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Thiết lập phương trình cơ bản của chuyển động quay của vật rắn quanh trục cố định. Nêu ý nghĩa mômen quán tính, phát biểu và chứng minh định lý Steiner – Huygens.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-5-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-3" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-5-3" aria-expanded="false">▶ Xem thầy giảng (28:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Z6KQhLgi2Lc&amp;t=1710s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-5-3">
             <ol class="sol-steps"><li>Chỉ thành phần tiếp tuyến $F_t$ gây quay; $M = F_t r$.</li><li>$F_{ti} = m_ia_{ti} = m_ir_i\beta$ → nhân $r_i$, cộng: $M = (\sum m_ir_i^2)\beta$.</li><li>$\vec{M} = I\vec{\beta}$, $I = \int r^2dm$: số đo quán tính quay.</li><li>$I = I_0 + md^2$ do $\int\vec{r}_0dm = \vec{0}$ (trục qua khối tâm).</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-5-3">
+          <div class="problem-panel sol-panel" id="lta-5-3"><div class="exam-note"><p>Mômen lực đối với trục bằng $M_i=r_iF_{ti}$ theo dấu chiều quay. Do $F_{ti}=m_ir_i\beta$, cộng theo các phần tử được $\sum M_\text{ngoài}=I\beta$.</p><p>Mômen quán tính $I=\sum m_ir_i^2=\int r_\perp^2dm$ phụ thuộc phân bố khối lượng và trục quay. Với hai trục song song cách nhau $d$, một trục qua khối tâm, $I=I_C+md^2$.</p><p>Thật vậy, khai triển $\int\vert \vec r_\perp+\vec d\vert ^2dm$ có số hạng chéo bằng 0 vì $\int\vec r_\perp dm=0$ đối với trục qua khối tâm.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Mômen lực:</strong> với trục quay cố định $\Delta$, lực $\vec{F}$ tách thành thành phần song song trục (không gây quay), thành phần pháp tuyến hướng vào trục (bị trục khử) và thành phần tiếp tuyến $\vec{F}_t$ – thành phần duy nhất gây quay. Mômen lực $\vec{M} = [\vec{r}\times\vec{F}_t]$, độ lớn $M = F_t r = F d$ ($d$: cánh tay đòn).</li>
 <li><strong>Thiết lập:</strong> chia vật rắn thành các chất điểm $m_i$ cách trục $r_i$. Mọi điểm có cùng $\omega, \beta$, nên gia tốc tiếp tuyến $a_{ti} = r_i\beta$. ĐL II cho phương tiếp tuyến: $F_{ti} = m_ir_i\beta$. Nhân hai vế với $r_i$: $M_i = m_ir_i^2\beta$. Cộng cho mọi chất điểm (mômen nội lực triệt tiêu từng cặp): $\sum M_i = \left(\sum m_ir_i^2\right)\beta \;\Rightarrow\; \vec{M} = I\vec{\beta}, \qquad I = \sum m_ir_i^2 = \int r^2\,dm.$</li>
 <li><strong>Ý nghĩa mômen quán tính:</strong> $\vec{M} = I\vec{\beta}$ có dạng giống $\vec{F} = m\vec{a}$, nên $I$ đóng vai trò khối lượng trong chuyển động quay: là <strong>số đo quán tính</strong> của vật quay. $I$ phụ thuộc khối lượng, sự phân bố khối lượng đối với trục và vị trí trục. Thanh: $\frac{1}{12}mL^2$; đĩa/trụ đặc: $\frac{1}{2}mR^2$; vành: $mR^2$; cầu đặc: $\frac{2}{5}mR^2$.</li>
 <li><strong>Định lý Steiner – Huygens:</strong> <em>Mômen quán tính đối với trục $\Delta$ bằng mômen quán tính đối với trục $\Delta_0$ song song đi qua khối tâm, cộng với tích khối lượng và bình phương khoảng cách giữa hai trục:</em> $I = I_0 + md^2$.</li>
 <li><strong>Chứng minh:</strong> trong mặt phẳng vuông góc trục, gọi $\vec{r}_0$ là véc-tơ từ $\Delta_0$ tới $dm$, $\vec{d}$ là véc-tơ từ $\Delta$ tới $\Delta_0$: $\vec{r} = \vec{d} + \vec{r}_0$. $I = \int r^2dm = \int r_0^2dm + d^2\int dm + 2\vec{d}\cdot\int\vec{r}_0\,dm.$ Vì $\Delta_0$ đi qua khối tâm nên $\int\vec{r}_0\,dm = m\vec{r}_{C,0} = \vec{0}$. Vậy $I = I_0 + md^2$. Hệ quả: $I_0$ là nhỏ nhất trong các trục song song (Bài 5.4*).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-5-3" data-vid="v07" data-sec="1710" data-label="Câu LT 5.3 — Buổi 07 (15/11/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-5-4">
@@ -137,21 +141,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa mômen động lượng của chất điểm, hệ chất điểm, vật rắn. Chứng minh định luật biến thiên và bảo toàn mômen động lượng. Ví dụ.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-5-4" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-4" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-4" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-5-4" aria-expanded="false">▶ Xem thầy giảng (1:08:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Z6KQhLgi2Lc&amp;t=4110s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-5-4">
             <ol class="sol-steps"><li>$\vec{l} = [\vec{r}\times m\vec{v}]$; vật rắn quay quanh trục: $\vec{L} = I\vec{\omega}$.</li><li>$\frac{d\vec{l}}{dt} = [\vec{v}\times m\vec{v}] + [\vec{r}\times\vec{F}] = \vec{M}$.</li><li>Hệ: mômen nội lực triệt tiêu → $d\vec{L}/dt = \vec{M}_{ng}$.</li><li>$\vec{M}_{ng} = \vec{0}$ → $I\omega = $ const (trượt băng, 2 đĩa dính – Bài 5.7*).</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-5-4">
+          <div class="problem-panel sol-panel" id="lta-5-4"><div class="exam-note"><p>Đối với điểm O cố định, $\vec L=\vec r\times\vec p$. Lấy đạo hàm, $\dot{\vec L}=\vec v\times m\vec v+\vec r\times\vec F=\vec M_O$.</p><p>Cộng cho cả hệ, $d\vec L/dt=\sum\vec M_\text{ngoài}$. Khi tổng mômen ngoại lực bằng 0, mômen động lượng bảo toàn. Quanh trục cố định, $L_z=I_z\omega$ nên $I_1\omega_1=I_2\omega_2$ nếu $M_z=0$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Định nghĩa:</strong> mômen động lượng của chất điểm đối với gốc O: $\vec{l} = [\vec{r}\times\vec{p}] = m[\vec{r}\times\vec{v}]$. Hệ chất điểm: $\vec{L} = \sum\vec{l}_i$. Vật rắn quay quanh trục cố định: mỗi điểm có $v_i = \omega r_i$, $l_i = m_ir_i^2\omega$, nên $\vec{L} = \left(\sum m_ir_i^2\right)\vec{\omega} = I\vec{\omega}$ (kg·m²/s).</li>
 <li><strong>Định lý cho chất điểm:</strong> $\frac{d\vec{l}}{dt} = \left[\frac{d\vec{r}}{dt}\times m\vec{v}\right] + \left[\vec{r}\times\frac{d(m\vec{v})}{dt}\right] = [\vec{v}\times m\vec{v}] + [\vec{r}\times\vec{F}] = \vec{0} + \vec{M}.$ (Tích có hướng hai véc-tơ cùng phương bằng 0.)</li>
 <li><strong>Cho hệ / vật rắn:</strong> cộng cho mọi chất điểm; nội lực xuất hiện từng cặp trực đối cùng giá nên tổng mômen nội lực bằng 0: $\frac{d\vec{L}}{dt} = \vec{M}_{\text{ngoại}}.$ Với vật rắn quay quanh trục cố định: $\frac{d(I\vec{\omega})}{dt} = \vec{M}$; khi $I$ không đổi trở về $\vec{M} = I\vec{\beta}$.</li>
 <li><strong>Bảo toàn:</strong> nếu $\vec{M}_{\text{ngoại}} = \vec{0}$ thì $\vec{L} = $ const. Với hệ quay quanh trục: $I_1\omega_1 + I_2\omega_2 + \dots = $ const.</li>
 <li><strong>Ví dụ:</strong> vận động viên trượt băng thu tay lại → $I$ giảm → $\omega$ tăng; nhảy cầu cuộn người để lộn nhiều vòng; ghế Giucốpxki; hai đĩa quay sập dính nhau: $\omega = \frac{I_1\omega_1 + I_2\omega_2}{I_1 + I_2}$ (Bài 5.7*); định luật Kepler II (Ch.6).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-5-4" data-vid="v07" data-sec="4110" data-label="Câu LT 5.4 — Buổi 07 (15/11/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-5-5">
@@ -163,21 +167,21 @@
           <div class="problem-statement"><strong>Đề:</strong> Chứng minh biểu thức động năng của vật rắn quay quanh trục cố định và của vật rắn lăn không trượt. Giải thích vì sao ma sát nghỉ không làm mất cơ năng.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-5-5" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-5" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-5-5" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-5-5" aria-expanded="false">▶ Xem thầy giảng (1:28:30)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=Z6KQhLgi2Lc&amp;t=5310s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-5-5">
             <ol class="sol-steps"><li>$W_đ = \sum\frac{1}{2}m_i(\omega r_i)^2 = \frac{1}{2}I\omega^2$.</li><li>Lăn = tịnh tiến khối tâm + quay quanh khối tâm: $\frac{1}{2}mv_C^2 + \frac{1}{2}I_C\omega^2$.</li><li>Lăn không trượt: $v_C = \omega R$, điểm tiếp xúc có $v = 0$.</li><li>Ma sát nghỉ đặt tại điểm đứng yên → công bằng 0 → bảo toàn cơ năng.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-5-5">
+          <div class="problem-panel sol-panel" id="lta-5-5"><div class="exam-note"><p>Với vật quay quanh trục cố định, $W_{\text{đ}}=\sum m_i(\omega r_i)^2/2=I\omega^2/2$. Công $dA=M\,d\varphi$ nên $P=M\omega$.</p><p>Trong chuyển động phẳng, $\vec v_i=\vec v_C+\vec v'_i$. Vì $\sum m_i\vec v'_i=0$, khai triển được $W_{\text{đ}}=mv_C^2/2+I_C\omega^2/2$. Khi lăn không trượt, $v_C=R\omega$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Quay quanh trục cố định:</strong> chất điểm $m_i$ cách trục $r_i$ có $v_i = \omega r_i$. $W_{\text{đ}} = \sum\frac{1}{2}m_iv_i^2 = \frac{1}{2}\left(\sum m_ir_i^2\right)\omega^2 = \frac{1}{2}I\omega^2.$ (Tương ứng $\frac{1}{2}mv^2$ với $m \to I$, $v \to \omega$.) Công của mômen lực: $dA = M\,d\theta$, và định lý động năng quay: $A = \frac{1}{2}I\omega_2^2 - \frac{1}{2}I\omega_1^2$.</li>
 <li><strong>Chuyển động lăn:</strong> là tổng hợp của tịnh tiến khối tâm với vận tốc $\vec{v}_C$ và quay quanh trục qua khối tâm với $\omega$. Vận tốc điểm bất kỳ $\vec{v}_i = \vec{v}_C + \vec{v}_i'$. $W_{\text{đ}} = \sum\tfrac{1}{2}m_i(\vec{v}_C + \vec{v}_i')^2 = \tfrac{1}{2}Mv_C^2 + \vec{v}_C\cdot\sum m_i\vec{v}_i' + \sum\tfrac{1}{2}m_iv_i'^2.$ Số hạng giữa bằng 0 vì $\sum m_i\vec{v}_i' = M\vec{v}_{C}' = \vec{0}$ (khối tâm đứng yên trong HQC khối tâm). Vậy $W_{\text{đ}} = \tfrac{1}{2}mv_C^2 + \tfrac{1}{2}I_C\omega^2.$</li>
 <li><strong>Lăn không trượt:</strong> điểm tiếp xúc I có vận tốc $v_I = v_C - \omega R = 0 \Rightarrow v_C = \omega R$, $a_C = \beta R$. Khi đó $W_{\text{đ}} = \frac{1}{2}\left(m + \frac{I_C}{R^2}\right)v_C^2$.</li>
 <li><strong>Ma sát nghỉ không mất cơ năng:</strong> lực ma sát đặt tại điểm tiếp xúc I, mà I đứng yên tức thời nên dịch chuyển của điểm đặt lực $d\vec{s} = \vec{v}_I\,dt = \vec{0}$ → công $dA_{ms} = 0$. Ma sát nghỉ chỉ có vai trò tạo mômen làm vật quay (chuyển một phần thế năng sang động năng quay), không biến cơ năng thành nhiệt.</li>
 <li><strong>Áp dụng (Bài 5.8*):</strong> bảo toàn cơ năng $mgh = \frac{1}{2}(m + I_C/R^2)v_C^2$ → $a = \dfrac{g\sin\alpha}{1 + I_C/(mR^2)}$; bi cầu đặc $a = \frac{5}{7}g\sin\alpha$.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
+          </details></div>
           <div class="problem-panel video-panel" id="ltv-5-5" data-vid="v07" data-sec="5310" data-label="Câu LT 5.5 — Buổi 07 (15/11/2021) · TS. Trần Hải Đức"><div data-video-mount></div></div>
         </article>
       </section>
@@ -191,7 +195,7 @@
       <section id="sec-video">
         <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
         <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
-        <p>Chương 5 là một trong những cụm video chi tiết nhất của học phần: TS. Trần Hải Đức chứng minh từng dòng Định lý Huygens–Steiner ở Buổi 07, và ThS. Phạm Thế An dành suốt <strong>166 phút Buổi 08</strong> để chữa 7/8 bài tập vật rắn (tích phân 3 hình cơ bản, đĩa khoét lỗ, ròng rọc có khối lượng, hai đĩa sập dính nhau và bi lăn trên dốc):</p>
+        <p>Chương 5 là một trong những cụm video chi tiết nhất của học phần: TS. Trần Hải Đức chứng minh từng dòng Định lý Huygens–Steiner ở Buổi 07, và TS. Phạm Thế An dành suốt <strong>166 phút Buổi 08</strong> để chữa 7/8 bài tập vật rắn (tích phân 3 hình cơ bản, đĩa khoét lỗ, ròng rọc có khối lượng, hai đĩa sập dính nhau và bi lăn trên dốc):</p>
 
         <div class="video-theater" data-default-vid="v08" data-default-sec="660" data-default-label="Buổi 08 (22/11/2021) — Chữa Bài 5.1*: Khối tâm tấm khoét tam giác">
           <div data-theater-mount></div>
@@ -211,7 +215,7 @@
             </div>
 
             <div class="video-session-box">
-              <h4>Video Chữa Bài Tập Chương 5 (ThS. Phạm Thế An)</h4>
+              <h4>Video Chữa Bài Tập Chương 5 (TS. Phạm Thế An)</h4>
               <div class="video-session-meta">Trọn Buổi 08 · 22/11/2021 (166 phút) · YouTube ID: k1fpcEcgu_o</div>
               <div class="ts-chip-list">
                 <button type="button" class="ts-chip" data-seek-vid="v08" data-seek-sec="660" data-seek-label="Bài 5.1* — Khối tâm tấm khoét tam giác"><span class="ts-time">▶ 11:00</span><span>Bài 5.1* — Khối tâm tấm khoét tam giác</span></button>
@@ -321,113 +325,113 @@
             <svg viewBox="0 0 920 395" role="img" aria-label="Sơ đồ 3 mômen quán tính chuẩn, định lý Steiner-Huygens và phương pháp bù khối lượng âm">
               <!-- PANEL A: 3 MÔMEN QUÁN TÍNH CHUẨN (BÀI 5.3*) -->
               <g data-ref="svg-3shapes">
-                <rect x="12" y="14" width="442" height="194" rx="8" fill="none" stroke="#BFB7A8" stroke-dasharray="5 4"/>
-                <text x="26" y="38" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#1A6B7C">A. BA MÔMEN QUÁN TÍNH GỐC QUA KHỐI TÂM (BÀI 5.3*)</text>
+                <rect x="12" y="14" width="442" height="194" rx="8" fill="none" stroke="var(--border-bright)" stroke-dasharray="5 4"/>
+                <text x="26" y="38" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--blueprint)">A. BA MÔMEN QUÁN TÍNH GỐC QUA KHỐI TÂM (BÀI 5.3*)</text>
 
                 <!-- 1. Rod 1/12 mL^2 -->
-                <line x1="88" y1="54" x2="88" y2="152" stroke="#C84B31" stroke-width="2" stroke-dasharray="4 3"/>
-                <rect x="34" y="97" width="108" height="12" rx="3" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="2"/>
-                <circle cx="88" cy="103" r="3.5" fill="#C84B31"/>
-                <text x="88" y="88" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#5A606A">L</text>
-                <text x="88" y="172" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#1B1D21">Thanh mảnh</text>
-                <text x="88" y="191" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#C84B31">I₀ = 1/12 mL²</text>
+                <line x1="88" y1="54" x2="88" y2="152" stroke="var(--diagram-red)" stroke-width="2" stroke-dasharray="4 3"/>
+                <rect x="34" y="97" width="108" height="12" rx="3" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+                <circle cx="88" cy="103" r="3.5" fill="var(--diagram-red)"/>
+                <text x="88" y="88" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-dim)">L</text>
+                <text x="88" y="172" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="var(--text)">Thanh mảnh</text>
+                <text x="88" y="191" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--diagram-red)">I₀ = 1/12 mL²</text>
 
                 <!-- 2. Solid Cylinder / Disk 1/2 mR^2 -->
-                <line x1="235" y1="52" x2="235" y2="154" stroke="#C84B31" stroke-width="2" stroke-dasharray="4 3"/>
-                <ellipse cx="235" cy="122" rx="44" ry="15" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="2"/>
-                <rect x="191" y="84" width="88" height="38" fill="#E5F2F5"/>
-                <line x1="191" y1="84" x2="191" y2="122" stroke="#1A6B7C" stroke-width="2"/>
-                <line x1="279" y1="84" x2="279" y2="122" stroke="#1A6B7C" stroke-width="2"/>
-                <ellipse cx="235" cy="84" rx="44" ry="15" fill="#FAF8F4" stroke="#1A6B7C" stroke-width="2"/>
-                <line x1="235" y1="84" x2="279" y2="84" stroke="#1B1D21" stroke-width="1.5"/>
-                <text x="257" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#1B1D21">R</text>
-                <text x="235" y="172" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#1B1D21">Trụ / Đĩa đặc</text>
-                <text x="235" y="191" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#C84B31">I₀ = 1/2 mR²</text>
+                <line x1="235" y1="52" x2="235" y2="154" stroke="var(--diagram-red)" stroke-width="2" stroke-dasharray="4 3"/>
+                <ellipse cx="235" cy="122" rx="44" ry="15" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+                <rect x="191" y="84" width="88" height="38" fill="var(--blueprint-dim)"/>
+                <line x1="191" y1="84" x2="191" y2="122" stroke="var(--blueprint)" stroke-width="2"/>
+                <line x1="279" y1="84" x2="279" y2="122" stroke="var(--blueprint)" stroke-width="2"/>
+                <ellipse cx="235" cy="84" rx="44" ry="15" fill="var(--bg)" stroke="var(--blueprint)" stroke-width="2"/>
+                <line x1="235" y1="84" x2="279" y2="84" stroke="var(--text)" stroke-width="1.5"/>
+                <text x="257" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text)">R</text>
+                <text x="235" y="172" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="var(--text)">Trụ / Đĩa đặc</text>
+                <text x="235" y="191" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--diagram-red)">I₀ = 1/2 mR²</text>
 
                 <!-- 3. Solid Sphere 2/5 mR^2 -->
-                <line x1="378" y1="52" x2="378" y2="154" stroke="#C84B31" stroke-width="2" stroke-dasharray="4 3"/>
-                <circle cx="378" cy="103" r="40" fill="#E6F4EC" stroke="#237A4B" stroke-width="2"/>
-                <ellipse cx="378" cy="103" rx="40" ry="13" fill="none" stroke="#237A4B" stroke-width="1.4" stroke-dasharray="4 3"/>
-                <line x1="378" y1="103" x2="418" y2="103" stroke="#1B1D21" stroke-width="1.5"/>
-                <text x="398" y="98" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#1B1D21">R</text>
-                <text x="378" y="172" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#1B1D21">Khối cầu đặc</text>
-                <text x="378" y="191" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#237A4B">I₀ = 2/5 mR²</text>
+                <line x1="378" y1="52" x2="378" y2="154" stroke="var(--diagram-red)" stroke-width="2" stroke-dasharray="4 3"/>
+                <circle cx="378" cy="103" r="40" fill="var(--ok-dim)" stroke="var(--ok)" stroke-width="2"/>
+                <ellipse cx="378" cy="103" rx="40" ry="13" fill="none" stroke="var(--ok)" stroke-width="1.4" stroke-dasharray="4 3"/>
+                <line x1="378" y1="103" x2="418" y2="103" stroke="var(--text)" stroke-width="1.5"/>
+                <text x="398" y="98" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text)">R</text>
+                <text x="378" y="172" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="var(--text)">Khối cầu đặc</text>
+                <text x="378" y="191" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--ok)">I₀ = 2/5 mR²</text>
               </g>
 
               <!-- PANEL B: ĐỊNH LÝ STEINER - HUYGENS -->
               <g data-ref="svg-steiner">
-                <rect x="12" y="220" width="442" height="162" rx="8" fill="none" stroke="#BFB7A8" stroke-dasharray="5 4"/>
-                <text x="26" y="244" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#1A6B7C">B. ĐỊNH LÝ DỜI TRỤC SONG SONG STEINER–HUYGENS</text>
+                <rect x="12" y="220" width="442" height="162" rx="8" fill="none" stroke="var(--border-bright)" stroke-dasharray="5 4"/>
+                <text x="26" y="244" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--blueprint)">B. ĐỊNH LÝ DỜI TRỤC SONG SONG STEINER–HUYGENS</text>
 
-                <ellipse cx="118" cy="316" rx="58" ry="36" fill="#F2EFE9" stroke="#1B1D21" stroke-width="2"/>
+                <ellipse cx="118" cy="316" rx="58" ry="36" fill="var(--surface)" stroke="var(--text)" stroke-width="2"/>
                 <!-- Axis Delta_0 through C -->
-                <line x1="118" y1="258" x2="118" y2="370" stroke="#237A4B" stroke-width="2.2"/>
-                <circle cx="118" cy="316" r="4" fill="#237A4B"/>
-                <text x="126" y="313" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#237A4B">C (Δ₀)</text>
+                <line x1="118" y1="258" x2="118" y2="370" stroke="var(--ok)" stroke-width="2.2"/>
+                <circle cx="118" cy="316" r="4" fill="var(--ok)"/>
+                <text x="126" y="313" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="var(--ok)">C (Δ₀)</text>
 
                 <!-- Parallel Axis Delta at distance d -->
-                <line x1="68" y1="258" x2="68" y2="370" stroke="#C84B31" stroke-width="2.2"/>
-                <text x="48" y="272" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#C84B31">Δ</text>
+                <line x1="68" y1="258" x2="68" y2="370" stroke="var(--diagram-red)" stroke-width="2.2"/>
+                <text x="48" y="272" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--diagram-red)">Δ</text>
 
                 <!-- Distance d -->
-                <line x1="68" y1="336" x2="118" y2="336" stroke="#1B1D21" stroke-width="1.6"/>
-                <text x="93" y="351" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#1B1D21">d</text>
+                <line x1="68" y1="336" x2="118" y2="336" stroke="var(--text)" stroke-width="1.6"/>
+                <text x="93" y="351" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="var(--text)">d</text>
 
-                <text x="196" y="284" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="#1B1D21">I = I₀ + m·d²</text>
-                <text x="196" y="310" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#1B1D21">• I₀: qua trục Δ₀ đi qua khối tâm C</text>
-                <text x="196" y="332" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#1B1D21">• Δ song song Δ₀ và cách một đoạn d</text>
-                <text x="196" y="356" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="#B83227">Lưu ý: I₀ luôn là giá trị nhỏ nhất!</text>
+                <text x="196" y="284" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="var(--text)">I = I₀ + m·d²</text>
+                <text x="196" y="310" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="var(--text)">• I₀: qua trục Δ₀ đi qua khối tâm C</text>
+                <text x="196" y="332" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="var(--text)">• Δ song song Δ₀ và cách một đoạn d</text>
+                <text x="196" y="356" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="var(--risk)">Lưu ý: I₀ luôn là giá trị nhỏ nhất!</text>
               </g>
 
               <!-- PANEL C: BÙ KHỐI LƯỢNG ÂM CHO VẬT KHOÉT LỖ (BÀI 5.1* & 5.4*) -->
               <g data-ref="svg-negmass">
-                <rect x="468" y="14" width="440" height="368" rx="8" fill="none" stroke="#BFB7A8" stroke-dasharray="5 4"/>
-                <text x="484" y="38" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#C84B31">C. PHƯƠNG PHÁP "BÙ KHỐI LƯỢNG ÂM" (BÀI 5.1* &amp; 5.4*)</text>
+                <rect x="468" y="14" width="440" height="368" rx="8" fill="none" stroke="var(--border-bright)" stroke-dasharray="5 4"/>
+                <text x="484" y="38" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="var(--diagram-red)">C. PHƯƠNG PHÁP "BÙ KHỐI LƯỢNG ÂM" (BÀI 5.1* &amp; 5.4*)</text>
 
                 <!-- Row 1: Center of Mass 5.1* -->
-                <text x="484" y="64" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="#1B1D21">1. Tấm chữ nhật khoét tam giác (Bài 5.1*):</text>
+                <text x="484" y="64" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="var(--text)">1. Tấm chữ nhật khoét tam giác (Bài 5.1*):</text>
                 <!-- Cut shape -->
-                <polygon points="488,82 584,82 558,114 584,146 488,146" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="2"/>
-                <circle cx="527" cy="114" r="3.5" fill="#C84B31"/>
-                <text x="598" y="120" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="#1B1D21">=</text>
+                <polygon points="488,82 584,82 558,114 584,146 488,146" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+                <circle cx="527" cy="114" r="3.5" fill="var(--diagram-red)"/>
+                <text x="598" y="120" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="var(--text)">=</text>
                 <!-- Full rect -->
-                <rect x="622" y="82" width="96" height="64" fill="#E6F4EC" stroke="#237A4B" stroke-width="2"/>
-                <circle cx="670" cy="114" r="3.5" fill="#237A4B"/>
-                <text x="670" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#237A4B">+S₀ (gốc O)</text>
-                <text x="734" y="120" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="#B83227">−</text>
+                <rect x="622" y="82" width="96" height="64" fill="var(--ok-dim)" stroke="var(--ok)" stroke-width="2"/>
+                <circle cx="670" cy="114" r="3.5" fill="var(--ok)"/>
+                <text x="670" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--ok)">+S₀ (gốc O)</text>
+                <text x="734" y="120" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="var(--risk)">−</text>
                 <!-- Cut triangle -->
-                <polygon points="790,82 764,114 790,146" fill="#FCEAE8" stroke="#B83227" stroke-width="2"/>
-                <circle cx="781" cy="114" r="3" fill="#B83227"/>
-                <text x="782" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#B83227">−S₁ (cách đáy h/3)</text>
+                <polygon points="790,82 764,114 790,146" fill="var(--risk-dim)" stroke="var(--risk)" stroke-width="2"/>
+                <circle cx="781" cy="114" r="3" fill="var(--risk)"/>
+                <text x="782" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--risk)">−S₁ (cách đáy h/3)</text>
 
-                <rect x="484" y="172" width="408" height="32" rx="4" fill="#FAF8F4" stroke="#BFB7A8"/>
-                <text x="688" y="193" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#1B1D21">x_C = (S₀·x₀ − S₁·x₁) / (S₀ − S₁)</text>
+                <rect x="484" y="172" width="408" height="32" rx="4" fill="var(--bg)" stroke="var(--border-bright)"/>
+                <text x="688" y="193" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="var(--text)">x<tspan class="sub">C</tspan> = (S₀·x₀ − S₁·x₁) / (S₀ − S₁)</text>
 
                 <!-- Row 2: Moment of Inertia 5.4* -->
-                <text x="484" y="232" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="#1B1D21">2. Đĩa tròn R khoét 2 lỗ tròn bán kính r cách tâm a (Bài 5.4*):</text>
+                <text x="484" y="232" font-family="Be Vietnam Pro, sans-serif" font-size="12.5" font-weight="700" fill="var(--text)">2. Đĩa tròn R khoét 2 lỗ tròn bán kính r cách tâm a (Bài 5.4*):</text>
                 <!-- Punctured disk -->
-                <circle cx="536" cy="288" r="40" fill="#E5F2F5" stroke="#1A6B7C" stroke-width="2"/>
-                <circle cx="516" cy="288" r="11" fill="#FAF8F4" stroke="#B83227" stroke-width="1.8"/>
-                <circle cx="556" cy="288" r="11" fill="#FAF8F4" stroke="#B83227" stroke-width="1.8"/>
-                <circle cx="536" cy="288" r="2.5" fill="#1B1D21"/>
-                <text x="594" y="294" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="#1B1D21">=</text>
+                <circle cx="536" cy="288" r="40" fill="var(--blueprint-dim)" stroke="var(--blueprint)" stroke-width="2"/>
+                <circle cx="516" cy="288" r="11" fill="var(--bg)" stroke="var(--risk)" stroke-width="1.8"/>
+                <circle cx="556" cy="288" r="11" fill="var(--bg)" stroke="var(--risk)" stroke-width="1.8"/>
+                <circle cx="536" cy="288" r="2.5" fill="var(--text)"/>
+                <text x="594" y="294" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="var(--text)">=</text>
 
                 <!-- Full disk -->
-                <circle cx="656" cy="288" r="40" fill="#E6F4EC" stroke="#237A4B" stroke-width="2"/>
-                <circle cx="656" cy="288" r="2.5" fill="#237A4B"/>
-                <text x="656" y="344" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#237A4B">I₀ = ½mR²</text>
+                <circle cx="656" cy="288" r="40" fill="var(--ok-dim)" stroke="var(--ok)" stroke-width="2"/>
+                <circle cx="656" cy="288" r="2.5" fill="var(--ok)"/>
+                <text x="656" y="344" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--ok)">I₀ = ½mR²</text>
 
-                <text x="714" y="294" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="#B83227">− 2 ×</text>
+                <text x="714" y="294" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="var(--risk)">− 2 ×</text>
 
                 <!-- Small shifted disk -->
-                <circle cx="798" cy="288" r="14" fill="#FCEAE8" stroke="#B83227" stroke-width="2"/>
-                <line x1="770" y1="288" x2="798" y2="288" stroke="#1B1D21" stroke-width="1.5" stroke-dasharray="3 2"/>
-                <circle cx="770" cy="288" r="2.5" fill="#1B1D21"/>
-                <text x="784" y="282" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#1B1D21">a</text>
-                <text x="805" y="344" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#B83227">I₁ = ½m₁r² + m₁a²</text>
+                <circle cx="798" cy="288" r="14" fill="var(--risk-dim)" stroke="var(--risk)" stroke-width="2"/>
+                <line x1="770" y1="288" x2="798" y2="288" stroke="var(--text)" stroke-width="1.5" stroke-dasharray="3 2"/>
+                <circle cx="770" cy="288" r="2.5" fill="var(--text)"/>
+                <text x="784" y="282" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text)">a</text>
+                <text x="805" y="344" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--risk)">I₁ = ½m₁r² + m₁a²</text>
 
-                <rect x="484" y="350" width="408" height="24" rx="4" fill="#FAF8F4" stroke="#BFB7A8"/>
-                <text x="688" y="366" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="#B83227">Nhớ dùng Steiner–Huygens (+ m₁a²) trước khi trừ lỗ khoét!</text>
+                <rect x="484" y="350" width="408" height="24" rx="4" fill="var(--bg)" stroke="var(--border-bright)"/>
+                <text x="688" y="366" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="11.5" font-weight="600" fill="var(--risk)">Nhớ dùng Steiner–Huygens (+ m₁a²) trước khi trừ lỗ khoét!</text>
               </g>
             </svg>
           </div>
@@ -572,7 +576,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (8)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài dấu sao trọng tâm (*)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- ==================== BÀI 5.1* ==================== -->
@@ -590,14 +594,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-5-1">Gợi ý dẫn dắt (a → b)</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-5-1" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-1">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-1">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-5-1" aria-expanded="false">▶ Xem video thầy chữa (11:00)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=k1fpcEcgu_o&amp;t=660s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 11:00">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-5-1" data-vid="v08" data-sec="660" data-label="Bài 5.1 — Buổi 08 (22/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-5-1" data-vid="v08" data-sec="660" data-label="Bài 5.1 — Buổi 08 (22/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-5-1">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ hệ trục tọa độ Bài 5.1* (Tấm chữ nhật khoét tam giác — Phương pháp khối lượng âm)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 08 · 11:00)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ hệ trục tọa độ Bài 5.1* (Tấm chữ nhật khoét tam giác — Phương pháp khối lượng âm)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 08 · 11:00)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 370 200" role="img" aria-label="Sơ đồ hình học Bài 5.1" style="font-family:var(--font-sans);font-size:12px;">
@@ -655,8 +659,9 @@
               <li><strong>b.</strong> Vì tấm đồng chất dày đều nên khối lượng tỉ lệ thuận với diện tích. Áp dụng công thức bù diện tích âm $x_{C2} = \dfrac{S_0 x_0 - S_1 x_1}{S_0 - S_1}$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-5-1">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-5-1"><div class="exam-note"><p>Đối xứng qua $Ox$ nên $y_C=0$. Coi tam giác khoét có diện tích âm, $x_C=-\frac{(bh/2)(a/2-h/3)}{ab-bh/2}$ khi khoét bên phải. Khoảng cách cần tìm là $\vert x_C\vert $.</p><p class="exam-result"><b>Vậy</b> Khối tâm cách tâm $O$ một đoạn $r_2 = \dfrac{h}{6}\cdot\dfrac{3a - 2h}{2a - h}$ (lệch về phía ngược lại với vết khoét).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ý a — Thiết lập hệ trục tọa độ và tìm trọng tâm phần khoét:</strong>
@@ -680,7 +685,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> Khối tâm cách tâm $O$ một đoạn $r_2 = \dfrac{h}{6}\cdot\dfrac{3a - 2h}{2a - h}$ (lệch về phía ngược lại với vết khoét).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 5.2* ==================== -->
@@ -697,12 +702,12 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-5-2">Gợi ý dẫn dắt (a → d)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-2">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-2">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-5-2" aria-expanded="false">▶ Xem video thầy chữa (33:45)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=k1fpcEcgu_o&amp;t=2025s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 33:45">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-5-2" data-vid="v08" data-sec="2025" data-label="Bài 5.2 — Buổi 08 (22/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-5-2" data-vid="v08" data-sec="2025" data-label="Bài 5.2 — Buổi 08 (22/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-5-2">
             <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
             <ul>
@@ -712,8 +717,9 @@
               <li><strong>d.</strong> Cho $x'_C = x_C$ rút ra biểu thức và giá trị số của độ dịch chuyển $\Delta x$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-5-2">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-5-2"><div class="exam-note"><p>Không có ngoại lực ngang nên khối tâm đứng yên. Khi hai người đổi chỗ, $(M+m_1+m_2)\Delta x+m_1L-m_2L=0$.</p><p class="exam-result"><b>Vậy</b> $\Delta x = \dfrac{(m_2 - m_1)L}{m_1 + m_2 + M} = -0,24\text{ m}$ (thuyền dịch chuyển một đoạn $24\text{ cm}$ về phía mũi ban đầu).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ý a — Tọa độ khối tâm của hệ ở thời điểm ban đầu:</strong>
@@ -742,7 +748,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $\Delta x = \dfrac{(m_2 - m_1)L}{m_1 + m_2 + M} = -0,24\text{ m}$ (thuyền dịch chuyển một đoạn $24\text{ cm}$ về phía mũi ban đầu).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 5.3* ==================== -->
@@ -762,12 +768,12 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-5-3">Gợi ý chọn vi phân $dm$ cực dễ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-3">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-3">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-5-3" aria-expanded="false">▶ Xem video thầy chữa (48:45)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=k1fpcEcgu_o&amp;t=2925s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 48:45">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-5-3" data-vid="v08" data-sec="2925" data-label="Bài 5.3 — Buổi 08 (22/11/2021) · ThS. Phạm Thế An"><div class="ts-chip-list" style="margin-bottom:0.6rem;"><button type="button" class="ts-chip is-active" data-panel-seek="2925" data-label="Bài 5.3 (Câu a: Thanh dài L (I = mL²/12)) — Buổi 08"><span class="ts-time">▶ 48:45</span><span>Câu a: Thanh dài L (I = mL²/12)</span></button><button type="button" class="ts-chip " data-panel-seek="4605" data-label="Bài 5.3 (Câu b: Trụ đặc bán kính R (I = mR²/2)) — Buổi 08"><span class="ts-time">▶ 1:16:45</span><span>Câu b: Trụ đặc bán kính R (I = mR²/2)</span></button><button type="button" class="ts-chip " data-panel-seek="5360" data-label="Bài 5.3 (Câu c: Quả cầu đặc R (I = 2mR²/5)) — Buổi 08"><span class="ts-time">▶ 1:29:20</span><span>Câu c: Quả cầu đặc R (I = 2mR²/5)</span></button></div><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-5-3" data-vid="v08" data-sec="2925" data-label="Bài 5.3 — Buổi 08 (22/11/2021) · TS. Phạm Thế An"><div class="ts-chip-list" style="margin-bottom:0.6rem;"><button type="button" class="ts-chip is-active" data-panel-seek="2925" data-label="Bài 5.3 (Câu a: Thanh dài L (I = mL²/12)) — Buổi 08"><span class="ts-time">▶ 48:45</span><span>Câu a: Thanh dài L (I = mL²/12)</span></button><button type="button" class="ts-chip " data-panel-seek="4605" data-label="Bài 5.3 (Câu b: Trụ đặc bán kính R (I = mR²/2)) — Buổi 08"><span class="ts-time">▶ 1:16:45</span><span>Câu b: Trụ đặc bán kính R (I = mR²/2)</span></button><button type="button" class="ts-chip " data-panel-seek="5360" data-label="Bài 5.3 (Câu c: Quả cầu đặc R (I = 2mR²/5)) — Buổi 08"><span class="ts-time">▶ 1:29:20</span><span>Câu c: Quả cầu đặc R (I = 2mR²/5)</span></button></div><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-5-3">
             <p><strong>Bí quyết cắt lát để chỉ phải tính tích phân 1 biến lớp 12:</strong></p>
             <ul>
@@ -776,8 +782,9 @@
               <li><strong>Khối cầu đặc:</strong> thái lát như thái quả cam thành các đĩa tròn mỏng vuông góc trục $Oz$ ở tọa độ $z \in [-R, R]$, dày $dz$, bán kính đĩa $r = \sqrt{R^2 - z^2}$, rồi áp dụng luôn công thức đĩa đặc $dI = \dfrac{1}{2}\,dm \cdot r^2$ vừa chứng minh ở ý 2!</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-5-3">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-5-3"><div class="exam-note"><p>Dùng $I=\int r_\perp^2dm$. Với thanh, $I=\frac mL\int_{-L/2}^{L/2}x^2dx$. Với trụ, $I=\frac{2m}{R^2}\int_0^R r^3dr$. Với cầu đặc, cộng các đĩa mỏng có bán kính $\sqrt{R^2-x^2}$, $I=\frac{3m}{8R^3}\int_{-R}^R(R^2-x^2)^2dx$.</p><p class="exam-result"><b>Vậy</b> $I_{\text{thanh}} = \dfrac{mL^2}{12}$; $\quad I_{\text{trụ}} = \dfrac{mR^2}{2}$; $\quad I_{\text{cầu}} = \dfrac{2mR^2}{5}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>1. Thanh mảnh đồng chất (dài $L$, trục vuông góc qua trung điểm $O$):</strong>
@@ -803,7 +810,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $I_{\text{thanh}} = \dfrac{mL^2}{12}$; $\quad I_{\text{trụ}} = \dfrac{mR^2}{2}$; $\quad I_{\text{cầu}} = \dfrac{2mR^2}{5}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 5.4* ==================== -->
@@ -821,14 +828,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-5-4">Gợi ý 3 bước không sai biến</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-5-4" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-4">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-4">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-5-4" aria-expanded="false">▶ Xem video thầy chữa (1:47:45)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=k1fpcEcgu_o&amp;t=6465s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 1:47:45">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-5-4" data-vid="v08" data-sec="6465" data-label="Bài 5.4 — Buổi 08 (22/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-5-4" data-vid="v08" data-sec="6465" data-label="Bài 5.4 — Buổi 08 (22/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-5-4">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ hình học Bài 5.4* (Đĩa tròn khoét 2 lỗ đối xứng — Steiner-Huygens)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 08 · 1:47:45)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ hình học Bài 5.4* (Đĩa tròn khoét 2 lỗ đối xứng — Steiner-Huygens)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 08 · 1:47:45)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 350 200" role="img" aria-label="Sơ đồ Đĩa khoét 2 lỗ Bài 5.4" style="font-family:var(--font-sans);font-size:12px;">
@@ -877,8 +884,9 @@
           <div class="problem-panel" id="hint-5-4">
             <p><strong>Quy trình 3 bước chuẩn:</strong> (1) Đĩa đặc nguyên vẹn khối lượng $m$ có $I_0 = \dfrac{1}{2}mR^2$. (2) Tính khối lượng $m_1$ của một miếng tròn nhỏ bán kính $r$ bị khoét theo tỉ lệ diện tích: $m_1 = m\dfrac{\pi r^2}{\pi R^2} = m\dfrac{r^2}{R^2}$. (3) Dùng Steiner–Huygens tính mômen quán tính của miếng nhỏ đối với <strong>tâm đĩa lớn</strong> ($I_1 = \dfrac{1}{2}m_1 r^2 + m_1 a^2$), rồi lấy $I = I_0 - 2I_1$.</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-5-4">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-5-4"><div class="exam-note"><p>Mỗi lỗ tương ứng khối lượng $m'=mr^2/R^2$. Theo định lý Steiner, $I=I_0-2(I'_C+m'a^2)$ với $I_0=mR^2/2$, $I'_C=m'r^2/2$.</p><p class="exam-result"><b>Vậy</b> $I = m\left(\dfrac{R^2}{2} - \dfrac{2r^2 a^2}{R^2} - \dfrac{r^4}{R^2}\right)$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Mômen quán tính của đĩa tròn nguyên vẹn trước khi khoét:</strong>
@@ -901,7 +909,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $I = m\left(\dfrac{R^2}{2} - \dfrac{2r^2 a^2}{R^2} - \dfrac{r^4}{R^2}\right)$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 5.5* ==================== -->
@@ -919,14 +927,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-5-5">Gợi ý dẫn dắt (a → b)</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-5-5" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-5">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-5">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-5-5" aria-expanded="false">▶ Xem video thầy chữa (2:03:45)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=k1fpcEcgu_o&amp;t=7425s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:03:45">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-5-5" data-vid="v08" data-sec="7425" data-label="Bài 5.5 — Buổi 08 (22/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-5-5" data-vid="v08" data-sec="7425" data-label="Bài 5.5 — Buổi 08 (22/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-5-5">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 5.5* (Máy Atwood có ròng rọc nặng: T₁ ≠ T₂!)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 08 · 2:03:45)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 5.5* (Máy Atwood có ròng rọc nặng: T₁ ≠ T₂!)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 08 · 2:03:45)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 370 215" role="img" aria-label="Biểu đồ lực Máy Atwood ròng rọc có khối lượng Bài 5.5" style="font-family:var(--font-sans);font-size:12px;">
@@ -992,8 +1000,9 @@
               <li><strong>b.</strong> Cộng vế 3 phương trình để khử $T_1, T_2$ tìm $a$ và $\beta = a/R$; sau đó thế $a$ ngược lại tìm tỉ số $T_1 / T_2$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-5-5">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-5-5"><div class="exam-note"><p>Chọn $m_2$ đi xuống. Ta có $m_2g-T_2=m_2a$, $T_1-m_1g=m_1a$.</p><p>Dây không trượt nên $a=R\beta$. Từ $(T_2-T_1)R=mR^2\beta/2$ suy ra $(m_2-m_1)g=(m_1+m_2+m/2)a$.</p><p class="exam-result"><b>Vậy</b> $\beta = \dfrac{g}{R}\cdot\dfrac{m_2 - m_1}{m_1 + m_2 + \dfrac{m}{2}}$; $\quad \dfrac{T_1}{T_2} = \dfrac{m_1(m + 4m_2)}{m_2(m + 4m_1)}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ý a — Thiết lập hệ 3 phương trình động lực học (giả sử $m_2 &gt; m_1$, vật $m_2$ đi xuống, $m_1$ đi lên):</strong>
@@ -1026,7 +1035,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $\beta = \dfrac{g}{R}\cdot\dfrac{m_2 - m_1}{m_1 + m_2 + \dfrac{m}{2}}$; $\quad \dfrac{T_1}{T_2} = \dfrac{m_1(m + 4m_2)}{m_2(m + 4m_1)}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 5.6 ==================== -->
@@ -1045,7 +1054,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-5-6">Gợi ý hướng giải</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-5-6" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-6">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-6">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-5-6">
             <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 5.6 (Trụ đặc quay nhả chỉ + vật nặng rơi xuống)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -1099,7 +1108,8 @@
           <div class="problem-panel" id="hint-5-6">
             <p><strong>Hai bước ngắn gọn:</strong> (1) Viết $m_2 g - T = m_2 a$ cho vật rơi và $T R = \left(\dfrac{1}{2}m_1 R^2\right)\beta$ cho trụ quay (với $a = \beta R$) để tìm $\beta = \text{const} \implies \omega(t) = \beta t$. (2) Động năng toàn hệ bằng tổng động năng tịnh tiến của vật $m_2$ ($v = \omega R$) cộng động năng quay của trụ $m_1$: $E_đ = \dfrac{1}{2}m_2 v^2 + \dfrac{1}{2}I\omega^2$.</p>
           </div>
-          <div class="problem-panel sol-panel" id="sol-5-6">
+          <div class="problem-panel sol-panel" id="sol-5-6"><div class="exam-note"><p>$m_2g-T=m_2a$, $TR=m_1R^2\beta/2$, $a=R\beta$. Khử $T$ rồi dùng $\omega=\beta t$, $E_{\text{đ}}=m_2(R\omega)^2/2+m_1R^2\omega^2/4$.</p><p class="exam-result"><b>Vậy</b> (a) $\omega(t) = \dfrac{2m_2 g}{(m_1 + 2m_2)R}\,t$; (b) $E_{\text{đ}}(t) = \dfrac{m_2^2 g^2}{m_1 + 2m_2}\,t^2$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1127,7 +1137,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> (a) $\omega(t) = \dfrac{2m_2 g}{(m_1 + 2m_2)R}\,t$; (b) $E_{\text{đ}}(t) = \dfrac{m_2^2 g^2}{m_1 + 2m_2}\,t^2$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 5.7* ==================== -->
@@ -1146,12 +1156,12 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-5-7">Gợi ý dẫn dắt (a → c)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-7">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-7">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-5-7" aria-expanded="false">▶ Xem video thầy chữa (2:21:00)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=k1fpcEcgu_o&amp;t=8460s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:21:00">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-5-7" data-vid="v08" data-sec="8460" data-label="Bài 5.7 — Buổi 08 (22/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-5-7" data-vid="v08" data-sec="8460" data-label="Bài 5.7 — Buổi 08 (22/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-5-7">
             <p><strong>Câu hỏi dẫn dắt chuẩn HUS:</strong></p>
             <ul>
@@ -1160,8 +1170,9 @@
               <li><strong>c.</strong> Dùng Định lý động năng tính công của lực ma sát $A_{ms} = W_{đ,\text{sau}} - W_{đ,\text{trước}}$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-5-7">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-5-7"><div class="exam-note"><p>Bảo toàn mômen động lượng cho $(I_1+I_2)\vec\omega=I_1\vec\omega_1+I_2\vec\omega_2$. Năng lượng hao hụt bằng $\tfrac12[I_1\omega_1^2+I_2\omega_2^2-(I_1+I_2)\omega^2]$.</p><p class="exam-result"><b>Vậy</b> $\vec{\omega} = \dfrac{I_1\vec{\omega}_1 + I_2\vec{\omega}_2}{I_1 + I_2}$; $\quad A_{ms} = -\dfrac{I_1 I_2(\vec{\omega}_1 - \vec{\omega}_2)^2}{2(I_1 + I_2)}$ (độ lớn $|A_{ms}| = \dfrac{I_1 I_2(\vec{\omega}_1 - \vec{\omega}_2)^2}{2(I_1 + I_2)}$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Ý b — Bảo toàn mômen động lượng tìm vận tốc góc chung $\vec{\omega}$:</strong>
@@ -1189,7 +1200,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $\vec{\omega} = \dfrac{I_1\vec{\omega}_1 + I_2\vec{\omega}_2}{I_1 + I_2}$; $\quad A_{ms} = -\dfrac{I_1 I_2(\vec{\omega}_1 - \vec{\omega}_2)^2}{2(I_1 + I_2)}$ (độ lớn $|A_{ms}| = \dfrac{I_1 I_2(\vec{\omega}_1 - \vec{\omega}_2)^2}{2(I_1 + I_2)}$).
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 5.8* ==================== -->
@@ -1207,14 +1218,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-5-8">Gợi ý dẫn dắt 2 cách giải (a → b)</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-5-8" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-8">Xem lời giải chi tiết</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-5-8">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-5-8" aria-expanded="false">▶ Xem video thầy chữa (2:33:55)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=k1fpcEcgu_o&amp;t=9235s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 2:33:55">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-5-8" data-vid="v08" data-sec="9235" data-label="Bài 5.8 — Buổi 08 (22/11/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-5-8" data-vid="v08" data-sec="9235" data-label="Bài 5.8 — Buổi 08 (22/11/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-5-8">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 5.8* (Viên bi lăn không trượt trên mặt phẳng nghiêng)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 08 · 2:33:55)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ biểu đồ lực Bài 5.8* (Viên bi lăn không trượt trên mặt phẳng nghiêng)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 08 · 2:33:55)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 380 220" role="img" aria-label="Biểu đồ lực Viên bi lăn không trượt Bài 5.8" style="font-family:var(--font-sans);font-size:12px;">
@@ -1238,7 +1249,7 @@
     <text x="6" y="-68" fill="var(--blueprint)" font-weight="700">N</text>
     <!-- Fmsn at contact point UP slope -->
     <line x1="0" y1="0" x2="54" y2="0" stroke="var(--warn)" stroke-width="2.5" marker-end="url(#arr-wrn-58)"/>
-    <text x="48" y="-8" fill="var(--warn)" font-weight="700">F_msn</text>
+    <text x="48" y="-8" fill="var(--warn)" font-weight="700">F<tspan class="sub">msn</tspan></text>
     <!-- Rotation arrow beta (counter-clockwise rolling down left) -->
     <path d="M-12,-46 A20,20 0 0,0 -20,-20" fill="none" stroke="var(--ok)" stroke-width="2" marker-end="url(#arr-ok-58)"/>
     <text x="-38" y="-42" fill="var(--ok)" font-weight="700">β</text>
@@ -1272,8 +1283,9 @@
               <li><strong>Cách 2 (Động lực học):</strong> Viết $mg\sin\alpha - F_{msn} = ma$ và $F_{msn}R = I\beta = \left(\dfrac{2}{5}mR^2\right)\dfrac{a}{R}$, cộng lại khử $F_{msn}$.</li>
             </ul>
           </div>
-          <div class="problem-panel sol-panel" id="sol-5-8">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-5-8"><div class="exam-note"><p>Lăn không trượt nên $a=R\beta$. Từ $mg\sin\alpha-f=ma$ và $fR=(2mR^2/5)\beta$ suy ra $mg\sin\alpha=7ma/5$.</p><p class="exam-result"><b>Vậy</b> $a = \dfrac{5}{7}g\sin\alpha$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Cách 1 (Theo gợi ý a, b chuẩn HUS — Phương pháp Bảo toàn Cơ năng):</strong>
@@ -1301,7 +1313,7 @@
             <div class="answer-box">
               <strong>Đáp số:</strong> $a = \dfrac{5}{7}g\sin\alpha$.
             </div>
-          </div>
+          </details></div>
         </article>
       </section>
 

@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  --solid: #245ad7;
+  --bg: #F4F7FC;
+  --surface: #ECF1F9;
+  --surface-elevated: #FFFFFF;
+  --text: #182642;
+  --text-dim: #50627C;
+  --text-muted: #63738A;
+  --border: #DFE6F1;
+  --border-bright: #C8D4E6;
+
+
+  --accent: #245AD7;
+  --accent-dim: #E6EFFF;
+  --blueprint: #1A6B7C;
+  --blueprint-dim: #E5F2F5;
+
+  /* Semantic Status */
+  --ok: #237A4B;
+  --ok-dim: #E6F4EC;
+  --warn: #A8620A;
+  --warn-dim: #FDF2E1;
+  --risk: #B83227;
+  --risk-dim: #FCEAE8;
+
+  /* Grid & Blueprint Stage */
+  --grid-line: rgba(27, 29, 33, 0.055);
+  --shadow-lift: 0 6px 20px rgba(27, 29, 33, 0.07);
+
+  /* Typography */
+  --font-serif: var(--font-sans);
+  --font-sans: 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+
+  /* Spacing & Radius Scale */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4.25rem;
+  --r-1: 4px;
+  --r-2: 14px;
+
+  --sidebar-w: 280px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0E1625;
+  --surface: #152034;
+  --surface-elevated: #1B2940;
+  --text: #EDF3FF;
+  --text-dim: #A6AEBA;
+  --text-muted: #A4B4CE;
+  --border: #2C3E59;
+  --border-bright: #435674;
+
+  --accent: #93B8FF;
+  --accent-dim: rgba(93, 149, 255, 0.16);
+  --blueprint: #4BB3C7;
+  --blueprint-dim: rgba(75, 179, 199, 0.15);
+
+  --ok: #46B879;
+  --ok-dim: rgba(70, 184, 121, 0.15);
+  --warn: #E59B38;
+  --warn-dim: rgba(229, 155, 56, 0.15);
+  --risk: #E85D52;
+  --risk-dim: rgba(232, 93, 82, 0.15);
+
+  --grid-line: rgba(236, 234, 228, 0.05);
+  --shadow-lift: 0 8px 26px rgba(0, 0, 0, 0.35);
+}
+

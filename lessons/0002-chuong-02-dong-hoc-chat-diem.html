@@ -2,6 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script defer src="../assets/catalog.js"></script>
+  <script defer src="../assets/lectures.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chương 02 — Động học chất điểm | Cơ – Nhiệt HUS</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -47,7 +51,7 @@
         <p class="text-muted" style="font-size:0.88rem;">Đề cương (<code>docs/problems/ly_thuyet.md</code>): <strong>Chương 2. Động học chất điểm</strong> · 2 tiết lý thuyết / 2 tiết bài tập · gồm các mục: <a href="#lt-2-1">2.1</a>, <a href="#lt-2-1">2.2</a>, <a href="#lt-2-3">2.3</a>.</p>
         <p>Mỗi câu gồm: <strong>dàn ý 10 giây</strong> để tự nhẩm trước, <strong>bài giải đầy đủ từng bước</strong> theo đúng ký hiệu HUS để chép vào bài thi, và <strong>video thầy giảng đúng mục đó</strong>. Xem toàn bộ 33 câu tại <a href="../reference/giai-cau-hoi-ly-thuyet.html">Ngân hàng câu hỏi lý thuyết toàn khóa</a>.</p>
         <div class="problem-filter-bar">
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
         <article class="problem-card theory-card" id="lt-2-1">
           <div class="problem-head">
@@ -58,22 +62,22 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa hệ quy chiếu, véc-tơ vị trí, véc-tơ dịch chuyển (phân biệt với quãng đường), vận tốc trung bình và tức thời. Nêu cách tính quãng đường từ đồ thị $v(t)$.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-2-1" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-2-1" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-2-1" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-2-1" aria-expanded="false">▶ Xem thầy giảng (6:10)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=370s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-2-1">
             <ol class="sol-steps"><li>HQC = vật mốc + hệ trục tọa độ + đồng hồ.</li><li>$\vec{r}(t)$; $\Delta\vec{r} = \vec{r}_2 - \vec{r}_1$ (độ dài dây cung) $\ne \Delta s$ (độ dài cung).</li><li>$\vec{v} = d\vec{r}/dt$, tiếp tuyến với quỹ đạo, $v = ds/dt$.</li><li>$s = \int_{t_1}^{t_2} v\,dt$ = diện tích dưới đồ thị $v(t)$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-2-1">
+          <div class="problem-panel sol-panel" id="lta-2-1"><div class="exam-note"><p>Chuyển động là sự thay đổi vị trí theo thời gian so với vật mốc. Coi vật là chất điểm khi có thể bỏ qua kích thước trong bài toán.</p><p>Chọn vật mốc, hệ trục và đồng hồ. Phương trình chuyển động là $\vec r=\vec r(t)$. Khử $t$ giữa các tọa độ được phương trình quỹ đạo.</p><p>Độ dịch chuyển $\Delta\vec r=\vec r_2-\vec r_1$ có độ lớn không vượt quá quãng đường. Vận tốc trung bình bằng $\Delta\vec r/\Delta t$.</p><p>Lấy giới hạn khi $\Delta t\to0$ được $\vec v=d\vec r/dt$, tiếp tuyến với quỹ đạo. Tốc độ $v=ds/dt$ nên $s=\int_{t_1}^{t_2}v\,dt$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Hệ quy chiếu (HQC):</strong> chuyển động có tính tương đối, nên phải chọn vật làm mốc gắn với hệ trục tọa độ (Oxyz) và một đồng hồ đo thời gian. Bộ ba này gọi là hệ quy chiếu.</li>
 <li><strong>Véc-tơ vị trí</strong> $\vec{r} = \overrightarrow{OM} = x\vec{i} + y\vec{j} + z\vec{k}$. Phương trình $\vec{r} = \vec{r}(t)$ gọi là phương trình chuyển động; khử $t$ được phương trình quỹ đạo.</li>
 <li><strong>Dịch chuyển vs quãng đường:</strong> $\Delta\vec{r} = \vec{r}_2 - \vec{r}_1$ là véc-tơ nối điểm đầu – điểm cuối (độ dài dây cung), còn quãng đường $\Delta s$ là độ dài cung quỹ đạo thật sự đi được. Luôn có $|\Delta\vec{r}| \le \Delta s$, dấu “=” chỉ khi chuyển động thẳng không đổi chiều. Ví dụ chạy 1 vòng sân: $\Delta\vec{r} = \vec{0}$ nhưng $\Delta s = $ chu vi.</li>
 <li><strong>Vận tốc:</strong> trung bình $\vec{v}_{tb} = \dfrac{\Delta\vec{r}}{\Delta t}$; tức thời $\vec{v} = \lim_{\Delta t\to 0}\frac{\Delta\vec{r}}{\Delta t} = \frac{d\vec{r}}{dt} = \frac{dx}{dt}\vec{i} + \frac{dy}{dt}\vec{j} + \frac{dz}{dt}\vec{k}.$ Khi $\Delta t \to 0$ dây cung trùng cung nên $|d\vec{r}| = ds$, suy ra $v = \dfrac{ds}{dt}$ và $\vec{v}$ luôn <strong>tiếp tuyến</strong> với quỹ đạo.</li>
 <li><strong>Tính quãng đường:</strong> từ $ds = v\,dt$, lấy tích phân: $s = \int_{t_1}^{t_2} v(t)\,dt$. Về hình học, đó là <strong>diện tích hình phẳng</strong> giới hạn bởi đồ thị $v(t)$ và trục $t$ (áp dụng Bài 2.1, 2.2*: nửa elip có $s = \pi v_0 t_0/4$).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
-          <div class="problem-panel video-panel" id="ltv-2-1" data-vid="v02" data-sec="370" data-label="Câu LT 2.1 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          </details></div>
+          <div class="problem-panel video-panel" id="ltv-2-1" data-vid="v02" data-sec="370" data-label="Câu LT 2.1 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-2-2">
           <div class="problem-head">
@@ -84,22 +88,22 @@
           <div class="problem-statement"><strong>Đề:</strong> Định nghĩa gia tốc. Thiết lập biểu thức gia tốc tiếp tuyến và gia tốc pháp tuyến trong chuyển động cong, nêu ý nghĩa và công thức bán kính cong.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-2-2" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-2-2" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-2-2" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-2-2" aria-expanded="false">▶ Xem thầy giảng (49:58)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=2998s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-2-2">
             <ol class="sol-steps"><li>$\vec{v} = v\vec{\tau}$ ($\vec{\tau}$: véc-tơ đơn vị tiếp tuyến).</li><li>Đạo hàm tích: $\vec{a} = \frac{dv}{dt}\vec{\tau} + v\frac{d\vec{\tau}}{dt}$; $\frac{d\vec{\tau}}{dt} = \frac{v}{R}\vec{n}$.</li><li>$a_t = dv/dt$ (đổi độ lớn), $a_n = v^2/R$ (đổi phương), $a = \sqrt{a_t^2+a_n^2}$.</li><li>$R = v^2/a_n$; thẳng → $a_n = 0$; tròn đều → $a_t = 0$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-2-2">
+          <div class="problem-panel sol-panel" id="lta-2-2"><div class="exam-note"><p>Gia tốc $\vec a=d\vec v/dt$ đặc trưng cho sự biến thiên vận tốc. Đặt $\vec v=v\vec\tau$ với $\vec\tau$ là vectơ đơn vị tiếp tuyến.</p><p>Do $d\vec\tau/ds=\vec n/R$ và $ds/dt=v$, lấy đạo hàm được $\vec a=\dot v\vec\tau+(v^2/R)\vec n$.</p><p>Thành phần tiếp tuyến làm đổi tốc độ, thành phần pháp tuyến hướng vào tâm cong làm đổi hướng. Hai thành phần vuông góc nên $a^2=\dot v^2+v^4/R^2$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Định nghĩa:</strong> gia tốc đặc trưng cho sự biến thiên của véc-tơ vận tốc theo thời gian: $\vec{a} = \dfrac{d\vec{v}}{dt} = \dfrac{d^2\vec{r}}{dt^2}$ (đơn vị $\text{m/s}^2$).</li>
 <li><strong>Phân tích:</strong> viết $\vec{v} = v\,\vec{\tau}$ với $\vec{\tau}$ là véc-tơ đơn vị tiếp tuyến (đổi phương khi quỹ đạo cong). Đạo hàm một tích: $\vec{a} = \frac{dv}{dt}\vec{\tau} + v\frac{d\vec{\tau}}{dt}.$</li>
 <li><strong>Tính $d\vec{\tau}/dt$:</strong> coi đoạn cong nhỏ là cung tròn bán kính cong $R$. Trong thời gian $dt$, chất điểm đi cung $ds = v\,dt$ và $\vec{\tau}$ quay một góc $d\theta = ds/R$. Vì $|\vec{\tau}| = 1$ nên $|d\vec{\tau}| = d\theta$ và $d\vec{\tau}$ vuông góc $\vec{\tau}$, hướng vào tâm cong (véc-tơ đơn vị $\vec{n}$): $\frac{d\vec{\tau}}{dt} = \frac{d\theta}{dt}\vec{n} = \frac{v}{R}\vec{n}.$ Vậy $\vec{a} = \underbrace{\frac{dv}{dt}\vec{\tau}}_{\vec{a}_t} + \underbrace{\frac{v^2}{R}\vec{n}}_{\vec{a}_n}, \qquad a = \sqrt{a_t^2 + a_n^2}.$</li>
 <li><strong>Ý nghĩa:</strong> $\vec{a}_t$ nằm theo tiếp tuyến, đặc trưng cho sự biến đổi về <strong>độ lớn</strong> vận tốc ($a_t \gt 0$ nhanh dần, $a_t \lt 0$ chậm dần). $\vec{a}_n$ hướng vào tâm cong, đặc trưng cho sự biến đổi về <strong>phương</strong> vận tốc.</li>
 <li><strong>Hệ quả:</strong> bán kính cong $R = \dfrac{v^2}{a_n}$ (chỉ lấy phần gia tốc vuông góc với $\vec{v}$). Chuyển động thẳng: $R \to \infty \Rightarrow a_n = 0$. Tròn đều: $v$ không đổi $\Rightarrow a_t = 0$, $a = a_n = \omega^2 R$. Vật ném xiên tại đỉnh: $a_n = g$; khi chạm đất: $a_n = g\cos\alpha$ (Bài 2.6*).</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
-          <div class="problem-panel video-panel" id="ltv-2-2" data-vid="v02" data-sec="2998" data-label="Câu LT 2.2 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          </details></div>
+          <div class="problem-panel video-panel" id="ltv-2-2" data-vid="v02" data-sec="2998" data-label="Câu LT 2.2 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
         </article>
         <article class="problem-card theory-card is-star" id="lt-2-3">
           <div class="problem-head">
@@ -110,22 +114,22 @@
           <div class="problem-statement"><strong>Đề:</strong> Thiết lập phương trình chuyển động, quỹ đạo, độ cao cực đại, tầm xa của vật ném xiên góc $\alpha$. Viết các phương trình chuyển động tròn biến đổi đều và liên hệ đại lượng dài – góc.</div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="lto-2-3" aria-expanded="false">Dàn ý nhớ 10 giây (Đ – B – C – Hệ)</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="lta-2-3" aria-expanded="false">Bài giải tự luận mẫu</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="lta-2-3" aria-expanded="false">Bài giải tự luận ngắn</button>
             <button type="button" class="btn-toggle video-btn" data-toggle-target="ltv-2-3" aria-expanded="false">▶ Xem thầy giảng (34:12)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=2052s" target="_blank" rel="noopener">YouTube ↗</a>
           </div>
           <div class="problem-panel" id="lto-2-3">
             <ol class="sol-steps"><li>Chọn Ox ngang, Oy đứng lên; $\vec{a} = \vec{g}$: Ox đều, Oy biến đổi đều.</li><li>Khử $t$: quỹ đạo parabol $y = x\tan\alpha - \frac{g x^2}{2v_0^2\cos^2\alpha}$.</li><li>$H = \frac{v_0^2\sin^2\alpha}{2g}$, $L = \frac{v_0^2\sin 2\alpha}{g}$ (cực đại khi $\alpha = 45^\circ$).</li><li>Tròn: $\omega = \omega_0 + \beta t$; $v = \omega R$, $a_t = \beta R$, $a_n = \omega^2 R$.</li></ol>
           </div>
-          <div class="problem-panel sol-panel" id="lta-2-3">
+          <div class="problem-panel sol-panel" id="lta-2-3"><div class="exam-note"><p>Bỏ qua sức cản. Chọn gốc tại điểm ném, $Ox$ ngang, $Oy$ hướng lên. Từ $a_x=0$, $a_y=-g$ suy ra $x=v_0t\cos\alpha$, $y=v_0t\sin\alpha-gt^2/2$.</p><p>Khử $t$ được parabol $y=x\tan\alpha-gx^2/(2v_0^2\cos^2\alpha)$. Đặt $v_y=0$ được $H=v_0^2\sin^2\alpha/(2g)$.</p><p>Khi trở lại độ cao ban đầu, $t=2v_0\sin\alpha/g$, tầm xa $L=v_0^2\sin2\alpha/g$, cực đại ở $45^\circ$.</p><p>Với chuyển động tròn đều, $\omega=2\pi/T$, $v=\omega R$, $a_t=0$, $a_n=\omega^2R$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <ol class="sol-steps"><li><strong>Mô hình:</strong> bỏ qua sức cản không khí, gốc O tại điểm ném, Ox nằm ngang, Oy thẳng đứng lên. Gia tốc duy nhất $\vec{a} = \vec{g}$: $a_x = 0$, $a_y = -g$. Vận tốc đầu $v_{0x} = v_0\cos\alpha$, $v_{0y} = v_0\sin\alpha$.</li>
 <li><strong>Phương trình chuyển động</strong> (tích phân 2 lần): $x = (v_0\cos\alpha)t, \qquad y = (v_0\sin\alpha)t - \tfrac{1}{2}gt^2,$ $v_x = v_0\cos\alpha, \qquad v_y = v_0\sin\alpha - gt.$ Khử $t = \dfrac{x}{v_0\cos\alpha}$: $y = x\tan\alpha - \frac{g}{2v_0^2\cos^2\alpha}x^2 \;\Rightarrow\; \text{quỹ đạo là parabol}.$</li>
 <li><strong>Độ cao cực đại:</strong> tại đỉnh $v_y = 0 \Rightarrow t_1 = \dfrac{v_0\sin\alpha}{g}$, thay vào $y$: $H = \dfrac{v_0^2\sin^2\alpha}{2g}$. <strong>Tầm xa:</strong> $y = 0 \Rightarrow t_2 = 2t_1$, nên $L = v_0\cos\alpha \cdot \dfrac{2v_0\sin\alpha}{g} = \dfrac{v_0^2\sin 2\alpha}{g}$, cực đại khi $\sin 2\alpha = 1 \Leftrightarrow \alpha = 45^\circ$.</li>
 <li><strong>Tròn biến đổi đều</strong> ($\beta = d\omega/dt = $ const), tương tự thẳng biến đổi đều với bảng đổi chữ $s \to \theta$, $v \to \omega$, $a \to \beta$: $\omega = \omega_0 + \beta t, \quad \theta = \omega_0 t + \tfrac{1}{2}\beta t^2, \quad \omega^2 - \omega_0^2 = 2\beta\theta.$</li>
 <li><strong>Liên hệ dài – góc</strong> trên vòng bán kính $R$: $s = R\theta \Rightarrow v = \omega R$, $a_t = \dfrac{dv}{dt} = \beta R$, $a_n = \dfrac{v^2}{R} = \omega^2 R$. Dạng véc-tơ: $\vec{v} = [\vec{\omega}\times\vec{r}]$, $\vec{a}_t = [\vec{\beta}\times\vec{r}]$.</li></ol>
-            <div class="answer-box"><strong>Mẹo trình bày ăn trọn điểm:</strong> mở đầu bằng phát biểu/định nghĩa, đóng khung công thức chính, chú thích từng ký hiệu kèm đơn vị SI, kết thúc bằng hệ quả hoặc ví dụ áp dụng.</div>
-          </div>
-          <div class="problem-panel video-panel" id="ltv-2-3" data-vid="v02" data-sec="2052" data-label="Câu LT 2.3 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          </details></div>
+          <div class="problem-panel video-panel" id="ltv-2-3" data-vid="v02" data-sec="2052" data-label="Câu LT 2.3 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
         </article>
       </section>
       <!-- LY-THUYET-END -->
@@ -138,14 +142,14 @@
       <section id="sec-video">
         <p class="sec-label">Video Lớp Học Thực Tế HUS · YouTube &amp; Offline</p>
         <h2>Video Bài Giảng Lý Thuyết &amp; Chữa Bài Tập Theo Từng Phút:Giây</h2>
-        <p>Video ghi hình trực tiếp <strong>ThS. Phạm Thế An</strong> viết tay giải chi tiết 4 bài tập cốt lõi của Chương 2 (<code>2.2*</code>, <code>2.4*</code>, <code>2.5*</code>, <code>2.6*</code>) trong Buổi 02 (11/10/2021). Bấm vào từng mốc giờ để phát ngay tại đây (hỗ trợ cả file <code>.mkv</code> offline và YouTube nhúng):</p>
+        <p>Video ghi hình trực tiếp <strong>TS. Phạm Thế An</strong> viết tay giải chi tiết 4 bài tập cốt lõi của Chương 2 (<code>2.2*</code>, <code>2.4*</code>, <code>2.5*</code>, <code>2.6*</code>) trong Buổi 02 (11/10/2021). Bấm vào từng mốc giờ để phát ngay tại đây (hỗ trợ cả file <code>.mkv</code> offline và YouTube nhúng):</p>
 
         <div class="video-theater" data-default-vid="v02" data-default-sec="370" data-default-label="Buổi 02 (11/10/2021) — Chữa Bài tập Chương 2: Bài 2.2*">
           <div data-theater-mount></div>
           <div class="video-playlist-wrap">
 
             <div class="video-session-box">
-              <h4>Video Chữa Bài Tập Chương 2 (ThS. Phạm Thế An)</h4>
+              <h4>Video Chữa Bài Tập Chương 2 (TS. Phạm Thế An)</h4>
               <div class="video-session-meta">Buổi 02 · 11/10/2021 · YouTube ID: M3gcicLcWGM</div>
               <div class="ts-chip-list">
                 <button type="button" class="ts-chip" data-seek-vid="v02" data-seek-sec="370" data-seek-label="Bài 2.2* — Đồ thị v(t) nửa elip"><span class="ts-time">▶ 6:10</span><span>Bài 2.2* — Đồ thị v(t) nửa elip</span></button>
@@ -172,7 +176,7 @@
 
         <figure>
           <div class="diagram-frame">
-            <svg viewBox="0 0 860 360" role="img" aria-label="So sánh quãng đường s với vectơ dịch chuyển và phân tách gia tốc tiếp tuyến, gia tốc pháp tuyến">
+            <svg viewBox="0 0 860 400" role="img" aria-label="So sánh quãng đường s với vectơ dịch chuyển và phân tách gia tốc tiếp tuyến, gia tốc pháp tuyến">
               <defs>
                 <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                   <path d="M 0 1 L 9 5 L 0 9 z" fill="var(--accent)" />
@@ -190,8 +194,8 @@
 
               <!-- Panel A: Path length s vs Displacement delta r -->
               <g data-ref="path-vs-disp">
-                <rect x="16" y="16" width="400" height="328" rx="8" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.2"/>
-                <text x="34" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--blueprint)">A. QUÃNG ĐƯỜNG s VS ĐỘ DỊCH CHUYỂN &Delta;r&#8407;</text>
+                <rect x="16" y="16" width="400" height="368" rx="8" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.2"/>
+                <text x="34" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--blueprint)">A. QUÃNG ĐƯỜNG s VS ĐỘ DỊCH CHUYỂN &Delta;<tspan class="vector">r</tspan></text>
 
                 <!-- Axes O -->
                 <line x1="56" y1="296" x2="386" y2="296" stroke="var(--text-muted)" stroke-width="1.3" marker-end="url(#arr-txt)"/>
@@ -200,35 +204,35 @@
 
                 <!-- Curved actual path s -->
                 <path d="M 106 232 C 138 92, 260 88, 336 184" fill="none" stroke="var(--blueprint)" stroke-width="3" stroke-dasharray="7 4"/>
-                <text x="195" y="106" font-family="var(--font-sans)" font-size="12.5" font-weight="700" fill="var(--blueprint)">Quãng đường thực s (vô hướng, s &ge; |&Delta;r&#8407;|)</text>
+                <text x="124" y="85" font-family="var(--font-sans)" font-size="12.5" font-weight="700" fill="var(--blueprint)">Quãng đường thực s (vô hướng, s &ge; |&Delta;<tspan class="vector">r</tspan>|)</text>
 
                 <!-- Position vectors r(t) and r(t+dt) -->
                 <line x1="56" y1="296" x2="103" y2="236" stroke="var(--text-dim)" stroke-width="1.5" marker-end="url(#arr-txt)"/>
-                <text x="64" y="256" font-family="var(--font-mono)" font-size="11.5" fill="var(--text-dim)">r&#8407;(t)</text>
+                <text x="64" y="210" font-family="var(--font-mono)" font-size="11.5" fill="var(--text-dim)"><tspan class="vector">r</tspan>(t)</text>
 
                 <line x1="56" y1="296" x2="332" y2="187" stroke="var(--text-dim)" stroke-width="1.5" marker-end="url(#arr-txt)"/>
-                <text x="218" y="255" font-family="var(--font-mono)" font-size="11.5" fill="var(--text-dim)">r&#8407;(t+&Delta;t)</text>
+                <text x="218" y="255" font-family="var(--font-mono)" font-size="11.5" fill="var(--text-dim)"><tspan class="vector">r</tspan>(t+&Delta;t)</text>
 
                 <!-- Displacement vector M -> M' -->
                 <line x1="106" y1="232" x2="331" y2="185" stroke="var(--accent)" stroke-width="2.8" marker-end="url(#arr-acc)"/>
-                <text x="214" y="198" text-anchor="middle" font-family="var(--font-sans)" font-size="12.5" font-weight="700" fill="var(--accent)">Mũi tên nối tắt &Delta;r&#8407;</text>
+                <text x="208" y="185" text-anchor="middle" font-family="var(--font-sans)" font-size="12.5" font-weight="700" fill="var(--accent)">Mũi tên nối tắt &Delta;<tspan class="vector">r</tspan></text>
 
                 <!-- Tangent velocity at M -->
                 <line x1="106" y1="232" x2="152" y2="146" stroke="var(--ok)" stroke-width="2.4" marker-end="url(#arr-ok)"/>
-                <text x="155" y="152" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--ok)">v&#8407; (tiếp tuyến)</text>
+                <text x="170" y="156" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--ok)"><tspan class="vector">v</tspan> (tiếp tuyến)</text>
 
                 <circle cx="106" cy="232" r="4.5" fill="var(--text)"/>
                 <text x="86" y="228" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--text)">M</text>
                 <circle cx="336" cy="184" r="4.5" fill="var(--text)"/>
                 <text x="345" y="188" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--text)">M'</text>
 
-                <text x="34" y="330" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Chạy 1 vòng sân 400m về chỗ cũ: s = 400m nhưng &Delta;r&#8407; = 0&#8407;!</text>
+                <text x="34" y="370" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Chạy 1 vòng sân 400m về chỗ cũ: s = 400m nhưng &Delta;<tspan class="vector">r</tspan> = <tspan class="vector">0</tspan>!</text>
               </g>
 
               <!-- Panel B: Tangential a_t vs Normal a_n -->
               <g data-ref="at-vs-an">
-                <rect x="436" y="16" width="408" height="328" rx="8" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.2"/>
-                <text x="454" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--accent)">B. TÁCH GIA TỐC: a&#8407; = a&#8407;_t (ĐỔI ĐỘ LỚN) + a&#8407;_n (BẺ LÁI)</text>
+                <rect x="436" y="16" width="408" height="368" rx="8" fill="var(--surface)" stroke="var(--border-bright)" stroke-width="1.2"/>
+                <text x="454" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--accent)">B. TÁCH GIA TỐC: <tspan class="vector">a</tspan> = <tspan class="vector">a</tspan><tspan class="sub">t</tspan> (ĐỔI ĐỘ LỚN) + <tspan class="vector">a</tspan><tspan class="sub">n</tspan> (BẺ LÁI)</text>
 
                 <!-- Curved trajectory & Osculating circle -->
                 <circle cx="620" cy="242" r="108" fill="none" stroke="var(--blueprint)" stroke-width="1.4" stroke-dasharray="4 4"/>
@@ -240,16 +244,16 @@
 
                 <!-- Point M on curve: angle -110 deg from center (620,242): x = 620 - 37 = 583, y = 242 - 101.5 = 140.5 -->
                 <line x1="583" y1="140.5" x2="620" y2="242" stroke="var(--blueprint)" stroke-width="1.2" stroke-dasharray="3 3"/>
-                <text x="580" y="205" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">R = v²/a_n</text>
+                <text x="630" y="222" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--blueprint)">R = v²/a<tspan class="sub">n</tspan></text>
 
                 <!-- Tangent unit dir: (0.94, -0.34); Normal dir: (0.34, 0.94) -->
                 <!-- a_t along tangent -->
                 <line x1="583" y1="140.5" x2="668" y2="109.7" stroke="var(--ok)" stroke-width="2.6" marker-end="url(#arr-ok)"/>
-                <text x="674" y="108" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="var(--ok)">a&#8407;_t (nhấn ga: dv/dt)</text>
+                <text x="674" y="108" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="var(--ok)"><tspan class="vector">a</tspan><tspan class="sub">t</tspan> (nhấn ga: dv/dt)</text>
 
                 <!-- a_n along normal toward I -->
                 <line x1="583" y1="140.5" x2="608.5" y2="211" stroke="var(--blueprint)" stroke-width="2.6" marker-end="url(#arr-bp)"/>
-                <text x="462" y="192" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="var(--blueprint)">a&#8407;_n (bẻ cong: v²/R)</text>
+                <text x="460" y="111" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="var(--blueprint)"><tspan class="vector">a</tspan><tspan class="sub">n</tspan> (bẻ cong: v²/R)</text>
 
                 <!-- Parallelogram dashed lines -->
                 <line x1="668" y1="109.7" x2="693.5" y2="180.2" stroke="var(--text-muted)" stroke-width="1.1" stroke-dasharray="3 3"/>
@@ -257,18 +261,19 @@
 
                 <!-- Total acceleration a -->
                 <line x1="583" y1="140.5" x2="691" y2="179.3" stroke="var(--accent)" stroke-width="3" marker-end="url(#arr-acc)"/>
-                <text x="700" y="186" font-family="var(--font-mono)" font-size="12.5" font-weight="700" fill="var(--accent)">a&#8407; toàn phần</text>
+                <text x="700" y="186" font-family="var(--font-mono)" font-size="12.5" font-weight="700" fill="var(--accent)"><tspan class="vector">a</tspan> toàn phần</text>
 
                 <!-- Right angle symbol at M -->
                 <path d="M 594.3 136.4 L 598.4 147.7 L 587.1 151.8" fill="none" stroke="var(--text-dim)" stroke-width="1.2"/>
                 <circle cx="583" cy="140.5" r="4.5" fill="var(--accent)"/>
                 <text x="564" y="133" font-family="var(--font-mono)" font-size="12" font-weight="700" fill="var(--text)">M</text>
 
-                <text x="454" y="330" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">Luôn vuông góc: a = &radic;(a_t² + a_n²). Đi thẳng &rArr; a_n = 0; đi đều &rArr; a_t = 0.</text>
+                <text x="454" y="370" font-family="var(--font-sans)" font-size="11.5" fill="var(--text-dim)">a² = a<tspan class="sub">t</tspan>² + a<tspan class="sub">n</tspan>². Đi thẳng: a<tspan class="sub">n</tspan> = 0. Tốc độ không đổi: a<tspan class="sub">t</tspan> = 0.</text>
               </g>
             </svg>
           </div>
           <figcaption>
+              <strong>Chữ đậm nghiêng biểu thị vectơ.</strong>
             <span class="fig-num">Hình 2.1</span>
             Bên trái (<span class="ve-ref" data-ref="path-vs-disp">Hình A</span>): Quãng đường $s$ đo dọc theo vết chân thực tế, còn độ dịch chuyển $\Delta\vec{r}$ chỉ quan tâm điểm đầu và điểm cuối. Bên phải (<span class="ve-ref" data-ref="at-vs-an">Hình B</span>): Mọi vectơ gia tốc $\vec{a}$ đều tách thành hai thành phần vuông góc: $\vec{a}_t$ đổi độ lớn tốc độ và $\vec{a}_n$ ép quỹ đạo uốn cong theo cung tròn bán kính $R = v^2/a_n$.
           </figcaption>
@@ -367,7 +372,7 @@
                 <text x="472" y="188" text-anchor="middle" font-family="var(--font-mono)" font-size="11" fill="var(--text-dim)">0</text>
                 <text x="596" y="188" text-anchor="middle" font-family="var(--font-mono)" font-size="11" fill="var(--text-dim)">t₀/2</text>
                 <text x="720" y="188" text-anchor="middle" font-family="var(--font-mono)" font-size="11" fill="var(--text-dim)">t₀</text>
-                <text x="596" y="204" text-anchor="middle" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--text)">S_elip = &pi;ab &rArr; S_nửa = &frac12;&pi;(t₀/2)v₀ = &pi;v₀t₀/4</text>
+                <text x="596" y="204" text-anchor="middle" font-family="var(--font-mono)" font-size="11.5" font-weight="700" fill="var(--text)">S<tspan class="sub">elip</tspan> = &pi;ab &rArr; S<tspan class="sub">nửa</tspan> = &frac12;&pi;(t₀/2)v₀ = &pi;v₀t₀/4</text>
               </svg>
             </div>
           </figure>
@@ -488,7 +493,7 @@
            ================================================================ -->
       <section id="sec-bai-tap">
         <p class="sec-label">Phần 5 · Chữa chi tiết 100% bài tập bắt buộc</p>
-        <h2>Bộ lời giải từng bước 7 bài tập Động học chất điểm (`2.1` &rarr; `2.7`)</h2>
+        <h2>Bài giải tự luận 7 bài tập Động học chất điểm (`2.1` &rarr; `2.7`)</h2>
         <p>
           Toàn bộ đề bài và đáp số dưới đây bám sát 100% tệp <em>Bài tập Cơ – Nhiệt (Bắt buộc)</em> của Khoa Vật lý HUS. Hãy thử đọc <strong>Gợi ý 10 giây</strong> trước khi mở lời giải chi tiết.
         </p>
@@ -496,7 +501,7 @@
         <div class="problem-filter-bar">
           <button type="button" class="filter-btn is-active" data-problem-filter="all">Tất cả bài tập (7)</button>
           <button type="button" class="filter-btn" data-problem-filter="star">Chỉ bài dấu sao trọng tâm (4 bài *)</button>
-          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải chi tiết</button>
+          <button type="button" class="filter-btn" data-problem-filter="expand-all">Mở toàn bộ lời giải</button>
         </div>
 
         <!-- ==================== BÀI 2.1 ==================== -->
@@ -555,12 +560,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-2-1" aria-expanded="false">Gợi ý 10 giây</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-1" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-1" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-2-1">
             Đọc kỹ các đường gióng nét đứt trên trục thời gian: mốc chuyển giai đoạn là $t = 2\text{ s}$ (chính giữa $0$ và $4$) và $t = 10\text{ s}$ (chính giữa $8$ và $12$). Chia hình dưới đồ thị thành 4 mảnh $S_1, S_2, S_3, S_4$ rồi cộng diện tích!
           </div>
-          <div class="problem-panel sol-panel" id="sol-2-1">
+          <div class="problem-panel sol-panel" id="sol-2-1"><div class="exam-note"><p>Vì $v\ge0$, quãng đường bằng diện tích dưới đồ thị $v(t)$. Chia tại $t=2,10,12$ s, ta có</p><p>$s=\tfrac12\cdot2\cdot8+8\cdot8+\tfrac{8+4}{2}\cdot2+4\cdot4=8+64+12+16$ (m).</p><p class="exam-result"><b>Vậy</b> $s = 100\text{ m}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -583,7 +589,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $s = 100\text{ m}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 2.2* ==================== -->
@@ -598,14 +604,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-2-2" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-2-2" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-2" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-2" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-2-2" aria-expanded="false">▶ Xem video thầy chữa (6:10)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=370s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 6:10">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-2-2" data-vid="v02" data-sec="370" data-label="Bài 2.2 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-2-2" data-vid="v02" data-sec="370" data-label="Bài 2.2 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-2-2">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ đồ thị v(t) Bài 2.2* (Nửa elip & diện tích quãng đường)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 02 · 6:10)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ đồ thị v(t) Bài 2.2* (Nửa elip & diện tích quãng đường)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 02 · 6:10)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 360 200" role="img" aria-label="Đồ thị v(t) nửa elip Bài 2.2" style="font-family:var(--font-sans);font-size:12px;">
@@ -652,8 +658,9 @@
           <div class="problem-panel" id="hint-2-2">
             Diện tích cả hình elip có hai bán trục $a, b$ là $S_{\text{elip}} = \pi a b$ (giống công thức $\pi R^2$ của hình tròn khi $a = b = R$). Chú ý trục ngang dài $t_0$ nên bán trục ngang chỉ bằng $t_0/2$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-2-2">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-2-2"><div class="exam-note"><p>Quãng đường $s=\int_0^{t_0}v\,dt$ bằng diện tích một phần tư elip có hai bán trục $t_0,v_0$.</p><p class="exam-result"><b>Vậy</b> $s = \dfrac{\pi v_0 t_0}{4}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Liên hệ quãng đường với diện tích:</strong> Do $v(t) \ge 0$ trên toàn đoạn $[0, t_0]$, quãng đường vật đi được là:
@@ -675,7 +682,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $s = \dfrac{\pi v_0 t_0}{4}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 2.3 ==================== -->
@@ -689,12 +696,13 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-2-3" aria-expanded="false">Gợi ý 10 giây</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-3" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-3" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel" id="hint-2-3">
             Đừng tính vận tốc đầu mỗi toa! Hãy luôn tính từ mốc $t = 0$ (lúc $v_0 = 0$): thời gian để $k$ toa đầu tiên đi qua hết là $kL = \frac{1}{2}a t_k^2 \implies t_k$ tỷ lệ thuận với $\sqrt{k}$. Thời gian riêng của toa thứ $n$ là $t_n - t_{n-1}$.
           </div>
-          <div class="problem-panel sol-panel" id="sol-2-3">
+          <div class="problem-panel sol-panel" id="sol-2-3"><div class="exam-note"><p>Gọi $\ell$ là chiều dài mỗi toa. Từ $k\ell=at_k^2/2$ suy ra $t_k=t_1\sqrt k=4\sqrt k$ (s). Toa thứ bảy đi qua trong thời gian $t_7-t_6$.</p><p class="exam-result"><b>Vậy</b> $\Delta t_7 = 4(\sqrt{7} - \sqrt{6}) \approx 0{,}785\text{ s}$ (làm tròn $0{,}79\text{ s}$).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -718,7 +726,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $\Delta t_7 = 4(\sqrt{7} - \sqrt{6}) \approx 0{,}785\text{ s}$ (làm tròn $0{,}79\text{ s}$).</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 2.4* ==================== -->
@@ -732,18 +740,19 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-2-4" aria-expanded="false">Gợi ý 10 giây</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-4" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-4" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-2-4" aria-expanded="false">▶ Xem video thầy chữa (14:12)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=852s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 14:12">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-2-4" data-vid="v02" data-sec="852" data-label="Bài 2.4 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-2-4" data-vid="v02" data-sec="852" data-label="Bài 2.4 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-2-4">
             Cách 1 (Đại số): Lập phương trình bậc hai $\frac{1}{2}gt^2 - v_0 t + h = 0$ rồi dùng định lý Viète với $t_2 - t_1 = t_0$.<br>
             Cách 2 (Vật lý 5 giây): Thời gian đi từ độ cao $h$ lên đỉnh cao nhất $H_{\max}$ rồi rơi lại về $h$ là $t_0$, nên riêng lượt rơi tự do từ đỉnh xuống độ cao $h$ mất đúng $t_0/2$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-2-4">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-2-4"><div class="exam-note"><p>Chọn chiều dương hướng lên. Hai lần qua độ cao $h$ thỏa $gt^2-2v_0t+2h=0$.</p><p>Theo Viète, $t_0^2=(t_2-t_1)^2=4v_0^2/g^2-8h/g$. Khi trở về điểm ném, $t=2v_0/g$.</p><p class="exam-result"><b>Vậy</b> $v_0 = \dfrac{g}{2}\sqrt{t_0^2 + \dfrac{8h}{g}}$; thời gian chuyển động $\Delta t = \sqrt{t_0^2 + \dfrac{8h}{g}}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Chọn hệ quy chiếu (đúng chuẩn tự luận):</strong>
@@ -777,7 +786,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $v_0 = \dfrac{g}{2}\sqrt{t_0^2 + \dfrac{8h}{g}}$; thời gian chuyển động $\Delta t = \sqrt{t_0^2 + \dfrac{8h}{g}}$.</div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 2.5* ==================== -->
@@ -791,17 +800,18 @@
           </div>
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-2-5" aria-expanded="false">Gợi ý 10 giây</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-5" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-5" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-2-5" aria-expanded="false">▶ Xem video thầy chữa (34:12)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=2052s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 34:12">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-2-5" data-vid="v02" data-sec="2052" data-label="Bài 2.5 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-2-5" data-vid="v02" data-sec="2052" data-label="Bài 2.5 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel" id="hint-2-5">
             Viết tọa độ $(x_1, y_1)$ và $(x_2, y_2)$ rồi lấy hiệu $y_2 - y_1$: bạn sẽ thấy số hạng $-\frac{1}{2}gt^2$ của hai vật <strong>tự triệt tiêu sạch sẽ</strong>! Khoảng cách hoàn toàn không phụ thuộc vào $g$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-2-5">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-2-5"><div class="exam-note"><p>Hai vật có cùng gia tốc nên vận tốc tương đối không đổi. Góc giữa hai vận tốc đầu là $90^\circ-\alpha$.</p><p>$s=t\vert \vec v_{02}-\vec v_{01}\vert =t\sqrt{2v_0^2-2v_0^2\sin\alpha}$.</p><p class="exam-result"><b>Vậy</b> $s = v_0 t \sqrt{2(1 - \sin\alpha)} \approx 22\text{ m}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Chọn hệ trục tọa độ $Oxy$:</strong> Gốc $O$ tại điểm ném, $Ox$ nằm ngang trong mặt phẳng ném vật 2, $Oy$ thẳng đứng hướng lên. Phương trình tọa độ của hai vật tại thời điểm $t$:
@@ -830,7 +840,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $s = v_0 t \sqrt{2(1 - \sin\alpha)} \approx 22\text{ m}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 2.6* ==================== -->
@@ -845,14 +855,14 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-2-6" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-2-6" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-6" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-6" aria-expanded="false">Bài giải tự luận ngắn</button>
           
             <button type="button" class="btn-toggle video-btn" data-toggle-target="vid-2-6" aria-expanded="false">▶ Xem video thầy chữa (49:58)</button>
             <a class="btn-yt-inline" href="https://www.youtube.com/watch?v=M3gcicLcWGM&amp;t=2998s" target="_blank" rel="noopener" title="Mở video YouTube tại mốc 49:58">YouTube ↗</a>
           </div>
-          <div class="problem-panel video-panel" id="vid-2-6" data-vid="v02" data-sec="2998" data-label="Bài 2.6 — Buổi 02 (11/10/2021) · ThS. Phạm Thế An"><div data-video-mount></div></div>
+          <div class="problem-panel video-panel" id="vid-2-6" data-vid="v02" data-sec="2998" data-label="Bài 2.6 — Buổi 02 (11/10/2021) · TS. Phạm Thế An"><div data-video-mount></div></div>
           <div class="problem-panel draw-panel" id="draw-2-6">
-            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ phân tích gia tốc Bài 2.6* (Bán kính cong quỹ đạo ném xiên)</strong></span><span>Chuẩn Video ThS. Phạm Thế An (Buổi 02 · 49:58)</span></div>
+            <div class="draw-panel-bar"><span><strong>Cách vẽ sơ đồ phân tích gia tốc Bài 2.6* (Bán kính cong quỹ đạo ném xiên)</strong></span><span>Chuẩn Video TS. Phạm Thế An (Buổi 02 · 49:58)</span></div>
             <div class="draw-grid">
               <div class="draw-svg-box">
                 <svg viewBox="0 0 390 215" role="img" aria-label="Sơ đồ phân tích gia tốc ném xiên Bài 2.6" style="font-family:var(--font-sans);font-size:12px;">
@@ -872,8 +882,8 @@
   <line x1="195" y1="87" x2="255" y2="87" stroke="var(--ok)" stroke-width="2.2" marker-end="url(#arr-ok-26)"/>
   <text x="235" y="79" fill="var(--ok)" font-weight="700">v = v₀cosα</text>
   <line x1="195" y1="87" x2="195" y2="145" stroke="var(--accent)" stroke-width="2.3" marker-end="url(#arr-acc-26)"/>
-  <text x="150" y="138" fill="var(--accent)" font-weight="700">g = a_n</text>
-  <text x="195" y="72" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="700">Đỉnh (a_t = 0)</text>
+  <text x="150" y="138" fill="var(--accent)" font-weight="700">g = a<tspan class="sub">n</tspan></text>
+  <text x="195" y="72" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="700">Đỉnh (a<tspan class="sub">t</tspan> = 0)</text>
   <!-- Landing point (340,185) -> show slightly before at (315,155) for clean arrows -->
   <circle cx="315" cy="152" r="4.5" fill="var(--accent)"/>
   <line x1="315" y1="152" x2="352" y2="198" stroke="var(--ok)" stroke-width="2.2" marker-end="url(#arr-ok-26)"/>
@@ -883,7 +893,7 @@
   <text x="302" y="206" fill="var(--accent)" font-weight="700">g</text>
   <!-- a_n perpendicular to v (pointing inward-down-left) -->
   <line x1="315" y1="152" x2="282" y2="178" stroke="var(--warn)" stroke-width="2.2" marker-end="url(#arr-wrn-26)"/>
-  <text x="242" y="176" fill="var(--warn)" font-weight="700" font-size="11">a_n = gcosα</text>
+  <text x="242" y="176" fill="var(--warn)" font-weight="700" font-size="11">a<tspan class="sub">n</tspan> = gcosα</text>
   <text x="72" y="178" fill="var(--text-dim)" font-size="11">α=60°</text>
 
 </svg>
@@ -904,8 +914,9 @@
           <div class="problem-panel" id="hint-2-6">
             Chìa khóa duy nhất: $R = \dfrac{v^2}{a_n}$. Ở mọi điểm trên đường bay, gia tốc toàn phần luôn là $\vec{a} = \vec{g}$ hướng thẳng đứng xuống. Bạn chỉ cần tìm tốc độ $v$ và chiếu $\vec{g}$ lên phương <strong>vuông góc với $\vec{v}$</strong> để lấy $a_n$!
           </div>
-          <div class="problem-panel sol-panel" id="sol-2-6">
-            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video ThS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
+          <div class="problem-panel sol-panel" id="sol-2-6"><div class="exam-note"><p>Dùng $R=v^2/a_n$. Ở đỉnh B, $v_B=v_0\cos\alpha$, $a_{nB}=g$. Tại C cùng độ cao với điểm ném, $v_C=v_0$, $a_{nC}=g\cos\alpha$.</p><p class="exam-result"><b>Vậy</b> $R_B = \dfrac{v_0^2 \cos^2\alpha}{g} \approx 10{,}2\text{ m}$; $\quad R_C = \dfrac{v_0^2}{g\cos\alpha} \approx 81{,}6\text{ m}$.</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
+            <div class="sol-source-bar is-video"><span><strong>Lời giải tự luận chuẩn theo Video TS. Phạm Thế An</strong> · Ưu tiên đúng lập luận &amp; phương pháp giảng trên lớp</span><span class="sol-source-tag">Chuẩn Video HUS</span></div>
             <ol class="sol-steps">
               <li>
                 <strong>Công thức gốc:</strong> Từ gia tốc pháp tuyến $a_n = \dfrac{v^2}{R}$, suy ra bán kính cong tại một điểm bất kỳ là:
@@ -937,7 +948,7 @@
             <div class="answer-box">
               <strong>Đáp số chuẩn:</strong> $R_B = \dfrac{v_0^2 \cos^2\alpha}{g} \approx 10{,}2\text{ m}$; $\quad R_C = \dfrac{v_0^2}{g\cos\alpha} \approx 81{,}6\text{ m}$.
             </div>
-          </div>
+          </details></div>
         </article>
 
         <!-- ==================== BÀI 2.7 ==================== -->
@@ -952,7 +963,7 @@
           <div class="problem-actions">
             <button type="button" class="btn-toggle" data-toggle-target="hint-2-7" aria-expanded="false">Gợi ý 10 giây</button>
             <button type="button" class="btn-toggle draw-btn" data-toggle-target="draw-2-7" aria-expanded="false">✎ Cách vẽ biểu đồ</button>
-            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-7" aria-expanded="false">Lời giải từng bước</button>
+            <button type="button" class="btn-toggle primary" data-toggle-target="sol-2-7" aria-expanded="false">Bài giải tự luận ngắn</button>
           </div>
           <div class="problem-panel draw-panel" id="draw-2-7">
             <div class="draw-panel-bar"><span><strong>Cách vẽ tam giác vectơ vận tốc Bài 2.7 (Gió nhìn từ con tàu)</strong></span><span>Biểu đồ &amp; Cách vẽ thi tự luận</span></div>
@@ -1007,7 +1018,8 @@
           <div class="problem-panel" id="hint-2-7">
             Cẩn thận cụm từ tiếng Việt: Gió <strong>"thổi đến từ hướng Đông Nam"</strong> nghĩa là gió xuất phát từ phía Đông Nam bay về phía <strong>Tây Bắc</strong>! Trong khi tàu chạy về hướng Đông, tức là tàu đang <em>lao ngược đầu vào thành phần Đông–Tây của gió</em>!
           </div>
-          <div class="problem-panel sol-panel" id="sol-2-7">
+          <div class="problem-panel sol-panel" id="sol-2-7"><div class="exam-note"><p>Chọn trục Đông, Bắc. Vận tốc gió đối với tàu có hai thành phần $v'_x=-v\cos\varphi-v_0$, $v'_y=v\sin\varphi$.</p><p>$v'=\sqrt{v_x'^2+v_y'^2}$, $\tan\varphi'=v'_y/\vert v'_x\vert $ về phía Bắc so với hướng Tây.</p><p class="exam-result"><b>Vậy</b> $v' \approx 39{,}7\text{ km/h}$; góc hợp với xích đạo $\varphi' \approx 19^\circ$ (gió thổi hướng Tây Bắc so với tàu).</p></div>
+<details class="exam-more"><summary>Xem diễn giải chi tiết</summary>
             <div class="sol-source-bar is-tex"><span><strong>Lời giải tự luận đầy đủ</strong> · Tham khảo bộ 65 bài LaTeX (câu chưa có trong video chữa bài) · Chuẩn ký hiệu HUS</span><span class="sol-source-tag">Tự luận 65 bài</span></div>
             <ol class="sol-steps">
               <li>
@@ -1031,7 +1043,7 @@
               </li>
             </ol>
             <div class="answer-box"><strong>Đáp số chuẩn:</strong> $v' \approx 39{,}7\text{ km/h}$; góc hợp với xích đạo $\varphi' \approx 19^\circ$ (gió thổi hướng Tây Bắc so với tàu).</div>
-          </div>
+          </details></div>
         </article>
       </section>
 
@@ -1241,7 +1253,7 @@
       ctx.fill();
 
       if (label) {
-        ctx.font = '600 12px "JetBrains Mono", monospace';
+        ctx.font = 'italic bold 12px Arial, sans-serif';
         const ox = labelOffset ? labelOffset[0] : 6;
         const oy = labelOffset ? labelOffset[1] : -6;
         ctx.fillText(label, x2 + ox, y2 + oy);
@@ -1392,20 +1404,20 @@
       const landX = toX(Lmax);
 
       ctx.fillStyle = cDim;
-      ctx.font = '600 12px "JetBrains Mono", monospace';
+      ctx.font = 'italic bold 12px Arial, sans-serif';
       ctx.beginPath(); ctx.arc(originX, groundY, 3.5, 0, Math.PI * 2); ctx.fill();
       ctx.fillText('O', originX - 16, groundY - 6);
 
       ctx.beginPath(); ctx.arc(peakX, peakY, 4, 0, Math.PI * 2); ctx.fill();
-      ctx.fillText('Đỉnh B (R_B = ' + RB.toFixed(1) + 'm)', peakX - 68, peakY - 12);
+      ctx.fillText('Đỉnh B (R = ' + RB.toFixed(1) + 'm)', peakX - 68, peakY - 12);
 
       ctx.beginPath(); ctx.arc(landX, groundY, 4, 0, Math.PI * 2); ctx.fill();
-      ctx.fillText('C (R_C = ' + RC.toFixed(1) + 'm)', Math.min(landX - 45, canvas.width - 155), groundY - 10);
+      ctx.fillText('C (R = ' + RC.toFixed(1) + 'm)', Math.min(landX - 45, canvas.width - 155), groundY - 10);
 
       // 4. Vectors at current position M
       // Velocity vector
       const vScale = 2.6;
-      drawArrow(sx, sy, sx + vx * vScale, sy - vy * vScale, cOk, 2.5, 'v⃗ (' + v.toFixed(1) + ' m/s)', [6, -4]);
+      drawArrow(sx, sy, sx + vx * vScale, sy - vy * vScale, cOk, 2.5, 'v (' + v.toFixed(1) + ' m/s)', [6, -4]);
 
       // Gravity g, a_n, a_t vectors (scaled in px per m/s^2)
       const aScale = 6.2;
@@ -1417,13 +1429,13 @@
       // Normal acceleration a_n along n_hat
       const anEndX = sx + nx * an * aScale;
       const anEndY = sy - ny * an * aScale;
-      drawArrow(sx, sy, anEndX, anEndY, cBlue, 2.4, 'a⃗_n', [-28, 12]);
+      drawArrow(sx, sy, anEndX, anEndY, cBlue, 2.4, 'aₙ', [-28, 12]);
 
       // Tangential acceleration a_t along t_hat * at
       const atEndX = sx + tx * at * aScale;
       const atEndY = sy - ty * at * aScale;
       if (Math.abs(at) > 0.25) {
-        drawArrow(sx, sy, atEndX, atEndY, cWarn, 2.2, 'a⃗_t', [5, 12]);
+        drawArrow(sx, sy, atEndX, atEndY, cWarn, 2.2, 'aₜ', [5, 12]);
       }
 
       // Total g straight down
@@ -1441,7 +1453,7 @@
       ctx.stroke();
       ctx.restore();
 
-      drawArrow(sx, sy, gEndX, gEndY, cAccent, 2.6, 'g⃗', [6, 12]);
+      drawArrow(sx, sy, gEndX, gEndY, cAccent, 2.6, 'g', [6, 12]);
 
       // Projectile ball
       ctx.fillStyle = cAccent;
