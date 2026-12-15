@@ -25,7 +25,7 @@
   const VIDEOS = {
     v01: {
       id: 'v01', num: '01', date: '04/10/2021', durationMin: 110, kind: 'theory',
-      teacher: 'TS. Trần Hải Đức', ytId: 'By6sfT7JEt0',
+      teacher: 'PGS.TS. Trần Hải Đức', ytId: 'By6sfT7JEt0',
       file: `Vật lý đại cương I (Cơ - Nhiệt) - 4${SL}10${SL}2021 [By6sfT7JEt0].mkv`,
       title: 'Buổi 01 (04/10/2021) — Lý thuyết Động lực học chất điểm (Phần 1)',
       chapters: ['ch03'],
@@ -55,7 +55,7 @@
     },
     v03: {
       id: 'v03', num: '03', date: '18/10/2021', durationMin: 95, kind: 'theory',
-      teacher: 'TS. Trần Hải Đức', ytId: '-0ANEGvY7dQ',
+      teacher: 'PGS.TS. Trần Hải Đức', ytId: '-0ANEGvY7dQ',
       file: `Vật lý đại cương I (Cơ - Nhiệt) - 18${SL}10${SL}2021 [-0ANEGvY7dQ].mkv`,
       title: 'Buổi 03 (18/10/2021) — Lý thuyết Bảo toàn động lượng, Tên lửa & Công – Năng lượng',
       chapters: ['ch03', 'ch04'],
@@ -70,7 +70,7 @@
     },
     v04: {
       id: 'v04', num: '04', date: '25/10/2021', durationMin: 98, kind: 'theory',
-      teacher: 'TS. Trần Hải Đức', ytId: 'FsC21fykHrM',
+      teacher: 'PGS.TS. Trần Hải Đức', ytId: 'FsC21fykHrM',
       file: `Vật lý đại cương I (Cơ - Nhiệt) - 25${SL}10${SL}2021 [FsC21fykHrM].mkv`,
       title: 'Buổi 04 (25/10/2021) — Lý thuyết Định lý Động năng, Thế năng, Công suất & Khối tâm',
       chapters: ['ch04', 'ch05'],
@@ -115,7 +115,7 @@
     },
     v07: {
       id: 'v07', num: '07', date: '15/11/2021', durationMin: 97, kind: 'theory',
-      teacher: 'TS. Trần Hải Đức', ytId: 'Z6KQhLgi2Lc',
+      teacher: 'PGS.TS. Trần Hải Đức', ytId: 'Z6KQhLgi2Lc',
       file: `Vật lý đại cương - 15${SL}11${SL}2021 [Z6KQhLgi2Lc].mkv`,
       title: 'Buổi 07 (15/11/2021) — Lý thuyết Chuyển động quay Vật rắn & Định lý Huygens–Steiner',
       chapters: ['ch05'],
@@ -163,7 +163,7 @@
     },
     v10: {
       id: 'v10', num: '10', date: '13/12/2021', durationMin: 136, kind: 'theory',
-      teacher: 'TS. Trần Hải Đức', ytId: '9Yb-VNU3UCk',
+      teacher: 'PGS.TS. Trần Hải Đức', ytId: '9Yb-VNU3UCk',
       file: `Vật lý đại cương - 13${SL}12${SL}2021 [9Yb-VNU3UCk].mkv`,
       title: 'Buổi 10 (13/12/2021) — Lý thuyết Nhiệt độ, Nhiệt lượng & Công trong 4 quá trình khí',
       chapters: ['ch08', 'ch09'],
@@ -178,7 +178,7 @@
     },
     v11: {
       id: 'v11', num: '11', date: '20/12/2021', durationMin: 82, kind: 'theory',
-      teacher: 'TS. Trần Hải Đức', ytId: 'ZfdMU9nhZXI',
+      teacher: 'PGS.TS. Trần Hải Đức', ytId: 'ZfdMU9nhZXI',
       file: `Vật lý đại cương - 20${SL}12${SL}2021 [ZfdMU9nhZXI].mkv`,
       title: 'Buổi 11 (20/12/2021) — Lý thuyết Nguyên lý I, Thuyết động học chất khí & Chu trình Carnot',
       chapters: ['ch09', 'ch10', 'ch11'],
