@@ -811,19 +811,33 @@ table.ve-table tr:last-child td {
   margin-top: .55rem;
   border-top: 1px solid var(--border);
 }
-.course-main .katex-display {
+/* Keep glyph overhang inside the formula instead of scrolling a few pixels. */
+.course-main .katex-display,
+.exam-note .katex:not(.katex-display > .katex) {
+  position: relative;
   overflow-x: auto;
-  padding-block: .25em;
+  overflow-y: hidden;
+  max-width: 100%;
 }
 
-.exam-note .katex {
+.course-main .katex-display > .katex {
+  width: max-content;
+  margin-inline: auto;
+  padding-block: .4em;
+  font-size: var(--formula-size, 1.08em);
+}
+
+.exam-note .katex:not(.katex-display > .katex) {
   display: inline-block;
   vertical-align: middle;
-  overflow-x: auto;
-  max-width: 100%;
-  padding: .18em 0;
   font-size: 1.08em;
 }
+
+.exam-note .katex > .katex-html {
+  display: block;
+  padding: .3em .2em;
+}
+
 .exam-result b {
   color: var(--accent);
   margin-right: .35em;
@@ -1604,7 +1618,13 @@ svg { --diagram-red:#c84b31; --accent:var(--diagram-red); --accent-dim:#faeae6; 
 .embedded.studying .course-main { padding:0; }
 .embedded.studying .problem-card { margin:0; padding:clamp(16px,4vw,28px); }
 .embedded.studying .problem-title { font-size:1.16rem; }
-.embedded .problem-panel { overflow-x:auto; }
+.embedded .problem-panel, .lecture-text {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin-inline: -4px;
+  padding: 0 4px 4px;
+}
+.embedded .problem-panel { padding-top: var(--s-3); }
 .lecturing .course-main { padding:0 0 24px; }
 .lecturing .course-main > :not(.lecture-intro,.lecture-part,.lecture-next) { display:none; }
 .lecture-intro,.lecture-part {
@@ -1621,7 +1641,7 @@ svg { --diagram-red:#c84b31; --accent:var(--diagram-red); --accent-dim:#faeae6; 
 .lecture-intro > details { border-top:1px solid var(--border);padding:9px 0; }
 .lecture-intro summary { color:var(--blueprint);font-weight:600;cursor:pointer; }
 .lecture-intro > details > p { font-size:.92rem;margin:6px 0; }
-.lecture-text { margin-top:14px;overflow-x:auto; }
+.lecture-text { margin-top:14px; }
 .lecture-part .sec-label { display:none; }
 .lecture-jump,.notebook button,.lecture-next,.notebook select {
   font:inherit;font-size:.9rem;color:var(--accent);cursor:pointer;

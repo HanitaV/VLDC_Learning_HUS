@@ -1015,14 +1015,34 @@
     });
   }
 
+  // Only shrink near-fitting equations. Long derivations stay readable and scroll.
+  const formulaWidths = new WeakMap();
+  const formulaObserver = new ResizeObserver(entries => {
+    for (const { target, contentRect } of entries) {
+      const width = contentRect.width;
+      if (formulaWidths.get(target) === width) continue;
+      formulaWidths.set(target, width);
+      const math = target.querySelector('.katex');
+      if (!width || !math) continue;
+      const size = parseFloat(math.style.getPropertyValue('--formula-size')) || 1.08;
+      const fit = size * (width - 7) / math.getBoundingClientRect().width;
+      const readable = fit >= .94 ? Math.min(1.08, fit) : 1.08;
+      math.style.setProperty('--formula-size', readable + 'em');
+    }
+  });
+
   function renderMath() {
     if (window.renderMathInElement) {
-      window.renderMathInElement(document.querySelector('.problem-card.study-path') || document.body, {
+      const root = document.querySelector('.problem-card.study-path') || document.body;
+      window.renderMathInElement(root, {
         delimiters: [
           { left: '$$', right: '$$', display: true },
           { left: '$', right: '$', display: false }
         ],
         throwOnError: false
+      });
+      document.fonts.ready.then(() => {
+        root.querySelectorAll('.katex-display').forEach(el => formulaObserver.observe(el));
       });
     }
   }
